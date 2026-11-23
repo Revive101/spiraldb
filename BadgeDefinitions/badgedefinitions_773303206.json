@@ -1,6 +1,6 @@
 {
   "Id": 773303206,
-  "Name": null,
+  "Name": "KillGummyBunnies2",
   "DisplayName": "Bunny Thumper",
   "Description": "Defeat 100 Gummy Bunnies",
   "Title": "Badges_00003173",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGummyBunnies",
+  "Adjectives": [
+    "GummyBunny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

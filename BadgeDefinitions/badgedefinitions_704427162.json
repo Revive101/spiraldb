@@ -1,6 +1,6 @@
 {
   "Id": 704427162,
-  "Name": null,
+  "Name": "Event-Deckathalon-Storm-02",
   "DisplayName": "Balestrom's Bane",
   "Description": "Defeat Halston Balestrom in Storm Deckathalon",
   "Title": "Badges_00003456",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TT-Storm-Tower-Boss",
+  "Adjectives": [
+    "storm-tower-boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

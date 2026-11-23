@@ -1,6 +1,6 @@
 {
   "Id": 1770418384,
-  "Name": null,
+  "Name": "CollectEssence1000",
   "DisplayName": "Oodles of Animus",
   "Description": "Collect 1000 Animus",
   "Title": "Badges_00003371",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CollectEssence",
+  "Adjectives": [
+    "CollectEssence"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

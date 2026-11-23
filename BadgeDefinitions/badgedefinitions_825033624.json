@@ -1,6 +1,6 @@
 {
   "Id": 825033624,
-  "Name": null,
+  "Name": "KillMallistaire",
   "DisplayName": "Savior of the Spiral",
   "Description": "Defeat Malistaire in Dragonspyre",
   "Title": "Badges_00002924",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DS-ACAD-C01-005_Complete",
+        "m_displayName": "QuestTitle_1ED8C",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

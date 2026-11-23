@@ -1,6 +1,6 @@
 {
   "Id": 23242528,
-  "Name": null,
+  "Name": "Any-Rematch-CL-02",
   "DisplayName": "Sphere Striker",
   "Description": "Win the Mithraya rematch 20 times",
   "Title": "Badges_00004781",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CLRematchAny",
+  "Adjectives": [
+    "CLRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

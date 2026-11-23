@@ -1,6 +1,6 @@
 {
   "Id": 1528438462,
-  "Name": null,
+  "Name": "KillKoolakamba1",
   "DisplayName": "Koolakombatant",
   "Description": "Defeat 10 Koolakamba",
   "Title": "Badges_00002371",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKoolakamba",
+  "Adjectives": [
+    "Badge_Koola"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

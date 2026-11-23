@@ -1,6 +1,6 @@
 {
   "Id": 1793740649,
-  "Name": null,
+  "Name": "FinishDS",
   "DisplayName": "Dragonspyre Master",
   "Description": "Complete all quests in Dragonspyre",
   "Title": "Badges_00002934",
@@ -24,7 +24,25 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "FinishAllDragonspyreSideQuests",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "KillMallistaire",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

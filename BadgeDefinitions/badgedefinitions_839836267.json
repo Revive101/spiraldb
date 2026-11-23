@@ -1,6 +1,6 @@
 {
   "Id": 839836267,
-  "Name": null,
+  "Name": "FinishMS-EXP",
   "DisplayName": "MooShu Explorer",
   "Description": "Find all the Blue Oysters for Zeke in MooShu",
   "Title": "Badges_00002900",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "Explore-001-3_Complete",
+        "m_displayName": "",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

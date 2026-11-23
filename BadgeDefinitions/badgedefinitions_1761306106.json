@@ -1,6 +1,6 @@
 {
   "Id": 1761306106,
-  "Name": null,
+  "Name": "Event-Deckathalon-Life-02",
   "DisplayName": "Wu's Woe",
   "Description": "Defeat Moolinda Wu in Life Deckathalon",
   "Title": "Badges_00003448",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TT-Life-Tower-Boss",
+  "Adjectives": [
+    "life-tower-boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

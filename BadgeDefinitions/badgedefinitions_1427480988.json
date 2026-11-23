@@ -1,6 +1,6 @@
 {
   "Id": 1427480988,
-  "Name": null,
+  "Name": "FinishKR1",
   "DisplayName": "Harbinger of Light",
   "Description": "Complete all storyline quests in Khrysalis Part 1",
   "Title": "Badges_00002950",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "KR-RACH-C09-001_Complete",
+        "m_displayName": "",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 646785178,
-  "Name": null,
+  "Name": "Raid02_QuestComplete_01",
   "DisplayName": "Revenant Revealer",
   "Description": "Prepare for the Crying Sky raid with Gwyn Fellwarden",
   "Title": "Badges_00002525",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AV-RAID-001_Complete",
+        "m_displayName": "QuestTitle_17D848",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

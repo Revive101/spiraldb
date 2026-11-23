@@ -1,6 +1,6 @@
 {
   "Id": 153277480,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Sunn-02",
   "DisplayName": "Champion of the Sunn",
   "Description": "Defeat Mother Sunn in Challenge Mode 40 Times",
   "Title": "Badges_00005269",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMotherSunn-Challenge",
+  "Adjectives": [
+    "Mother_Sunn_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

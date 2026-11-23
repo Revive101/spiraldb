@@ -1,6 +1,6 @@
 {
   "Id": 1233125964,
-  "Name": null,
+  "Name": "FinishGH2-EXP",
   "DisplayName": "Wintertusk Explorer",
   "Description": "Find all the Troggs for Zeke in Wintertusk",
   "Title": "Badges_00000486",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "GH-Explorer-C03-001_Complete",
+        "m_displayName": "",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

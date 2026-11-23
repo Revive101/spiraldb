@@ -1,6 +1,6 @@
 {
   "Id": 662291647,
-  "Name": null,
+  "Name": "Level07Gardener",
   "DisplayName": "Expert Gardener",
   "Description": "Reach Rank 7 in Gardening",
   "Title": "Badges_Gardener07",
@@ -24,7 +24,20 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqGardeningLevel, Imcodec.ObjectProperty",
+        "m_numericValue": 7.0,
+        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

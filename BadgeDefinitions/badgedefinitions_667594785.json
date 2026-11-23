@@ -1,6 +1,6 @@
 {
   "Id": 667594785,
-  "Name": null,
+  "Name": "KillDraconians2",
   "DisplayName": "Draconian Bane",
   "Description": "Defeat 100 Draconians",
   "Title": "Badges_00002939",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDraconians",
+  "Adjectives": [
+    "Draconian"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

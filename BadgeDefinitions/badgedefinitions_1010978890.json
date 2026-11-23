@@ -1,6 +1,6 @@
 {
   "Id": 1010978890,
-  "Name": null,
+  "Name": "FinishAllEmpyreaSideQuests",
   "DisplayName": "Empyrean Voyager",
   "Description": "Complete all side quests in Empyrea",
   "Title": "Badges_00004080",
@@ -24,7 +24,25 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "Empyrea-P1-Complete-Sideline-1",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "Empyrea2-Complete-SidesQuests-1",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

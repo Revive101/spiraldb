@@ -1,6 +1,6 @@
 {
   "Id": 1902290722,
-  "Name": null,
+  "Name": "Any-Rematch-DS-02",
   "DisplayName": "Malistaire Malefactor",
   "Description": "Win the Malistaire rematch 20 times",
   "Title": "Badges_00004770",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DSRematchAny",
+  "Adjectives": [
+    "DSRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 2006119541,
-  "Name": null,
+  "Name": "Collect_PowerStars_03",
   "DisplayName": "Star Lord",
   "Description": "Collect 1000 Power Stars in Voracious Void raid",
   "Title": "Badges_00002421",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_PowerStar_Collected",
+  "Adjectives": [
+    "Raid_PowerStar_Collected"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

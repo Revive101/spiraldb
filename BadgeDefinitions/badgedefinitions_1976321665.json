@@ -1,6 +1,6 @@
 {
   "Id": 1976321665,
-  "Name": null,
+  "Name": "BossObjective-DM-Barghest-01",
   "DisplayName": "Lone Wolf",
   "Description": "Defeat Lord Barghest in Howling Lands, Darkmoor with no other bosses present",
   "Title": "Badges_00005961",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Barghest-Alone",
+  "Adjectives": [
+    "BossObjective-DM-Barghest-Alone"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

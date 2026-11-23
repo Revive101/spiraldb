@@ -1,6 +1,6 @@
 {
   "Id": 66204971,
-  "Name": null,
+  "Name": "Challenge-KM-Paradox-02",
   "DisplayName": "Always Fighting Nothing",
   "Description": "Defeat Aberrant Paradox in Karamelle in Challenge Mode 5 times",
   "Title": "Badges_00006218",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeParadox",
+  "Adjectives": [
+    "Aberrant_Paradox_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

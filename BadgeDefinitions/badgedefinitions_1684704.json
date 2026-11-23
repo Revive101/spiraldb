@@ -1,6 +1,6 @@
 {
   "Id": 1684704,
-  "Name": null,
+  "Name": "SoloBundozer",
   "DisplayName": "Soledozer",
   "Description": "Solo The Bundozer in the Nibbleheim Mines, Karamelle",
   "Title": "Badges_00002171",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloBundozer",
+  "Adjectives": [
+    "SoloBundozer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

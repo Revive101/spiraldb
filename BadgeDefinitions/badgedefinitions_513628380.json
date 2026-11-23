@@ -1,6 +1,6 @@
 {
   "Id": 513628380,
-  "Name": null,
+  "Name": "Any-Rematch-MR-02",
   "DisplayName": "Grandfather Clock Stopper",
   "Description": "Win the Grandfather Spider rematch 35 times",
   "Title": "Badges_00005578",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MRRematchAny",
+  "Adjectives": [
+    "MRRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

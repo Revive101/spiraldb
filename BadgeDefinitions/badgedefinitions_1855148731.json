@@ -1,6 +1,6 @@
 {
   "Id": 1855148731,
-  "Name": null,
+  "Name": "Raid03_FinalBossSpawn_01",
   "DisplayName": "Gate Crasher",
   "Description": "Unlock the gates on top of the fortress in Cabal's Revenge raid",
   "Title": "Badges_00004831",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_FinalBossSpawn",
+  "Adjectives": [
+    "Raid3_FinalBossSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

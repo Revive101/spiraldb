@@ -1,6 +1,6 @@
 {
   "Id": 1304907669,
-  "Name": null,
+  "Name": "Raid02_FishChests_01",
   "DisplayName": "Wisp Fisher",
   "Description": "Deposit 10 Fish Heads into a Fish 'N Wisps jar",
   "Title": "Badges_00002543",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_FishChests",
+  "Adjectives": [
+    "Raid2_FishChests"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 243078184,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Loon-01",
   "DisplayName": "Loon Smiter",
   "Description": "Defeat Loon Knight in Challenge Mode",
   "Title": "Badges_00005275",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLoonKnight-Challenge",
+  "Adjectives": [
+    "Loon_Knight_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

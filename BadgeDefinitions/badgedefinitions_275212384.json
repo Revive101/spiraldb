@@ -1,6 +1,6 @@
 {
   "Id": 275212384,
-  "Name": null,
+  "Name": "KillDinos",
   "DisplayName": "Dino Eradicator",
   "Description": "Defeat 200 Parasaurs, 200 Raptors, and 200 Tritops",
   "Title": "Badges_00002946",
@@ -24,7 +24,31 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "KillParasaur3",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "KillRaptors3",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "KillTritops3",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

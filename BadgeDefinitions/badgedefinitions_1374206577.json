@@ -1,6 +1,6 @@
 {
   "Id": 1374206577,
-  "Name": null,
+  "Name": "WayoftheNinjaPigBronze",
   "DisplayName": "Way of the Ninja Pig Hotshot",
   "Description": "Complete 25 Way of the Ninja Pig Courses",
   "Title": "Badges_00003396",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameObstacleCourse_GamesCompleted",
+  "Adjectives": [
+    "PetGameObstacleCourse_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

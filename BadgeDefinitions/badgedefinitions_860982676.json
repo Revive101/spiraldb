@@ -1,6 +1,6 @@
 {
   "Id": 860982676,
-  "Name": null,
+  "Name": "PIPTreemugger",
   "DisplayName": "Pip Popper",
   "Description": "Have an active full team with 0 pips at the moment Treemugger is Defeated in Karamelle",
   "Title": "Badges_00002182",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PIPTreemugger",
+  "Adjectives": [
+    "PIPTreemugger"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1096984321,
-  "Name": null,
+  "Name": "Any-Rematch-WC-02",
   "DisplayName": "Lorded Over Nightshade",
   "Description": "Win the Lord Nightshade rematch 20 times",
   "Title": "Badges_00004738",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "WCRematchAny",
+  "Adjectives": [
+    "WCRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1497089828,
-  "Name": null,
+  "Name": "MasterPolymorph",
   "DisplayName": "Master of Shapes",
   "Description": "Learn all Polymorph spells up through Azteca",
   "Title": "Badges_00003003",
@@ -24,7 +24,97 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Gobbler",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Mander",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Cat Bandit",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Ninja Pig",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Draconian",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Treant",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Ice Colossus",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Fire Elemental",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Storm Elemental",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Jaguar",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Thunderhorn",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Polymorph - Pteranadon",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 1355491849,
-  "Name": null,
+  "Name": "MasterBalance",
   "DisplayName": "Master of Balance",
   "Description": "Learn all the Balance spells up to Level 50",
   "Title": "Badges_00003001",
@@ -24,7 +24,202 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Scarab",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Locust Swarm",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Weakness",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Sandstorm",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Power Play",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Black Mantle",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Donate Power",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Reshuffle",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Hydra",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Tri Shield",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Tri Blade",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Power Nova",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Minion Balance",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Tri Trap",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Judgement",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Balanceblade",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Bladestorm",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Helping Hands",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Hex",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Precision",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Sap Health",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Scorpion",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Spectral Blast",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Spectral Minion",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Spirit Blade",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Spirit Shield",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Spirit Trap",
+        "m_hasExactSpellName": false,
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

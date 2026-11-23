@@ -21,10 +21,105 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Karanahn_RavagerIceWeave",
+  "Adjectives": [
+    "Karanahn_Ravager"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSecondarySchool, Imcodec.ObjectProperty",
+        "m_secondarySchool": "Ice",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 10a",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 10b",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 10c",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 10d",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 10e",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-001",
+                "m_goalName": "Goal 11",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "KT-WEAVE-ICE-001_Complete",
+                "m_displayName": "QuestTitle_18EFED",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 10d",
+        "m_questName": "KT-WEAVE-ICE-001",
+        "m_requirements": null
+      }
+    ]
+  }
 }

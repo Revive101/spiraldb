@@ -1,6 +1,6 @@
 {
   "Id": 1686226955,
-  "Name": null,
+  "Name": "KillGoldenHorde3",
   "DisplayName": "Golden Horde Overlord",
   "Description": "Defeat 500 Golden Horde Soldiers",
   "Title": "Badges_00002486",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGoldenHorde",
+  "Adjectives": [
+    "Badge_GoldenHorde"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

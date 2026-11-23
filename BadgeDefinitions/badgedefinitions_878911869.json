@@ -1,6 +1,6 @@
 {
   "Id": 878911869,
-  "Name": null,
+  "Name": "FinishDS-ACAD1-CATA-SIDE-002",
   "DisplayName": "Photomonger",
   "Description": "Help Rogar Web-Fist's memory rest in Wizard City Catacombs",
   "Title": "Badges_00002041",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DS-ACAD1-CATA-SIDE-002_Complete",
+        "m_displayName": "Better Halls & Crystals",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

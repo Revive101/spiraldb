@@ -1,6 +1,6 @@
 {
   "Id": 344652433,
-  "Name": null,
+  "Name": "KillChameleons1",
   "DisplayName": "Chameleon Crusher",
   "Description": "Defeat 50 Chameleons",
   "Title": "Badges_00005242",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChameleons",
+  "Adjectives": [
+    "Chameleon"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

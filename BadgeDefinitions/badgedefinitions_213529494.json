@@ -1,6 +1,6 @@
 {
   "Id": 213529494,
-  "Name": null,
+  "Name": "Defeat100McCoil",
   "DisplayName": "McCoil Spoiler",
   "Description": "Defeat 100 McCoil Brothers",
   "Title": "Badges_00002261",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMcCoil",
+  "Adjectives": [
+    "HG_McCoil"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

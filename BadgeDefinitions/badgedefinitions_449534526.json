@@ -1,6 +1,6 @@
 {
   "Id": 449534526,
-  "Name": null,
+  "Name": "FinishAZ-Xibalba",
   "DisplayName": "Lord/Lady of the Falling Sky",
   "Description": "Complete quest: \"Tall Enough to Meet the Sun\" in Azteca",
   "Title": "Badges_00000986",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AZ-ZOCA-C15-002_Complete",
+        "m_displayName": "QuestTitle_9D0EA",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

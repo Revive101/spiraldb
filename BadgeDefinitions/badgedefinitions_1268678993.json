@@ -1,6 +1,6 @@
 {
   "Id": 1268678993,
-  "Name": null,
+  "Name": "FinishDM-DM-OUT-EXPLORE-001",
   "DisplayName": "Darkmoor Explorer",
   "Description": "Find all Smashing Pumpkins for Zeke in Darkmoor",
   "Title": "Badges_00005810",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-EXPLORE-001_Complete",
+        "m_displayName": "QuestTitle_00002217",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

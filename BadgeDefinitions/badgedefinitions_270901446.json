@@ -1,6 +1,6 @@
 {
   "Id": 270901446,
-  "Name": null,
+  "Name": "KillFreddie1",
   "DisplayName": "Freddie Player Won",
   "Description": "Defeat Freddie Kroaker 10 Times",
   "Title": "Badges_00002657",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFreddie",
+  "Adjectives": [
+    "Badge_Freddie"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

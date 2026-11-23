@@ -1,6 +1,6 @@
 {
   "Id": 837205536,
-  "Name": null,
+  "Name": "5thAgeQuartermasterMarshal",
   "DisplayName": "Marshal (5th Age)",
   "Description": "Reach Marshal in any 5th Age PvP League",
   "Title": "Badges_00004902",
@@ -24,7 +24,43 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "5thAgeExalted_Commander",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "5thAgeLegendary_Commander",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "5thAgeMaster_Commander",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "5thAgePremiere_Commander",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "5thAgeQuartermasterWarlord",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

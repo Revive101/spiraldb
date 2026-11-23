@@ -1,6 +1,6 @@
 {
   "Id": 1724929146,
-  "Name": null,
+  "Name": "Raid02_SideBossDefeat_02",
   "DisplayName": "Crusher of the Cometborn",
   "Description": "Defeat Xibalba Elemental in Crying Sky raid",
   "Title": "Badges_00002533",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_8PlayerSide",
+  "Adjectives": [
+    "Raid2_8PlayerSide"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

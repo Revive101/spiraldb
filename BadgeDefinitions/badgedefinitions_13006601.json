@@ -1,6 +1,6 @@
 {
   "Id": 13006601,
-  "Name": null,
+  "Name": "BossObjective-DM-Beast-03",
   "DisplayName": "Eyes on the Reprisal",
   "Description": "Defeat Beast With A Million Eyes in Mortal Plain, Darkmoor after round 10 without failing to counter",
   "Title": "Badges_00006003",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Beast-RoundsAvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-Beast-RoundsAvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

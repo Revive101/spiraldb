@@ -1,6 +1,6 @@
 {
   "Id": 397328839,
-  "Name": null,
+  "Name": "KillSpiders4",
   "DisplayName": "Spiderbane",
   "Description": "Defeat 500 Spiders",
   "Title": "Badges_00002858",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSpiders",
+  "Adjectives": [
+    "Spider"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

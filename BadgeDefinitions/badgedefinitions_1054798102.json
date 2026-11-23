@@ -1,6 +1,6 @@
 {
   "Id": 1054798102,
-  "Name": null,
+  "Name": "FinishAllGH2StoryQuests",
   "DisplayName": "Tiny Titan Toppler",
   "Description": "Defeat the sons of Ymir in Wintertusk",
   "Title": "Badges_00003892",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "GH-FJORD-C05-005_Complete",
+        "m_displayName": "QuestTitle_00000356",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

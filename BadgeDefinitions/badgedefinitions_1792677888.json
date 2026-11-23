@@ -21,10 +21,105 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Nekhbet",
+  "Adjectives": [
+    "Nekhbet"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSecondarySchool, Imcodec.ObjectProperty",
+        "m_secondarySchool": "Myth",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 6A",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 6B",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 6C",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 6D",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 6E",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-MYTH-001",
+                "m_goalName": "Goal 7",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "KT-WEAVE-MYTH-001_Complete",
+                "m_displayName": "QuestTitle_00002071",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 6C",
+        "m_questName": "KT-WEAVE-MYTH-001",
+        "m_requirements": null
+      }
+    ]
+  }
 }

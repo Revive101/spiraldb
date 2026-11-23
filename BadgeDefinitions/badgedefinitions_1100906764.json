@@ -1,6 +1,6 @@
 {
   "Id": 1100906764,
-  "Name": null,
+  "Name": "BossObjective-DM-MrStone-02",
   "DisplayName": "I Hate Cheating Bosses",
   "Description": "Spend 10 or more pips hitting Mr. Stone in the Arcanum while he's stone",
   "Title": "Badges_00005923",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-MrStone-HitRock",
+  "Adjectives": [
+    "BossObjective-DM-MrStone-HitRock"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

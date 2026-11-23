@@ -1,6 +1,6 @@
 {
   "Id": 1791513722,
-  "Name": null,
+  "Name": "Raid04_SideBossDefeat_01",
   "DisplayName": "Solved the Case, Despite Red Herring",
   "Description": "Defeat The Red Herring in The Ghastly Conspiracy raid",
   "Title": "Badges_00005651",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_KillSideBoss",
+  "Adjectives": [
+    "Raid4_KillSideBoss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

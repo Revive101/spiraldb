@@ -1,6 +1,6 @@
 {
   "Id": 216566851,
-  "Name": null,
+  "Name": "BossObjective-DM-Sanderson-01",
   "DisplayName": "De-Auralizer",
   "Description": "Defeat the Sanderson Sisters in Graveholm, Darkmoor after round 2 without Sister Sanderson ever casting her 100% aura",
   "Title": "Badges_00006027",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Sanderson-AvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-Sanderson-AvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

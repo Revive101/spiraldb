@@ -1,6 +1,6 @@
 {
   "Id": 513628412,
-  "Name": null,
+  "Name": "Any-Rematch-MB-02",
   "DisplayName": "Meowiarty Recidivist",
   "Description": "Win the Meowiarty rematch 25 times",
   "Title": "Badges_00004754",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MBRematchAny",
+  "Adjectives": [
+    "MBRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

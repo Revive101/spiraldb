@@ -1,6 +1,6 @@
 {
   "Id": 1901698886,
-  "Name": null,
+  "Name": "Challenge-WL-DoomMoon-01",
   "DisplayName": "Struck the Empires Back",
   "Description": "Defeat Invading Fleets in Challenge Mode",
   "Title": "Badges_00002676",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFleets-Challenge",
+  "Adjectives": [
+    "Badge_Fleets_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

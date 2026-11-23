@@ -1,6 +1,6 @@
 {
   "Id": 1067953240,
-  "Name": null,
+  "Name": "OneInAMillion",
   "DisplayName": "One in a Million",
   "Description": "Deal one million damage with one spell",
   "Title": "Badges_00000581",
@@ -22,9 +22,24 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "OneMillion"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqNumeric, Imcodec.ObjectProperty",
+        "m_numericValue": 1000000.0,
+        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

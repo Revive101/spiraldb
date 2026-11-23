@@ -1,6 +1,6 @@
 {
   "Id": 1497358525,
-  "Name": null,
+  "Name": "BossObjective-DM-BranchKingQueen-03",
   "DisplayName": "Checkmated Checkmate",
   "Description": "Defeat Broken Branch King & Queen in the Arcanum after the King declares \"Checkmate!\"",
   "Title": "Badges_00005919",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-BranchKingQueen-Checkmate",
+  "Adjectives": [
+    "BossObjective-DM-BranchKingQueen-Checkmate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

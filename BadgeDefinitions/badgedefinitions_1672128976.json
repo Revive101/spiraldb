@@ -1,6 +1,6 @@
 {
   "Id": 1672128976,
-  "Name": null,
+  "Name": "KillGolem1",
   "DisplayName": "Golem Breaker",
   "Description": "Defeat 50 Golems",
   "Title": "Badges_00002800",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGolems",
+  "Adjectives": [
+    "Golem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

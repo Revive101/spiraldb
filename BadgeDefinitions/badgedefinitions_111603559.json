@@ -1,6 +1,6 @@
 {
   "Id": 111603559,
-  "Name": null,
+  "Name": "Path-SITGauntlet-01",
   "DisplayName": "Blessed this Quest",
   "Description": "Defeat Grand U'Bah after accepting all the blessings of the Hidden Temple",
   "Title": "Badges_00006202",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SITPath1",
+  "Adjectives": [
+    "SITPath1"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

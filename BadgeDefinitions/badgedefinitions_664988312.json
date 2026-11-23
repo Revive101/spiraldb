@@ -1,6 +1,6 @@
 {
   "Id": 664988312,
-  "Name": null,
+  "Name": "FinishDM-GRAVE-MAIN-010",
   "DisplayName": "Reached Beyond the Grave",
   "Description": "Make a deal with the Gray Man in Darkmoor",
   "Title": "Badges_00005796",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-MAIN-010_Complete",
+        "m_displayName": "QuestTitle_00002167",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

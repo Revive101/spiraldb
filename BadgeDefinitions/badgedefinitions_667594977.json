@@ -1,6 +1,6 @@
 {
   "Id": 667594977,
-  "Name": null,
+  "Name": "KillDraconians1",
   "DisplayName": "Draconian Slayer",
   "Description": "Defeat 50 Draconians",
   "Title": "Badges_00002936",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDraconians",
+  "Adjectives": [
+    "Draconian"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

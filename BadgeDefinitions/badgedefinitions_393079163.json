@@ -1,6 +1,6 @@
 {
   "Id": 393079163,
-  "Name": null,
+  "Name": "RankQuakeCharmer",
   "DisplayName": "Quaker G.O.A.T.",
   "Description": "Defeat Quake Charmer in Karamelle with Rank 1 or lower spells",
   "Title": "Badges_00002165",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "RankQuakeCharmer",
+  "Adjectives": [
+    "RankQuakeCharmer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

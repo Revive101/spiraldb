@@ -1,6 +1,6 @@
 {
   "Id": 586999801,
-  "Name": null,
+  "Name": "TeamCompVeg",
   "DisplayName": "Vegetable Medley",
   "Description": "Defeat Judge Veg in Karamelle with all 4 Polymorphs used",
   "Title": "Badges_00002196",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TeamCompVeg",
+  "Adjectives": [
+    "TeamCompVeg"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

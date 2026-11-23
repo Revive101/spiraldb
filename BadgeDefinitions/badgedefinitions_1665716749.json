@@ -1,6 +1,6 @@
 {
   "Id": 1665716749,
-  "Name": null,
+  "Name": "KillPolarBears1",
   "DisplayName": "Osky Boxer",
   "Description": "Defeat 50 Polar Bears",
   "Title": "Badges_00003068",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPolarBears",
+  "Adjectives": [
+    "PolarBear"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

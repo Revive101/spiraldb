@@ -1,6 +1,6 @@
 {
   "Id": 720242168,
-  "Name": null,
+  "Name": "KillWombats2",
   "DisplayName": "Wominator",
   "Description": "Defeat 100 Wombats",
   "Title": "Badges_00002615",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWombats",
+  "Adjectives": [
+    "Badge_Wombats"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

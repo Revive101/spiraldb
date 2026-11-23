@@ -1,6 +1,6 @@
 {
   "Id": 1466496618,
-  "Name": null,
+  "Name": "BossObjective-DM-GrayGolem-01",
   "DisplayName": "One Child Alone",
   "Description": "Solo Gray Man Golems in Graveholm, Darkmoor",
   "Title": "Badges_00005979",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-GrayGolem-Solo",
+  "Adjectives": [
+    "BossObjective-DM-GrayGolem-Solo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 507027885,
-  "Name": null,
+  "Name": "KillWC-Nightshade",
   "DisplayName": "Wizard City Protector",
   "Description": "Defeat Lord Nightshade in Stormdrain Tower",
   "Title": "Badges_00002760",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillNightShade",
+  "Adjectives": [
+    "Lord_Nightshade"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

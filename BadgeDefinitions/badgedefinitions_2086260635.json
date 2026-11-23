@@ -1,6 +1,6 @@
 {
   "Id": 2086260635,
-  "Name": null,
+  "Name": "Challenge-DM-Strigoi-02",
   "DisplayName": "Broke All the Cups",
   "Description": "Defeat Count Strigoi in Challenge Mode 10 Times",
   "Title": "Badges_00005853",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCountStrigoi-Challenge",
+  "Adjectives": [
+    "Count_Strigoi_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

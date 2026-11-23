@@ -1,6 +1,6 @@
 {
   "Id": 1013951204,
-  "Name": null,
+  "Name": "BG-FinishMatch_02",
   "DisplayName": "Beastmoon Warrior",
   "Description": "Finish 25 Beastmoon Matches",
   "Title": "Badges_00001868",
@@ -21,10 +21,26 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BG_Complete",
+  "Adjectives": [
+    "BG_Complete"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
+        "m_itemTemplateID": 1448412,
+        "m_ignoreBankLimit": true,
+        "m_zoneLevelMin": 0,
+        "m_zoneLevelMax": 0,
+        "m_sendLootMessage": true,
+        "m_sourceType": "",
+        "m_requirements": null
+      }
+    ]
+  }
 }

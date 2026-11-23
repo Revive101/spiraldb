@@ -1,6 +1,6 @@
 {
   "Id": 1085461130,
-  "Name": null,
+  "Name": "KillMegrims2",
   "DisplayName": "Megrim Reaper",
   "Description": "Defeat 100 Megrim",
   "Title": "Badges_00002476",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMegrim",
+  "Adjectives": [
+    "Badge_Megrim"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

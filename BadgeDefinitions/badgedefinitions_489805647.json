@@ -1,6 +1,6 @@
 {
   "Id": 489805647,
-  "Name": null,
+  "Name": "Challenge-DM-GrayGolem-02",
   "DisplayName": "Grayve-Digger",
   "Description": "Defeat Gray Man Golems in Challenge Mode 10 Times",
   "Title": "Badges_00005874",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGrayManGolem-Challenge",
+  "Adjectives": [
+    "KillGrayManGolem-Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

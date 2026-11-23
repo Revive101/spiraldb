@@ -1,6 +1,6 @@
 {
   "Id": 777612934,
-  "Name": null,
+  "Name": "KillSeaLions3",
   "DisplayName": "Sea Lion Wrangler",
   "Description": "Defeat 250 Sea Lions",
   "Title": "Badges_00003064",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSeaLions",
+  "Adjectives": [
+    "Sealion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

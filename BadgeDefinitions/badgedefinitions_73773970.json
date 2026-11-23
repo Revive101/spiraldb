@@ -1,6 +1,6 @@
 {
   "Id": 73773970,
-  "Name": null,
+  "Name": "Raid02_Jail_01",
   "DisplayName": "Did Not Pass Go",
   "Description": "Get sent to jail in Crying Sky raid",
   "Title": "Badges_00002542",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_Jail",
+  "Adjectives": [
+    "Raid2_Jail"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

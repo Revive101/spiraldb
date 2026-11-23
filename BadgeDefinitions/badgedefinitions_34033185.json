@@ -1,6 +1,6 @@
 {
   "Id": 34033185,
-  "Name": null,
+  "Name": "KillVanguard2",
   "DisplayName": "Vanguard Victor",
   "Description": "Defeat 50 Dragonspyre Vanguards",
   "Title": "Badges_00002053",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataDSVanguard",
+  "Adjectives": [
+    "CataVanguard"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

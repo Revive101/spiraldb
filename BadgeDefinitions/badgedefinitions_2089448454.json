@@ -1,6 +1,6 @@
 {
   "Id": 2089448454,
-  "Name": null,
+  "Name": "RaidHealthChestActivate01",
   "DisplayName": "Health Hound",
   "Description": "Activate 15 Health Chests in Voracious Void raid",
   "Title": "Badges_00002425",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_HealthChestActivate",
+  "Adjectives": [
+    "Raid_HealthChestActivate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

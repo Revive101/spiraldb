@@ -1,6 +1,6 @@
 {
   "Id": 828483359,
-  "Name": null,
+  "Name": "Any-Rematch-PL-01",
   "DisplayName": "Ra-Ra-Rematcher",
   "Description": "Win The Rat rematch",
   "Title": "Badges_00005566",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PLRematchAny",
+  "Adjectives": [
+    "PLRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

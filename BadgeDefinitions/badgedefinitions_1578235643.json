@@ -1,6 +1,6 @@
 {
   "Id": 1578235643,
-  "Name": null,
+  "Name": "FinishMS-CAT-SIDE-004",
   "DisplayName": "Slapped the Iron Face",
   "Description": "Help Moo Bu clean up Catmandu",
   "Title": "Badges_00002470",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "MS-CAT-SIDE-004_Complete",
+        "m_displayName": "QuestTitle_1797F9",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

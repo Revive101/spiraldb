@@ -1,6 +1,6 @@
 {
   "Id": 1723280001,
-  "Name": null,
+  "Name": "KillIrks1",
   "DisplayName": "Irk Shirker",
   "Description": "Defeat 10 Irks",
   "Title": "Badges_00002472",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillIrks",
+  "Adjectives": [
+    "Badge_Irk"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

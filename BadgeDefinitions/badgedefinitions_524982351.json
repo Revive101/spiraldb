@@ -1,6 +1,6 @@
 {
   "Id": 524982351,
-  "Name": null,
+  "Name": "KillMontgomery1",
   "DisplayName": "Does Have the Power",
   "Description": "Defeat Mr. Montgomery 10 Times",
   "Title": "Badges_00002665",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMontgomery",
+  "Adjectives": [
+    "Badge_Montgomery"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

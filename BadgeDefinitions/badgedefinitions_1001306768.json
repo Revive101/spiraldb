@@ -1,6 +1,6 @@
 {
   "Id": 1001306768,
-  "Name": null,
+  "Name": "KillElementals1",
   "DisplayName": "Elemental Dispeller",
   "Description": "Defeat 50 Elementals",
   "Title": "Badges_00002807",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillElementals",
+  "Adjectives": [
+    "Elemental"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

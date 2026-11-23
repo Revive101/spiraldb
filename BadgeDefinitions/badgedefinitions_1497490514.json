@@ -1,6 +1,6 @@
 {
   "Id": 1497490514,
-  "Name": null,
+  "Name": "Empyrea2-Kill-StormTitan-2",
   "DisplayName": "Storm Chaser",
   "Description": "Defeat the Storm Titan in Empyrea 100 times",
   "Title": "Badges_00001795",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillStormTitan",
+  "Adjectives": [
+    "EMStormTitan"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

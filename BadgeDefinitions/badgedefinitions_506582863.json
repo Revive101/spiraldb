@@ -1,6 +1,6 @@
 {
   "Id": 506582863,
-  "Name": null,
+  "Name": "Challenge-DM-GrayGolem-01",
   "DisplayName": "Grayed for Keeps",
   "Description": "Defeat Gray Man Golems in Challenge Mode",
   "Title": "Badges_00005872",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGrayManGolem-Challenge",
+  "Adjectives": [
+    "KillGrayManGolem-Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

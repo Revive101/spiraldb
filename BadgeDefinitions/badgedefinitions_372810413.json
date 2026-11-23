@@ -1,6 +1,6 @@
 {
   "Id": 372810413,
-  "Name": null,
+  "Name": "KillBoarbarian1",
   "DisplayName": "Boarbarian Clasher",
   "Description": "Defeat 10 Boarbarian",
   "Title": "Badges_00002353",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBoarbarian",
+  "Adjectives": [
+    "Badge_Boarbarian"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

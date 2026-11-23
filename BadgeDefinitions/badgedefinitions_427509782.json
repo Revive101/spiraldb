@@ -1,6 +1,6 @@
 {
   "Id": 427509782,
-  "Name": null,
+  "Name": "KillParasaur3",
   "DisplayName": "Scourge of the Scales",
   "Description": "Defeat 200 Parasaurs",
   "Title": "Badges_00000968",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillParasaurs",
+  "Adjectives": [
+    "MoonSkull"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

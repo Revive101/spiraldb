@@ -1,6 +1,6 @@
 {
   "Id": 1454363162,
-  "Name": null,
+  "Name": "FinishGobblerton",
   "DisplayName": "Gob Well Done",
   "Description": "Complete quest: \"Gobb-u-ler Mechanics\" in Karamelle",
   "Title": "Badges_00003127",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "KM-GOBB-MAIN-011_Complete",
+        "m_displayName": "QuestTitle_00001792",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

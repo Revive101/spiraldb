@@ -1,6 +1,6 @@
 {
   "Id": 444259828,
-  "Name": null,
+  "Name": "BG-PVE-DefeatBossRank3_003",
   "DisplayName": "Master of Mayhem",
   "Description": "Win 100 Monster Mayhem Matches",
   "Title": "Badges_00002091",
@@ -21,10 +21,90 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BG_Victory",
+  "Adjectives": [
+    "BG_Victory"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_01",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_02",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_03",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_04",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_05",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_06",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_07",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_08",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_09",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_10",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_11",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqClassProjectActive, Imcodec.ObjectProperty",
+        "m_classProjectName": "BattleGround_PVE_Event_12",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

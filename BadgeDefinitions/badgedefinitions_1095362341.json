@@ -1,6 +1,6 @@
 {
   "Id": 1095362341,
-  "Name": null,
+  "Name": "Challenge-EM-TitansTrident-02",
   "DisplayName": "Storm Crasher",
   "Description": "Defeat the Storm Titan in Empyrea in Challenge Mode 25 times",
   "Title": "Badges_00004099",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeTitansTrident",
+  "Adjectives": [
+    "Challenge_Titan_Trident"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1775119272,
-  "Name": null,
+  "Name": "Defeat100Ravens",
   "DisplayName": "Bird Beguiler",
   "Description": "Defeat 100 Ravens",
   "Title": "Badges_00000478",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRavens",
+  "Adjectives": [
+    "Raven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

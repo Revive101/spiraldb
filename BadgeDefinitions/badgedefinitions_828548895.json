@@ -1,6 +1,6 @@
 {
   "Id": 828548895,
-  "Name": null,
+  "Name": "Any-Rematch-PL-02",
   "DisplayName": "Rat Reaver",
   "Description": "Win The Rat rematch 25 times",
   "Title": "Badges_00005568",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PLRematchAny",
+  "Adjectives": [
+    "PLRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

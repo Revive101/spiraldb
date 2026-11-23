@@ -1,6 +1,6 @@
 {
   "Id": 774462300,
-  "Name": null,
+  "Name": "Raid04_Win_03",
   "DisplayName": "Repeat Ghastlier",
   "Description": "Defeat Mr. Ghastly in The Ghastly Conspiracy raid 25 times",
   "Title": "Badges_00005645",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_Win",
+  "Adjectives": [
+    "Raid4_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

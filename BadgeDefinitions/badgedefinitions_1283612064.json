@@ -1,6 +1,6 @@
 {
   "Id": 1283612064,
-  "Name": null,
+  "Name": "BossObjective-DM-CareBears-03",
   "DisplayName": "Unhappy Feat",
   "Description": "Defeat the Were-Bears Who Care in Howling Lands, Darkmoor without ever triggering Happy Bear's sharing cheat",
   "Title": "Badges_00006013",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-CareBears-Happy",
+  "Adjectives": [
+    "BossObjective-DM-CareBears-Happy"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

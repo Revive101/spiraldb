@@ -1,6 +1,6 @@
 {
   "Id": 883312510,
-  "Name": null,
+  "Name": "BossObjective-DM-AhkTo-03",
   "DisplayName": "Naturally Stronger Than Stone",
   "Description": "Defeat Commander Ahk'To in Graveholm, Darkmoor without using any buffs",
   "Title": "Badges_00005941",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-AhkTo-NoBuff",
+  "Adjectives": [
+    "BossObjective-DM-AhkTo-NoBuff"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1672137168,
-  "Name": null,
+  "Name": "KillGolem2",
   "DisplayName": "Golem Destroyer",
   "Description": "Defeat 200 Golems",
   "Title": "Badges_00002803",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGolems",
+  "Adjectives": [
+    "Golem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

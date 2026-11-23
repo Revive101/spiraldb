@@ -1,6 +1,6 @@
 {
   "Id": 680339610,
-  "Name": null,
+  "Name": "Raid05_QuestComplete_01",
   "DisplayName": "Wuxing Warrior",
   "Description": "Prepare for the Blighted Veil raid with Gwyn Fellwarden",
   "Title": "Badges_00006946",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AV-MSRAID-001_Complete",
+        "m_displayName": "QuestTitle_00002230",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

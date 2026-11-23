@@ -1,6 +1,6 @@
 {
   "Id": 808016732,
-  "Name": null,
+  "Name": "Raid03_Win_02",
   "DisplayName": "Background Re-Thresher",
   "Description": "Defeat Personal Daemon & Divine Cabalist in Cabal's Revenge raid 10 times",
   "Title": "Badges_00004835",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_Win",
+  "Adjectives": [
+    "Raid3_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 877967612,
-  "Name": null,
+  "Name": "GuildMuseum-Avalon-01",
   "DisplayName": "Avalon Prima Materialist",
   "Description": "Collect 100 Prima Materia for the Avalon Gallery in the Guild Museum",
   "Title": "Badges_00005469",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AvalonPrimaMateria",
+  "Adjectives": [
+    "AvalonPrimaMateria"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

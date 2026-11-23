@@ -1,6 +1,6 @@
 {
   "Id": 268253616,
-  "Name": null,
+  "Name": "FinishLM-EXPLORE-002",
   "DisplayName": "Lemurian Explorer",
   "Description": "Find all LED Zeppelins for Louise in Lemuria",
   "Title": "Badges_00002344",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-TELOS-EXPLORE-002_Complete",
+        "m_displayName": "QuestTitle_00001838",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

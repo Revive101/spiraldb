@@ -1,6 +1,6 @@
 {
   "Id": 1159007112,
-  "Name": null,
+  "Name": "KillScorp3",
   "DisplayName": "Scourge of the Scorpions",
   "Description": "Defeat 200 Scorpions",
   "Title": "Badges_00002978",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillScorp",
+  "Adjectives": [
+    "Scorpion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1803972816,
-  "Name": null,
+  "Name": "CollectEssence100",
   "DisplayName": "Plenty of Animus",
   "Description": "Collect 100 Animus",
   "Title": "Badges_00003368",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CollectEssence",
+  "Adjectives": [
+    "CollectEssence"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

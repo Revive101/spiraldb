@@ -1,6 +1,6 @@
 {
   "Id": 1397410609,
-  "Name": null,
+  "Name": "Raid03_SideBossSpawn_02",
   "DisplayName": "Thought Unhappy Thoughts",
   "Description": "Summon Oblongata in Cabal's Revenge raid",
   "Title": "Badges_00004844",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_DestroyForts",
+  "Adjectives": [
+    "Raid3_DestroyForts"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

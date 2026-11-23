@@ -1,6 +1,6 @@
 {
   "Id": 156583991,
-  "Name": null,
+  "Name": "KillWeres1",
   "DisplayName": "Were Remover",
   "Description": "Defeat 50 Weres",
   "Title": "Badges_00005832",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWeres",
+  "Adjectives": [
+    "Werewolf"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

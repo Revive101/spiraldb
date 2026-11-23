@@ -1,6 +1,6 @@
 {
   "Id": 1499996132,
-  "Name": null,
+  "Name": "Event-Krampus-SkeleKey",
   "DisplayName": "Had a Holly, Jolly Yuletide",
   "Description": "Defeat Krampus Skeleton Key Boss",
   "Title": "Badges_00004463",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Krampus_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

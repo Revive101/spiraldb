@@ -1,6 +1,6 @@
 {
   "Id": 2145965946,
-  "Name": null,
+  "Name": "KillCats3",
   "DisplayName": "Meow Master",
   "Description": "Defeat 400 Cats",
   "Title": "Badges_00002881",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCats",
+  "Adjectives": [
+    "Cat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

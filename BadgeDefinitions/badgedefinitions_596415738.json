@@ -1,6 +1,6 @@
 {
   "Id": 596415738,
-  "Name": null,
+  "Name": "Defeat10Train_Boss",
   "DisplayName": "Dependable Deputy",
   "Description": "Defeat 10 Train Bosses",
   "Title": "Badges_00002254",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTrain_Boss",
+  "Adjectives": [
+    "HG_Train_Boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

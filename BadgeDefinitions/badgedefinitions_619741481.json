@@ -1,6 +1,6 @@
 {
   "Id": 619741481,
-  "Name": null,
+  "Name": "NoBladeTrapDeepSpawn",
   "DisplayName": "Fellspawn Adversary",
   "Description": "Cast no blades or traps against Fellspawn Skeleton Key boss",
   "Title": "Badges_00002069",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NoBladeTrapDeepSpawn",
+  "Adjectives": [
+    "NoBladeTrapDeepSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

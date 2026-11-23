@@ -1,6 +1,6 @@
 {
   "Id": 821122133,
-  "Name": null,
+  "Name": "Raid04_DefeatMobs_02",
   "DisplayName": "Terror of the Streets",
   "Description": "Defeat 50 non-boss enemies in The Ghastly Conspiracy raid",
   "Title": "Badges_00005656",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid4Mob",
+  "Adjectives": [
+    "KillRaid4Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

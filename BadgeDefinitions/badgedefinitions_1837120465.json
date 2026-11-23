@@ -1,6 +1,6 @@
 {
   "Id": 1837120465,
-  "Name": null,
+  "Name": "KillHeadlessHorseman-01",
   "DisplayName": "Defeated a Guy with No Head",
   "Description": "Defeat Headless Horseman in Howling Lands, Darkmoor",
   "Title": "Badges_00005897",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHeadlessHorseman",
+  "Adjectives": [
+    "Headless_Horseman"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 156567607,
-  "Name": null,
+  "Name": "KillWeres3",
   "DisplayName": "Were Razer",
   "Description": "Defeat 250 Weres",
   "Title": "Badges_00005837",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWeres",
+  "Adjectives": [
+    "Werewolf"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

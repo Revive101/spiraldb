@@ -1,6 +1,6 @@
 {
   "Id": 1575917638,
-  "Name": null,
+  "Name": "Challenge-G14-BP-DoctorJackall-01",
   "DisplayName": "Jack-of-All-Modes",
   "Description": "Defeat Doctor Jackall in Challenge Mode",
   "Title": "Badges_00006918",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDoctorJackall-Challenge",
+  "Adjectives": [
+    "Doctor_Jackall_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

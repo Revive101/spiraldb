@@ -1,6 +1,6 @@
 {
   "Id": 1363807025,
-  "Name": null,
+  "Name": "Raid02_SideBossSpawn_01",
   "DisplayName": "Death Rasp Defier",
   "Description": "Summon Voice of Death in Crying Sky raid",
   "Title": "Badges_00002531",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_AcidMobs",
+  "Adjectives": [
+    "Raid2_AcidMobs"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

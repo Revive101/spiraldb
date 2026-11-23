@@ -1,6 +1,6 @@
 {
   "Id": 797182776,
-  "Name": null,
+  "Name": "PetLending-04",
   "DisplayName": "Magnanimous Pet Lender",
   "Description": "Lend 1000 pets",
   "Title": "Badges_00003318",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "LendPet",
+  "Adjectives": [
+    "LendPet"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 445862646,
-  "Name": null,
+  "Name": "Challenge-DM-Sanderson-02",
   "DisplayName": "Sander-sunderer",
   "Description": "Defeat Sister Sanderson in Challenge Mode 15 Times",
   "Title": "Badges_00005866",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSisterSanderson-Challenge",
+  "Adjectives": [
+    "Sister_Sanderson_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

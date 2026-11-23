@@ -1,6 +1,6 @@
 {
   "Id": 2136393762,
-  "Name": null,
+  "Name": "DefeatSilverSnakesChampion",
   "DisplayName": "I Hate Snakes",
   "Description": "Defeat Silver Snake Champion in the Hidden Temple Gauntlet",
   "Title": "Badges_00006190",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Silver_Snake_Champion",
+  "Adjectives": [
+    "Silver_Snake_Champion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

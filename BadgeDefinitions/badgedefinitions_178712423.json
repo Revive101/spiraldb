@@ -1,6 +1,6 @@
 {
   "Id": 178712423,
-  "Name": null,
+  "Name": "Path-SITGauntlet-02",
   "DisplayName": "Bah Humbler",
   "Description": "Defeat Grand U'Bah after denying all the blessings of the Hidden Temple",
   "Title": "Badges_00006204",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SITPath2",
+  "Adjectives": [
+    "SITPath2"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

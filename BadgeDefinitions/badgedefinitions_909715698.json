@@ -1,6 +1,6 @@
 {
   "Id": 909715698,
-  "Name": null,
+  "Name": "KillSatharilith",
   "DisplayName": "Smasharilith",
   "Description": "Defeat Satharilith in the Wizard City Catacombs",
   "Title": "Badges_00002037",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataSatharilith",
+  "Adjectives": [
+    "CataSatharilithBoss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 241235099,
-  "Name": null,
+  "Name": "Standard-CL-PraetorMako-01",
   "DisplayName": "Predator of Praetor",
   "Description": "Defeat Praetor Mako 45 times",
   "Title": "Badges_00005612",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPraetorMako",
+  "Adjectives": [
+    "Badge_PraetorMako"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

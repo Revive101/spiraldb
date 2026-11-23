@@ -1,6 +1,6 @@
 {
   "Id": 61172185,
-  "Name": null,
+  "Name": "CastleRating-004",
   "DisplayName": "Castle Inspector",
   "Description": "Tour and rate 5000 castles",
   "Title": "Badges_00002057",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CastleToursRate",
+  "Adjectives": [
+    "CastleToursRate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

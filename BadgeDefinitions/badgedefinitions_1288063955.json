@@ -1,6 +1,6 @@
 {
   "Id": 1288063955,
-  "Name": null,
+  "Name": "BossObjective-DM-Balaur-01",
   "DisplayName": "One Head's Better Than Seven",
   "Description": "Solo Balaur in Scholomance, Darkmoor",
   "Title": "Badges_00005989",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Balaur-Solo",
+  "Adjectives": [
+    "BossObjective-DM-Balaur-Solo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

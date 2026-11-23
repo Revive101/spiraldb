@@ -1,6 +1,6 @@
 {
   "Id": 1948338304,
-  "Name": null,
+  "Name": "FinishAR-PreDM-MAIN-005",
   "DisplayName": "Arcanum Survivor",
   "Description": "Prevent Arcanum hijacking",
   "Title": "Badges_00005794",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-PreDM-MAIN-005_Complete",
+        "m_displayName": "QuestTitle_00002173",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

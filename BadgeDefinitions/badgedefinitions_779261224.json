@@ -1,6 +1,6 @@
 {
   "Id": 779261224,
-  "Name": null,
+  "Name": "KillKrokosphinx-02",
   "DisplayName": "Livin' the Sphinx Life",
   "Description": "Defeat Krokosphinx in the Garden of Khonsu",
   "Title": "Badges_00005294",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKrokosphinx02",
+  "Adjectives": [
+    "Krokosphinx_02"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

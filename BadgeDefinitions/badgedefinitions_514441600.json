@@ -1,6 +1,6 @@
 {
   "Id": 514441600,
-  "Name": null,
+  "Name": "DefenseBooger",
   "DisplayName": "Clean Hands Club",
   "Description": "Defeat Oogie Bogeys in Karamelle while having 4 Wizards all with active absorbs, damage reductions shields & damage reduction auras at the start of any round",
   "Title": "Badges_00002204",
@@ -21,10 +21,24 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DefenseBooger",
+  "Adjectives": [
+    "DefenseBooger"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqInZone, Imcodec.ObjectProperty",
+        "m_zoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_B",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

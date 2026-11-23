@@ -1,6 +1,6 @@
 {
   "Id": 2124241116,
-  "Name": null,
+  "Name": "Any-Rematch-KR-02",
   "DisplayName": "Shadow Queen Queller",
   "Description": "Win the Morganthe rematch 25 times",
   "Title": "Badges_00004815",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KRRematchAny",
+  "Adjectives": [
+    "KRRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

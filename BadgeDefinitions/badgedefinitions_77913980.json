@@ -1,6 +1,6 @@
 {
   "Id": 77913980,
-  "Name": null,
+  "Name": "Empyrea-Kill-Dwarf-2",
   "DisplayName": "Mighty Dwarven Power Rager",
   "Description": "Defeat 100 Dwarves",
   "Title": "Badges_00001635",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "kill dwarves",
+  "Adjectives": [
+    "dwarf"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

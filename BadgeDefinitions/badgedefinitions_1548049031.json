@@ -1,6 +1,6 @@
 {
   "Id": 1548049031,
-  "Name": null,
+  "Name": "KillFossa1",
   "DisplayName": "Fossa Fighter",
   "Description": "Defeat 10 Fossa",
   "Title": "Badges_00002350",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFossa",
+  "Adjectives": [
+    "Badge_Fossa"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

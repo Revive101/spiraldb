@@ -1,6 +1,6 @@
 {
   "Id": 1675886184,
-  "Name": null,
+  "Name": "Raid03_Catapult_01",
   "DisplayName": "I Can Fly!",
   "Description": "Get launched by a catapult in Cabal's Revenge raid",
   "Title": "Badges_00004863",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_Launch",
+  "Adjectives": [
+    "Raid3_Launch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

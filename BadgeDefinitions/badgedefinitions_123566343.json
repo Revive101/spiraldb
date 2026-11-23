@@ -1,6 +1,6 @@
 {
   "Id": 123566343,
-  "Name": null,
+  "Name": "BossObjective-DM-Alyssa-01",
   "DisplayName": "Unkind to Crowly",
   "Description": "Defeat Alyssa Crowly in Castle Darkmoor with her dispel still hanging",
   "Title": "Badges_00006017",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Alyssa-Dispel",
+  "Adjectives": [
+    "BossObjective-DM-Alyssa-Dispel"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

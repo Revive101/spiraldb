@@ -1,6 +1,6 @@
 {
   "Id": 741591623,
-  "Name": null,
+  "Name": "DefeatNyx",
   "DisplayName": "Harbinger of Daylight",
   "Description": "Defeat Nyx Night Bringer in the Forbidden Library Gauntlet",
   "Title": "Badges_00004659",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Badge_KillNyx",
+  "Adjectives": [
+    "Badge_KillNyx"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

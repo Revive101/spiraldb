@@ -1,6 +1,6 @@
 {
   "Id": 177473578,
-  "Name": null,
+  "Name": "Challenge-WL-Crash-01",
   "DisplayName": "Crashed the Bandit Coot",
   "Description": "Defeat Crash the Bandit Coot in Challenge Mode",
   "Title": "Badges_00002684",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCrash-Challenge",
+  "Adjectives": [
+    "Badge_Crash_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

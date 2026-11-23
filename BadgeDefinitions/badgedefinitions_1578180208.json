@@ -1,6 +1,6 @@
 {
   "Id": 1578180208,
-  "Name": null,
+  "Name": "KillGnomes3",
   "DisplayName": "Gnome Wrecker",
   "Description": "Defeat 1000 Gnomes",
   "Title": "Badges_00003189",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGnomes",
+  "Adjectives": [
+    "Gnome"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

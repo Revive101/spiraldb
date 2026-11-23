@@ -1,6 +1,6 @@
 {
   "Id": 2019250,
-  "Name": null,
+  "Name": "AuraBundozer",
   "DisplayName": "Aura Endura",
   "Description": "Defeat The Bundozer in Karamelle with each Wizard having an Aura active at the end of every round",
   "Title": "Badges_00002173",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AuraBundozer",
+  "Adjectives": [
+    "AuraBundozer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

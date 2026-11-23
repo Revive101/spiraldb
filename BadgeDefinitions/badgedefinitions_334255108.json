@@ -1,6 +1,6 @@
 {
   "Id": 334255108,
-  "Name": null,
+  "Name": "KillGargoyles3",
   "DisplayName": "Gargoyle Toiler",
   "Description": "Defeat 250 Gargoyles",
   "Title": "Badges_00005823",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGargoyles",
+  "Adjectives": [
+    "Gargoyle"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

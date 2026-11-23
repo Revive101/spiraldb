@@ -1,6 +1,6 @@
 {
   "Id": 1180059239,
-  "Name": null,
+  "Name": "Event-Fellspawn-SkeleKey",
   "DisplayName": "Felled the Fellspawn",
   "Description": "Defeat Fellspawn Skeleton Key Boss",
   "Title": "Badges_00004452",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Fellspawn_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1898019811,
-  "Name": null,
+  "Name": "Challenge-EM-Medulla-02",
   "DisplayName": "Mondo Meduelist",
   "Description": "Defeat Medulla in Empyrea in Challenge Mode 25 times",
   "Title": "Badges_00004093",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeMedulla",
+  "Adjectives": [
+    "Challenge_Medulla"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

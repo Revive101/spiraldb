@@ -1,6 +1,6 @@
 {
   "Id": 127707882,
-  "Name": null,
+  "Name": "GraveyardArena-Win-Vampire-01",
   "DisplayName": "Warrior of the Cup",
   "Description": "Win a fight in the Graveyard Arena in Graveholm, Darkmoor as the Vampire Transformation",
   "Title": "Badges_00005905",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "GraveyardArena-Vampire",
+  "Adjectives": [
+    "GraveyardArena-Vampire"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

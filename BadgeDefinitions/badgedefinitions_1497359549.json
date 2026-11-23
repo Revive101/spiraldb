@@ -1,6 +1,6 @@
 {
   "Id": 1497359549,
-  "Name": null,
+  "Name": "BossObjective-DM-BranchKingQueen-02",
   "DisplayName": "Broken Branch Kingslayer",
   "Description": "Defeat Broken Branch King & Queen in the Arcanum by defeating the King first",
   "Title": "Badges_00005917",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-BranchKingQueen-KingFirst",
+  "Adjectives": [
+    "BossObjective-DM-BranchKingQueen-KingFirst"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

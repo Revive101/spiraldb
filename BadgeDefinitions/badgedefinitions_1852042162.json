@@ -1,6 +1,6 @@
 {
   "Id": 1852042162,
-  "Name": null,
+  "Name": "BossObjective-DM-Winged-01",
   "DisplayName": "Wallows in the Dark",
   "Description": "Defeat Winged Sorrow in Black Lagoon, Darkmoor after spending only 1 round in the Sun",
   "Title": "Badges_00006021",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Winged-RoundsSun",
+  "Adjectives": [
+    "BossObjective-DM-Winged-RoundsSun"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

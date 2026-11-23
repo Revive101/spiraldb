@@ -1,6 +1,6 @@
 {
   "Id": 466820953,
-  "Name": null,
+  "Name": "Defeat100Train_Boss",
   "DisplayName": "Super Sheriff",
   "Description": "Defeat 100 Train Bosses",
   "Title": "Badges_00002259",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTrain_Boss",
+  "Adjectives": [
+    "HG_Train_Boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1462947124,
-  "Name": null,
+  "Name": "KillKingDetritus",
   "DisplayName": "Took Out the Trash",
   "Description": "Defeat King Detritus in Wizard City Drains",
   "Title": "Badges_00002027",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataKingDetritus",
+  "Adjectives": [
+    "CataDetritusKing"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1548032647,
-  "Name": null,
+  "Name": "KillFossa3",
   "DisplayName": "Fossa Smiter",
   "Description": "Defeat 1000 Fossa",
   "Title": "Badges_00002352",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFossa",
+  "Adjectives": [
+    "Badge_Fossa"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1942661730,
-  "Name": null,
+  "Name": "BossObjective-DM-StrengthCard-01",
   "DisplayName": "Winner Strength",
   "Description": "Defeat Reversed Strength Card in Outsiders Camp, Darkmoor without using the given spell",
   "Title": "Badges_00005929",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-StrengthCard-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-StrengthCard-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

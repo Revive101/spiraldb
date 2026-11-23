@@ -1,6 +1,6 @@
 {
   "Id": 1855805685,
-  "Name": null,
+  "Name": "Any-Rematch-ZF-02",
   "DisplayName": "Tse-Tse Terror",
   "Description": "Win the Tse-Tse rematch 20 times",
   "Title": "Badges_00004789",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "ZFRematchAny",
+  "Adjectives": [
+    "ZFRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1544339192,
-  "Name": null,
+  "Name": "SoloBooger",
   "DisplayName": "Index Finger Of Justice",
   "Description": "Solo Oogie Bogeys in Gobblerton, Karamelle",
   "Title": "Badges_00002198",
@@ -21,10 +21,24 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloBooger",
+  "Adjectives": [
+    "SoloBooger"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqInZone, Imcodec.ObjectProperty",
+        "m_zoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_B",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 560113452,
-  "Name": null,
+  "Name": "Any-Rematch-AV-02",
   "DisplayName": "Dragon Demolisher",
   "Description": "Win the Pendragon rematch 25 times",
   "Title": "Badges_00004797",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AVRematchAny",
+  "Adjectives": [
+    "AVRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

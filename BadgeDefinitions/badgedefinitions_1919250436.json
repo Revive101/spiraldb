@@ -1,6 +1,6 @@
 {
   "Id": 1919250436,
-  "Name": null,
+  "Name": "DamageBundozer",
   "DisplayName": "The Undozer",
   "Description": "Defeat The Bundozer in Karamelle, surviving 3 charge hits without suffering a late penalty",
   "Title": "Badges_00002175",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DamageBundozer",
+  "Adjectives": [
+    "DamageBundozer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

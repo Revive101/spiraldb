@@ -1,6 +1,6 @@
 {
   "Id": 1962820117,
-  "Name": null,
+  "Name": "Standard-G14-BP-DoctorJackall-01",
   "DisplayName": "Jackall Attacker",
   "Description": "Defeat Doctor Jackall 25 times",
   "Title": "Badges_00006915",
@@ -21,10 +21,26 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDoctorJackall",
+  "Adjectives": [
+    "Doctor_Jackall"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqGlobalRegistryValue, Imcodec.ObjectProperty",
+        "m_entryName": "G14-BP-Chronicle",
+        "m_numericValue": 1.0,
+        "m_operatorType": "OPERATOR_EQUALS",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

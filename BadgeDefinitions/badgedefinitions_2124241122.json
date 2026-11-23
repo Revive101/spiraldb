@@ -1,6 +1,6 @@
 {
   "Id": 2124241122,
-  "Name": null,
+  "Name": "Any-Rematch-KM-02",
   "DisplayName": "Aberrant Paradox Looper",
   "Description": "Win the Aberrant Paradox rematch 20 times",
   "Title": "Badges_00006174",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KMRematchAny",
+  "Adjectives": [
+    "KMRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

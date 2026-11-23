@@ -1,6 +1,6 @@
 {
   "Id": 289210818,
-  "Name": null,
+  "Name": "KillBrudels3",
   "DisplayName": "Toasty Brudality",
   "Description": "Defeat 1000 Brudels",
   "Title": "Badges_00003182",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBrudels",
+  "Adjectives": [
+    "Brudel"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

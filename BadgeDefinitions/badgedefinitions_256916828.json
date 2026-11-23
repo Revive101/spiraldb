@@ -1,6 +1,6 @@
 {
   "Id": 256916828,
-  "Name": null,
+  "Name": "KillTundraTrolls2",
   "DisplayName": "Tundra Troll Topper",
   "Description": "Defeat 100 Tundra Trolls",
   "Title": "Badges_00003080",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTundraTrolls",
+  "Adjectives": [
+    "TundraTroll"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

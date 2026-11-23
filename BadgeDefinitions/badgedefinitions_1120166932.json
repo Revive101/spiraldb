@@ -1,6 +1,6 @@
 {
   "Id": 1120166932,
-  "Name": null,
+  "Name": "AllWeaving-Level05",
   "DisplayName": "Master Omnimancer",
   "Description": "Reach Rank 5 in all available Weaving Schools",
   "Title": "Badges_00006221",
@@ -24,7 +24,405 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Balance",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Death",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Fire",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Ice",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Life",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Myth",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "StormWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
+                "m_magicSchool": "Storm",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "BalanceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "DeathWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "FireWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "IceWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "LifeWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+                "m_badgeName": "MythWeaving-Level05",
+                "m_applyNOT": false,
+                "m_operator": "ROP_AND"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

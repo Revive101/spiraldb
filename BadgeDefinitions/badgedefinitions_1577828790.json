@@ -1,6 +1,6 @@
 {
   "Id": 1577828790,
-  "Name": null,
+  "Name": "KM-Teaser-001",
   "DisplayName": "Promotions Associate",
   "Description": "Help Bryce Krispie promote Nana",
   "Title": "Badges_00002077",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "WC-KMTeaser-001_Complete",
+        "m_displayName": "Marketing is Everything",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

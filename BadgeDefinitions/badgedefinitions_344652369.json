@@ -1,6 +1,6 @@
 {
   "Id": 344652369,
-  "Name": null,
+  "Name": "KillChameleons2",
   "DisplayName": "Curse of the Chameleons",
   "Description": "Defeat 100 Chameleons",
   "Title": "Badges_00005245",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChameleons",
+  "Adjectives": [
+    "Chameleon"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1088928558,
-  "Name": null,
+  "Name": "BossObjective-DM-KainVonShane-01",
   "DisplayName": "Kain Reaver",
   "Description": "Solo Kain von Shane in Mortal Plains, Darkmoor without his cheat cycle ever starting",
   "Title": "Badges_00005951",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-KainVonShane-SoloAvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-KainVonShane-SoloAvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

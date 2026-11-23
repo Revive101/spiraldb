@@ -1,6 +1,6 @@
 {
   "Id": 2129254922,
-  "Name": null,
+  "Name": "Standard-KT-SE-Khonsu-01",
   "DisplayName": "Khonsu Canceler",
   "Description": "Defeat Khonsu 30 Times",
   "Title": "Badges_00005280",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKhonsu",
+  "Adjectives": [
+    "Khonsu"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

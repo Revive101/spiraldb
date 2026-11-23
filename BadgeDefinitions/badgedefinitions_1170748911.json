@@ -1,6 +1,6 @@
 {
   "Id": 1170748911,
-  "Name": null,
+  "Name": "Event-Zeus-Ultra2",
   "DisplayName": "Immortal Conqueror",
   "Description": "Defeat Ultra Dungeon Zeus 10 times",
   "Title": "Badges_00001433",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "UltraDungeon_Zeus",
+  "Adjectives": [
+    "Zeus_Ultra"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

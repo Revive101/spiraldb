@@ -1,6 +1,6 @@
 {
   "Id": 1500165720,
-  "Name": null,
+  "Name": "MaxTier-Fire-DrJackall",
   "DisplayName": "Jackall & Hound Spellwright",
   "Description": "Upgrade Jackall & Hound to Tier 5",
   "Title": "Badges_00006879",
@@ -24,7 +24,27 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Jackall & Hound - T05 - A",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Jackall & Hound - T05 - B",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

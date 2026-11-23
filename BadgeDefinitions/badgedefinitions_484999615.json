@@ -1,6 +1,6 @@
 {
   "Id": 484999615,
-  "Name": null,
+  "Name": "KillSpike",
   "DisplayName": "Crusher Crusher",
   "Description": "Defeat Spike the Crusher in Marleybone",
   "Title": "Badges_00002892",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSpike",
+  "Adjectives": [
+    "Spike_the_Crusher"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

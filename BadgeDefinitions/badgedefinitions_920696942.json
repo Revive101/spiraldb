@@ -1,6 +1,6 @@
 {
   "Id": 920696942,
-  "Name": null,
+  "Name": "Standard-DM-GrayGolem-01",
   "DisplayName": "The Gray Slayer",
   "Description": "Defeat Gray Man Golems 5 Times",
   "Title": "Badges_00005869",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGrayManGolem",
+  "Adjectives": [
+    "KillGrayManGolem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

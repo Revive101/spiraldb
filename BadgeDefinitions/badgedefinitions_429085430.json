@@ -1,6 +1,6 @@
 {
   "Id": 429085430,
-  "Name": null,
+  "Name": "Challenge-DM-Sanderson-01",
   "DisplayName": "Sander-Won!",
   "Description": "Defeat Sister Sanderson in Challenge Mode",
   "Title": "Badges_00005864",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSisterSanderson-Challenge",
+  "Adjectives": [
+    "Sister_Sanderson_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

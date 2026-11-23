@@ -1,6 +1,6 @@
 {
   "Id": 749137781,
-  "Name": null,
+  "Name": "KillSharks1",
   "DisplayName": "Shark Catcher",
   "Description": "Defeat 50 Sharks",
   "Title": "Badges_00000446",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSharks",
+  "Adjectives": [
+    "Shark"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

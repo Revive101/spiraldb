@@ -1,6 +1,6 @@
 {
   "Id": 1499046735,
-  "Name": null,
+  "Name": "BossObjective-DM-Alpha-01",
   "DisplayName": "I Dominated",
   "Description": "Defeat the Alpha Wolf in Howling Lands, Darkmoor within 3 rounds",
   "Title": "Badges_00006007",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Alpha-Rounds",
+  "Adjectives": [
+    "BossObjective-DM-Alpha-Rounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

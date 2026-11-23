@@ -1,6 +1,6 @@
 {
   "Id": 314538169,
-  "Name": null,
+  "Name": "Challenge-Rematch-DS-01",
   "DisplayName": "Defeated Malistaire Again and Again",
   "Description": "Win the Malistaire rematch in Challenge Mode",
   "Title": "Badges_00004417",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DSRematch",
+  "Adjectives": [
+    "DSRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

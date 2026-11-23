@@ -1,6 +1,6 @@
 {
   "Id": 1686224907,
-  "Name": null,
+  "Name": "KillGoldenHorde2",
   "DisplayName": "Golden Horde Champion",
   "Description": "Defeat 100 Golden Horde Soldiers",
   "Title": "Badges_00002485",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGoldenHorde",
+  "Adjectives": [
+    "Badge_GoldenHorde"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

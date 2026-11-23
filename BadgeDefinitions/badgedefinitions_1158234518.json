@@ -1,6 +1,6 @@
 {
   "Id": 1158234518,
-  "Name": null,
+  "Name": "DefeatBlueBatacudaChampion",
   "DisplayName": "Breaking Batacuda",
   "Description": "Defeat Blue Batacuda Champion in the Hidden Temple Gauntlet",
   "Title": "Badges_00006192",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Blue_Batacuda_Champion",
+  "Adjectives": [
+    "Blue_Batacuda_Champion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

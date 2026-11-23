@@ -1,6 +1,6 @@
 {
   "Id": 918517945,
-  "Name": null,
+  "Name": "Challenge-Rematch-MS-01",
   "DisplayName": "Owned the Jade Oni",
   "Description": "Win the Jade Oni rematch in Challenge Mode",
   "Title": "Badges_00004415",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MSRematch",
+  "Adjectives": [
+    "MSRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

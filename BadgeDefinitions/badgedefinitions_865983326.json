@@ -1,6 +1,6 @@
 {
   "Id": 865983326,
-  "Name": null,
+  "Name": "Raid05_Drums_01",
   "DisplayName": "Little Drummer Wizard",
   "Description": "Activate 25 drums to stop a Calamity in the Blighted Veil raid",
   "Title": "Badges_00007010",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid5_DrumStep",
+  "Adjectives": [
+    "Raid5_DrumStep"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 573135708,
-  "Name": null,
+  "Name": "Raid02_Win_03",
   "DisplayName": "Vanquisher of Death",
   "Description": "Defeat Hunhau in Crying Sky raid 50 times",
   "Title": "Badges_00002529",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_Win",
+  "Adjectives": [
+    "Raid2_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

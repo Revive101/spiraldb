@@ -1,6 +1,6 @@
 {
   "Id": 1027622728,
-  "Name": null,
+  "Name": "Challenge-Rematch-PL-02",
   "DisplayName": "Re-Rat-icator",
   "Description": "Win The Rat rematch in Challenge Mode 20 times",
   "Title": "Badges_00005573",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PLRematch",
+  "Adjectives": [
+    "PLRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

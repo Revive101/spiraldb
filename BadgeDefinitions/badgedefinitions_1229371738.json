@@ -1,6 +1,6 @@
 {
   "Id": 1229371738,
-  "Name": null,
+  "Name": "SoloVeg3",
   "DisplayName": "Disparagus Defendant",
   "Description": "Defeat Judge Veg in Karamelle Solo if Disparagus was your first Polymorph",
   "Title": "Badges_00002192",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloVeg3",
+  "Adjectives": [
+    "SoloVeg3"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1804233961,
-  "Name": null,
+  "Name": "CompleteLibraryGauntlet-00X",
   "DisplayName": "Archiver of Mysteries",
   "Description": "Defeat Bodleian Harrow in Forbidden Library Gauntlet 10 times",
   "Title": "Badges_00002715",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Badge_LibraryGaunt001",
+  "Adjectives": [
+    "Badge_LibraryGaunt001"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

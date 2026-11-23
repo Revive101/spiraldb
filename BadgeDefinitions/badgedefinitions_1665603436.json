@@ -5,8 +5,8 @@
   "Description": "Catch 2 Spyre Eel in Dragonspyre for Balance Weaving",
   "Title": "Badges_00005543",
   "Info": "Badges_00005461",
-  "ProgressInfo": "",
-  "Max": 1,
+  "ProgressInfo": "Badges_00005460",
+  "Max": 2,
   "Index": 5019,
   "Outline": "GUI/Art/Art_Badge05.dds",
   "Image": "GUI/BadgePortraits/Portrait_Spyre_Eel.dds",
@@ -21,10 +21,22 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Spyre_Eel",
+  "Adjectives": [
+    "Spyre_Eel"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 18",
+        "m_questName": "KT-WEAVE-BALANCE-004",
+        "m_requirements": null
+      }
+    ]
+  }
 }

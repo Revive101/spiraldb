@@ -1,6 +1,6 @@
 {
   "Id": 996592543,
-  "Name": null,
+  "Name": "KillSamoorai2",
   "DisplayName": "Yojimbo",
   "Description": "Defeat 100 Samoorai",
   "Title": "Badges_00002918",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSamoorai",
+  "Adjectives": [
+    "Samoorai"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

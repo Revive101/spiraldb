@@ -1,6 +1,6 @@
 {
   "Id": 356550477,
-  "Name": null,
+  "Name": "Challenge-Rematch-ZF-01",
   "DisplayName": "Saw Through Tse-Tse",
   "Description": "Win the Tse-Tse rematch in Challenge Mode",
   "Title": "Badges_00004423",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "ZFRematch",
+  "Adjectives": [
+    "ZFRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

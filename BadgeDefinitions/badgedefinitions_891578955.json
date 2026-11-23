@@ -1,6 +1,6 @@
 {
   "Id": 891578955,
-  "Name": null,
+  "Name": "PetCollecting-015",
   "DisplayName": "Champion Pet Tamer",
   "Description": "Collect 650 unique pets",
   "Title": "Badges_00001701",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetTomePet",
+  "Adjectives": [
+    "PetTomePet"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

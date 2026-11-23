@@ -1,6 +1,6 @@
 {
   "Id": 1428003799,
-  "Name": null,
+  "Name": "CompleteRPGGauntlet-02",
   "DisplayName": "Dawn of the Night Infernal",
   "Description": "Defeat King Avernus in the Liches & Legends Gauntlet 25 times",
   "Title": "Badges_00005479",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KingAvernus",
+  "Adjectives": [
+    "KingAvernus"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

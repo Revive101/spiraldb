@@ -1,6 +1,6 @@
 {
   "Id": 291408711,
-  "Name": null,
+  "Name": "KillTritops1",
   "DisplayName": "Prehistoric Pugilist",
   "Description": "Defeat 50 Tritops",
   "Title": "Badges_00000977",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTritops",
+  "Adjectives": [
+    "ThunderHorn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

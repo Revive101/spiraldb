@@ -1,6 +1,6 @@
 {
   "Id": 190853802,
-  "Name": null,
+  "Name": "Raid03_Flames_01",
   "DisplayName": "Lit the Flames",
   "Description": "Use flames to light 25 braziers in Cabal's Revenge raid",
   "Title": "Badges_00004857",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_UseFlames",
+  "Adjectives": [
+    "Raid3_UseFlames"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

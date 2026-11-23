@@ -1,6 +1,6 @@
 {
   "Id": 1056003157,
-  "Name": null,
+  "Name": "Raid03_DefeatMobs_02",
   "DisplayName": "Mighty Revenger",
   "Description": "Defeat 50 non-boss enemies in Cabal's Revenge raid",
   "Title": "Badges_00004853",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid3Mob",
+  "Adjectives": [
+    "KillRaid3Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

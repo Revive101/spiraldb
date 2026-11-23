@@ -1,6 +1,6 @@
 {
   "Id": 1570795378,
-  "Name": null,
+  "Name": "RoundDeepSpawn",
   "DisplayName": "Fellspawn Striker",
   "Description": "Defeat Fellspawn Skeleton Key boss in under 3 rounds",
   "Title": "Badges_00002067",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "RoundDeepSpawn",
+  "Adjectives": [
+    "RoundDeepSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

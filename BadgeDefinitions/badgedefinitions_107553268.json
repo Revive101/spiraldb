@@ -1,6 +1,6 @@
 {
   "Id": 107553268,
-  "Name": null,
+  "Name": "KillWC-TUEndBoss",
   "DisplayName": "Triton Underwater Hero",
   "Description": "Defeat King Amadeo in Crab Alley",
   "Title": "Badges_00000490",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "King_Amadeo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

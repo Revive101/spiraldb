@@ -1,6 +1,6 @@
 {
   "Id": 1482152992,
-  "Name": null,
+  "Name": "KillSmogger",
   "DisplayName": "Smogger Smasher",
   "Description": "Defeat Smogger in Marleybone",
   "Title": "Badges_00002890",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSmogger",
+  "Adjectives": [
+    "Smogger"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

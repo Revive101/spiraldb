@@ -1,6 +1,6 @@
 {
   "Id": 1197032043,
-  "Name": null,
+  "Name": "KillBullGangsters2",
   "DisplayName": "Scheme Foiler",
   "Description": "Defeat 100 Bull Gangsters",
   "Title": "Badges_00002363",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "killbullGang",
+  "Adjectives": [
+    "Badge_BullGang"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1690850426,
-  "Name": null,
+  "Name": "Raid03_SideBossDefeat_01",
   "DisplayName": "Lean, Mean, De-Green Machine",
   "Description": "Defeat Poison Oak in Cabal's Revenge raid",
   "Title": "Badges_00004846",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_KillSide1",
+  "Adjectives": [
+    "Raid3_KillSide1"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

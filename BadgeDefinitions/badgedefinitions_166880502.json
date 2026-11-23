@@ -1,6 +1,6 @@
 {
   "Id": 166880502,
-  "Name": null,
+  "Name": "Challenge-WL-Malus-01",
   "DisplayName": "Bad Dream Reaver",
   "Description": "Defeat the Malus in Challenge Mode",
   "Title": "Badges_00002692",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMalus-Challenge",
+  "Adjectives": [
+    "Badge_Malus_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

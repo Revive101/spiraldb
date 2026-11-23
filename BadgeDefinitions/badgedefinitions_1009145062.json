@@ -1,6 +1,6 @@
 {
   "Id": 1009145062,
-  "Name": null,
+  "Name": "Standard-CL-Mithraya-01",
   "DisplayName": "Much Mightier Than Mithraya",
   "Description": "Defeat Mithraya 45 times",
   "Title": "Badges_00005614",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMithraya",
+  "Adjectives": [
+    "Badge_Mithraya"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

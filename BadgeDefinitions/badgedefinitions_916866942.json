@@ -1,6 +1,6 @@
 {
   "Id": 916866942,
-  "Name": null,
+  "Name": "BossObjective-DM-AhkTo-01",
   "DisplayName": "Overthrowed Ahk'To Solo",
   "Description": "Solo Commander Ahk'To in Graveholm, Darkmoor",
   "Title": "Badges_00005937",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-AhkTo-Solo",
+  "Adjectives": [
+    "BossObjective-DM-AhkTo-Solo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

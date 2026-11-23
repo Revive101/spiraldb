@@ -1,6 +1,6 @@
 {
   "Id": 728157087,
-  "Name": null,
+  "Name": "KillSamoorai3",
   "DisplayName": "Samurai",
   "Description": "Defeat 200 Samoorai",
   "Title": "Badges_00002920",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSamoorai",
+  "Adjectives": [
+    "Samoorai"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

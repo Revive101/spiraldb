@@ -1,6 +1,6 @@
 {
   "Id": 754084327,
-  "Name": null,
+  "Name": "Challenge-WL-Montgomery-02",
   "DisplayName": "Nerfed Storm",
   "Description": "Defeat Mr. Montgomery in Challenge Mode 50 Times",
   "Title": "Badges_00004679",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMontgomery-Challenge",
+  "Adjectives": [
+    "Badge_Montgomery_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1230595895,
-  "Name": null,
+  "Name": "RateMyStitchRating-004",
   "DisplayName": "Stitch Fashion Icon",
   "Description": "Rate 8000 stitches with Maxwell Sharp in the Shopping District",
   "Title": "Badges_00002502",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "RateMyStitchRate",
+  "Adjectives": [
+    "RateMyStitchRate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

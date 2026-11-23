@@ -1,6 +1,6 @@
 {
   "Id": 1244713011,
-  "Name": null,
+  "Name": "BossObjective-DM-Trickster-01",
   "DisplayName": "Trickiest Trickster",
   "Description": "Defeat Shadow Trickster in Black Lagoon, Darkmoor while transformed as a Shadow Trickster",
   "Title": "Badges_00005967",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Trickster-Trickster",
+  "Adjectives": [
+    "BossObjective-DM-Trickster-Trickster"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

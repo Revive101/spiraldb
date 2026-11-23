@@ -1,6 +1,6 @@
 {
   "Id": 812318608,
-  "Name": null,
+  "Name": "KillFroudling2",
   "DisplayName": "Fiend of the Froudlings",
   "Description": "Defeat 100 Froudlings",
   "Title": "Badges_00000566",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFroudlings",
+  "Adjectives": [
+    "Froudling"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

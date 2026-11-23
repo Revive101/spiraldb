@@ -1,6 +1,6 @@
 {
   "Id": 383678880,
-  "Name": null,
+  "Name": "Challenge-G14-BP-TheMonster-01",
   "DisplayName": "One-Mage Angry Mob",
   "Description": "Defeat The Monster in Challenge Mode",
   "Title": "Badges_00006928",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTheMonster-Challenge",
+  "Adjectives": [
+    "The_Monster_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

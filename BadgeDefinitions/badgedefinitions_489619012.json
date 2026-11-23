@@ -1,6 +1,6 @@
 {
   "Id": 489619012,
-  "Name": null,
+  "Name": "FinishAR-PostLM-MAIN-001",
   "DisplayName": "Accomplished... Something",
   "Description": "Complete all storyline quests in Lemuria",
   "Title": "Badges_00002340",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-PostLM-MAIN-001_Complete",
+        "m_displayName": "QuestTitle_173715",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

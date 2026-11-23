@@ -1,6 +1,6 @@
 {
   "Id": 241429426,
-  "Name": null,
+  "Name": "BossObjective-DM-Winged-02",
   "DisplayName": "Weathered Sorrow",
   "Description": "Defeat Winged Sorrow in Black Lagoon, Darkmoor without activating the Storm",
   "Title": "Badges_00006023",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Winged-NoStorm",
+  "Adjectives": [
+    "BossObjective-DM-Winged-NoStorm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

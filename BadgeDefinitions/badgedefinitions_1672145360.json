@@ -1,6 +1,6 @@
 {
   "Id": 1672145360,
-  "Name": null,
+  "Name": "KillGolem3",
   "DisplayName": "Technomancer",
   "Description": "Defeat 500 Golems",
   "Title": "Badges_00002805",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGolems",
+  "Adjectives": [
+    "Golem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

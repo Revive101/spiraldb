@@ -1,6 +1,6 @@
 {
   "Id": 2078746084,
-  "Name": null,
+  "Name": "DefeatPurpleParrotChampion",
   "DisplayName": "Squawker Boxer",
   "Description": "Defeat Purple Parrot Champion in the Hidden Temple Gauntlet",
   "Title": "Badges_00006194",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Purple_Parrot_Champion",
+  "Adjectives": [
+    "Purple_Parrot_Champion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

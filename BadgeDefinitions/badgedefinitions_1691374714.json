@@ -1,6 +1,6 @@
 {
   "Id": 1691374714,
-  "Name": null,
+  "Name": "Raid03_SideBossDefeat_02",
   "DisplayName": "Oblongat-'im!",
   "Description": "Defeat Oblongata in Cabal's Revenge raid",
   "Title": "Badges_00004848",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_KillSide2",
+  "Adjectives": [
+    "Raid3_KillSide2"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

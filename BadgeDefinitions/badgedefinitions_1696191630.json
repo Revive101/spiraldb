@@ -1,6 +1,6 @@
 {
   "Id": 1696191630,
-  "Name": null,
+  "Name": "BossObjective-DM-Stokes-01",
   "DisplayName": "The Darkest Shadow",
   "Description": "Defeat Stokes in Graveholm, Darkmoor after defeating all 6 possible minions",
   "Title": "Badges_00005995",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Stokes-AllMinions",
+  "Adjectives": [
+    "BossObjective-DM-Stokes-AllMinions"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

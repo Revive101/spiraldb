@@ -1,6 +1,6 @@
 {
   "Id": 582368857,
-  "Name": null,
+  "Name": "BossObjective-DM-ChariotCard-01",
   "DisplayName": "Chariot Eraser",
   "Description": "Defeat Reversed Chariot Card in Outsiders Camp, Darkmoor without using the given spell",
   "Title": "Badges_00005933",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-ChariotCard-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-ChariotCard-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

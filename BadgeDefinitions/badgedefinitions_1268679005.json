@@ -1,6 +1,6 @@
 {
   "Id": 1268679005,
-  "Name": null,
+  "Name": "FinishDM-DM-OUT-EXPLORE-002",
   "DisplayName": "Cup Collector",
   "Description": "Find all Vampire Cups for Eloise in Darkmoor",
   "Title": "Badges_00005812",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-EXPLORE-002_Complete",
+        "m_displayName": "QuestTitle_00002206",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 159559858,
-  "Name": null,
+  "Name": "BossObjective-DM-JackKnaves-01",
   "DisplayName": "Hit, With Unknown, Jack",
   "Description": "Defeat Jack of Knaves in the Arcanum with a spell that does a random school of damage",
   "Title": "Badges_00005913",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-JackKnaves-Random",
+  "Adjectives": [
+    "BossObjective-DM-JackKnaves-Random"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

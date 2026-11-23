@@ -1,6 +1,6 @@
 {
   "Id": 1794996162,
-  "Name": null,
+  "Name": "Raid_DefeatStreetMobs",
   "DisplayName": "Superior Support",
   "Description": "Defeat 10 non-boss enemies in Voracious Void raid",
   "Title": "Badges_00002431",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillStreetMob",
+  "Adjectives": [
+    "StreetMob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

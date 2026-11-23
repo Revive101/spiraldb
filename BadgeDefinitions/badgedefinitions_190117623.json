@@ -1,6 +1,6 @@
 {
   "Id": 190117623,
-  "Name": null,
+  "Name": "KillPhantasmanianDevils2",
   "DisplayName": "Phantasmanian Bedraggler",
   "Description": "Defeat 100 Phantasmanian Devils",
   "Title": "Badges_00002636",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPhantasmanianDevils",
+  "Adjectives": [
+    "Badge_PhantasmanianDevils"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

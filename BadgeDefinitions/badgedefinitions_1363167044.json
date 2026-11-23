@@ -1,6 +1,6 @@
 {
   "Id": 1363167044,
-  "Name": null,
+  "Name": "Challenge-Rematch-KT-02",
   "DisplayName": "Kroko's Modern Strife",
   "Description": "Win the Krokopatra rematch in Challenge Mode 35 times",
   "Title": "Badges_00004750",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KTRematch",
+  "Adjectives": [
+    "KTRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

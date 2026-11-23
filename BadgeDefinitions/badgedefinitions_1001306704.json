@@ -1,6 +1,6 @@
 {
   "Id": 1001306704,
-  "Name": null,
+  "Name": "KillElementals2",
   "DisplayName": "Elemental Banisher",
   "Description": "Defeat 250 Elementals",
   "Title": "Badges_00002810",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillElementals",
+  "Adjectives": [
+    "Elemental"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

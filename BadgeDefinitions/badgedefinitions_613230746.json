@@ -1,6 +1,6 @@
 {
   "Id": 613230746,
-  "Name": null,
+  "Name": "Raid03_QuestComplete_01",
   "DisplayName": "Served Revenge, Coldly",
   "Description": "Prepare for the Cabal's Revenge raid with Gwyn Fellwarden",
   "Title": "Badges_00004829",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AV-CABALRAID-001_Complete",
+        "m_displayName": "QuestTitle_00002032",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

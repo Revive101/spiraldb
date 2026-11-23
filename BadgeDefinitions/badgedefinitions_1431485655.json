@@ -1,6 +1,6 @@
 {
   "Id": 1431485655,
-  "Name": null,
+  "Name": "CompleteSITGauntlet-01",
   "DisplayName": "Beat the Game",
   "Description": "Defeat Grand U'Bah in the Hidden Temple Gauntlet",
   "Title": "Badges_00006184",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "The_Great_Ubah",
+  "Adjectives": [
+    "The_Great_Ubah"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

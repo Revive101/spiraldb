@@ -1,6 +1,6 @@
 {
   "Id": 2034255685,
-  "Name": null,
+  "Name": "Challenge-Rematch-AV-02",
   "DisplayName": "Bother of Dragons",
   "Description": "Win the Pendragon rematch in Challenge Mode 35 times",
   "Title": "Badges_00004801",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AVRematch",
+  "Adjectives": [
+    "AVRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

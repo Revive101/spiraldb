@@ -1,6 +1,6 @@
 {
   "Id": 696676560,
-  "Name": null,
+  "Name": "CollectEssence10000",
   "DisplayName": "Hoards of Animus",
   "Description": "Collect 10000 Animus",
   "Title": "Badges_00003374",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CollectEssence",
+  "Adjectives": [
+    "CollectEssence"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

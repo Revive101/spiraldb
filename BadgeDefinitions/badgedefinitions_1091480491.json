@@ -1,6 +1,6 @@
 {
   "Id": 1091480491,
-  "Name": null,
+  "Name": "Raid03_DefeatMobs_03",
   "DisplayName": "Power Revenger",
   "Description": "Defeat 100 non-boss enemies in Cabal's Revenge raid",
   "Title": "Badges_00004855",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid3Mob",
+  "Adjectives": [
+    "KillRaid3Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

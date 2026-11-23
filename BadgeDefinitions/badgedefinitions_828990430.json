@@ -1,6 +1,6 @@
 {
   "Id": 828990430,
-  "Name": null,
+  "Name": "KillGreggors",
   "DisplayName": "Greggors' Grief",
   "Description": "Defeat Sir Greggor and Squire Greggor in Wizard City Catacombs",
   "Title": "Badges_00002029",
@@ -21,8 +21,11 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataGreggors",
+  "Adjectives": [
+    "CataGreggor1",
+    "CataGreggor2"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

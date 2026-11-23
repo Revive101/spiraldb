@@ -1,6 +1,6 @@
 {
   "Id": 711853560,
-  "Name": null,
+  "Name": "KillWombats3",
   "DisplayName": "Woe to Wombats",
   "Description": "Defeat 500 Wombats",
   "Title": "Badges_00002617",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWombats",
+  "Adjectives": [
+    "Badge_Wombats"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

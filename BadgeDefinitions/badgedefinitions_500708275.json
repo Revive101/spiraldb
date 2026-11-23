@@ -1,6 +1,6 @@
 {
   "Id": 500708275,
-  "Name": null,
+  "Name": "FinishAllDarkmoorMainQuests",
   "DisplayName": "Hero of Darkmoor",
   "Description": "Complete all storyline quests in Darkmoor",
   "Title": "Badges_00005808",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-BLACK-MAIN-015_Complete",
+        "m_displayName": "QuestTitle_00002150",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

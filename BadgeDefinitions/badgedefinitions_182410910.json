@@ -1,6 +1,6 @@
 {
   "Id": 182410910,
-  "Name": null,
+  "Name": "Challenge-DM-AhkTo-02",
   "DisplayName": "Breaker of Swords",
   "Description": "Defeat Commander Ahk'To in Challenge Mode 25 Times",
   "Title": "Badges_00005848",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCommanderAhkTo-Challenge",
+  "Adjectives": [
+    "Commander_AkhTo_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

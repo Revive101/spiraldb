@@ -1,6 +1,6 @@
 {
   "Id": 1369330810,
-  "Name": null,
+  "Name": "Defeat100Buffalo",
   "DisplayName": "Buffalo Wing Dunker",
   "Description": "Defeat 100 Buffalo Wings",
   "Title": "Badges_00002263",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBuffalo",
+  "Adjectives": [
+    "HG_Buffalo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

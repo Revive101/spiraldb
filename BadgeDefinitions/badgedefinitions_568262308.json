@@ -1,6 +1,6 @@
 {
   "Id": 568262308,
-  "Name": null,
+  "Name": "Defeat10Buffalo",
   "DisplayName": "Buffalo Wing Clipper",
   "Description": "Defeat 10 Buffalo Wings",
   "Title": "Badges_00002258",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBuffalo",
+  "Adjectives": [
+    "HG_Buffalo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

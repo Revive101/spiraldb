@@ -1,6 +1,6 @@
 {
   "Id": 1228949319,
-  "Name": null,
+  "Name": "Challenge-Rematch-MR-02",
   "DisplayName": "Ultimate Spider-Badge",
   "Description": "Win the Grandfather Spider rematch in Challenge Mode 25 times",
   "Title": "Badges_00005583",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MRRematch",
+  "Adjectives": [
+    "MRRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

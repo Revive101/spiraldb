@@ -1,6 +1,6 @@
 {
   "Id": 1743820334,
-  "Name": null,
+  "Name": "DefeatCakeMimic",
   "DisplayName": "This Badge Was Cake",
   "Description": "Defeat Cake Mimic in the Liches & Legends Gauntlet",
   "Title": "Badges_00005497",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CakeMimic",
+  "Adjectives": [
+    "CakeMimic"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

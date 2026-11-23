@@ -1,6 +1,6 @@
 {
   "Id": 613871765,
-  "Name": null,
+  "Name": "KillPlants1",
   "DisplayName": "Plant Liberator",
   "Description": "Defeat 50 Plants",
   "Title": "Badges_00000518",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPlants",
+  "Adjectives": [
+    "KillPlantBadge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

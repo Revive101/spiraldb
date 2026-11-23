@@ -1,6 +1,6 @@
 {
   "Id": 783455528,
-  "Name": null,
+  "Name": "KillKrokosphinx-04",
   "DisplayName": "Can't Remember Where I Got This Badge",
   "Description": "Defeat Krokosphinx in the Tomb of the Forgotten",
   "Title": "Badges_00005296",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKrokosphinx04",
+  "Adjectives": [
+    "Krokosphinx_04"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

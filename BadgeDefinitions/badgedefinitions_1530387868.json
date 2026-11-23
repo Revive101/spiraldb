@@ -1,6 +1,6 @@
 {
   "Id": 1530387868,
-  "Name": null,
+  "Name": "Defeat10McCoil",
   "DisplayName": "McCoil Foiler",
   "Description": "Defeat 10 McCoil Brothers",
   "Title": "Badges_00002256",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMcCoil",
+  "Adjectives": [
+    "HG_McCoil"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

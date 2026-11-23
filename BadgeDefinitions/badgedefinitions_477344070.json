@@ -1,6 +1,6 @@
 {
   "Id": 477344070,
-  "Name": null,
+  "Name": "BossObjective-DM-Headless-01",
   "DisplayName": "Sickest Win Ever",
   "Description": "Defeat Headless Horseman in Howling Lands, Darkmoor with 5 infections on the caster",
   "Title": "Badges_00006015",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Headless-InfectionCount",
+  "Adjectives": [
+    "BossObjective-DM-Headless-InfectionCount"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

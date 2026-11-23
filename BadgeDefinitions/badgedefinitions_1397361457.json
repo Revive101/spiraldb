@@ -1,6 +1,6 @@
 {
   "Id": 1397361457,
-  "Name": null,
+  "Name": "Raid03_SideBossSpawn_01",
   "DisplayName": "Mean Green Thumb",
   "Description": "Summon Poison Oak in Cabal's Revenge raid",
   "Title": "Badges_00004842",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_KillTrees",
+  "Adjectives": [
+    "Raid3_KillTrees"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

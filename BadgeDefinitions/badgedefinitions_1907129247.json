@@ -1,6 +1,6 @@
 {
   "Id": 1907129247,
-  "Name": null,
+  "Name": "KillWobbegongSharks3",
   "DisplayName": "Wobbegong Warrior",
   "Description": "Defeat 500 Wobbegong Sharks",
   "Title": "Badges_00002624",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWobbegongSharks",
+  "Adjectives": [
+    "Badge_WobbegongSharks"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

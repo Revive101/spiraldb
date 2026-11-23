@@ -1,6 +1,6 @@
 {
   "Id": 1644367461,
-  "Name": null,
+  "Name": "KillViggorsDrake",
   "DisplayName": "Hargrove's Hero",
   "Description": "Rescue Professor Hargrove in the Wizard City Catacombs",
   "Title": "Badges_00002033",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataViggorsDrake",
+  "Adjectives": [
+    "CataVigorDrake"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

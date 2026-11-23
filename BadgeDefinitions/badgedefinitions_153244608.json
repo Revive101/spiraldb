@@ -1,6 +1,6 @@
 {
   "Id": 153244608,
-  "Name": null,
+  "Name": "Standard-DM-Sanderson-01",
   "DisplayName": "True Hero of Stu",
   "Description": "Defeat Sister Sanderson 5 Times",
   "Title": "Badges_00005861",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSisterSanderson",
+  "Adjectives": [
+    "Sister_Sanderson"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

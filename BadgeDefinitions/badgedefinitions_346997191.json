@@ -1,6 +1,6 @@
 {
   "Id": 346997191,
-  "Name": null,
+  "Name": "KillSpiders2",
   "DisplayName": "Web Cutter",
   "Description": "Defeat 100 Spiders",
   "Title": "Badges_00002854",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSpiders",
+  "Adjectives": [
+    "Spider"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

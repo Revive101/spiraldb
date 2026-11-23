@@ -1,6 +1,6 @@
 {
   "Id": 434829301,
-  "Name": null,
+  "Name": "KillCrabs3",
   "DisplayName": "Crab Angler",
   "Description": "Defeat 200 Crabs",
   "Title": "Badges_00000456",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCrabs",
+  "Adjectives": [
+    "Crab"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

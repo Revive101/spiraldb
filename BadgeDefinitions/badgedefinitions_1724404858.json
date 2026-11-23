@@ -1,6 +1,6 @@
 {
   "Id": 1724404858,
-  "Name": null,
+  "Name": "Raid02_SideBossDefeat_01",
   "DisplayName": "Death Silencer",
   "Description": "Defeat Voice of Death in Crying Sky raid",
   "Title": "Badges_00002532",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillVoiceOfDeath",
+  "Adjectives": [
+    "VoiceOfDeath"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

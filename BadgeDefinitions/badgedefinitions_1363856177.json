@@ -1,6 +1,6 @@
 {
   "Id": 1363856177,
-  "Name": null,
+  "Name": "Raid02_SideBossSpawn_02",
   "DisplayName": "Foe of the Cometborn",
   "Description": "Summon Xibalba Elemental in Crying Sky raid",
   "Title": "Badges_00002534",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_SchoolCantrips",
+  "Adjectives": [
+    "Raid2_SchoolCantrips"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

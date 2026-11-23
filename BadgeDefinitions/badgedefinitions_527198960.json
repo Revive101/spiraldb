@@ -1,6 +1,6 @@
 {
   "Id": 527198960,
-  "Name": null,
+  "Name": "KillHumango2",
   "DisplayName": "Humango Masher",
   "Description": "Defeat 100 Humango",
   "Title": "Badges_00002369",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHumango",
+  "Adjectives": [
+    "Badge_Humango"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

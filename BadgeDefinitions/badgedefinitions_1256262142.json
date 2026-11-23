@@ -1,6 +1,6 @@
 {
   "Id": 1256262142,
-  "Name": null,
+  "Name": "Standard-CL-BigSalgio-01",
   "DisplayName": "Bigger Than Salgio",
   "Description": "Defeat Big Salgio 40 times",
   "Title": "Badges_00005613",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBigSalgio",
+  "Adjectives": [
+    "Badge_BigSalgio"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

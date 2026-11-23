@@ -1,6 +1,6 @@
 {
   "Id": 1019968061,
-  "Name": null,
+  "Name": "PetGameDropGold",
   "DisplayName": "Gobbler Drop Star",
   "Description": "Win 100 Gobbler Drop games",
   "Title": "Badges_00003411",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameDrop_GamesCompleted",
+  "Adjectives": [
+    "PetGameDrop_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

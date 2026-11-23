@@ -1,6 +1,6 @@
 {
   "Id": 697242380,
-  "Name": null,
+  "Name": "BossObjective-DM-Annoushka-01",
   "DisplayName": "Evil Doll Collector",
   "Description": "Defeat Annoushka in Black Lagoon, Darkmoor after 4 Wizards have become dolls",
   "Title": "Badges_00006019",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Annoushka-AllDolls",
+  "Adjectives": [
+    "BossObjective-DM-Annoushka-AllDolls"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

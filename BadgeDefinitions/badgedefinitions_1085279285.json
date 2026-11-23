@@ -1,6 +1,6 @@
 {
   "Id": 1085279285,
-  "Name": null,
+  "Name": "BossObjective-DM-Preceptor-01",
   "DisplayName": "Bad Student",
   "Description": "Defeat all 4 Preceptors in Scholomance, Darkmoor in a single combat",
   "Title": "Badges_00005987",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Preceptor-AllFour",
+  "Adjectives": [
+    "BossObjective-DM-Preceptor-AllFour"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

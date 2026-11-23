@@ -1,6 +1,6 @@
 {
   "Id": 2067900913,
-  "Name": null,
+  "Name": "Defeat10Roaster",
   "DisplayName": "Kenny's Roosters Roaster",
   "Description": "Defeat 10 Rooster's Roasters",
   "Title": "Badges_00002255",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRoaster",
+  "Adjectives": [
+    "HG_Roaster"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

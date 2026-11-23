@@ -1,6 +1,6 @@
 {
   "Id": 45859546,
-  "Name": null,
+  "Name": "FinishDM-MORT-MAIN-011",
   "DisplayName": "Illimitable Dominion Over All",
   "Description": "Bring Death to the Vampires in Darkmoor",
   "Title": "Badges_00005798",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-MORT-MAIN-011_Complete",
+        "m_displayName": "QuestTitle_19BE92",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

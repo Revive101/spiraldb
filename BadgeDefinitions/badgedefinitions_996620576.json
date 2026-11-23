@@ -1,6 +1,6 @@
 {
   "Id": 996620576,
-  "Name": null,
+  "Name": "DefeatGreenSpidermonkeyChampion",
   "DisplayName": "Mean Green Monkey Mauler",
   "Description": "Defeat Green Monkey Champion in the Hidden Temple Gauntlet",
   "Title": "Badges_00006200",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Green_Spidermonkey_Champion",
+  "Adjectives": [
+    "Green_Spidermonkey_Champion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

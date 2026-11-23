@@ -1,6 +1,6 @@
 {
   "Id": 243127336,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Loon-02",
   "DisplayName": "The Last Moonbender",
   "Description": "Defeat Loon Knight in Challenge Mode 10 Times",
   "Title": "Badges_00005277",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLoonKnight-Challenge",
+  "Adjectives": [
+    "Loon_Knight_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

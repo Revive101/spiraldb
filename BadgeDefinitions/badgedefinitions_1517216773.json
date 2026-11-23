@@ -1,6 +1,6 @@
 {
   "Id": 1517216773,
-  "Name": null,
+  "Name": "Standard-CL-Achaelos-01",
   "DisplayName": "AchaeWINNER",
   "Description": "Defeat Achaelos 35 times",
   "Title": "Badges_00005615",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillAchaelos",
+  "Adjectives": [
+    "Badge_Achaelos"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

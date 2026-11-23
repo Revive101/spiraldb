@@ -1,6 +1,6 @@
 {
   "Id": 555498018,
-  "Name": null,
+  "Name": "BossObjective-DM-Seward-01",
   "DisplayName": "The Kid Who Cried Wolf-Man",
   "Description": "Defeat John Seward & Quincy Morris in Howling Lands, Darkmoor in their human forms by Round 3",
   "Title": "Badges_00005959",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Seward-Rounds",
+  "Adjectives": [
+    "BossObjective-DM-Seward-Rounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

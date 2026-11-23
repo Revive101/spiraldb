@@ -1,6 +1,6 @@
 {
   "Id": 1881434845,
-  "Name": null,
+  "Name": "Raid04_PolymorphWin_01",
   "DisplayName": "Punched a T-Rex",
   "Description": "Defeat a Cyborg T-Rex as Stallion Quartermane in The Ghastly Conspiracy raid",
   "Title": "Badges_00005673",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCyborgTrex",
+  "Adjectives": [
+    "KillCyborgTrex"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

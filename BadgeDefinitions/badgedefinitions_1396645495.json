@@ -1,6 +1,6 @@
 {
   "Id": 1396645495,
-  "Name": null,
+  "Name": "Standard-KT-SE-Tree-01",
   "DisplayName": "Grumpier Than Trees",
   "Description": "Defeat The Taking Tree 25 Times",
   "Title": "Badges_00005256",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTakingTree",
+  "Adjectives": [
+    "Taking_Tree"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1431485143,
-  "Name": null,
+  "Name": "CompleteSITGauntlet-02",
   "DisplayName": "Legend of the Temple That's Hidden",
   "Description": "Defeat Grand U'Bah in the Hidden Temple Gauntlet 35 times",
   "Title": "Badges_00006186",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "The_Great_Ubah",
+  "Adjectives": [
+    "The_Great_Ubah"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

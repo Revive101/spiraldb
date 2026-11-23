@@ -1,6 +1,6 @@
 {
   "Id": 1487836628,
-  "Name": null,
+  "Name": "BossObjective-DM-Entrance-01",
   "DisplayName": "Examinator",
   "Description": "Defeat Entrance Exam in Scholomance, Darkmoor on round 4",
   "Title": "Badges_00005985",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Entrance-Rounds",
+  "Adjectives": [
+    "BossObjective-DM-Entrance-Rounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

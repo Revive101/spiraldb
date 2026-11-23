@@ -1,6 +1,6 @@
 {
   "Id": 683005453,
-  "Name": null,
+  "Name": "Challenge-G14-BP-RightHand-01",
   "DisplayName": "Heavy-Handed",
   "Description": "Defeat The Woman's Right Hand in Challenge Mode",
   "Title": "Badges_00006899",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRightHand-Challenge",
+  "Adjectives": [
+    "The_Womans_Right_Hand_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

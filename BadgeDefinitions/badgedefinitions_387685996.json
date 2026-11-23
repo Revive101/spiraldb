@@ -1,6 +1,6 @@
 {
   "Id": 387685996,
-  "Name": null,
+  "Name": "KillStonegaze",
   "DisplayName": "Gorgon Grappler",
   "Description": "Defeat Lady Stonegaze Skeleton Key Boss",
   "Title": "Badges_00003388",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Lady_Stonegaze"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

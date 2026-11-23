@@ -1,6 +1,6 @@
 {
   "Id": 190641911,
-  "Name": null,
+  "Name": "KillPhantasmanianDevils3",
   "DisplayName": "Phantasmanian Besieger",
   "Description": "Defeat 500 Phantasmanian Devils",
   "Title": "Badges_00002638",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPhantasmanianDevils",
+  "Adjectives": [
+    "Badge_PhantasmanianDevils"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

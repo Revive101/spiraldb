@@ -1,6 +1,6 @@
 {
   "Id": 1229371722,
-  "Name": null,
+  "Name": "SoloVeg1",
   "DisplayName": "Carroted Artillery",
   "Description": "Defeat Judge Veg in Karamelle Solo if Baby Carrot was your first Polymorph",
   "Title": "Badges_00002188",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloVeg1",
+  "Adjectives": [
+    "SoloVeg1"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1175657672,
-  "Name": null,
+  "Name": "Event-Tenni-SkeleKey",
   "DisplayName": "Winned Against Ten... ni'syn",
   "Description": "Defeat Corporal Tenni'syn Skeleton Key Boss",
   "Title": "Badges_00004449",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Tenni_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

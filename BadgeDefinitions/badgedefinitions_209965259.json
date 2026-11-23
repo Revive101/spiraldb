@@ -1,6 +1,6 @@
 {
   "Id": 209965259,
-  "Name": null,
+  "Name": "FinishLM-MAND-MAIN-008",
   "DisplayName": "Mighty as a Mander",
   "Description": "Complete quest: \"The Fane of the Ancient One\" in Lemuria",
   "Title": "Badges_00002334",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-MAND-MAIN-008_Complete",
+        "m_displayName": "QuestTitle_00001832",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

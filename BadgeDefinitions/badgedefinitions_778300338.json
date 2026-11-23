@@ -1,6 +1,6 @@
 {
   "Id": 778300338,
-  "Name": null,
+  "Name": "BossObjective-DM-Winged-03",
   "DisplayName": "Sevenfold Sorrow",
   "Description": "Defeat Winged Sorrow in Black Lagoon, Darkmoor with 7 wizards of different schools",
   "Title": "Badges_00006025",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Winged-AllSchools",
+  "Adjectives": [
+    "BossObjective-DM-Winged-AllSchools"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

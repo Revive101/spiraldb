@@ -1,6 +1,6 @@
 {
   "Id": 304930782,
-  "Name": null,
+  "Name": "CharmQuakeCharmer",
   "DisplayName": "Charmed the Charmer",
   "Description": "Defeat Quake Charmer in Karamelle with each Wizard having a Charm at the end of every round",
   "Title": "Badges_00002167",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CharmQuakeCharmer",
+  "Adjectives": [
+    "CharmQuakeCharmer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

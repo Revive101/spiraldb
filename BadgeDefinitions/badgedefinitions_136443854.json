@@ -1,6 +1,6 @@
 {
   "Id": 136443854,
-  "Name": null,
+  "Name": "Raid_DanceComplete_01",
   "DisplayName": "Dance Revolutionary",
   "Description": "Activate 1000 drums in Voracious Void raid",
   "Title": "Badges_00002426",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_DanceComplete_01",
+  "Adjectives": [
+    "Raid_DanceComple"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

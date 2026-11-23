@@ -1,6 +1,6 @@
 {
   "Id": 166880454,
-  "Name": null,
+  "Name": "Challenge-WL-Malus-02",
   "DisplayName": "Recurring Nightmare",
   "Description": "Defeat the Malus in Challenge Mode 50 Times",
   "Title": "Badges_00002694",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMalus-Challenge",
+  "Adjectives": [
+    "Badge_Malus_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

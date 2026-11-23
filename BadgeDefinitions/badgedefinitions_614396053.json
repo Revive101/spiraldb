@@ -1,6 +1,6 @@
 {
   "Id": 614396053,
-  "Name": null,
+  "Name": "KillPlants3",
   "DisplayName": "Weed Whacker",
   "Description": "Defeat 250 Plants",
   "Title": "Badges_00000502",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPlants",
+  "Adjectives": [
+    "KillPlantBadge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

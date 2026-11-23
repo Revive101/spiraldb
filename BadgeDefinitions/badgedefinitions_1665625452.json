@@ -5,8 +5,8 @@
   "Description": "Defeat Failed Ritual Oni 6 times for Balance Weaving",
   "Title": "Badges_00005354",
   "Info": "Badges_00005356",
-  "ProgressInfo": "",
-  "Max": 1,
+  "ProgressInfo": "Badges_00005355",
+  "Max": 6,
   "Index": 5032,
   "Outline": "GUI/Art/Art_Badge05.dds",
   "Image": "GUI/NpcPortraits/Art_Portrait_Helephant_Plague.dds",
@@ -21,10 +21,105 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "FailedRitualOni",
+  "Adjectives": [
+    "FailedRitualOni"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSecondarySchool, Imcodec.ObjectProperty",
+        "m_secondarySchool": "Balance",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 11",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 12",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 13",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 14",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 15",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-BALANCE-001",
+                "m_goalName": "Goal 16",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "KT-WEAVE-BALANCE-001_Complete",
+                "m_displayName": "QuestTitle_1854E1",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 15",
+        "m_questName": "KT-WEAVE-BALANCE-001",
+        "m_requirements": null
+      }
+    ]
+  }
 }

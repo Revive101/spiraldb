@@ -1,6 +1,6 @@
 {
   "Id": 99529202,
-  "Name": null,
+  "Name": "Raid04_Mounds_01",
   "DisplayName": "Got a Nose for Clues",
   "Description": "Dig 25 Pet Mounds in The Ghastly Conspiracy raid",
   "Title": "Badges_00005665",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_PetMounds",
+  "Adjectives": [
+    "Raid4_PetMounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

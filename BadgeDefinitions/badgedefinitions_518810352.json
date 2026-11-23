@@ -1,6 +1,6 @@
 {
   "Id": 518810352,
-  "Name": null,
+  "Name": "KillHumango1",
   "DisplayName": "Humango Pruner",
   "Description": "Defeat 10 Humango",
   "Title": "Badges_00002368",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHumango",
+  "Adjectives": [
+    "Badge_Humango"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 2010811019,
-  "Name": null,
+  "Name": "FinishDM-BLACK-MAIN-013",
   "DisplayName": "Seeker of Darkness",
   "Description": "Restore what was lost in Black Lagoon, Darkmoor",
   "Title": "Badges_00005802",
@@ -24,7 +24,21 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+        "m_questName": "DM-BLACK-MAIN-013",
+        "m_goalName": "Goal 2.5 Return to Lagoon",
+        "m_requiredStatus": "DontCare",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

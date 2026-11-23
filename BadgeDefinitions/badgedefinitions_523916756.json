@@ -1,6 +1,6 @@
 {
   "Id": 523916756,
-  "Name": null,
+  "Name": "BG-VictoryMatch_03",
   "DisplayName": "Beastmoon Legionnaire",
   "Description": "Win 50 Beastmoon Matches",
   "Title": "Badges_00001883",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BG_Victory",
+  "Adjectives": [
+    "BG_Victory"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

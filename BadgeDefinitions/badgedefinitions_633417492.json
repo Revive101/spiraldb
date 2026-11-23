@@ -1,6 +1,6 @@
 {
   "Id": 633417492,
-  "Name": null,
+  "Name": "BossObjective-DM-Strigoi-02",
   "DisplayName": "I Won... I Think?",
   "Description": "Defeat Count Strigoi in Mortal Plain, Darkmoor with a confused wizard",
   "Title": "Badges_00005955",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Strigoi-Confused",
+  "Adjectives": [
+    "BossObjective-DM-Strigoi-Confused"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

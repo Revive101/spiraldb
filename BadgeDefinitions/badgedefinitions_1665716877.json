@@ -1,6 +1,6 @@
 {
   "Id": 1665716877,
-  "Name": null,
+  "Name": "KillPolarBears3",
   "DisplayName": "Osky Mauler",
   "Description": "Defeat 250 Polar Bears",
   "Title": "Badges_00003073",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPolarBears",
+  "Adjectives": [
+    "PolarBear"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

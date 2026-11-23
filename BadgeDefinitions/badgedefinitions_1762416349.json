@@ -1,6 +1,6 @@
 {
   "Id": 1762416349,
-  "Name": null,
+  "Name": "Raid03_DefeatFinalBoss_01",
   "DisplayName": "Broke the Code",
   "Description": "Defeat Personal Daemon in Cabal's Revenge raid",
   "Title": "Badges_00004865",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_KillFinal1",
+  "Adjectives": [
+    "Raid3_KillFinal1"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

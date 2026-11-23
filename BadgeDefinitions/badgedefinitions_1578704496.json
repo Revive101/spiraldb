@@ -1,6 +1,6 @@
 {
   "Id": 1578704496,
-  "Name": null,
+  "Name": "KillGnomes1",
   "DisplayName": "Gnome Culler",
   "Description": "Defeat 10 Gnomes",
   "Title": "Badges_00003184",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGnomes",
+  "Adjectives": [
+    "Gnome"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

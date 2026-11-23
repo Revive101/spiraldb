@@ -1,6 +1,6 @@
 {
   "Id": 591788525,
-  "Name": null,
+  "Name": "FinishNV-CONA-MAIN-003",
   "DisplayName": "Let Slip Up the Dogs of War",
   "Description": "Complete quest: \"Heaven is a Place Disturbed\" in Novus",
   "Title": "Badges_00002462",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "NV-CONA-MAIN-003_Complete",
+        "m_displayName": "QuestTitle_00001925",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

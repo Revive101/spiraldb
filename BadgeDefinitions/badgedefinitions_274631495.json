@@ -1,6 +1,6 @@
 {
   "Id": 274631495,
-  "Name": null,
+  "Name": "KillTritops3",
   "DisplayName": "Primordial Foe",
   "Description": "Defeat 200 Tritops",
   "Title": "Badges_00000982",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTritops",
+  "Adjectives": [
+    "ThunderHorn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

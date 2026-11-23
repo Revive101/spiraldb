@@ -1,6 +1,6 @@
 {
   "Id": 216579139,
-  "Name": null,
+  "Name": "BossObjective-DM-Sanderson-02",
   "DisplayName": "Aura Farmer",
   "Description": "Defeat the Sanderson Sisters in Graveholm, Darkmoor while Sister Sanderson has her 100% aura active",
   "Title": "Badges_00006029",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Sanderson-HitThrough",
+  "Adjectives": [
+    "BossObjective-DM-Sanderson-HitThrough"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

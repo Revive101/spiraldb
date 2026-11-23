@@ -1,6 +1,6 @@
 {
   "Id": 928937549,
-  "Name": null,
+  "Name": "AuraHeidi",
   "DisplayName": "Forged in Fire",
   "Description": "Defeat Heidi in Karamelle after she activates her +100% Damage Aura",
   "Title": "Badges_00002186",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AuraHeidi",
+  "Adjectives": [
+    "AuraHeidi"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

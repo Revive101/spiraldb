@@ -1,6 +1,6 @@
 {
   "Id": 1900037960,
-  "Name": null,
+  "Name": "Challenge-Rematch-CL-02",
   "DisplayName": "Tried the Spheres",
   "Description": "Win the Mithraya rematch in Challenge Mode 30 times",
   "Title": "Badges_00004785",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CLRematch",
+  "Adjectives": [
+    "CLRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

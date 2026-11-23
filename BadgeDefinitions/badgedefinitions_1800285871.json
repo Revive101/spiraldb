@@ -1,6 +1,6 @@
 {
   "Id": 1800285871,
-  "Name": null,
+  "Name": "KillMustacheBird3",
   "DisplayName": "Falcon Artisan",
   "Description": "Defeat 500 Follicle Falcons",
   "Title": "Badges_00002480",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMustache",
+  "Adjectives": [
+    "Badge_Mustache"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

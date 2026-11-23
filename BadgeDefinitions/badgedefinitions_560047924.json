@@ -1,6 +1,6 @@
 {
   "Id": 560047924,
-  "Name": null,
+  "Name": "Any-Rematch-AZ-01",
   "DisplayName": "Cried, Screamed, Walked Far",
   "Description": "Win the Huac Cries Blood rematch",
   "Title": "Badges_00004804",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AZRematchAny",
+  "Adjectives": [
+    "AZRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
