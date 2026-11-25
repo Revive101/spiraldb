@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_EM_All_01",
+  "Description": "EM silver chest spellements (Aeriel Jungle, Aeriel Shores)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688398",
+      "ItemName": "Scion of Balance",
+      "Notes": "Rank 11 Balance"
+    },
+    {
+      "ItemId": "1688399",
+      "ItemName": "Scion of Death",
+      "Notes": "Rank 11 Death"
+    },
+    {
+      "ItemId": "1688320",
+      "ItemName": "Scion of Fire",
+      "Notes": "Rank 11 Fire"
+    },
+    {
+      "ItemId": "1688400",
+      "ItemName": "Scion of Ice",
+      "Notes": "Rank 11 Ice"
+    },
+    {
+      "ItemId": "1688401",
+      "ItemName": "Scion of Life",
+      "Notes": "Rank 11 Life"
+    },
+    {
+      "ItemId": "1688402",
+      "ItemName": "Scion of Myth",
+      "Notes": "Rank 11 Myth"
+    },
+    {
+      "ItemId": "1688403",
+      "ItemName": "Scion of Storm",
+      "Notes": "Rank 11 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

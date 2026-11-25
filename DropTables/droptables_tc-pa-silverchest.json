@@ -1,0 +1,43 @@
+{
+  "Name": "TC-PA-SilverChest",
+  "Description": "Wysteria silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1034368915",
+      "ItemName": "Guiding Light",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "82261857",
+      "ItemName": "Troll",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1185943347",
+      "ItemName": "Lightning Bats",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1252606757",
+      "ItemName": "Fire Elf",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1470281264",
+      "ItemName": "Scorpion",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:29:40.404240Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,78 @@
+{
+  "Name": "Spellements_Mob_BigCatBurglar",
+  "Description": "Big Cat Burglar: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1507393",
+      "ItemName": "Angry Snowpig",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1530081",
+      "ItemName": "Beary Surprise",
+      "Notes": "Rank 4 Storm"
+    },
+    {
+      "ItemId": "1528497",
+      "ItemName": "Brimstone Revenant",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1528499",
+      "ItemName": "Keeper of the Flame",
+      "Notes": "Rank 4 Myth"
+    },
+    {
+      "ItemId": "1528498",
+      "ItemName": "Luminous Weaver",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1507398",
+      "ItemName": "Ninja Piglets",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1507388",
+      "ItemName": "Pigsie",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1530093",
+      "ItemName": "Splashsquatch",
+      "Notes": "Rank 4 Myth"
+    },
+    {
+      "ItemId": "1507373",
+      "ItemName": "Grendel's Amends",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1507399",
+      "ItemName": "Hammer of Thor",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528504",
+      "ItemName": "Ninja Pigs",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1528514",
+      "ItemName": "Samoorai",
+      "Notes": "Rank 5 Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

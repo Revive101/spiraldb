@@ -1,0 +1,248 @@
+{
+  "Name": "WoodenChestLoot-WL",
+  "Description": "Wallaru wooden chest",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "850060227",
+      "ItemName": "Mythblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350015",
+      "ItemName": "Brass",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106942",
+      "ItemName": "Leather Straps",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1427058518",
+      "ItemName": "Stormblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "276291",
+      "ItemName": "Fish Fin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "257072529",
+      "ItemName": "Empower",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "303014442",
+      "ItemName": "Spirit Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350233",
+      "ItemName": "Cobalt",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106943",
+      "ItemName": "Ectoplasm",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "514203989",
+      "ItemName": "Balanceblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "449686454",
+      "ItemName": "Cleanse Charm",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "787641644",
+      "ItemName": "Storm Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "106945",
+      "ItemName": "Bronze Gear",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "881759932",
+      "ItemName": "Elemental Blade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1161914504",
+      "ItemName": "Hex",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "405079011",
+      "ItemName": "Reshuffle",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350011",
+      "ItemName": "Tin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "850143684",
+      "ItemName": "Lifeblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350231",
+      "ItemName": "Pyrite",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1893708917",
+      "ItemName": "Spirit Blade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1432098147",
+      "ItemName": "Deathblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "109853936",
+      "ItemName": "Life Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350014",
+      "ItemName": "Nickel",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "406085927",
+      "ItemName": "Ice Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350013",
+      "ItemName": "Copper",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1350235",
+      "ItemName": "Tungsten",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "782323483",
+      "ItemName": "Death Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "109770479",
+      "ItemName": "Myth Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "406082332",
+      "ItemName": "Elemental Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "106944",
+      "ItemName": "Spider Silk",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1350012",
+      "ItemName": "Lead",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "2039832976",
+      "ItemName": "Iceblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "106941",
+      "ItemName": "Bone",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1392207",
+      "ItemName": "Turmeric",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "850164170",
+      "ItemName": "Fireblade",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "109866214",
+      "ItemName": "Fire Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "258579",
+      "ItemName": "Scales",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1897131657",
+      "ItemName": "Balefrost",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "903192494",
+      "ItemName": "Life Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1206362",
+      "ItemName": "Astral Shard",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1167402845",
+      "ItemName": "Death Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "903042477",
+      "ItemName": "Myth Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1170611562",
+      "ItemName": "Storm Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1236949328",
+      "ItemName": "Pacify",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:46:18.615139Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

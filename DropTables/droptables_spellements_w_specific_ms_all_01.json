@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_MS_All_01",
+  "Description": "MS silver chest spellements (Ancient Burial Grounds, Cave of Solitude, Hametsu Village, Kishibe Village, Tatakai Outpost)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552004",
+      "ItemName": "Blight Hound",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1552005",
+      "ItemName": "Earth Walker",
+      "Notes": "Rank 5 Life"
+    },
+    {
+      "ItemId": "1552059",
+      "ItemName": "Minotaur",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1552058",
+      "ItemName": "Phoenix",
+      "Notes": "Rank 5 Fire"
+    },
+    {
+      "ItemId": "1552057",
+      "ItemName": "Skeletal Pirate",
+      "Notes": "Rank 5 Death"
+    },
+    {
+      "ItemId": "1492526",
+      "ItemName": "Spectral Blast",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1552060",
+      "ItemName": "Stormzilla",
+      "Notes": "Rank 5 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

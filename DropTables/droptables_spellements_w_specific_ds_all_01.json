@@ -1,0 +1,33 @@
+{
+  "Name": "Spellements_W_Specific_DS_All_01",
+  "Description": "DS silver chest spellements (Plaza of Conquests, The Crystal Grove)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552065",
+      "ItemName": "Centaur",
+      "Notes": "Rank 6 Life"
+    },
+    {
+      "ItemId": "1552061",
+      "ItemName": "Hydra",
+      "Notes": "Rank 6 Balance"
+    },
+    {
+      "ItemId": "1552006",
+      "ItemName": "Stone Colossus",
+      "Notes": "Rank 6 Myth"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

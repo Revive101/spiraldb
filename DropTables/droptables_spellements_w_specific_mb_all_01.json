@@ -1,0 +1,48 @@
+{
+  "Name": "Spellements_W_Specific_MB_All_01",
+  "Description": "MB silver chest spellements (Chelsea Court, Hyde Park, Knight's Court, Newgate Prison)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552231",
+      "ItemName": "Cyclops Minion",
+      "Notes": "Rank 4 Myth"
+    },
+    {
+      "ItemId": "1552050",
+      "ItemName": "Gearhead Destroyer",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1552052",
+      "ItemName": "Immolate",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1552056",
+      "ItemName": "Kraken",
+      "Notes": "Rank 4 Storm"
+    },
+    {
+      "ItemId": "1552054",
+      "ItemName": "Seraph",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1552051",
+      "ItemName": "Vampire",
+      "Notes": "Rank 4 Death"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

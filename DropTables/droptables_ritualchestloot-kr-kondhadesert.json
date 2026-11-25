@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-KR-KondhaDesert",
+  "Description": "Cantrip ritual chest: one spellement of KR spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640629",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Fire"
+    },
+    {
+      "ItemId": "1640630",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Ice"
+    },
+    {
+      "ItemId": "1640633",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Storm"
+    },
+    {
+      "ItemId": "1640632",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Myth"
+    },
+    {
+      "ItemId": "1640631",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Life"
+    },
+    {
+      "ItemId": "1640628",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Death"
+    },
+    {
+      "ItemId": "1640627",
+      "ItemName": "King Artorius",
+      "Notes": "Spellement: King Artorius - Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_LM_All_01",
+  "Description": "LM silver chest spellements (its ritual chest pool)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1492429",
+      "ItemName": "Barbarian's Saga",
+      "Notes": "Rank 6 Myth"
+    },
+    {
+      "ItemId": "1492425",
+      "ItemName": "Blast Off!",
+      "Notes": "Rank 6 Fire"
+    },
+    {
+      "ItemId": "1492430",
+      "ItemName": "Dark & Stormy",
+      "Notes": "Rank 6 Storm"
+    },
+    {
+      "ItemId": "1535581",
+      "ItemName": "Freeze Ray",
+      "Notes": "Rank 6 Ice"
+    },
+    {
+      "ItemId": "1492426",
+      "ItemName": "Grim Reader",
+      "Notes": "Rank 6 Death"
+    },
+    {
+      "ItemId": "1492428",
+      "ItemName": "Lord of the Jungle",
+      "Notes": "Rank 6 Life"
+    },
+    {
+      "ItemId": "1537718",
+      "ItemName": "Old One's Endgame",
+      "Notes": "Rank 6 Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

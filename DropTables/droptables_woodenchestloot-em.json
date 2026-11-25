@@ -1,0 +1,63 @@
+{
+  "Name": "WoodenChestLoot-EM",
+  "Description": "Empyrea wooden chest",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "727496649",
+      "ItemName": "Mass Storm Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1350011",
+      "ItemName": "Tin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258582",
+      "ItemName": "Aether",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106938",
+      "ItemName": "Diamond",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258584",
+      "ItemName": "Golden Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "532383261",
+      "ItemName": "Virulence",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1882775670",
+      "ItemName": "Monstrous",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "258579",
+      "ItemName": "Scales",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:34:35.139115Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

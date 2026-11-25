@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_AZ_All_01",
+  "Description": "AZ silver chest spellements (Alto Alto, Cenote, Cloudburst Forest, Floating Mountains, Mangrove Marsh, Saltmeadow Swamp, The Zocalo, Three Points, Zultun Dock)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640639",
+      "ItemName": "Avenging Fossil",
+      "Notes": "Rank 10 Death"
+    },
+    {
+      "ItemId": "1640655",
+      "ItemName": "Celestial Calendar",
+      "Notes": "Rank 10 Myth"
+    },
+    {
+      "ItemId": "1640647",
+      "ItemName": "Lord of Winter",
+      "Notes": "Rank 10 Ice"
+    },
+    {
+      "ItemId": "1640635",
+      "ItemName": "Sabertooth",
+      "Notes": "Rank 10 Balance"
+    },
+    {
+      "ItemId": "1640651",
+      "ItemName": "Spinysaur",
+      "Notes": "Rank 10 Life"
+    },
+    {
+      "ItemId": "1640656",
+      "ItemName": "Storm Owl",
+      "Notes": "Rank 10 Storm"
+    },
+    {
+      "ItemId": "1640643",
+      "ItemName": "Sun Serpent",
+      "Notes": "Rank 10 Fire"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

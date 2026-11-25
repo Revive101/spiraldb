@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements-MS-SilverChest",
+  "Description": "MooShu silver chest spellements",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552058",
+      "ItemName": "Phoenix",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1552004",
+      "ItemName": "Blight Hound",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1552060",
+      "ItemName": "Stormzilla",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1552059",
+      "ItemName": "Minotaur",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1552005",
+      "ItemName": "Earth Walker",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1552057",
+      "ItemName": "Skeletal Pirate",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1492526",
+      "ItemName": "Spectral Blast",
+      "Notes": "spellement"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:03:55.208248Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

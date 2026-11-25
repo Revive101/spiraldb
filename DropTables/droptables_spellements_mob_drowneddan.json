@@ -1,0 +1,38 @@
+{
+  "Name": "Spellements_Mob_DrownedDan",
+  "Description": "Drowned Dan: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1505297",
+      "ItemName": "Celestial Intervention",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1505299",
+      "ItemName": "Ship of Fools",
+      "Notes": "Rank 4 Death"
+    },
+    {
+      "ItemId": "1505300",
+      "ItemName": "Spiritual Tribunal",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1505298",
+      "ItemName": "Nautilus Unleashed",
+      "Notes": "Rank 5 Fire"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

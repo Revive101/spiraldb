@@ -13,6 +13,10 @@
       "items": {
         "type": "string"
       }
+    },
+    "World": {
+      "type": "string",
+      "description": "The world whose zones this entry is for (a zone path's first part, such as Darkmoor); none for every zone."
     }
   },
   "required": [

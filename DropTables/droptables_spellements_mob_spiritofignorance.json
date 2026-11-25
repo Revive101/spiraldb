@@ -1,0 +1,33 @@
+{
+  "Name": "Spellements_Mob_SpiritOfIgnorance",
+  "Description": "Spirit of Ignorance: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1530081",
+      "ItemName": "Beary Surprise",
+      "Notes": "Rank 4 Storm"
+    },
+    {
+      "ItemId": "1530093",
+      "ItemName": "Splashsquatch",
+      "Notes": "Rank 4 Myth"
+    },
+    {
+      "ItemId": "1530094",
+      "ItemName": "Camp Bandit",
+      "Notes": "Rank 5 Life"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

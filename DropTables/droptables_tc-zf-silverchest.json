@@ -1,0 +1,43 @@
+{
+  "Name": "TC-ZF-SilverChest",
+  "Description": "Zafaria silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "928845983",
+      "ItemName": "Polymorph Elemental (Storm)",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:32:33.966888Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

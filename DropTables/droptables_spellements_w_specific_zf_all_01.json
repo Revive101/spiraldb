@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_ZF_All_01",
+  "Description": "ZF silver chest spellements (Stone Town, Zamunda Outskirts)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640641",
+      "ItemName": "Efreet",
+      "Notes": "Rank 8 Fire"
+    },
+    {
+      "ItemId": "1640658",
+      "ItemName": "Leviathan",
+      "Notes": "Rank 8 Storm"
+    },
+    {
+      "ItemId": "1640653",
+      "ItemName": "Medusa",
+      "Notes": "Rank 8 Myth"
+    },
+    {
+      "ItemId": "1640626",
+      "ItemName": "Ra",
+      "Notes": "Rank 8 Balance"
+    },
+    {
+      "ItemId": "1640649",
+      "ItemName": "Rebirth",
+      "Notes": "Rank 8 Life"
+    },
+    {
+      "ItemId": "1640637",
+      "ItemName": "Skeletal Dragon",
+      "Notes": "Rank 8 Death"
+    },
+    {
+      "ItemId": "1640645",
+      "ItemName": "Snow Angel",
+      "Notes": "Rank 8 Ice"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

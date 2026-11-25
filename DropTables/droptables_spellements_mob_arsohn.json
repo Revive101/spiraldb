@@ -1,0 +1,88 @@
+{
+  "Name": "Spellements_Mob_ArSohn",
+  "Description": "Ar'Sohn: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1507423",
+      "ItemName": "Naphtha Scarab",
+      "Notes": "Rank 2 Fire"
+    },
+    {
+      "ItemId": "1688780",
+      "ItemName": "Heck Hound",
+      "Notes": "Rank 3 Fire"
+    },
+    {
+      "ItemId": "1614247",
+      "ItemName": "Blizzard",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1507420",
+      "ItemName": "Elemental Golem",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1507424",
+      "ItemName": "Glacial Golem",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1614245",
+      "ItemName": "Meteor Strike",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1507426",
+      "ItemName": "Volcanic Golem",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1699142",
+      "ItemName": "Frostbite",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1528002",
+      "ItemName": "Frostfeather",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1626279",
+      "ItemName": "Regenerate",
+      "Notes": "Rank 5 Life"
+    },
+    {
+      "ItemId": "1507427",
+      "ItemName": "Stormwing",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528007",
+      "ItemName": "Thunderman",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528005",
+      "ItemName": "Inferno Salamander",
+      "Notes": "Rank 6 Fire"
+    },
+    {
+      "ItemId": "1699146",
+      "ItemName": "Judgement",
+      "Notes": "Rank 6 Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

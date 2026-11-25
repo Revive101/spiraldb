@@ -1,0 +1,53 @@
+{
+  "Name": "SilverChestLoot-KT-SE-01",
+  "Description": "Selenopolis silver chest spellements (rank 7; the client names this table)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1669481",
+      "ItemName": "Ammut",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1674173",
+      "ItemName": "Shu",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1674174",
+      "ItemName": "Heqet",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1674175",
+      "ItemName": "Thoth",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1674176",
+      "ItemName": "Taweret",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1674177",
+      "ItemName": "Anubis",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1669485",
+      "ItemName": "Chameleon Clash",
+      "Notes": "spellement"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:41:23.510427Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "Spellements_Mob_IceKrakenGladiator",
+  "Description": "Ice Kraken Gladiator: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1507420",
+      "ItemName": "Elemental Golem",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1507424",
+      "ItemName": "Glacial Golem",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1528002",
+      "ItemName": "Frostfeather",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1528007",
+      "ItemName": "Thunderman",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528005",
+      "ItemName": "Inferno Salamander",
+      "Notes": "Rank 6 Fire"
+    },
+    {
+      "ItemId": "1699146",
+      "ItemName": "Judgement",
+      "Notes": "Rank 6 Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

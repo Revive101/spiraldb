@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-EM-Husk",
+  "Description": "Cantrip ritual chest: one spellement of EM spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688320",
+      "ItemName": "Scion of Fire",
+      "Notes": "Spellement: Scion of Fire"
+    },
+    {
+      "ItemId": "1688400",
+      "ItemName": "Scion of Ice",
+      "Notes": "Spellement: Scion of Ice"
+    },
+    {
+      "ItemId": "1688403",
+      "ItemName": "Scion of Storm",
+      "Notes": "Spellement: Scion of Storm"
+    },
+    {
+      "ItemId": "1688402",
+      "ItemName": "Scion of Myth",
+      "Notes": "Spellement: Scion of Myth"
+    },
+    {
+      "ItemId": "1688401",
+      "ItemName": "Scion of Life",
+      "Notes": "Spellement: Scion of Life"
+    },
+    {
+      "ItemId": "1688399",
+      "ItemName": "Scion of Death",
+      "Notes": "Spellement: Scion of Death"
+    },
+    {
+      "ItemId": "1688398",
+      "ItemName": "Scion of Balance",
+      "Notes": "Spellement: Scion of Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

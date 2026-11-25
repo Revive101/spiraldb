@@ -1,0 +1,83 @@
+{
+  "Name": "Spellements_Mob_HurlingDurvish",
+  "Description": "Hurling Durvish: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1528006",
+      "ItemName": "Golem: Taunt",
+      "Notes": "Rank 0 Myth"
+    },
+    {
+      "ItemId": "1528004",
+      "ItemName": "Sprite Swarm",
+      "Notes": "Rank 3 Life"
+    },
+    {
+      "ItemId": "1507422",
+      "ItemName": "Dream Golem",
+      "Notes": "Rank 4 Death"
+    },
+    {
+      "ItemId": "1507416",
+      "ItemName": "Legend Golem",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1699145",
+      "ItemName": "Poison",
+      "Notes": "Rank 4 Death"
+    },
+    {
+      "ItemId": "1507425",
+      "ItemName": "Thieving Dragon",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1507421",
+      "ItemName": "Crimson Phantom",
+      "Notes": "Rank 5 Death"
+    },
+    {
+      "ItemId": "1507415",
+      "ItemName": "Infestation",
+      "Notes": "Rank 5 Life"
+    },
+    {
+      "ItemId": "1626279",
+      "ItemName": "Regenerate",
+      "Notes": "Rank 5 Life"
+    },
+    {
+      "ItemId": "1507417",
+      "ItemName": "Vermin Virtuoso",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1528005",
+      "ItemName": "Inferno Salamander",
+      "Notes": "Rank 6 Fire"
+    },
+    {
+      "ItemId": "1699146",
+      "ItemName": "Judgement",
+      "Notes": "Rank 6 Balance"
+    },
+    {
+      "ItemId": "1507512",
+      "ItemName": "Monster Mash",
+      "Notes": "Rank 6 Death"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-WL",
+  "Description": "Cantrip ritual chest: one spellement of WL spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1621734",
+      "ItemName": "Phantasmania!",
+      "Notes": "Spellement: Phantasmania"
+    },
+    {
+      "ItemId": "1621745",
+      "ItemName": "Count Croakula",
+      "Notes": "Spellement: Count Croakula"
+    },
+    {
+      "ItemId": "1621751",
+      "ItemName": "Bunyip's Rage",
+      "Notes": "Spellement: Bunyips Rage"
+    },
+    {
+      "ItemId": "1621755",
+      "ItemName": "Drop Bear Fury",
+      "Notes": "Spellement: Drop Bear Fury"
+    },
+    {
+      "ItemId": "1621758",
+      "ItemName": "Zand the Bandit",
+      "Notes": "Spellement: Zand The Bandit"
+    },
+    {
+      "ItemId": "1621733",
+      "ItemName": "Wobbegong Frenzy",
+      "Notes": "Spellement: Wobbegong Frenzy"
+    },
+    {
+      "ItemId": "1621727",
+      "ItemName": "Rainbow Serpent",
+      "Notes": "Spellement: Rainbow Serpent"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

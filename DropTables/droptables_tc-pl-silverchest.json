@@ -1,0 +1,78 @@
+{
+  "Name": "TC-PL-SilverChest",
+  "Description": "Polaris silver chest treasure cards and housing items",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "157944997",
+      "ItemName": "Fire Beetle",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1520408461",
+      "ItemName": "Death Scarab",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "726534295",
+      "ItemName": "Doom and Gloom",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "310718941",
+      "ItemName": "Giant Spider",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1054571402",
+      "ItemName": "Life Scarab",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1483935310",
+      "ItemName": "O'Leary Charlatan",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "74757174",
+      "ItemName": "Choke",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1313042323",
+      "ItemName": "Mass Fire Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1627265116",
+      "ItemName": "Disarm",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1335098",
+      "ItemName": "Cool Ranch Explore Theme 2",
+      "Notes": "item"
+    },
+    {
+      "ItemId": "2143801613",
+      "ItemName": "Scarab",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:51:10.050964Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

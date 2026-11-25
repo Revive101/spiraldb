@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_Mob_LambentFire",
+  "Description": "Lambent Fire: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1659646",
+      "ItemName": "Wreckin' Ettin",
+      "Notes": "Rank 4 Myth"
+    },
+    {
+      "ItemId": "1659644",
+      "ItemName": "Brave Sir Badger",
+      "Notes": "Rank 5 Balance"
+    },
+    {
+      "ItemId": "1607043",
+      "ItemName": "Burning Rampage",
+      "Notes": "Rank 5 Fire"
+    },
+    {
+      "ItemId": "1528529",
+      "ItemName": "Catalan",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528524",
+      "ItemName": "Deer Knight",
+      "Notes": "Rank 5 Death"
+    },
+    {
+      "ItemId": "1528519",
+      "ItemName": "Handsome Fomori",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1607045",
+      "ItemName": "Sacred Charge",
+      "Notes": "Rank 6 Life"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

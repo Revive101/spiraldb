@@ -1,0 +1,43 @@
+{
+  "Name": "TC-CL-SilverChest",
+  "Description": "Celestia silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1882775670",
+      "ItemName": "Monstrous",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "707245593",
+      "ItemName": "Polymorph Gobbler",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "617308812",
+      "ItemName": "Regenerate",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:28:01.153322Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

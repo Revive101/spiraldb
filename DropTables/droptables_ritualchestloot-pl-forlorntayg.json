@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-PL-ForlornTayg",
+  "Description": "Cantrip ritual chest: one spellement of PL spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688489",
+      "ItemName": "Raging Bull",
+      "Notes": "Spellement: Raging Bull"
+    },
+    {
+      "ItemId": "1688490",
+      "ItemName": "Snowball Barrage",
+      "Notes": "Spellement: Snowball Barrage"
+    },
+    {
+      "ItemId": "1688491",
+      "ItemName": "Rusalka's Wrath",
+      "Notes": "Spellement: Rusalka's Wrath"
+    },
+    {
+      "ItemId": "1688495",
+      "ItemName": "Witch's House Call",
+      "Notes": "Spellement: Witch's Housecall"
+    },
+    {
+      "ItemId": "1688493",
+      "ItemName": "Wings of Fate",
+      "Notes": "Spellement: Wings of Fate"
+    },
+    {
+      "ItemId": "1688494",
+      "ItemName": "Winged Sorrow",
+      "Notes": "Spellement: Winged Sorrow"
+    },
+    {
+      "ItemId": "1688492",
+      "ItemName": "Nested Fury",
+      "Notes": "Spellement: Nested Fury"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:41:34.582097Z",
+  "ModifiedAt": "2026-11-24T21:41:34.582097Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

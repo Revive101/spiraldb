@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-KT",
+  "Description": "Cantrip ritual chest: one spellement of KT spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552045",
+      "ItemName": "Sunbird",
+      "Notes": "Spellement: Sunbird"
+    },
+    {
+      "ItemId": "1552047",
+      "ItemName": "Evil Snowman",
+      "Notes": "Spellement: Evil Snowman"
+    },
+    {
+      "ItemId": "1552046",
+      "ItemName": "Storm Shark",
+      "Notes": "Spellement: Storm Shark"
+    },
+    {
+      "ItemId": "1552049",
+      "ItemName": "Cyclops",
+      "Notes": "Spellement: Cyclops"
+    },
+    {
+      "ItemId": "1552048",
+      "ItemName": "Nature's Wrath",
+      "Notes": "Spellement: Nature's Wrath"
+    },
+    {
+      "ItemId": "1552022",
+      "ItemName": "Banshee",
+      "Notes": "Spellement: Banshee"
+    },
+    {
+      "ItemId": "1552021",
+      "ItemName": "Locust Swarm",
+      "Notes": "Spellement: Locust Swarm"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

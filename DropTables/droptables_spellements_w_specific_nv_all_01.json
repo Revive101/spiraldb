@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_NV_All_01",
+  "Description": "NV silver chest spellements (its ritual chest pool)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1580231",
+      "ItemName": "Deathly Depths",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1580229",
+      "ItemName": "Glimpse of Infinity",
+      "Notes": "Rank 5 Fire"
+    },
+    {
+      "ItemId": "1580232",
+      "ItemName": "Gravestorm",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1580234",
+      "ItemName": "Improbable Gaze",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1580235",
+      "ItemName": "Scales of Destiny",
+      "Notes": "Rank 5 Balance"
+    },
+    {
+      "ItemId": "1580230",
+      "ItemName": "Starspawn",
+      "Notes": "Rank 5 Life"
+    },
+    {
+      "ItemId": "1580233",
+      "ItemName": "Tree of Strife",
+      "Notes": "Rank 5 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-CL",
+  "Description": "Cantrip ritual chest: one spellement of CL spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640640",
+      "ItemName": "Fire Dragon",
+      "Notes": "Spellement: Fire Dragon"
+    },
+    {
+      "ItemId": "1640644",
+      "ItemName": "Frost Giant",
+      "Notes": "Spellement: Frost Giant"
+    },
+    {
+      "ItemId": "1640659",
+      "ItemName": "Storm Lord",
+      "Notes": "Spellement: Storm Lord"
+    },
+    {
+      "ItemId": "1640652",
+      "ItemName": "Orthrus",
+      "Notes": "Spellement: Orthrus"
+    },
+    {
+      "ItemId": "1640648",
+      "ItemName": "Forest Lord",
+      "Notes": "Spellement: Forest Lord"
+    },
+    {
+      "ItemId": "1640636",
+      "ItemName": "Scarecrow",
+      "Notes": "Spellement: Scarecrow"
+    },
+    {
+      "ItemId": "1640625",
+      "ItemName": "Power Nova",
+      "Notes": "Spellement: Power Nova"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

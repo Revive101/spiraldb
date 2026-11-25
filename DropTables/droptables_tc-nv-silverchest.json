@@ -1,0 +1,33 @@
+{
+  "Name": "TC-NV-SilverChest",
+  "Description": "Novus silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "2017171798",
+      "ItemName": "Mass Ice Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "30348397",
+      "ItemName": "Sanctuary",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:42:50.531650Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

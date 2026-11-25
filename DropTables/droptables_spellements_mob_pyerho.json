@@ -1,0 +1,103 @@
+{
+  "Name": "Spellements_Mob_PyeRho",
+  "Description": "Pye'Rho: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1528006",
+      "ItemName": "Golem: Taunt",
+      "Notes": "Rank 0 Myth"
+    },
+    {
+      "ItemId": "1507423",
+      "ItemName": "Naphtha Scarab",
+      "Notes": "Rank 2 Fire"
+    },
+    {
+      "ItemId": "1688780",
+      "ItemName": "Heck Hound",
+      "Notes": "Rank 3 Fire"
+    },
+    {
+      "ItemId": "1614247",
+      "ItemName": "Blizzard",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1507422",
+      "ItemName": "Dream Golem",
+      "Notes": "Rank 4 Death"
+    },
+    {
+      "ItemId": "1507420",
+      "ItemName": "Elemental Golem",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1507424",
+      "ItemName": "Glacial Golem",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1614245",
+      "ItemName": "Meteor Strike",
+      "Notes": "Rank 4 Fire"
+    },
+    {
+      "ItemId": "1507425",
+      "ItemName": "Thieving Dragon",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1507426",
+      "ItemName": "Volcanic Golem",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1507421",
+      "ItemName": "Crimson Phantom",
+      "Notes": "Rank 5 Death"
+    },
+    {
+      "ItemId": "1699142",
+      "ItemName": "Frostbite",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1528002",
+      "ItemName": "Frostfeather",
+      "Notes": "Rank 5 Ice"
+    },
+    {
+      "ItemId": "1507427",
+      "ItemName": "Stormwing",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528007",
+      "ItemName": "Thunderman",
+      "Notes": "Rank 5 Storm"
+    },
+    {
+      "ItemId": "1528005",
+      "ItemName": "Inferno Salamander",
+      "Notes": "Rank 6 Fire"
+    },
+    {
+      "ItemId": "1507512",
+      "ItemName": "Monster Mash",
+      "Notes": "Rank 6 Death"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,93 @@
+{
+  "Name": "WoodenChestLoot-AV",
+  "Description": "Avalon wooden chests (the underwater one too)",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "258588",
+      "ItemName": "Aquamarine",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106959",
+      "ItemName": "Red Mandrake",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106966",
+      "ItemName": "Black Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258583",
+      "ItemName": "Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258587",
+      "ItemName": "Shell",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "276291",
+      "ItemName": "Fish Fin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "106965",
+      "ItemName": "Black Lotus",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258579",
+      "ItemName": "Scales",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258585",
+      "ItemName": "Sandstone",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258584",
+      "ItemName": "Golden Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "707245593",
+      "ItemName": "Polymorph Gobbler",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "258582",
+      "ItemName": "Aether",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1316552420",
+      "ItemName": "Polymorph Colossus",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "106960",
+      "ItemName": "Blood Moss",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:36:33.700991Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

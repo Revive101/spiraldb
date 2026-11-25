@@ -1,0 +1,28 @@
+{
+  "Name": "Spellements_W_Specific_PL_All_01",
+  "Description": "PL silver chest spellements (Urville Station)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688490",
+      "ItemName": "Snowball Barrage",
+      "Notes": "Rank 6 Ice"
+    },
+    {
+      "ItemId": "1688493",
+      "ItemName": "Wings of Fate",
+      "Notes": "Rank 6 Life"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

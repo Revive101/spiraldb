@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_CL_All_01",
+  "Description": "CL silver chest spellements (Crustacean Empire, Stormriven, Stormriven Hall, The Grotto)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640640",
+      "ItemName": "Fire Dragon",
+      "Notes": "Rank 7 Fire"
+    },
+    {
+      "ItemId": "1640648",
+      "ItemName": "Forest Lord",
+      "Notes": "Rank 7 Life"
+    },
+    {
+      "ItemId": "1640644",
+      "ItemName": "Frost Giant",
+      "Notes": "Rank 7 Ice"
+    },
+    {
+      "ItemId": "1640652",
+      "ItemName": "Orthrus",
+      "Notes": "Rank 7 Myth"
+    },
+    {
+      "ItemId": "1640625",
+      "ItemName": "Power Nova",
+      "Notes": "Rank 7 Balance"
+    },
+    {
+      "ItemId": "1640636",
+      "ItemName": "Scarecrow",
+      "Notes": "Rank 7 Death"
+    },
+    {
+      "ItemId": "1640659",
+      "ItemName": "Storm Lord",
+      "Notes": "Rank 7 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,33 @@
+{
+  "Name": "Spellements_Mob_IxcaxCursedwing",
+  "Description": "Ixcax CursedWing: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1528544",
+      "ItemName": "Lord of Night",
+      "Notes": "Rank 5 Death"
+    },
+    {
+      "ItemId": "1528534",
+      "ItemName": "Savage Paw",
+      "Notes": "Rank 5 Balance"
+    },
+    {
+      "ItemId": "1528539",
+      "ItemName": "Winter Moon",
+      "Notes": "Rank 5 Ice"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

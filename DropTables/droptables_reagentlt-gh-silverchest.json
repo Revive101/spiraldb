@@ -1,0 +1,28 @@
+{
+  "Name": "ReagentLT-GH-SilverChest",
+  "Description": "Grizzleheim silver chest reagents",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "258587",
+      "ItemName": "Shell",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258584",
+      "ItemName": "Golden Pearl",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:20:28.553094Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
