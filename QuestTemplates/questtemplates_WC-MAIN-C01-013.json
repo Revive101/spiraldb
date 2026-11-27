@@ -47,7 +47,16 @@
     }
   ],
   "m_startResults": {
-    "m_results": []
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResModifyEntry, Imcodec.ObjectProperty",
+        "m_questName": "",
+        "m_entryName": "World-Celestia",
+        "m_isQuestRegistry": false,
+        "m_value": 1,
+        "m_requirements": null
+      }
+    ]
   },
   "m_endResults": {
     "m_results": [

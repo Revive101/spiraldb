@@ -319,7 +319,18 @@
       "m_behaviors": null
     }
   ],
-  "m_startResults": null,
+  "m_startResults": {
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResModifyEntry, Imcodec.ObjectProperty",
+        "m_questName": "",
+        "m_entryName": "World-Aquila",
+        "m_isQuestRegistry": false,
+        "m_value": 1,
+        "m_requirements": null
+      }
+    ]
+  },
   "m_endResults": {
     "m_results": [
       {
