@@ -1,0 +1,43 @@
+{
+  "Name": "GDN_SM_BoomShroom_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_BoomShroom mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "181106",
+      "ItemName": "Broken Stump",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342159",
+      "ItemName": "Pet Cannon",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1887191866",
+      "ItemName": "Freeze",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2084798352",
+      "ItemName": "Sandstorm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "496480977",
+      "ItemName": "Smoke Screen",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

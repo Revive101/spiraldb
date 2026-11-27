@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_MED_KingParsley_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_KingParsley mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160444",
+      "ItemName": "Bubbling Cauldron",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220238",
+      "ItemName": "PBJ Sandwich",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220287",
+      "ItemName": "Star Lollipop",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220333",
+      "ItemName": "Rock and Roll Candy",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342117",
+      "ItemName": "Star Chalice",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": ""
+    },
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

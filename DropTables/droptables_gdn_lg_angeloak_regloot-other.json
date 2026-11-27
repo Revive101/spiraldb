@@ -1,0 +1,48 @@
+{
+  "Name": "GDN_LG_AngelOak_RegLoot-Other",
+  "Description": "Gardening: GDN_LG_AngelOak mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160599",
+      "ItemName": "Lotus Flower",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220215",
+      "ItemName": "Golden Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220311",
+      "ItemName": "Glowing Star Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1792941517",
+      "ItemName": "Seraph",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789100222",
+      "ItemName": "Power Play",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1484843028",
+      "ItemName": "Donate Power",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,38 @@
+{
+  "Name": "BG_Plant03_Death_01-Other",
+  "Description": "Gardening: GDN_SM_BG_DeathMoon_Blossom_01 mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "2005864849",
+      "ItemName": "Hasty Harvest 3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1845525250",
+      "ItemName": "Dream Golem",
+      "Notes": ""
+    },
+    {
+      "ItemId": "732149219",
+      "ItemName": "Crimson Phantom",
+      "Notes": ""
+    },
+    {
+      "ItemId": "829724172",
+      "ItemName": "Dark Tribute",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

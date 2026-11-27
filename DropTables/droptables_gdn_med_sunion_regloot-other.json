@@ -1,0 +1,98 @@
+{
+  "Name": "GDN_MED_Sunion_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_Sunion mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220200",
+      "ItemName": "Flaming Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220210",
+      "ItemName": "Flaming Jalapeno",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220287",
+      "ItemName": "Star Lollipop",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220304",
+      "ItemName": "Flaming Soup",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220311",
+      "ItemName": "Glowing Star Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537586",
+      "ItemName": "Black Sun Seeds",
+      "Notes": ""
+    },
+    {
+      "ItemId": "589097",
+      "ItemName": "Fire Passion Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789454",
+      "ItemName": "Lava Guava",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1966677997",
+      "ItemName": "Strong",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90573842",
+      "ItemName": "Giant",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1882775670",
+      "ItemName": "Monstrous",
+      "Notes": ""
+    },
+    {
+      "ItemId": "460737973",
+      "ItemName": "Keen Eyes",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2021587332",
+      "ItemName": "Accurate",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1213434160",
+      "ItemName": "Supernova",
+      "Notes": ""
+    },
+    {
+      "ItemId": "617308812",
+      "ItemName": "Regenerate",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

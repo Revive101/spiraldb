@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_MED_GooseTree_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_GooseTree mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160607",
+      "ItemName": "Cherry Blossom Tree",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537591",
+      "ItemName": "Pollen Bombs",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537596",
+      "ItemName": "Fuzzy Peach Fizz",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537602",
+      "ItemName": "Fried Worms",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1598790014",
+      "ItemName": "Sunbird",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1359943951",
+      "ItemName": "Storm Bird",
+      "Notes": ""
+    },
+    {
+      "ItemId": "360379249",
+      "ItemName": "Snow Bird",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

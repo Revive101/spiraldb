@@ -1,0 +1,393 @@
+{
+  "Name": "GDN_SM_JewelTear_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelTear mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160464",
+      "ItemName": "Quartermaster's Naginatas",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160587",
+      "ItemName": "Crossed Naginata Spears",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160588",
+      "ItemName": "Hanging Naginata Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342113",
+      "ItemName": "Water-Mole Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641578",
+      "ItemName": "Avalon Spear Rack",
+      "Notes": ""
+    },
+    {
+      "ItemId": "739109",
+      "ItemName": "Basket of Spears",
+      "Notes": ""
+    },
+    {
+      "ItemId": "739132",
+      "ItemName": "Ornate Spears",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352333",
+      "ItemName": "Cracked Health Opal +7",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352334",
+      "ItemName": "Cracked Health Opal +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352339",
+      "ItemName": "Cracked Health Opal +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352340",
+      "ItemName": "Cracked Health Opal +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352344",
+      "ItemName": "Chipped Health Opal +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352345",
+      "ItemName": "Chipped Health Opal +19",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352356",
+      "ItemName": "Flawed Health Opal +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352357",
+      "ItemName": "Flawed Health Opal +31",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352366",
+      "ItemName": "Blemished Health Opal +40",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352367",
+      "ItemName": "Blemished Health Opal +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352376",
+      "ItemName": "Dull Health Opal +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352377",
+      "ItemName": "Dull Health Opal +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352386",
+      "ItemName": "Plain Health Opal +60",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352387",
+      "ItemName": "Plain Health Opal +61",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352396",
+      "ItemName": "Opaque Health Opal +70",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352397",
+      "ItemName": "Opaque Health Opal +71",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352406",
+      "ItemName": "Clear Health Opal +80",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352407",
+      "ItemName": "Clear Health Opal +81",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352416",
+      "ItemName": "Polished Health Opal +90",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352417",
+      "ItemName": "Polished Health Opal +91",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352426",
+      "ItemName": "Lustrous Health Opal +100",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352427",
+      "ItemName": "Lustrous Health Opal +101",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352433",
+      "ItemName": "Cracked Mana Opal +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352434",
+      "ItemName": "Cracked Mana Opal +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352439",
+      "ItemName": "Chipped Mana Opal +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352442",
+      "ItemName": "Flawed Mana Opal +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352446",
+      "ItemName": "Blemished Mana Opal +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352450",
+      "ItemName": "Dull Mana Opal +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352454",
+      "ItemName": "Plain Mana Opal +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352458",
+      "ItemName": "Opaque Mana Opal +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352462",
+      "ItemName": "Clear Mana Opal +34",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352466",
+      "ItemName": "Polished Mana Opal +38",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352470",
+      "ItemName": "Lustrous Mana Opal +42",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352475",
+      "ItemName": "Cracked Energy Opal +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352480",
+      "ItemName": "Cracked Fishing Opal +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405776",
+      "ItemName": "Shiny Health Opal +106",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405777",
+      "ItemName": "Shiny Health Opal +107",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1407046",
+      "ItemName": "Shiny Mana Opal +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430060",
+      "ItemName": "Sparkling Health Opal +116",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430061",
+      "ItemName": "Sparkling Health Opal +117",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430065",
+      "ItemName": "Sparkling Mana Opal +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789100222",
+      "ItemName": "Power Play",
+      "Notes": ""
+    },
+    {
+      "ItemId": "726534295",
+      "ItemName": "Doom and Gloom",
+      "Notes": ""
+    },
+    {
+      "ItemId": "382318891",
+      "ItemName": "Wyldfire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1897131657",
+      "ItemName": "Balefrost",
+      "Notes": ""
+    },
+    {
+      "ItemId": "30348397",
+      "ItemName": "Sanctuary",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1852782803",
+      "ItemName": "Time of Legend",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927785577",
+      "ItemName": "Amplify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "400441911",
+      "ItemName": "Darkwind",
+      "Notes": ""
+    },
+    {
+      "ItemId": "514203989",
+      "ItemName": "Balanceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1432098147",
+      "ItemName": "Deathblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1506692433",
+      "ItemName": "Dragonblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850164170",
+      "ItemName": "Fireblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2039832976",
+      "ItemName": "Iceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850143684",
+      "ItemName": "Lifeblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850060227",
+      "ItemName": "Mythblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1893708917",
+      "ItemName": "Spirit Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1427058518",
+      "ItemName": "Stormblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "881759932",
+      "ItemName": "Elemental Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "494395807",
+      "ItemName": "Purloin Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "565728569",
+      "ItemName": "Steal Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1976982595",
+      "ItemName": "Take Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "563889646",
+      "ItemName": "Drain Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358970936",
+      "ItemName": "Draw Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1528019365",
+      "ItemName": "Buff Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1527946154",
+      "ItemName": "Mend Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1280383022",
+      "ItemName": "Purloin Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,578 @@
+{
+  "Name": "GDN_SM_JewelTear_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelTear_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "470045",
+      "ItemName": "Tapestry to Bazaar",
+      "Notes": ""
+    },
+    {
+      "ItemId": "470046",
+      "ItemName": "Tapestry to Nightside",
+      "Notes": ""
+    },
+    {
+      "ItemId": "470047",
+      "ItemName": "Tapestry to Arena",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537107",
+      "ItemName": "Tapestry to Celestia Base Camp",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537108",
+      "ItemName": "Tapestry to The Basilica",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537109",
+      "ItemName": "Tapestry to Gamma's Tower",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537110",
+      "ItemName": "Tapestry to Northguard",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537111",
+      "ItemName": "Tapestry to The Oasis",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537112",
+      "ItemName": "Tapestry to Regent's Square",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537113",
+      "ItemName": "Tapestry to Ambrose's House",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537114",
+      "ItemName": "Tapestry to Jade Palace",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537115",
+      "ItemName": "Tapestry to School of Balance",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537116",
+      "ItemName": "Tapestry to School of Death",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537117",
+      "ItemName": "Tapestry to School of Fire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537118",
+      "ItemName": "Tapestry to School of Ice",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537119",
+      "ItemName": "Tapestry to School of Life",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537120",
+      "ItemName": "Tapestry to School of Myth",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537121",
+      "ItemName": "Tapestry to School of Storm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537122",
+      "ItemName": "Tapestry to The Commons",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537123",
+      "ItemName": "Tapestry to Wizard City Library",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537124",
+      "ItemName": "Tapestry to Pigswick Academy",
+      "Notes": ""
+    },
+    {
+      "ItemId": "643072",
+      "ItemName": "Tomb of the Nameless Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "643074",
+      "ItemName": "White Owl Tower Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "643075",
+      "ItemName": "Crystal Caves Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "643076",
+      "ItemName": "Outer Yard Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317270",
+      "ItemName": "Tapestry to Aquila Gardens",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317678",
+      "ItemName": "Tapestry to Kembaalung",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317679",
+      "ItemName": "Tapestry to House of Scales",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317680",
+      "ItemName": "Barkingham Palace Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317681",
+      "ItemName": "Tapestry to Castle Darkmoor",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350308",
+      "ItemName": "Novice's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350309",
+      "ItemName": "Adept's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350310",
+      "ItemName": "Expert's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350312",
+      "ItemName": "Master's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350313",
+      "ItemName": "Artisan's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350329",
+      "ItemName": "Tapestry to the Hatchery",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350330",
+      "ItemName": "Tapestry to Drum Jungle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350331",
+      "ItemName": "Tapestry to Castle Tours",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350332",
+      "ItemName": "Tapestry to Dye Shop",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350333",
+      "ItemName": "Tapestry to Bastion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350334",
+      "ItemName": "Tapestry to Crescent Beach",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350335",
+      "ItemName": "Tapestry to Vestrilund",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350336",
+      "ItemName": "Tapestry to Floating Mountains",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350337",
+      "ItemName": "Tapestry to Zocalo",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350338",
+      "ItemName": "Dragonspyre Academy Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350339",
+      "ItemName": "Tapestry to Crab Alley",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350340",
+      "ItemName": "Floating Land Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350341",
+      "ItemName": "Crustacean Empire Tapestry",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352340",
+      "ItemName": "Cracked Health Opal +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352341",
+      "ItemName": "Cracked Health Opal +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352349",
+      "ItemName": "Chipped Health Opal +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352350",
+      "ItemName": "Chipped Health Opal +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352359",
+      "ItemName": "Flawed Health Opal +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352360",
+      "ItemName": "Flawed Health Opal +34",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352369",
+      "ItemName": "Blemished Health Opal +43",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352370",
+      "ItemName": "Blemished Health Opal +44",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352379",
+      "ItemName": "Dull Health Opal +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352380",
+      "ItemName": "Dull Health Opal +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352389",
+      "ItemName": "Plain Health Opal +63",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352390",
+      "ItemName": "Plain Health Opal +64",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352399",
+      "ItemName": "Opaque Health Opal +73",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352400",
+      "ItemName": "Opaque Health Opal +74",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352409",
+      "ItemName": "Clear Health Opal +83",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352410",
+      "ItemName": "Clear Health Opal +84",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352419",
+      "ItemName": "Polished Health Opal +93",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352420",
+      "ItemName": "Polished Health Opal +94",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352429",
+      "ItemName": "Lustrous Health Opal +103",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352430",
+      "ItemName": "Lustrous Health Opal +104",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352435",
+      "ItemName": "Cracked Mana Opal +7",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352436",
+      "ItemName": "Cracked Mana Opal +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352440",
+      "ItemName": "Chipped Mana Opal +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352444",
+      "ItemName": "Flawed Mana Opal +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352448",
+      "ItemName": "Blemished Mana Opal +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352452",
+      "ItemName": "Dull Mana Opal +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352456",
+      "ItemName": "Plain Mana Opal +28",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352460",
+      "ItemName": "Opaque Mana Opal +32",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352464",
+      "ItemName": "Clear Mana Opal +36",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352468",
+      "ItemName": "Polished Mana Opal +40",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352472",
+      "ItemName": "Lustrous Mana Opal +44",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352475",
+      "ItemName": "Cracked Energy Opal +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352476",
+      "ItemName": "Cracked Energy Opal +4",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352481",
+      "ItemName": "Cracked Fishing Opal +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352482",
+      "ItemName": "Cracked Fishing Opal +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405776",
+      "ItemName": "Shiny Health Opal +106",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405777",
+      "ItemName": "Shiny Health Opal +107",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1407046",
+      "ItemName": "Shiny Mana Opal +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430060",
+      "ItemName": "Sparkling Health Opal +116",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430061",
+      "ItemName": "Sparkling Health Opal +117",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430065",
+      "ItemName": "Sparkling Mana Opal +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1163661757",
+      "ItemName": "Mass Death Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1313042323",
+      "ItemName": "Mass Fire Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2017171798",
+      "ItemName": "Mass Ice Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1514368819",
+      "ItemName": "Mass Life Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "727496649",
+      "ItemName": "Mass Storm Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2002710598",
+      "ItemName": "Deathspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "429058485",
+      "ItemName": "Dragonspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196898529",
+      "ItemName": "Firespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "811458871",
+      "ItemName": "Icespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196886251",
+      "ItemName": "Lifespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196801772",
+      "ItemName": "Mythspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2068523261",
+      "ItemName": "Spirit Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1997392499",
+      "ItemName": "Stormspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "228491667",
+      "ItemName": "Elemental Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "393337853",
+      "ItemName": "Mega Calm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1756272386",
+      "ItemName": "Mega Distract",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1632444352",
+      "ItemName": "Mega Pacify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "415448413",
+      "ItemName": "Mega Soothe",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1732211405",
+      "ItemName": "Mega Subdue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "36395063",
+      "ItemName": "Mega Taunt",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2021800313",
+      "ItemName": "Mega Tranquilize",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,578 @@
+{
+  "Name": "GDN_SM_JewelTriangle_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelTriangle mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "82880",
+      "ItemName": "Stone Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160254",
+      "ItemName": "Solar Rug",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160261",
+      "ItemName": "Small Purple Rug",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160302",
+      "ItemName": "Low Wooden Table",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160817",
+      "ItemName": "Crystal Storage Case",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342153",
+      "ItemName": "Footlocker",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641566",
+      "ItemName": "Purple Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357056",
+      "ItemName": "Chipped Accurate Ruby +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357057",
+      "ItemName": "Flawed Accurate Ruby +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357058",
+      "ItemName": "Blemished Accurate Ruby +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357059",
+      "ItemName": "Dull Accurate Ruby +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357060",
+      "ItemName": "Plain Accurate Ruby +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357061",
+      "ItemName": "Opaque Accurate Ruby +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357062",
+      "ItemName": "Clear Accurate Ruby +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357063",
+      "ItemName": "Polished Accurate Ruby +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357064",
+      "ItemName": "Lustrous Accurate Ruby +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357065",
+      "ItemName": "Chipped Accurate Sapphire +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357066",
+      "ItemName": "Flawed Accurate Sapphire +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357067",
+      "ItemName": "Blemished Accurate Sapphire +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357068",
+      "ItemName": "Dull Accurate Sapphire +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357069",
+      "ItemName": "Plain Accurate Sapphire +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357070",
+      "ItemName": "Opaque Accurate Sapphire +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357071",
+      "ItemName": "Clear Accurate Sapphire +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357072",
+      "ItemName": "Polished Accurate Sapphire +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357073",
+      "ItemName": "Lustrous Accurate Sapphire +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357074",
+      "ItemName": "Chipped Accurate Amethyst +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357075",
+      "ItemName": "Flawed Accurate Amethyst +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357076",
+      "ItemName": "Blemished Accurate Amethyst +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357077",
+      "ItemName": "Dull Accurate Amethyst +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357078",
+      "ItemName": "Plain Accurate Amethyst +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357079",
+      "ItemName": "Opaque Accurate Amethyst +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357080",
+      "ItemName": "Clear Accurate Amethyst +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357081",
+      "ItemName": "Polished Accurate Amethyst +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357082",
+      "ItemName": "Lustrous Accurate Amethyst +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357083",
+      "ItemName": "Chipped Accurate Peridot +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357084",
+      "ItemName": "Flawed Accurate Peridot +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357085",
+      "ItemName": "Blemished Accurate Peridot +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357086",
+      "ItemName": "Dull Accurate Peridot +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357087",
+      "ItemName": "Plain Accurate Peridot +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357088",
+      "ItemName": "Opaque Accurate Peridot +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357089",
+      "ItemName": "Clear Accurate Peridot +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357090",
+      "ItemName": "Polished Accurate Peridot +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357091",
+      "ItemName": "Lustrous Accurate Peridot +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357092",
+      "ItemName": "Chipped Accurate Jade +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357093",
+      "ItemName": "Flawed Accurate Jade +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357094",
+      "ItemName": "Blemished Accurate Jade +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357095",
+      "ItemName": "Dull Accurate Jade +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357096",
+      "ItemName": "Plain Accurate Jade +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357097",
+      "ItemName": "Opaque Accurate Jade +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357098",
+      "ItemName": "Clear Accurate Jade +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357099",
+      "ItemName": "Polished Accurate Jade +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357100",
+      "ItemName": "Lustrous Accurate Jade +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357101",
+      "ItemName": "Chipped Accurate Onyx +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357102",
+      "ItemName": "Flawed Accurate Onyx +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357103",
+      "ItemName": "Blemished Accurate Onyx +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357104",
+      "ItemName": "Dull Accurate Onyx +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357105",
+      "ItemName": "Plain Accurate Onyx +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357106",
+      "ItemName": "Opaque Accurate Onyx +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357107",
+      "ItemName": "Clear Accurate Onyx +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357108",
+      "ItemName": "Polished Accurate Onyx +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357109",
+      "ItemName": "Lustrous Accurate Onyx +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357110",
+      "ItemName": "Chipped Accurate Citrine +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357111",
+      "ItemName": "Flawed Accurate Citrine +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357112",
+      "ItemName": "Blemished Accurate Citrine +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357113",
+      "ItemName": "Dull Accurate Citrine +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357114",
+      "ItemName": "Plain Accurate Citrine +7%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357115",
+      "ItemName": "Opaque Accurate Citrine +8%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357116",
+      "ItemName": "Clear Accurate Citrine +9%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357117",
+      "ItemName": "Polished Accurate Citrine +10%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357118",
+      "ItemName": "Lustrous Accurate Citrine +11%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357136",
+      "ItemName": "Cracked Accurate Ruby +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357138",
+      "ItemName": "Cracked Accurate Sapphire +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357140",
+      "ItemName": "Cracked Accurate Amethyst +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357142",
+      "ItemName": "Cracked Accurate Peridot +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357144",
+      "ItemName": "Cracked Accurate Jade +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357146",
+      "ItemName": "Cracked Accurate Onyx +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357148",
+      "ItemName": "Cracked Accurate Citrine +1%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1359172",
+      "ItemName": "Plain Square Wood Table",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405787",
+      "ItemName": "Shiny Accurate Ruby +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405788",
+      "ItemName": "Shiny Accurate Sapphire +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405789",
+      "ItemName": "Shiny Accurate Amethyst +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405790",
+      "ItemName": "Shiny Accurate Peridot +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405791",
+      "ItemName": "Shiny Accurate Jade +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405792",
+      "ItemName": "Shiny Accurate Onyx +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405793",
+      "ItemName": "Shiny Accurate Citrine +12%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789100222",
+      "ItemName": "Power Play",
+      "Notes": ""
+    },
+    {
+      "ItemId": "726534295",
+      "ItemName": "Doom and Gloom",
+      "Notes": ""
+    },
+    {
+      "ItemId": "382318891",
+      "ItemName": "Wyldfire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1897131657",
+      "ItemName": "Balefrost",
+      "Notes": ""
+    },
+    {
+      "ItemId": "30348397",
+      "ItemName": "Sanctuary",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1852782803",
+      "ItemName": "Time of Legend",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927785577",
+      "ItemName": "Amplify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "400441911",
+      "ItemName": "Darkwind",
+      "Notes": ""
+    },
+    {
+      "ItemId": "514203989",
+      "ItemName": "Balanceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1432098147",
+      "ItemName": "Deathblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1506692433",
+      "ItemName": "Dragonblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850164170",
+      "ItemName": "Fireblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2039832976",
+      "ItemName": "Iceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850143684",
+      "ItemName": "Lifeblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850060227",
+      "ItemName": "Mythblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1893708917",
+      "ItemName": "Spirit Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1427058518",
+      "ItemName": "Stormblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "881759932",
+      "ItemName": "Elemental Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "494395807",
+      "ItemName": "Purloin Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "565728569",
+      "ItemName": "Steal Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1976982595",
+      "ItemName": "Take Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "563889646",
+      "ItemName": "Drain Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358970936",
+      "ItemName": "Draw Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1528019365",
+      "ItemName": "Buff Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1527946154",
+      "ItemName": "Mend Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1280383022",
+      "ItemName": "Purloin Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

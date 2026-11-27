@@ -1,0 +1,148 @@
+{
+  "Name": "GDN_SM_SawPalmetto_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_SawPalmetto mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160905",
+      "ItemName": "Tree Stump",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342152",
+      "ItemName": "Large Tree Stump",
+      "Notes": ""
+    },
+    {
+      "ItemId": "871118935",
+      "ItemName": "Siphon Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1977579059",
+      "ItemName": "Draw Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1976982595",
+      "ItemName": "Take Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358970936",
+      "ItemName": "Draw Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "563889646",
+      "ItemName": "Drain Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "565728569",
+      "ItemName": "Steal Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "494395807",
+      "ItemName": "Purloin Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "75023254",
+      "ItemName": "Curse",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1161914504",
+      "ItemName": "Hex",
+      "Notes": ""
+    },
+    {
+      "ItemId": "787641644",
+      "ItemName": "Storm Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109866214",
+      "ItemName": "Fire Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "406085927",
+      "ItemName": "Ice Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109770479",
+      "ItemName": "Myth Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109853936",
+      "ItemName": "Life Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "782323483",
+      "ItemName": "Death Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "406082332",
+      "ItemName": "Elemental Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "303014442",
+      "ItemName": "Spirit Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2039726156",
+      "ItemName": "Immolate",
+      "Notes": ""
+    },
+    {
+      "ItemId": "829724172",
+      "ItemName": "Dark Tribute",
+      "Notes": ""
+    },
+    {
+      "ItemId": "639089895",
+      "ItemName": "Sacrifice",
+      "Notes": ""
+    },
+    {
+      "ItemId": "257072529",
+      "ItemName": "Empower",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1618777232",
+      "ItemName": "Berserk",
+      "Notes": ""
+    },
+    {
+      "ItemId": "622900417",
+      "ItemName": "Bad Juju",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

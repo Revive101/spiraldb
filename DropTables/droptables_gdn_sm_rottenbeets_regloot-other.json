@@ -1,0 +1,58 @@
+{
+  "Name": "GDN_SM_RottenBeets_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_RottenBeets mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220197",
+      "ItemName": "Green Grapes",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240102",
+      "ItemName": "Killer Tomato",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473716",
+      "ItemName": "Bogwich",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789448",
+      "ItemName": "Foamy Lomi Salmon",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1257605",
+      "ItemName": "Dead Beet Risotto",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317962",
+      "ItemName": "Darkmoor Thornflowers",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1175483335",
+      "ItemName": "Skeletal Dragon",
+      "Notes": ""
+    },
+    {
+      "ItemId": "321411391",
+      "ItemName": "Scarecrow",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

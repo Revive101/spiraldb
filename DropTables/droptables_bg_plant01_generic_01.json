@@ -1,0 +1,43 @@
+{
+  "Name": "BG_Plant01_Generic_01",
+  "Description": "Gardening: GDN_SM_BG_BattleMoon_Blossom_01 mature harvest, reagents",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1479196",
+      "ItemName": "Hunter's Moonstone",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1479217",
+      "ItemName": "Eldritch Thread",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1479197",
+      "ItemName": "Elemental Moonstone",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1479198",
+      "ItemName": "Spirit Moonstone",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1479199",
+      "ItemName": "Balance Moonstone",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

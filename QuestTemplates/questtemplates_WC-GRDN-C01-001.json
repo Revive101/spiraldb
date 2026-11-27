@@ -490,16 +490,19 @@
       "m_completeResults": {
         "m_results": [
           {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-            "m_templateID": 0,
-            "m_spellName": "Small Soil",
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResLearnSpell, Imcodec.ObjectProperty",
+            "m_templateID": 990984473,
             "m_requirements": null
           },
           {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-            "m_templateID": 0,
-            "m_spellName": "Medium Soil",
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResLearnSpell, Imcodec.ObjectProperty",
+            "m_templateID": 1639123435,
             "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+            "m_tableName": "WC-GRDN-C01-001-Seed",
+            "m_maxRolls": 1
           }
         ]
       },

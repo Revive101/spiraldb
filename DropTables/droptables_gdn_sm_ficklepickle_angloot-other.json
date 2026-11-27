@@ -1,0 +1,298 @@
+{
+  "Name": "GDN_SM_FicklePickle_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_FicklePickle_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "181098",
+      "ItemName": "Wooden Rake",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220195",
+      "ItemName": "Wormy Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220207",
+      "ItemName": "Spicy Bubblegum",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220212",
+      "ItemName": "Fries",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220235",
+      "ItemName": "Tomato Soup",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220239",
+      "ItemName": "Pizza",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220252",
+      "ItemName": "Big Squash",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220255",
+      "ItemName": "Arrow Root",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220270",
+      "ItemName": "Grilled Cheese",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220273",
+      "ItemName": "Tiki Banana",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220279",
+      "ItemName": "Cow Pie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220301",
+      "ItemName": "Gourmet Yogurt",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220317",
+      "ItemName": "Star Cookie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220318",
+      "ItemName": "Super Cold Popsicle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220328",
+      "ItemName": "Taco Town Special",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220336",
+      "ItemName": "Frosted Drakes Cereal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "782323483",
+      "ItemName": "Death Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109866214",
+      "ItemName": "Fire Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "406085927",
+      "ItemName": "Ice Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109853936",
+      "ItemName": "Life Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "109770479",
+      "ItemName": "Myth Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "787641644",
+      "ItemName": "Storm Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1161914504",
+      "ItemName": "Hex",
+      "Notes": ""
+    },
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1171503055",
+      "ItemName": "Heck Hound",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1432098147",
+      "ItemName": "Deathblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850164170",
+      "ItemName": "Fireblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2039832976",
+      "ItemName": "Iceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850143684",
+      "ItemName": "Lifeblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850060227",
+      "ItemName": "Mythblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1427058518",
+      "ItemName": "Stormblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "113647540",
+      "ItemName": "Elemental Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "73527153",
+      "ItemName": "Dryad",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1070935258",
+      "ItemName": "Evil Snowman",
+      "Notes": ""
+    },
+    {
+      "ItemId": "286699852",
+      "ItemName": "Steal Ward",
+      "Notes": ""
+    },
+    {
+      "ItemId": "270649859",
+      "ItemName": "Storm Shark",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1250455896",
+      "ItemName": "Thermic Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1787596956",
+      "ItemName": "Wild Bolt",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1691570967",
+      "ItemName": "Cyclops",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1164374979",
+      "ItemName": "Water Elemental",
+      "Notes": ""
+    },
+    {
+      "ItemId": "82261857",
+      "ItemName": "Troll",
+      "Notes": ""
+    },
+    {
+      "ItemId": "198381294",
+      "ItemName": "Humongofrog",
+      "Notes": ""
+    },
+    {
+      "ItemId": "786930178",
+      "ItemName": "Nature's Wrath",
+      "Notes": ""
+    },
+    {
+      "ItemId": "74835973",
+      "ItemName": "Pixie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1788498729",
+      "ItemName": "Wraith",
+      "Notes": ""
+    },
+    {
+      "ItemId": "805237041",
+      "ItemName": "Skeletal Pirate",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1470281264",
+      "ItemName": "Scorpion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1965294596",
+      "ItemName": "Locust Swarm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2084798352",
+      "ItemName": "Sandstorm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1157967483",
+      "ItemName": "Mander Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "70785565",
+      "ItemName": "Hydra",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1730824457",
+      "ItemName": "Black Mantle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2048942658",
+      "ItemName": "Steal Charm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "637424953",
+      "ItemName": "Steal Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

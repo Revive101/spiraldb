@@ -1,0 +1,48 @@
+{
+  "Name": "GDN_MED_FortuneCookieTree_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_FortuneCookieTree mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160480",
+      "ItemName": "Serpent Obelisk",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473523",
+      "ItemName": "Misfortune Cookie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "550828518",
+      "ItemName": "Unicorn",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2071079533",
+      "ItemName": "Spirit Armor",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1889148781",
+      "ItemName": "Sprite",
+      "Notes": ""
+    },
+    {
+      "ItemId": "786930178",
+      "ItemName": "Nature's Wrath",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

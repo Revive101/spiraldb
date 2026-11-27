@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_SM_Disparagus_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_Disparagus mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160219",
+      "ItemName": "Dragon Skull",
+      "Notes": ""
+    },
+    {
+      "ItemId": "181106",
+      "ItemName": "Broken Stump",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1527946154",
+      "ItemName": "Mend Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1246703711",
+      "ItemName": "Shield Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358970936",
+      "ItemName": "Draw Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "871118935",
+      "ItemName": "Siphon Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1528019365",
+      "ItemName": "Buff Minion",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

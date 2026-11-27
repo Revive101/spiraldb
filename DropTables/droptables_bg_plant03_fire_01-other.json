@@ -1,0 +1,38 @@
+{
+  "Name": "BG_Plant03_Fire_01-Other",
+  "Description": "Gardening: GDN_SM_BG_FireMoon_Blossom_01 mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "2005864849",
+      "ItemName": "Hasty Harvest 3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1435460051",
+      "ItemName": "Naphtha Scarab",
+      "Notes": ""
+    },
+    {
+      "ItemId": "532305459",
+      "ItemName": "Glacial Golem",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1995283361",
+      "ItemName": "Fire Dragon",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

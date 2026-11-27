@@ -1,0 +1,328 @@
+{
+  "Name": "GDN_SM_JewelStar_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelStar mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160815",
+      "ItemName": "Crystal Cluster",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160816",
+      "ItemName": "Crystal Storage Chest",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160819",
+      "ItemName": "Plundered Crystal Rack",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220198",
+      "ItemName": "Bubblegum",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220207",
+      "ItemName": "Spicy Bubblegum",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220209",
+      "ItemName": "Diamond Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220214",
+      "ItemName": "Flaming Pineapple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220219",
+      "ItemName": "Heavenly Bubblegum",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220233",
+      "ItemName": "Pudding",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220238",
+      "ItemName": "PBJ Sandwich",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220247",
+      "ItemName": "Popsicle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220250",
+      "ItemName": "Truffle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220271",
+      "ItemName": "Radioactive Pizza",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220274",
+      "ItemName": "Star Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220286",
+      "ItemName": "Nutty Truffle",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220299",
+      "ItemName": "Large Pretzel",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220303",
+      "ItemName": "BBQ Drumstick",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220323",
+      "ItemName": "Bag of Jelly Beans",
+      "Notes": ""
+    },
+    {
+      "ItemId": "225443",
+      "ItemName": "Blue Spider",
+      "Notes": ""
+    },
+    {
+      "ItemId": "225452",
+      "ItemName": "Green Spider",
+      "Notes": ""
+    },
+    {
+      "ItemId": "538028",
+      "ItemName": "Angled Crystal Shard",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641566",
+      "ItemName": "Purple Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "643120",
+      "ItemName": "Purple Jewel Pile",
+      "Notes": ""
+    },
+    {
+      "ItemId": "739158",
+      "ItemName": "Green Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360471",
+      "ItemName": "Sharp-Eye Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360472",
+      "ItemName": "Balance-Eye Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360473",
+      "ItemName": "Death-Eye Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360474",
+      "ItemName": "Fire-Eye Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360475",
+      "ItemName": "Ice-Eye Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360476",
+      "ItemName": "Life-Eye Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360477",
+      "ItemName": "Myth-Eye Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360478",
+      "ItemName": "Storm-Eye Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360479",
+      "ItemName": "Balance-Boon Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360480",
+      "ItemName": "Death-Boon Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360481",
+      "ItemName": "Fire-Boon Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360482",
+      "ItemName": "Ice-Boon Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360483",
+      "ItemName": "Life-Boon Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360484",
+      "ItemName": "Myth-Boon Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360485",
+      "ItemName": "Storm-Boon Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360488",
+      "ItemName": "Balance-Off Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360489",
+      "ItemName": "Death-Away Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360490",
+      "ItemName": "Fire-Away Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360491",
+      "ItemName": "Ice-Away Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360492",
+      "ItemName": "Life-Away Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360493",
+      "ItemName": "Myth-Away Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360494",
+      "ItemName": "Storm-Away Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360539",
+      "ItemName": "Pain-Bringer Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360541",
+      "ItemName": "Healthy Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360542",
+      "ItemName": "Healer Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360544",
+      "ItemName": "Spell-Defying Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360568",
+      "ItemName": "Armor Piercer Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360570",
+      "ItemName": "Critical Hitter Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360571",
+      "ItemName": "Balance Striker Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360572",
+      "ItemName": "Death Striker Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360573",
+      "ItemName": "Fire Striker Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360574",
+      "ItemName": "Ice Striker Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360575",
+      "ItemName": "Life Striker Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360576",
+      "ItemName": "Myth Striker Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360577",
+      "ItemName": "Storm Striker Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360610",
+      "ItemName": "Stun Resistant Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360777",
+      "ItemName": "Energy Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1363078",
+      "ItemName": "Quick Learner Opal",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

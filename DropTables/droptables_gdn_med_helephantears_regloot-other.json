@@ -1,0 +1,43 @@
+{
+  "Name": "GDN_MED_HelephantEars_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_HelephantEars mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160452",
+      "ItemName": "Gong of the Oni",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160859",
+      "ItemName": "Oni Statue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1598790014",
+      "ItemName": "Sunbird",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1252606757",
+      "ItemName": "Fire Elf",
+      "Notes": ""
+    },
+    {
+      "ItemId": "999035160",
+      "ItemName": "Helephant",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

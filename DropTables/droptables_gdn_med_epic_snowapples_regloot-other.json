@@ -1,0 +1,98 @@
+{
+  "Name": "GDN_MED_Epic_SnowApples_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_Epic_SnowApples mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220195",
+      "ItemName": "Wormy Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220204",
+      "ItemName": "Crunch Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220215",
+      "ItemName": "Golden Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240081",
+      "ItemName": "Crab Apples",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641560",
+      "ItemName": "Winter Wyrm Bobblehead",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641562",
+      "ItemName": "White Dragon Bobblehead",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641599",
+      "ItemName": "Wyrmy Apple",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1317969",
+      "ItemName": "Darkmoor Brazier",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927785577",
+      "ItemName": "Amplify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "152469527",
+      "ItemName": "Infallible",
+      "Notes": ""
+    },
+    {
+      "ItemId": "388167581",
+      "ItemName": "Vengeance",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1309626044",
+      "ItemName": "Empowerment",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1618777232",
+      "ItemName": "Berserk",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1474088827",
+      "ItemName": "Mend",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1925833731",
+      "ItemName": "Deep Freeze",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

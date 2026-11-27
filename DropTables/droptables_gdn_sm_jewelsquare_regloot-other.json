@@ -1,0 +1,1153 @@
+{
+  "Name": "GDN_SM_JewelSquare_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelSquare mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "82880",
+      "ItemName": "Stone Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160254",
+      "ItemName": "Solar Rug",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160261",
+      "ItemName": "Small Purple Rug",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160302",
+      "ItemName": "Low Wooden Table",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160817",
+      "ItemName": "Crystal Storage Case",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342153",
+      "ItemName": "Footlocker",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641566",
+      "ItemName": "Purple Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352945",
+      "ItemName": "Dull Blocking Ruby +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352952",
+      "ItemName": "Clear Blocking Ruby +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352954",
+      "ItemName": "Polished Blocking Ruby +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352956",
+      "ItemName": "Lustrous Blocking Ruby +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352957",
+      "ItemName": "Lustrous Blocking Ruby +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352958",
+      "ItemName": "Dull Blocking Sapphire +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352965",
+      "ItemName": "Clear Blocking Sapphire +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352967",
+      "ItemName": "Polished Blocking Sapphire +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352969",
+      "ItemName": "Lustrous Blocking Sapphire +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352970",
+      "ItemName": "Lustrous Blocking Sapphire +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352971",
+      "ItemName": "Dull Blocking Amethyst +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352978",
+      "ItemName": "Clear Blocking Amethyst +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352980",
+      "ItemName": "Polished Blocking Amethyst +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352982",
+      "ItemName": "Lustrous Blocking Amethyst +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352983",
+      "ItemName": "Lustrous Blocking Amethyst +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352984",
+      "ItemName": "Dull Blocking Peridot +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352991",
+      "ItemName": "Clear Blocking Peridot +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352993",
+      "ItemName": "Polished Blocking Peridot +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352995",
+      "ItemName": "Lustrous Blocking Peridot +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352996",
+      "ItemName": "Lustrous Blocking Peridot +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352997",
+      "ItemName": "Dull Blocking Jade +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357004",
+      "ItemName": "Clear Blocking Jade +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357006",
+      "ItemName": "Polished Blocking Jade +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357008",
+      "ItemName": "Lustrous Blocking Jade +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357009",
+      "ItemName": "Lustrous Blocking Jade +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357010",
+      "ItemName": "Dull Blocking Onyx +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357017",
+      "ItemName": "Clear Blocking Onyx +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357019",
+      "ItemName": "Polished Blocking Onyx +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357021",
+      "ItemName": "Lustrous Blocking Onyx +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357022",
+      "ItemName": "Lustrous Blocking Onyx +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357023",
+      "ItemName": "Dull Blocking Citrine +2",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357030",
+      "ItemName": "Clear Blocking Citrine +9",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357032",
+      "ItemName": "Polished Blocking Citrine +11",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357034",
+      "ItemName": "Lustrous Blocking Citrine +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357035",
+      "ItemName": "Lustrous Blocking Citrine +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357241",
+      "ItemName": "Cracked Defense Ruby +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357249",
+      "ItemName": "Chipped Defense Ruby +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357254",
+      "ItemName": "Flawed Defense Ruby +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357258",
+      "ItemName": "Blemished Defense Ruby +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357262",
+      "ItemName": "Dull Defense Ruby +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357266",
+      "ItemName": "Plain Defense Ruby +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357269",
+      "ItemName": "Opaque Defense Ruby +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357273",
+      "ItemName": "Clear Defense Ruby +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357277",
+      "ItemName": "Polished Defense Ruby +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357281",
+      "ItemName": "Lustrous Defense Ruby +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357282",
+      "ItemName": "Lustrous Defense Ruby +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357283",
+      "ItemName": "Lustrous Defense Ruby +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357284",
+      "ItemName": "Lustrous Defense Ruby +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357286",
+      "ItemName": "Cracked Defense Sapphire +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357294",
+      "ItemName": "Chipped Defense Sapphire +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357299",
+      "ItemName": "Flawed Defense Sapphire +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357303",
+      "ItemName": "Blemished Defense Sapphire +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357307",
+      "ItemName": "Dull Defense Sapphire +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357311",
+      "ItemName": "Plain Defense Sapphire +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357314",
+      "ItemName": "Opaque Defense Sapphire +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357318",
+      "ItemName": "Clear Defense Sapphire +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357322",
+      "ItemName": "Polished Defense Sapphire +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357326",
+      "ItemName": "Lustrous Defense Sapphire +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357327",
+      "ItemName": "Lustrous Defense Sapphire +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357328",
+      "ItemName": "Lustrous Defense Sapphire +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357329",
+      "ItemName": "Lustrous Defense Sapphire +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357331",
+      "ItemName": "Cracked Defense Amethyst +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357339",
+      "ItemName": "Chipped Defense Amethyst +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357344",
+      "ItemName": "Flawed Defense Amethyst +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357348",
+      "ItemName": "Blemished Defense Amethyst +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357352",
+      "ItemName": "Dull Defense Amethyst +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357356",
+      "ItemName": "Plain Defense Amethyst +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357359",
+      "ItemName": "Opaque Defense Amethyst +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357363",
+      "ItemName": "Clear Defense Amethyst +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357367",
+      "ItemName": "Polished Defense Amethyst +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357371",
+      "ItemName": "Lustrous Defense Amethyst +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357372",
+      "ItemName": "Lustrous Defense Amethyst +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357373",
+      "ItemName": "Lustrous Defense Amethyst +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357374",
+      "ItemName": "Lustrous Defense Amethyst +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357376",
+      "ItemName": "Cracked Defense Peridot +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357384",
+      "ItemName": "Chipped Defense Peridot +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357389",
+      "ItemName": "Flawed Defense Peridot +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357393",
+      "ItemName": "Blemished Defense Peridot +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357397",
+      "ItemName": "Dull Defense Peridot +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357401",
+      "ItemName": "Plain Defense Peridot +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357404",
+      "ItemName": "Opaque Defense Peridot +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357408",
+      "ItemName": "Clear Defense Peridot +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357412",
+      "ItemName": "Polished Defense Peridot +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357416",
+      "ItemName": "Lustrous Defense Peridot +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357417",
+      "ItemName": "Lustrous Defense Peridot +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357418",
+      "ItemName": "Lustrous Defense Peridot +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357419",
+      "ItemName": "Lustrous Defense Peridot +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357421",
+      "ItemName": "Cracked Defense Jade +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357429",
+      "ItemName": "Chipped Defense Jade +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357434",
+      "ItemName": "Flawed Defense Jade +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357438",
+      "ItemName": "Blemished Defense Jade +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357442",
+      "ItemName": "Dull Defense Jade +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357446",
+      "ItemName": "Plain Defense Jade +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357449",
+      "ItemName": "Opaque Defense Jade +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357453",
+      "ItemName": "Clear Defense Jade +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357457",
+      "ItemName": "Polished Defense Jade +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357461",
+      "ItemName": "Lustrous Defense Jade +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357462",
+      "ItemName": "Lustrous Defense Jade +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357463",
+      "ItemName": "Lustrous Defense Jade +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357464",
+      "ItemName": "Lustrous Defense Jade +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357466",
+      "ItemName": "Cracked Defense Onyx +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357474",
+      "ItemName": "Chipped Defense Onyx +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357479",
+      "ItemName": "Flawed Defense Onyx +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357483",
+      "ItemName": "Blemished Defense Onyx +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357487",
+      "ItemName": "Dull Defense Onyx +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357491",
+      "ItemName": "Plain Defense Onyx +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357494",
+      "ItemName": "Opaque Defense Onyx +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357498",
+      "ItemName": "Clear Defense Onyx +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357502",
+      "ItemName": "Polished Defense Onyx +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357506",
+      "ItemName": "Lustrous Defense Onyx +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357507",
+      "ItemName": "Lustrous Defense Onyx +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357508",
+      "ItemName": "Lustrous Defense Onyx +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357509",
+      "ItemName": "Lustrous Defense Onyx +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357511",
+      "ItemName": "Cracked Defense Citrine +5",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357519",
+      "ItemName": "Chipped Defense Citrine +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357524",
+      "ItemName": "Flawed Defense Citrine +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357528",
+      "ItemName": "Blemished Defense Citrine +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357532",
+      "ItemName": "Dull Defense Citrine +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357536",
+      "ItemName": "Plain Defense Citrine +30",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357539",
+      "ItemName": "Opaque Defense Citrine +33",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357543",
+      "ItemName": "Clear Defense Citrine +37",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357547",
+      "ItemName": "Polished Defense Citrine +41",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357551",
+      "ItemName": "Lustrous Defense Citrine +45",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357552",
+      "ItemName": "Lustrous Defense Citrine +46",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357553",
+      "ItemName": "Lustrous Defense Citrine +47",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357554",
+      "ItemName": "Lustrous Defense Citrine +48",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358588",
+      "ItemName": "Lustrous Defense Opal +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358589",
+      "ItemName": "Lustrous Defense Opal +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358836",
+      "ItemName": "Lustrous Blocking Opal +7",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1359172",
+      "ItemName": "Plain Square Wood Table",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405664",
+      "ItemName": "Shiny Defense Ruby +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405665",
+      "ItemName": "Shiny Defense Ruby +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405666",
+      "ItemName": "Shiny Defense Ruby +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405667",
+      "ItemName": "Shiny Defense Ruby +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405668",
+      "ItemName": "Shiny Defense Sapphire +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405669",
+      "ItemName": "Shiny Defense Sapphire +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405670",
+      "ItemName": "Shiny Defense Sapphire +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405671",
+      "ItemName": "Shiny Defense Sapphire +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405672",
+      "ItemName": "Shiny Defense Amethyst +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405673",
+      "ItemName": "Shiny Defense Amethyst +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405674",
+      "ItemName": "Shiny Defense Amethyst +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405675",
+      "ItemName": "Shiny Defense Amethyst +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405676",
+      "ItemName": "Shiny Defense Peridot +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405677",
+      "ItemName": "Shiny Defense Peridot +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405678",
+      "ItemName": "Shiny Defense Peridot +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405679",
+      "ItemName": "Shiny Defense Peridot +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405680",
+      "ItemName": "Shiny Defense Jade +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405681",
+      "ItemName": "Shiny Defense Jade +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405682",
+      "ItemName": "Shiny Defense Jade +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405683",
+      "ItemName": "Shiny Defense Jade +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405684",
+      "ItemName": "Shiny Defense Onyx +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405685",
+      "ItemName": "Shiny Defense Onyx +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405686",
+      "ItemName": "Shiny Defense Onyx +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405687",
+      "ItemName": "Shiny Defense Onyx +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405688",
+      "ItemName": "Shiny Defense Citrine +49",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405689",
+      "ItemName": "Shiny Defense Citrine +50",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405690",
+      "ItemName": "Shiny Defense Citrine +51",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405691",
+      "ItemName": "Shiny Defense Citrine +52",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405698",
+      "ItemName": "Shiny Blocking Ruby +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405699",
+      "ItemName": "Shiny Blocking Ruby +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405700",
+      "ItemName": "Shiny Blocking Sapphire +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405701",
+      "ItemName": "Shiny Blocking Sapphire +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405702",
+      "ItemName": "Shiny Blocking Amethyst +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405703",
+      "ItemName": "Shiny Blocking Amethyst +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405704",
+      "ItemName": "Shiny Blocking Peridot +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405705",
+      "ItemName": "Shiny Blocking Peridot +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405706",
+      "ItemName": "Shiny Blocking Jade +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405707",
+      "ItemName": "Shiny Blocking Jade +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405708",
+      "ItemName": "Shiny Blocking Onyx +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405709",
+      "ItemName": "Shiny Blocking Onyx +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405710",
+      "ItemName": "Shiny Blocking Citrine +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405711",
+      "ItemName": "Shiny Blocking Citrine +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430019",
+      "ItemName": "Sparkling Defense Ruby +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430020",
+      "ItemName": "Sparkling Defense Ruby +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430021",
+      "ItemName": "Sparkling Defense Sapphire +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430022",
+      "ItemName": "Sparkling Defense Sapphire +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430023",
+      "ItemName": "Sparkling Defense Amethyst +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430024",
+      "ItemName": "Sparkling Defense Amethyst +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430025",
+      "ItemName": "Sparkling Defense Peridot +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430026",
+      "ItemName": "Sparkling Defense Peridot +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430027",
+      "ItemName": "Sparkling Defense Jade +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430028",
+      "ItemName": "Sparkling Defense Jade +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430029",
+      "ItemName": "Sparkling Defense Onyx +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430030",
+      "ItemName": "Sparkling Defense Onyx +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430031",
+      "ItemName": "Sparkling Defense Citrine +53",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430032",
+      "ItemName": "Sparkling Defense Citrine +54",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430036",
+      "ItemName": "Sparkling Blocking Ruby +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430037",
+      "ItemName": "Sparkling Blocking Sapphire +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430038",
+      "ItemName": "Sparkling Blocking Amethyst +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430039",
+      "ItemName": "Sparkling Blocking Peridot +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430040",
+      "ItemName": "Sparkling Blocking Jade +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430041",
+      "ItemName": "Sparkling Blocking Onyx +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430042",
+      "ItemName": "Sparkling Blocking Citrine +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789100222",
+      "ItemName": "Power Play",
+      "Notes": ""
+    },
+    {
+      "ItemId": "726534295",
+      "ItemName": "Doom and Gloom",
+      "Notes": ""
+    },
+    {
+      "ItemId": "382318891",
+      "ItemName": "Wyldfire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1897131657",
+      "ItemName": "Balefrost",
+      "Notes": ""
+    },
+    {
+      "ItemId": "30348397",
+      "ItemName": "Sanctuary",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1852782803",
+      "ItemName": "Time of Legend",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927785577",
+      "ItemName": "Amplify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "400441911",
+      "ItemName": "Darkwind",
+      "Notes": ""
+    },
+    {
+      "ItemId": "514203989",
+      "ItemName": "Balanceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1432098147",
+      "ItemName": "Deathblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1506692433",
+      "ItemName": "Dragonblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850164170",
+      "ItemName": "Fireblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2039832976",
+      "ItemName": "Iceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850143684",
+      "ItemName": "Lifeblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "850060227",
+      "ItemName": "Mythblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1893708917",
+      "ItemName": "Spirit Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1427058518",
+      "ItemName": "Stormblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "881759932",
+      "ItemName": "Elemental Blade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "494395807",
+      "ItemName": "Purloin Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "565728569",
+      "ItemName": "Steal Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1976982595",
+      "ItemName": "Take Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "563889646",
+      "ItemName": "Drain Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358970936",
+      "ItemName": "Draw Health",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1528019365",
+      "ItemName": "Buff Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1527946154",
+      "ItemName": "Mend Minion",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1280383022",
+      "ItemName": "Purloin Power",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

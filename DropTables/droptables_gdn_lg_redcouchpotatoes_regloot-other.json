@@ -1,0 +1,68 @@
+{
+  "Name": "GDN_LG_RedCouchPotatoes_RegLoot-Other",
+  "Description": "Gardening: GDN_LG_RedCouchPotatoes mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160666",
+      "ItemName": "Litter",
+      "Notes": ""
+    },
+    {
+      "ItemId": "206109",
+      "ItemName": "Sandwich Station",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220212",
+      "ItemName": "Fries",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220231",
+      "ItemName": "Potato Chips",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220259",
+      "ItemName": "Redskin Peanut",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220275",
+      "ItemName": "Glowing Dragon Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220300",
+      "ItemName": "Poncherello Chips",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240101",
+      "ItemName": "Birthday Cake",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240102",
+      "ItemName": "Killer Tomato",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473582",
+      "ItemName": "Kola Nuts",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

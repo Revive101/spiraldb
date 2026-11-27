@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_SM_StinkWeed_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_StinkWeed_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160666",
+      "ItemName": "Litter",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1730637968",
+      "ItemName": "Poison",
+      "Notes": ""
+    },
+    {
+      "ItemId": "496480977",
+      "ItemName": "Smoke Screen",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2048942658",
+      "ItemName": "Steal Charm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

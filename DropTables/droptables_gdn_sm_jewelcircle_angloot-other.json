@@ -1,0 +1,1143 @@
+{
+  "Name": "GDN_SM_JewelCircle_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelCircle_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160512",
+      "ItemName": "Ornate Round Vase",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160548",
+      "ItemName": "Round Boulder",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160649",
+      "ItemName": "Ornate Oval Rug",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160849",
+      "ItemName": "Round Statue Base",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160888",
+      "ItemName": "Pointed Rock Shard",
+      "Notes": ""
+    },
+    {
+      "ItemId": "206104",
+      "ItemName": "Round of Cheese",
+      "Notes": ""
+    },
+    {
+      "ItemId": "470193",
+      "ItemName": "Round Gold Chest",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537632",
+      "ItemName": "Goat Monk Bobblehead",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233523",
+      "ItemName": "Round Tower Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233524",
+      "ItemName": "Round Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233525",
+      "ItemName": "Windowed Tower Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350308",
+      "ItemName": "Novice's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350309",
+      "ItemName": "Adept's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350310",
+      "ItemName": "Expert's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350312",
+      "ItemName": "Master's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350313",
+      "ItemName": "Artisan's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352579",
+      "ItemName": "Cracked Damage Ruby +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352584",
+      "ItemName": "Chipped Damage Ruby +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352586",
+      "ItemName": "Flawed Damage Ruby +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352588",
+      "ItemName": "Blemished Damage Ruby +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352590",
+      "ItemName": "Dull Damage Ruby +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352592",
+      "ItemName": "Plain Damage Ruby +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352594",
+      "ItemName": "Opaque Damage Ruby +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352596",
+      "ItemName": "Clear Damage Ruby +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352598",
+      "ItemName": "Polished Damage Ruby +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352599",
+      "ItemName": "Lustrous Damage Ruby +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352600",
+      "ItemName": "Lustrous Damage Ruby +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352603",
+      "ItemName": "Cracked Damage Sapphire +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352608",
+      "ItemName": "Chipped Damage Sapphire +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352610",
+      "ItemName": "Flawed Damage Sapphire +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352612",
+      "ItemName": "Blemished Damage Sapphire +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352614",
+      "ItemName": "Dull Damage Sapphire +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352616",
+      "ItemName": "Plain Damage Sapphire +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352618",
+      "ItemName": "Opaque Damage Sapphire +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352620",
+      "ItemName": "Clear Damage Sapphire +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352622",
+      "ItemName": "Polished Damage Sapphire +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352623",
+      "ItemName": "Lustrous Damage Sapphire +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352624",
+      "ItemName": "Lustrous Damage Sapphire +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352627",
+      "ItemName": "Cracked Damage Amethyst +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352632",
+      "ItemName": "Chipped Damage Amethyst +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352634",
+      "ItemName": "Flawed Damage Amethyst +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352636",
+      "ItemName": "Blemished Damage Amethyst +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352638",
+      "ItemName": "Dull Damage Amethyst +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352640",
+      "ItemName": "Plain Damage Amethyst +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352642",
+      "ItemName": "Opaque Damage Amethyst +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352644",
+      "ItemName": "Clear Damage Amethyst +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352646",
+      "ItemName": "Polished Damage Amethyst +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352647",
+      "ItemName": "Lustrous Damage Amethyst +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352648",
+      "ItemName": "Lustrous Damage Amethyst +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352651",
+      "ItemName": "Cracked Damage Peridot +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352656",
+      "ItemName": "Chipped Damage Peridot +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352658",
+      "ItemName": "Flawed Damage Peridot +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352660",
+      "ItemName": "Blemished Damage Peridot +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352662",
+      "ItemName": "Dull Damage Peridot +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352664",
+      "ItemName": "Plain Damage Peridot +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352666",
+      "ItemName": "Opaque Damage Peridot +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352668",
+      "ItemName": "Clear Damage Peridot +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352670",
+      "ItemName": "Polished Damage Peridot +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352671",
+      "ItemName": "Lustrous Damage Peridot +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352672",
+      "ItemName": "Lustrous Damage Peridot +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352675",
+      "ItemName": "Cracked Damage Jade +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352680",
+      "ItemName": "Chipped Damage Jade +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352682",
+      "ItemName": "Flawed Damage Jade +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352684",
+      "ItemName": "Blemished Damage Jade +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352686",
+      "ItemName": "Dull Damage Jade +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352688",
+      "ItemName": "Plain Damage Jade +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352690",
+      "ItemName": "Opaque Damage Jade +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352692",
+      "ItemName": "Clear Damage Jade +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352694",
+      "ItemName": "Polished Damage Jade +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352695",
+      "ItemName": "Lustrous Damage Jade +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352696",
+      "ItemName": "Lustrous Damage Jade +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352699",
+      "ItemName": "Cracked Damage Onyx +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352704",
+      "ItemName": "Chipped Damage Onyx +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352706",
+      "ItemName": "Flawed Damage Onyx +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352708",
+      "ItemName": "Blemished Damage Onyx +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352710",
+      "ItemName": "Dull Damage Onyx +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352712",
+      "ItemName": "Plain Damage Onyx +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352714",
+      "ItemName": "Opaque Damage Onyx +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352716",
+      "ItemName": "Clear Damage Onyx +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352718",
+      "ItemName": "Polished Damage Onyx +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352719",
+      "ItemName": "Lustrous Damage Onyx +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352720",
+      "ItemName": "Lustrous Damage Onyx +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352723",
+      "ItemName": "Cracked Damage Citrine +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352728",
+      "ItemName": "Chipped Damage Citrine +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352730",
+      "ItemName": "Flawed Damage Citrine +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352732",
+      "ItemName": "Blemished Damage Citrine +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352734",
+      "ItemName": "Dull Damage Citrine +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352736",
+      "ItemName": "Plain Damage Citrine +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352738",
+      "ItemName": "Opaque Damage Citrine +18",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352740",
+      "ItemName": "Clear Damage Citrine +20",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352742",
+      "ItemName": "Polished Damage Citrine +22",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352743",
+      "ItemName": "Lustrous Damage Citrine +23",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352744",
+      "ItemName": "Lustrous Damage Citrine +24",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352762",
+      "ItemName": "Dull Piercing Ruby +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352763",
+      "ItemName": "Plain Piercing Ruby +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352764",
+      "ItemName": "Opaque Piercing Ruby +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352765",
+      "ItemName": "Clear Piercing Ruby +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352766",
+      "ItemName": "Polished Piercing Ruby +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352769",
+      "ItemName": "Dull Piercing Sapphire +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352770",
+      "ItemName": "Plain Piercing Sapphire +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352771",
+      "ItemName": "Opaque Piercing Sapphire +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352772",
+      "ItemName": "Clear Piercing Sapphire +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352773",
+      "ItemName": "Polished Piercing Sapphire +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352776",
+      "ItemName": "Dull Piercing Amethyst +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352777",
+      "ItemName": "Plain Piercing Amethyst +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352778",
+      "ItemName": "Opaque Piercing Amethyst +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352779",
+      "ItemName": "Clear Piercing Amethyst +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352780",
+      "ItemName": "Polished Piercing Amethyst +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352783",
+      "ItemName": "Dull Piercing Peridot +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352784",
+      "ItemName": "Plain Piercing Peridot +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352785",
+      "ItemName": "Opaque Piercing Peridot +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352786",
+      "ItemName": "Clear Piercing Peridot +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352787",
+      "ItemName": "Polished Piercing Peridot +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352790",
+      "ItemName": "Dull Piercing Jade +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352791",
+      "ItemName": "Plain Piercing Jade +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352792",
+      "ItemName": "Opaque Piercing Jade +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352793",
+      "ItemName": "Clear Piercing Jade +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352794",
+      "ItemName": "Polished Piercing Jade +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352797",
+      "ItemName": "Dull Piercing Onyx +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352798",
+      "ItemName": "Plain Piercing Onyx +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352799",
+      "ItemName": "Opaque Piercing Onyx +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352800",
+      "ItemName": "Clear Piercing Onyx +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352801",
+      "ItemName": "Polished Piercing Onyx +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352804",
+      "ItemName": "Dull Piercing Citrine +2%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352805",
+      "ItemName": "Plain Piercing Citrine +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352806",
+      "ItemName": "Opaque Piercing Citrine +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352807",
+      "ItemName": "Clear Piercing Citrine +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352808",
+      "ItemName": "Polished Piercing Citrine +6%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352824",
+      "ItemName": "Dull Critical Ruby +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352827",
+      "ItemName": "Plain Critical Ruby +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352829",
+      "ItemName": "Opaque Critical Ruby +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352831",
+      "ItemName": "Clear Critical Ruby +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352833",
+      "ItemName": "Polished Critical Ruby +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352834",
+      "ItemName": "Lustrous Critical Ruby +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352835",
+      "ItemName": "Lustrous Critical Ruby +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352837",
+      "ItemName": "Dull Critical Sapphire +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352840",
+      "ItemName": "Plain Critical Sapphire +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352842",
+      "ItemName": "Opaque Critical Sapphire +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352844",
+      "ItemName": "Clear Critical Sapphire +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352846",
+      "ItemName": "Polished Critical Sapphire +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352847",
+      "ItemName": "Lustrous Critical Sapphire +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352848",
+      "ItemName": "Lustrous Critical Sapphire +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352850",
+      "ItemName": "Dull Critical Amethyst +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352853",
+      "ItemName": "Plain Critical Amethyst +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352855",
+      "ItemName": "Opaque Critical Amethyst +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352857",
+      "ItemName": "Clear Critical Amethyst +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352859",
+      "ItemName": "Polished Critical Amethyst +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352860",
+      "ItemName": "Lustrous Critical Amethyst +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352861",
+      "ItemName": "Lustrous Critical Amethyst +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352863",
+      "ItemName": "Dull Critical Peridot +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352866",
+      "ItemName": "Plain Critical Peridot +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352868",
+      "ItemName": "Opaque Critical Peridot +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352870",
+      "ItemName": "Clear Critical Peridot +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352872",
+      "ItemName": "Polished Critical Peridot +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352873",
+      "ItemName": "Lustrous Critical Peridot +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352874",
+      "ItemName": "Lustrous Critical Peridot +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352876",
+      "ItemName": "Dull Critical Jade +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352879",
+      "ItemName": "Plain Critical Jade +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352881",
+      "ItemName": "Opaque Critical Jade +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352883",
+      "ItemName": "Clear Critical Jade +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352885",
+      "ItemName": "Polished Critical Jade +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352886",
+      "ItemName": "Lustrous Critical Jade +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352887",
+      "ItemName": "Lustrous Critical Jade +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352889",
+      "ItemName": "Dull Critical Onyx +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352892",
+      "ItemName": "Plain Critical Onyx +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352894",
+      "ItemName": "Opaque Critical Onyx +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352896",
+      "ItemName": "Clear Critical Onyx +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352898",
+      "ItemName": "Polished Critical Onyx +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352899",
+      "ItemName": "Lustrous Critical Onyx +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352900",
+      "ItemName": "Lustrous Critical Onyx +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352902",
+      "ItemName": "Dull Critical Citrine +3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352905",
+      "ItemName": "Plain Critical Citrine +6",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352907",
+      "ItemName": "Opaque Critical Citrine +8",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352909",
+      "ItemName": "Clear Critical Citrine +10",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352911",
+      "ItemName": "Polished Critical Citrine +12",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352912",
+      "ItemName": "Lustrous Critical Citrine +13",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1352913",
+      "ItemName": "Lustrous Critical Citrine +14",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405719",
+      "ItemName": "Shiny Damage Amethyst +25",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405720",
+      "ItemName": "Shiny Damage Amethyst +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405721",
+      "ItemName": "Shiny Damage Peridot +25",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405722",
+      "ItemName": "Shiny Damage Peridot +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405723",
+      "ItemName": "Shiny Damage Jade +25",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405724",
+      "ItemName": "Shiny Damage Jade +26",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405736",
+      "ItemName": "Shiny Critical Amethyst +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405737",
+      "ItemName": "Shiny Critical Amethyst +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405738",
+      "ItemName": "Shiny Critical Peridot +15",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405739",
+      "ItemName": "Shiny Critical Peridot +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405741",
+      "ItemName": "Shiny Critical Jade +16",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430044",
+      "ItemName": "Sparkling Damage Ruby +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430045",
+      "ItemName": "Sparkling Damage Sapphire +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430046",
+      "ItemName": "Sparkling Damage Amethyst +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430047",
+      "ItemName": "Sparkling Damage Peridot +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430048",
+      "ItemName": "Sparkling Damage Jade +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430049",
+      "ItemName": "Sparkling Damage Onyx +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430050",
+      "ItemName": "Sparkling Damage Citrine +27",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430052",
+      "ItemName": "Sparkling Critical Ruby +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430053",
+      "ItemName": "Sparkling Critical Sapphire +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430054",
+      "ItemName": "Sparkling Critical Amethyst +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430055",
+      "ItemName": "Sparkling Critical Peridot +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430056",
+      "ItemName": "Sparkling Critical Jade +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430057",
+      "ItemName": "Sparkling Critical Onyx +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1430058",
+      "ItemName": "Sparkling Critical Citrine +17",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1163661757",
+      "ItemName": "Mass Death Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1313042323",
+      "ItemName": "Mass Fire Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2017171798",
+      "ItemName": "Mass Ice Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1514368819",
+      "ItemName": "Mass Life Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "727496649",
+      "ItemName": "Mass Storm Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2002710598",
+      "ItemName": "Deathspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "429058485",
+      "ItemName": "Dragonspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196898529",
+      "ItemName": "Firespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "811458871",
+      "ItemName": "Icespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196886251",
+      "ItemName": "Lifespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196801772",
+      "ItemName": "Mythspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2068523261",
+      "ItemName": "Spirit Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1997392499",
+      "ItemName": "Stormspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "228491667",
+      "ItemName": "Elemental Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "393337853",
+      "ItemName": "Mega Calm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1756272386",
+      "ItemName": "Mega Distract",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1632444352",
+      "ItemName": "Mega Pacify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "415448413",
+      "ItemName": "Mega Soothe",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1732211405",
+      "ItemName": "Mega Subdue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "36395063",
+      "ItemName": "Mega Taunt",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2021800313",
+      "ItemName": "Mega Tranquilize",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

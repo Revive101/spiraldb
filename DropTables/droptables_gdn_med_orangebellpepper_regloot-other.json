@@ -1,0 +1,43 @@
+{
+  "Name": "GDN_MED_OrangeBellPepper_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_OrangeBellPepper mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220201",
+      "ItemName": "Orange Jalapeno",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220210",
+      "ItemName": "Flaming Jalapeno",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1453001089",
+      "ItemName": "Yellow Fire Elf",
+      "Notes": ""
+    },
+    {
+      "ItemId": "111756214",
+      "ItemName": "Fire Cat",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1486543476",
+      "ItemName": "Fire Bats",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

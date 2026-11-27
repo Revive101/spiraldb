@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_SM_SourFicklePickle_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_SourFicklePickle mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "181098",
+      "ItemName": "Wooden Rake",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473521",
+      "ItemName": "Rotten Candy",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473523",
+      "ItemName": "Misfortune Cookie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473524",
+      "ItemName": "Cry Babies",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537591",
+      "ItemName": "Pollen Bombs",
+      "Notes": ""
+    },
+    {
+      "ItemId": "589099",
+      "ItemName": "Sweet and Sour Chow",
+      "Notes": ""
+    },
+    {
+      "ItemId": "589101",
+      "ItemName": "Hot and Sour Bits",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
