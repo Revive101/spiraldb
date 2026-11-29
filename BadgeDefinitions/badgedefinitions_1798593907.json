@@ -1,6 +1,6 @@
 {
   "Id": 1798593907,
-  "Name": null,
+  "Name": "BossObjective-DM-EmpressFlames-01",
   "DisplayName": "No Pain From Flames",
   "Description": "Defeat Empress of Flames in Graveholm, Darkmoor after Round 4 without removing any DOTs",
   "Title": "Badges_00005943",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-EmpressFlames-Rounds",
+  "Adjectives": [
+    "BossObjective-DM-EmpressFlames-Rounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

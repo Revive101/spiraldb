@@ -1,6 +1,6 @@
 {
   "Id": 275613330,
-  "Name": null,
+  "Name": "KillGummyWorms1",
   "DisplayName": "Gummy Worm Squisher",
   "Description": "Defeat 10 Gummy Worms",
   "Title": "Badges_00003149",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGummyWorms",
+  "Adjectives": [
+    "GummyWorm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1792606678,
-  "Name": null,
+  "Name": "KillRenegadeDruid",
   "DisplayName": "Renegade Wrangler",
   "Description": "Defeat the Renegade Druid in the Wizard City Catacombs",
   "Title": "Badges_00002035",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataRenegadeDruid",
+  "Adjectives": [
+    "CataDruidRenegade"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

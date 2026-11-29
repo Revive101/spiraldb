@@ -1,6 +1,6 @@
 {
   "Id": 1360782841,
-  "Name": null,
+  "Name": "FinishAllCelestiaSideQuests",
   "DisplayName": "Deep Sea Diver",
   "Description": "Complete all side quests in Celestia",
   "Title": "Badges_00003927",
@@ -24,7 +24,292 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-Explorer-C01-001_Complete",
+        "m_displayName": "QuestTitle_3772E",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-MAIN-C02-001_Complete",
+        "m_displayName": "QuestTitle_4BF30",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-INFO-C01-001_Complete",
+        "m_displayName": "QuestTitle_00000235",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-TRAIN-C01-001_Complete",
+        "m_displayName": "QuestTitle_00000221",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-TRAIN-C01-002_Complete",
+        "m_displayName": "QuestTitle_00000224",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-TRAIN-C01-003_Complete",
+        "m_displayName": "QuestTitle_00000225",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CAMP-C03-001_Complete",
+        "m_displayName": "QuestTitle_371B3",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CAMP-C03-003_Complete",
+        "m_displayName": "QuestTitle_00000104",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CAMP-C02-001_Complete",
+        "m_displayName": "QuestTitle_00000096",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CAMP-C05-001_Complete",
+        "m_displayName": "QuestTitle_00000247",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-REALM-C03-002_Complete",
+        "m_displayName": "QuestTitle_00000223",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-DIST-C05-002_Complete",
+        "m_displayName": "QuestTitle_3D8D1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-DIST-C06-001_Complete",
+        "m_displayName": "QuestTitle_4C712",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-DIST-C07-001_Complete",
+        "m_displayName": "QuestTitle_00000244",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-DIST-C04-003_Complete",
+        "m_displayName": "QuestTitle_00000158",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-DIST-C03-002_Complete",
+        "m_displayName": "QuestTitle_00000155",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-LAND-C09-001_Complete",
+        "m_displayName": "QuestTitle_44E05",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-LAND-C06-001_Complete",
+        "m_displayName": "QuestTitle_44DE5",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-LAND-C04-004_Complete",
+        "m_displayName": "QuestTitle_00000065",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-LAND-C08-001_Complete",
+        "m_displayName": "QuestTitle_44E04",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-RIVEN-C04-001_Complete",
+        "m_displayName": "QuestTitle_00000168",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-RIVEN-C07-001_Complete",
+        "m_displayName": "QuestTitle_00000248",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-RIVEN-C05-002_Complete",
+        "m_displayName": "QuestTitle_371ED",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-RIVEN-C06-003_Complete",
+        "m_displayName": "QuestTitle_37232",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-STORM-C02-002_Complete",
+        "m_displayName": "QuestTitle_371EF",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-MOON-C02-001_Complete",
+        "m_displayName": "QuestTitle_3780E",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-SCI-C03-004_Complete",
+        "m_displayName": "QuestTitle_00000124",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CRAB-C07-003_Complete",
+        "m_displayName": "QuestTitle_00000170",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-CRAB-C06-002_Complete",
+        "m_displayName": "QuestTitle_00000144",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-SUN-C02-001_Complete",
+        "m_displayName": "QuestTitle_4EE33",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "CL-SUN-C03-001_Complete",
+        "m_displayName": "QuestTitle_4EE34",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

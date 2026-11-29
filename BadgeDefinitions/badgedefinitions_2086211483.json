@@ -1,6 +1,6 @@
 {
   "Id": 2086211483,
-  "Name": null,
+  "Name": "Challenge-DM-Strigoi-01",
   "DisplayName": "Strigoi Destroyer",
   "Description": "Defeat Count Strigoi in Challenge Mode",
   "Title": "Badges_00005851",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCountStrigoi-Challenge",
+  "Adjectives": [
+    "Count_Strigoi_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

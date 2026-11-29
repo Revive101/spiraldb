@@ -1,6 +1,6 @@
 {
   "Id": 2131408720,
-  "Name": null,
+  "Name": "KillMalus1",
   "DisplayName": "Malus Wrexxus",
   "Description": "Defeat the Malus 15 times",
   "Title": "Badges_00002689",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMalus",
+  "Adjectives": [
+    "Badge_Malus"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

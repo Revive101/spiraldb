@@ -1,6 +1,6 @@
 {
   "Id": 1222931953,
-  "Name": null,
+  "Name": "SoloCopyQhat",
   "DisplayName": "One Against Many",
   "Description": "Solo Copy Qhat in Gutenstadt, Karamelle",
   "Title": "Badges_00002153",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloCopyQhat",
+  "Adjectives": [
+    "SoloCopyQhat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

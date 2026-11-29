@@ -1,6 +1,6 @@
 {
   "Id": 1001306640,
-  "Name": null,
+  "Name": "KillElementals3",
   "DisplayName": "Elementalist",
   "Description": "Defeat 500 Elementals",
   "Title": "Badges_00002812",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillElementals",
+  "Adjectives": [
+    "Elemental"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

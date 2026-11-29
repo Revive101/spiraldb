@@ -1,6 +1,6 @@
 {
   "Id": 1497360573,
-  "Name": null,
+  "Name": "BossObjective-DM-BranchKingQueen-01",
   "DisplayName": "King of Kings",
   "Description": "Defeat Broken Branch King & Queen in the Arcanum with 4 Wizards and defeat the enemy King with your King",
   "Title": "Badges_00005915",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-BranchKingQueen-KingKing",
+  "Adjectives": [
+    "BossObjective-DM-BranchKingQueen-KingKing"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

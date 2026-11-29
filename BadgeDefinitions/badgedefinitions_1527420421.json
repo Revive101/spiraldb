@@ -1,6 +1,6 @@
 {
   "Id": 1527420421,
-  "Name": null,
+  "Name": "Defeat10Filly",
   "DisplayName": "Charm School Graduate",
   "Description": "Defeat 10 Felonious Fillies",
   "Title": "Badges_00002257",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFilly",
+  "Adjectives": [
+    "HG_Filly"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

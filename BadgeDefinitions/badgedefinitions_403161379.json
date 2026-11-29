@@ -1,6 +1,6 @@
 {
   "Id": 403161379,
-  "Name": null,
+  "Name": "KillMarshfellows1",
   "DisplayName": "Harshfellow",
   "Description": "Defeat 10 Marshfellows",
   "Title": "Badges_00003137",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMarshfellows",
+  "Adjectives": [
+    "Marshfellow"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

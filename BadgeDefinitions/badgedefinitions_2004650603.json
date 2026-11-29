@@ -24,7 +24,76 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Balance_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Death_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Fire_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Ice_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Life_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Myth_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AR-CRAFT-004-Storm_Complete",
+        "m_displayName": "QuestTitle_15DDB1",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

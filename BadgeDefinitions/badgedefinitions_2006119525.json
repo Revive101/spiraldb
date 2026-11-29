@@ -1,6 +1,6 @@
 {
   "Id": 2006119525,
-  "Name": null,
+  "Name": "Collect_PowerStars_02",
   "DisplayName": "Star Warrior",
   "Description": "Collect 100 Power Stars in Voracious Void raid",
   "Title": "Badges_00002419",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_PowerStar_Collected",
+  "Adjectives": [
+    "Raid_PowerStar_Collected"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

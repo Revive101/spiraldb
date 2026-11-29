@@ -1,6 +1,6 @@
 {
   "Id": 2034255683,
-  "Name": null,
+  "Name": "Challenge-Rematch-AZ-02",
   "DisplayName": "Made Huac Cry",
   "Description": "Win the Huac Cries Blood rematch in Challenge Mode 35 times",
   "Title": "Badges_00004811",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AZRematch",
+  "Adjectives": [
+    "AZRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 48793670,
-  "Name": null,
+  "Name": "SoloDeepSpawn",
   "DisplayName": "Fellspawn Bane",
   "Description": "Solo the Fellspawn Skeleton Key boss",
   "Title": "Badges_00002065",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloDeepSpawn",
+  "Adjectives": [
+    "SoloDeepSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1100906768,
-  "Name": null,
+  "Name": "BossObjective-DM-MrStone-03",
   "DisplayName": "Petrified Pugilist",
   "Description": "Defeat Mr. Stone in the Arcanum after being turned into a statue",
   "Title": "Badges_00005925",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-MrStone-Statue",
+  "Adjectives": [
+    "BossObjective-DM-MrStone-Statue"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1515077052,
-  "Name": null,
+  "Name": "BossObjective-DM-HierophantD-03",
   "DisplayName": "Elite Cheat-Beat Agent",
   "Description": "Defeat Hierophant of Destruction in Black Lagoon, Darkmoor while never taking damage from a cheat",
   "Title": "Badges_00005977",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-HierophantD-AvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-HierophantD-AvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

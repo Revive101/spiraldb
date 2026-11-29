@@ -1,6 +1,6 @@
 {
   "Id": 75226289,
-  "Name": null,
+  "Name": "KillTUWGauntletBoss",
   "DisplayName": "Waterworks Warrior",
   "Description": "Defeat Sylster Glowstorm in Waterworks",
   "Title": "Badges_00000492",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Glowstorm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

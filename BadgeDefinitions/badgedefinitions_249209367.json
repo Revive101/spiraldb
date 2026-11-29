@@ -1,6 +1,6 @@
 {
   "Id": 249209367,
-  "Name": null,
+  "Name": "BossObjective-DM-McCreary-01",
   "DisplayName": "Angry Pillager",
   "Description": "Defeat Mayor McCreary in Mortal Plain, Darkmoor after defeating at least 9 Angry Villagers",
   "Title": "Badges_00005949",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-McCreary-Waves",
+  "Adjectives": [
+    "BossObjective-DM-McCreary-Waves"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

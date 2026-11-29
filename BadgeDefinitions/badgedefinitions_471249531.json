@@ -1,6 +1,6 @@
 {
   "Id": 471249531,
-  "Name": null,
+  "Name": "KillGoblin2",
   "DisplayName": "Goblin Gobbler",
   "Description": "Defeat 100 Goblins",
   "Title": "Badges_00000504",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGoblin",
+  "Adjectives": [
+    "Goblin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

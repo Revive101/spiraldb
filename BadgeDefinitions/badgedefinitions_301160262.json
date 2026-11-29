@@ -1,6 +1,6 @@
 {
   "Id": 301160262,
-  "Name": null,
+  "Name": "PetGameDropBronze",
   "DisplayName": "Gobbler Drop Hotshot",
   "Description": "Win 25 Gobbler Drop games",
   "Title": "Badges_00003408",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameDrop_GamesCompleted",
+  "Adjectives": [
+    "PetGameDrop_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 557648889,
-  "Name": null,
+  "Name": "KillWhatchamagolems3",
   "DisplayName": "Candy Bane",
   "Description": "Defeat 1000 Whatchamagolems",
   "Title": "Badges_00003168",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWhatchamagolems",
+  "Adjectives": [
+    "Whatchamagolem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

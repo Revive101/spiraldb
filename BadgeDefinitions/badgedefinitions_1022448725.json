@@ -1,6 +1,6 @@
 {
   "Id": 1022448725,
-  "Name": null,
+  "Name": "Raid02_DefeatMobs_02",
   "DisplayName": "Unraveller of Death's Plan",
   "Description": "Defeat 50 non-boss enemies in Crying Sky raid",
   "Title": "Badges_00002540",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid2Mob",
+  "Adjectives": [
+    "Raid2Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

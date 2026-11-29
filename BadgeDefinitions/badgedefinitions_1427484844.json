@@ -1,6 +1,6 @@
 {
   "Id": 1427484844,
-  "Name": null,
+  "Name": "FinishKT",
   "DisplayName": "Master of The Oasis",
   "Description": "Complete all quests in Krokotopia",
   "Title": "Badges_00002842",
@@ -24,7 +24,28 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "FinishAllKrokotopiaSideQuests",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "KT-CRYHub-C01-005_Complete",
+        "m_displayName": "QuestTitle_99CC",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 1100906760,
-  "Name": null,
+  "Name": "BossObjective-DM-MrStone-01",
   "DisplayName": "Stone Loner",
   "Description": "Solo Mr. Stone in the Arcanum",
   "Title": "Badges_00005921",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-MrStone-Solo",
+  "Adjectives": [
+    "BossObjective-DM-MrStone-Solo"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

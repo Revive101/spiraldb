@@ -1,6 +1,6 @@
 {
   "Id": 1746524815,
-  "Name": null,
+  "Name": "SchoolCopyQhat",
   "DisplayName": "Copy Qhat Copier",
   "Description": "Defeat Copy Qhat in Karamelle with 4 Wizards from the same School",
   "Title": "Badges_00002157",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SchoolCopyQhat",
+  "Adjectives": [
+    "SchoolCopyQhat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 854676565,
-  "Name": null,
+  "Name": "Raid05_DefeatMobs_02",
   "DisplayName": "Spirit Reaver",
   "Description": "Defeat 25 non-boss enemies in the Blighted Veil raid",
   "Title": "Badges_00006962",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid5Mob",
+  "Adjectives": [
+    "KillRaid5Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

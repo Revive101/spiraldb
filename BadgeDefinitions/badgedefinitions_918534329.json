@@ -1,6 +1,6 @@
 {
   "Id": 918534329,
-  "Name": null,
+  "Name": "Challenge-Rematch-MS-02",
   "DisplayName": "Oni, I Blew Up the Bosses",
   "Description": "Win the Jade Oni rematch in Challenge Mode 20 times",
   "Title": "Badges_00004766",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MSRematch",
+  "Adjectives": [
+    "MSRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

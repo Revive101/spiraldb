@@ -1,6 +1,6 @@
 {
   "Id": 1095358245,
-  "Name": null,
+  "Name": "Challenge-EM-TitansTrident-01",
   "DisplayName": "Titan Toppler",
   "Description": "Defeat the Storm Titan in Empyrea in Challenge Mode",
   "Title": "Badges_00002554",
@@ -21,10 +21,26 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeTitansTrident",
+  "Adjectives": [
+    "Challenge_Titan_Trident"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
+        "m_itemTemplateID": 1217523,
+        "m_ignoreBankLimit": false,
+        "m_zoneLevelMin": 0,
+        "m_zoneLevelMax": 0,
+        "m_sendLootMessage": false,
+        "m_sourceType": "",
+        "m_requirements": null
+      }
+    ]
+  }
 }

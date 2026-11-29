@@ -1,6 +1,6 @@
 {
   "Id": 1428649316,
-  "Name": null,
+  "Name": "Challenge-DM-Barghest-02",
   "DisplayName": "Flipper of Coins",
   "Description": "Defeat Lord Barghest in Challenge Mode 15 Times",
   "Title": "Badges_00005858",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLordBarghest-Challenge",
+  "Adjectives": [
+    "Lord_Barghest_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

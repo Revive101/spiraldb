@@ -1,6 +1,6 @@
 {
   "Id": 1613001980,
-  "Name": null,
+  "Name": "FinishAllSelenopolisStoryQuests",
   "DisplayName": "Scion of Vengeance",
   "Description": "Complete all story quests in Selenopolis, Krokotopia",
   "Title": "Badges_00005236",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "KT-SELE-MAIN-006_Complete",
+        "m_displayName": "QuestTitle_00002081",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

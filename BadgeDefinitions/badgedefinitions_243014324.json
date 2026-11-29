@@ -1,6 +1,6 @@
 {
   "Id": 243014324,
-  "Name": null,
+  "Name": "Raid_SpeedChestActivate_01",
   "DisplayName": "Fail Forward Faster",
   "Description": "Activate 15 Speed Chests in Voracious Void raid",
   "Title": "Badges_00002432",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_ActivateSpeedChest",
+  "Adjectives": [
+    "Raid_ActivateSpeedChest"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

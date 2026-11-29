@@ -1,6 +1,6 @@
 {
   "Id": 1992215361,
-  "Name": null,
+  "Name": "KillRaptors2",
   "DisplayName": "Dino Trapper",
   "Description": "Defeat 100 Raptors",
   "Title": "Badges_00000973",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaptors",
+  "Adjectives": [
+    "SmokingMirror"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

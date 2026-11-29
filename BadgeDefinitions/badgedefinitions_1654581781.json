@@ -1,6 +1,6 @@
 {
   "Id": 1654581781,
-  "Name": null,
+  "Name": "CompleteNightMireGauntlet-050",
   "DisplayName": "Night Mire End Splitter",
   "Description": "Defeat Mulleted Dr. Neaux in Night Mire Gauntlet 50 times",
   "Title": "Badges_00002505",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NightMireGaunt001",
+  "Adjectives": [
+    "NightMireGaunt001"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

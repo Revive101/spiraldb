@@ -1,6 +1,6 @@
 {
   "Id": 445004610,
-  "Name": null,
+  "Name": "Level10Gardener",
   "DisplayName": "Grandmaster Gardener",
   "Description": "Reach Rank 10 in Gardening",
   "Title": "Badges_00000548",
@@ -24,7 +24,20 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqGardeningLevel, Imcodec.ObjectProperty",
+        "m_numericValue": 10.0,
+        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

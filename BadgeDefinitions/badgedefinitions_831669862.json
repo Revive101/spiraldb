@@ -1,6 +1,6 @@
 {
   "Id": 831669862,
-  "Name": null,
+  "Name": "Raid04_Coins_01",
   "DisplayName": "Kickback Taker-Backer",
   "Description": "Deposit 25 coins into chests in The Ghastly Conspiracy raid",
   "Title": "Badges_00005660",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_DepositCoins",
+  "Adjectives": [
+    "Raid4_DepositCoins"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

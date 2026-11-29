@@ -1,6 +1,6 @@
 {
   "Id": 893727262,
-  "Name": null,
+  "Name": "FinishAllGrizzleheimQuests",
   "DisplayName": "Epic Quester",
   "Description": "Complete all quests in both Grizzleheim and Wintertusk",
   "Title": "Badges_00003902",
@@ -24,7 +24,25 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "FinishGH",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "FinishGH2",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 1895135753,
-  "Name": null,
+  "Name": "GraveyardArena-UnlockAll-01",
   "DisplayName": "Wizard in Disguise",
   "Description": "Unlock all 4 Totems of Transformation",
   "Title": "Badges_00005901",
@@ -24,7 +24,40 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-006_Complete",
+        "m_displayName": "QuestTitle_00002202",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-007_Complete",
+        "m_displayName": "QuestTitle_00002203",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-008_Complete",
+        "m_displayName": "QuestTitle_00002204",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

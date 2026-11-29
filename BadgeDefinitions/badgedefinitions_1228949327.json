@@ -1,6 +1,6 @@
 {
   "Id": 1228949327,
-  "Name": null,
+  "Name": "Challenge-Rematch-MB-02",
   "DisplayName": "Cleaned Meowiarty's Clock",
   "Description": "Win the Meowiarty rematch in Challenge Mode 30 times",
   "Title": "Badges_00004758",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MBRematch",
+  "Adjectives": [
+    "MBRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

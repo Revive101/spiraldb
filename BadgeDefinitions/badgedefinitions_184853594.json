@@ -1,6 +1,6 @@
 {
   "Id": 184853594,
-  "Name": null,
+  "Name": "DefeatRaid01-3",
   "DisplayName": "The Nullifierest",
   "Description": "Defeat the Nullity in Voracious Void raid 50 times",
   "Title": "Badges_00002415",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "FinishRaid01",
+  "Adjectives": [
+    "FinishRaid01"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

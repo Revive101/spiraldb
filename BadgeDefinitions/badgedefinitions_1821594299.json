@@ -1,6 +1,6 @@
 {
   "Id": 1821594299,
-  "Name": null,
+  "Name": "Raid02_FinalBossSpawn_01",
   "DisplayName": "Challenger of Death",
   "Description": "Summon Hunhau in Crying Sky raid",
   "Title": "Badges_00002526",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_FinalBossSpawn",
+  "Adjectives": [
+    "Raid2_FinalBossSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

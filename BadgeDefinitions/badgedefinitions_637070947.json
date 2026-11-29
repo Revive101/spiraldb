@@ -1,6 +1,6 @@
 {
   "Id": 637070947,
-  "Name": null,
+  "Name": "Challenge-AQ-Gladiator-01",
   "DisplayName": "Are You Not Entertained?",
   "Description": "Defeat Gladiator Dimachaerus in Challenge Mode",
   "Title": "Badges_00005706",
@@ -21,10 +21,26 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGladiator-Challenge",
+  "Adjectives": [
+    "KillGladiator-Challenge"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqGlobalRegistryValue, Imcodec.ObjectProperty",
+        "m_entryName": "AQ-Chronicle",
+        "m_numericValue": 1.0,
+        "m_operatorType": "OPERATOR_EQUALS",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

@@ -1,6 +1,6 @@
 {
   "Id": 412806269,
-  "Name": null,
+  "Name": "KillTrash3",
   "DisplayName": "Trash Compactor",
   "Description": "Defeat 100 Trash Monsters",
   "Title": "Badges_00002049",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataTrashMonster",
+  "Adjectives": [
+    "CataTrash"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

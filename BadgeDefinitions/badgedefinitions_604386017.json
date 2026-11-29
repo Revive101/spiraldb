@@ -1,6 +1,6 @@
 {
   "Id": 604386017,
-  "Name": null,
+  "Name": "BG-PVE-CoinClam001",
   "DisplayName": "So Shellfish",
   "Description": "Collect 100 Coin Clams",
   "Title": "Badges_00002081",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "InteractCoinClam",
+  "Adjectives": [
+    "InteractCoinClam"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

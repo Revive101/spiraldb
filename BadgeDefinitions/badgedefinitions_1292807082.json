@@ -1,6 +1,6 @@
 {
   "Id": 1292807082,
-  "Name": null,
+  "Name": "Raid05_DefeatMobs_01",
   "DisplayName": "Spirit Breaker",
   "Description": "Defeat 10 non-boss enemies in the Blighted Veil raid",
   "Title": "Badges_00006960",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid5Mob",
+  "Adjectives": [
+    "KillRaid5Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

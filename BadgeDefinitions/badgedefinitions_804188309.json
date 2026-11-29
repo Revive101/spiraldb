@@ -1,6 +1,6 @@
 {
   "Id": 804188309,
-  "Name": null,
+  "Name": "KillGiants3",
   "DisplayName": "Blood of the Giants",
   "Description": "Defeat 350 Giants",
   "Title": "Badges_00002819",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGiants",
+  "Adjectives": [
+    "Giant"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

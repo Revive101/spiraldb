@@ -1,6 +1,6 @@
 {
   "Id": 1920636099,
-  "Name": null,
+  "Name": "PetGameDanceGold",
   "DisplayName": "Dance Game Star",
   "Description": "Win 100 Pet Dance games",
   "Title": "Badges_00003407",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameDance_GamesCompleted",
+  "Adjectives": [
+    "PetGameDance_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

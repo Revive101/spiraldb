@@ -1,6 +1,6 @@
 {
   "Id": 1734098610,
-  "Name": null,
+  "Name": "Challenge-KM-JudgeVeg-01",
   "DisplayName": "Tried Hard with a Veg-eance",
   "Description": "Defeat Judge Veg in Karamelle in Challenge Mode",
   "Title": "Badges_00006206",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeJudgeVeg",
+  "Adjectives": [
+    "Judge_Veg_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

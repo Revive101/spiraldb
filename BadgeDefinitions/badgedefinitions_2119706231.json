@@ -1,6 +1,6 @@
 {
   "Id": 2119706231,
-  "Name": null,
+  "Name": "Standard-KT-SE-Sunn-01",
   "DisplayName": "Revealed the Sunn",
   "Description": "Defeat Mother Sunn 25 Times",
   "Title": "Badges_00005264",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMotherSunn",
+  "Adjectives": [
+    "Mother_Sunn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

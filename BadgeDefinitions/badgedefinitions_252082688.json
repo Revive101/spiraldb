@@ -1,6 +1,6 @@
 {
   "Id": 252082688,
-  "Name": null,
+  "Name": "BossObjective-DM-Vampires-01",
   "DisplayName": "Packs Heat",
   "Description": "Use a spell with a sun in it against a vampire in Mortal Plain, Darkmoor",
   "Title": "Badges_00005945",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Vampires-Sun",
+  "Adjectives": [
+    "BossObjective-DM-Vampires-Sun"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

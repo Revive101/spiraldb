@@ -1,6 +1,6 @@
 {
   "Id": 1283620256,
-  "Name": null,
+  "Name": "BossObjective-DM-CareBears-01",
   "DisplayName": "Armor of Apathy",
   "Description": "Defeat the Were-Bears Who Care in Howling Lands, Darkmoor after the triple Care Bear Stare",
   "Title": "Badges_00006009",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-CareBears-Sun",
+  "Adjectives": [
+    "BossObjective-DM-CareBears-Sun"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

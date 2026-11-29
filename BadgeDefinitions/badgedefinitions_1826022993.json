@@ -21,10 +21,105 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Steam_Troweller",
+  "Adjectives": [
+    "Steam_Troweller"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSecondarySchool, Imcodec.ObjectProperty",
+        "m_secondarySchool": "Ice",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 7a",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 7b",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 7c",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 7d",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 7e",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+                "m_questName": "KT-WEAVE-ICE-005",
+                "m_goalName": "Goal 8",
+                "m_requiredStatus": "DontCare",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "KT-WEAVE-ICE-005_Complete",
+                "m_displayName": "QuestTitle_1A031F",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 7d",
+        "m_questName": "KT-WEAVE-ICE-005",
+        "m_requirements": null
+      }
+    ]
+  }
 }

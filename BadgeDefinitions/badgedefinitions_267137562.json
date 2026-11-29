@@ -1,6 +1,6 @@
 {
   "Id": 267137562,
-  "Name": null,
+  "Name": "Raid05_Plants_01",
   "DisplayName": "Green Thumb of WOE!",
   "Description": "Plant 25 seeds in the Blighted Veil raid",
   "Title": "Badges_00006958",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid5_PlantSeed",
+  "Adjectives": [
+    "Raid5_PlantSeed"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1694004791,
-  "Name": null,
+  "Name": "Challenge-WL-Freddie-02",
   "DisplayName": "Four, Five, Still Survived",
   "Description": "Defeat Freddie Kroaker in Challenge Mode 50 Times",
   "Title": "Badges_00002662",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFreddie-Challenge",
+  "Adjectives": [
+    "Badge_Freddie_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

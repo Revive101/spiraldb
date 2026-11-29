@@ -1,6 +1,6 @@
 {
   "Id": 1907129248,
-  "Name": null,
+  "Name": "KillWobbegongSharks1",
   "DisplayName": "Wobbegong Whomper",
   "Description": "Defeat 10 Wobbegong Sharks",
   "Title": "Badges_00002619",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWobbegongSharks",
+  "Adjectives": [
+    "Badge_WobbegongSharks"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

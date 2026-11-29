@@ -1,6 +1,6 @@
 {
   "Id": 507616031,
-  "Name": null,
+  "Name": "Standard-DM-Balaur-01",
   "DisplayName": "Bane of Evil",
   "Description": "Defeat Balaur 5 Times",
   "Title": "Badges_00005885",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBalaur",
+  "Adjectives": [
+    "Balaur"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

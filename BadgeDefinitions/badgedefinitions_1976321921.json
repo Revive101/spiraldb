@@ -1,6 +1,6 @@
 {
   "Id": 1976321921,
-  "Name": null,
+  "Name": "BossObjective-DM-Barghest-03",
   "DisplayName": "Big Bad Wolf",
   "Description": "Defeat Lord Barghest in Howling Lands, Darkmoor with his own DOT",
   "Title": "Badges_00005965",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Barghest-DOT",
+  "Adjectives": [
+    "BossObjective-DM-Barghest-DOT"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

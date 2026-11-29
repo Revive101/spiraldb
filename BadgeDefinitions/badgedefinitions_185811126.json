@@ -1,6 +1,6 @@
 {
   "Id": 185811126,
-  "Name": null,
+  "Name": "Defeat100Filly",
   "DisplayName": "Charm School Valedictorian",
   "Description": "Defeat 100 Felonious Fillies",
   "Title": "Badges_00002262",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFilly",
+  "Adjectives": [
+    "HG_Filly"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

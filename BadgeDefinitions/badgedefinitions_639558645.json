@@ -1,6 +1,6 @@
 {
   "Id": 639558645,
-  "Name": null,
+  "Name": "Event-Roberto-SkeleKey",
   "DisplayName": "Roberto Combato",
   "Description": "Defeat Roberto Skeleton Key Boss",
   "Title": "Badges_00004435",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Roberto_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

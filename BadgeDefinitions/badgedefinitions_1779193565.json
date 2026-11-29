@@ -1,6 +1,6 @@
 {
   "Id": 1779193565,
-  "Name": null,
+  "Name": "Raid03_DefeatFinalBoss_02",
   "DisplayName": "Beat the Gamer",
   "Description": "Defeat Divine Cabalist in Cabal's Revenge raid",
   "Title": "Badges_00004867",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_KillFinal2",
+  "Adjectives": [
+    "Raid3_KillFinal2"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

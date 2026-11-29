@@ -1,6 +1,6 @@
 {
   "Id": 214814539,
-  "Name": null,
+  "Name": "FinishLM-WILD-SIDE-004",
   "DisplayName": "Newest Koolakamba",
   "Description": "Help Tosh find his place in the Wildlands, Lemuria",
   "Title": "Badges_00002348",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-WILD-SIDE-004_Complete",
+        "m_displayName": "QuestTitle_17327E",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

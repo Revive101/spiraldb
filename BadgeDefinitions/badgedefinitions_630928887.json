@@ -1,6 +1,6 @@
 {
   "Id": 630928887,
-  "Name": null,
+  "Name": "WayoftheNinjaPig100",
   "DisplayName": "Ninja Sensei",
   "Description": "Complete 100 Way of the Ninja Pig Courses",
   "Title": "Badges_00003400",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameObstacleCourse_GamesCompleted",
+  "Adjectives": [
+    "PetGameObstacleCourse_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

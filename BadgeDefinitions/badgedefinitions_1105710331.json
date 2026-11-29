@@ -1,6 +1,6 @@
 {
   "Id": 1105710331,
-  "Name": null,
+  "Name": "FinishAllDarkmoorSideQuests",
   "DisplayName": "Darksider",
   "Description": "Complete all side quests in Darkmoor",
   "Title": "Badges_00005814",
@@ -24,7 +24,222 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-EXPLORE-001_Complete",
+        "m_displayName": "QuestTitle_00002217",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-EXPLORE-002_Complete",
+        "m_displayName": "QuestTitle_00002206",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-003_Complete",
+        "m_displayName": "QuestTitle_00002184",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-004_Complete",
+        "m_displayName": "QuestTitle_00002188",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-GRAVE-SIDE-009_Complete",
+        "m_displayName": "QuestTitle_00002209",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-MORT-SIDE-002_Complete",
+        "m_displayName": "QuestTitle_1A0104",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+        "m_requirements": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+            "m_requirements": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-BALANCE-180_Complete",
+                "m_displayName": "QuestTitle_00002218",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-DEATH-180_Complete",
+                "m_displayName": "QuestTitle_00002215",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-FIRE-180_Complete",
+                "m_displayName": "QuestTitle_00002216",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-ICE-180_Complete",
+                "m_displayName": "QuestTitle_00002211",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-LIFE-180_Complete",
+                "m_displayName": "QuestTitle_00002189",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-MYTH-180_Complete",
+                "m_displayName": "QuestTitle_00002220",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+                "m_entryName": "DM-SPELL-STORM-180_Complete",
+                "m_displayName": "QuestTitle_00002219",
+                "m_isQuestRegistry": false,
+                "m_questName": "",
+                "m_applyNOT": false,
+                "m_operator": "ROP_OR"
+              }
+            ],
+            "m_applyNOT": false,
+            "m_operator": "ROP_AND"
+          }
+        ],
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "GraveyardArena-UnlockAll-01",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-MORT-SIDE-003_Complete",
+        "m_displayName": "QuestTitle_00002194",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-HOWL-SIDE-001_Complete",
+        "m_displayName": "QuestTitle_18C968",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-HOWL-SIDE-003_Complete",
+        "m_displayName": "QuestTitle_00002186",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-SIDE-001_Complete",
+        "m_displayName": "QuestTitle_00002151",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-SIDE-002_Complete",
+        "m_displayName": "QuestTitle_00002212",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-OUT-SIDE-003_Complete",
+        "m_displayName": "QuestTitle_00002213",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-BLACK-SIDE-001_Complete",
+        "m_displayName": "QuestTitle_00002207",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "DM-CAST-SIDE-001_Complete",
+        "m_displayName": "QuestTitle_00002153",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

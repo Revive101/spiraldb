@@ -1,6 +1,6 @@
 {
   "Id": 2145965690,
-  "Name": null,
+  "Name": "KillCats2",
   "DisplayName": "Cat Herder",
   "Description": "Defeat 250 Cats",
   "Title": "Badges_00002879",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCats",
+  "Adjectives": [
+    "Cat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

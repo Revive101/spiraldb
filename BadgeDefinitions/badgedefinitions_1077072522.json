@@ -1,6 +1,6 @@
 {
   "Id": 1077072522,
-  "Name": null,
+  "Name": "KillMegrims3",
   "DisplayName": "Megrim Fandango",
   "Description": "Defeat 500 Megrim",
   "Title": "Badges_00002477",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMegrim",
+  "Adjectives": [
+    "Badge_Megrim"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

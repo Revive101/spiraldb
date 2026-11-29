@@ -1,6 +1,6 @@
 {
   "Id": 29783817,
-  "Name": null,
+  "Name": "BossObjective-DM-Beast-02",
   "DisplayName": "One Against One Million",
   "Description": "Solo Beast With A Million Eyes in Mortal Plain, Darkmoor without failing to counter",
   "Title": "Badges_00006001",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Beast-SoloAvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-Beast-SoloAvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

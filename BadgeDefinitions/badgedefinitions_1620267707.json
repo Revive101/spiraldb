@@ -1,6 +1,6 @@
 {
   "Id": 1620267707,
-  "Name": null,
+  "Name": "Raid04_FinalBossSpawn_01",
   "DisplayName": "Found Whodunnit",
   "Description": "Take down the final gate to access Mr. Ghastly in The Ghastly Conspiracy raid",
   "Title": "Badges_00005638",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_FinalBossSpawn",
+  "Adjectives": [
+    "Raid4_FinalBossSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

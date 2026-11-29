@@ -1,6 +1,6 @@
 {
   "Id": 125692691,
-  "Name": null,
+  "Name": "Event-Meowiarty-Ultra1",
   "DisplayName": "Gumshoe",
   "Description": "Defeat Ultra Dungeon Meowiarty",
   "Title": "Badges_00001428",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "UltraDungeon_Meowiarty",
+  "Adjectives": [
+    "Meowiarty_Ultra"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

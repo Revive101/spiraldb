@@ -1,6 +1,6 @@
 {
   "Id": 153228328,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Sunn-01",
   "DisplayName": "Sunn Razer",
   "Description": "Defeat Mother Sunn in Challenge Mode",
   "Title": "Badges_00005267",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMotherSunn-Challenge",
+  "Adjectives": [
+    "Mother_Sunn_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1921824665,
-  "Name": null,
+  "Name": "Challenge-DM-HierophantD-02",
   "DisplayName": "Broke All the Wands",
   "Description": "Defeat Hierophant of Destruction in Challenge Mode 35 Times",
   "Title": "Badges_00005882",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHierophantOfDestruction-Challenge",
+  "Adjectives": [
+    "Hierophant_of_Destruction_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

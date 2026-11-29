@@ -1,6 +1,6 @@
 {
   "Id": 1968081424,
-  "Name": null,
+  "Name": "NoCastJamburglar",
   "DisplayName": "Drawless Victory",
   "Description": "Defeat Jamburglar in Karamelle without casting Damage Spells",
   "Title": "Badges_00002161",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NoCastJamburglar",
+  "Adjectives": [
+    "NoCastJamburglar"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 812318614,
-  "Name": null,
+  "Name": "KillFroudling1",
   "DisplayName": "Presser of Froudlings",
   "Description": "Defeat 50 Froudlings",
   "Title": "Badges_00000563",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFroudlings",
+  "Adjectives": [
+    "Froudling"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

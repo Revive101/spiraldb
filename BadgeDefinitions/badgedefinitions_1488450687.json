@@ -1,6 +1,6 @@
 {
   "Id": 1488450687,
-  "Name": null,
+  "Name": "Fishing-15",
   "DisplayName": "Medal Catcher",
   "Description": "Earn a medal in a Fish Tournament",
   "Title": "Badges_00003321",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "FishingTournamentWinner",
+  "Adjectives": [
+    "FishingTournamentWinner"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

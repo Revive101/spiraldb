@@ -1,6 +1,6 @@
 {
   "Id": 544812646,
-  "Name": null,
+  "Name": "KillDevourer",
   "DisplayName": "The Undevoured",
   "Description": "Defeat the Devourer in the Wizard City Catacombs",
   "Title": "Badges_00002039",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataDevourer",
+  "Adjectives": [
+    "CataDevourerBoss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

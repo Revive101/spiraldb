@@ -1,6 +1,6 @@
 {
   "Id": 434812917,
-  "Name": null,
+  "Name": "KillCrabs1",
   "DisplayName": "Crab Chaser",
   "Description": "Defeat 50 Crabs",
   "Title": "Badges_00000454",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCrabs",
+  "Adjectives": [
+    "Crab"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

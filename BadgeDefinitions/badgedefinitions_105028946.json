@@ -1,6 +1,6 @@
 {
   "Id": 105028946,
-  "Name": null,
+  "Name": "Raid03_Rope_01",
   "DisplayName": "Trebushooter",
   "Description": "Deposit 50 rope to repair catapults in Cabal's Revenge raid",
   "Title": "Badges_00004860",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_Rope",
+  "Adjectives": [
+    "Raid3_Rope"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

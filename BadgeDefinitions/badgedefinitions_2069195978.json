@@ -1,6 +1,6 @@
 {
   "Id": 2069195978,
-  "Name": null,
+  "Name": "KillScholomari3",
   "DisplayName": "Scholomari Scourge",
   "Description": "Defeat 250 Scholomari",
   "Title": "Badges_00005844",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillScholomari",
+  "Adjectives": [
+    "Scholomari"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

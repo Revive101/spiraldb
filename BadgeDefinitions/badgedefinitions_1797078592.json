@@ -1,6 +1,6 @@
 {
   "Id": 1797078592,
-  "Name": null,
+  "Name": "KillStoker",
   "DisplayName": "Machine Master",
   "Description": "Defeat Stoker in Kensington Park, Marleybone",
   "Title": "Badges_00002894",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillStoker",
+  "Adjectives": [
+    "Stoker"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

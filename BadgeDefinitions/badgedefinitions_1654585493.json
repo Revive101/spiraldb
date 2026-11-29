@@ -1,6 +1,6 @@
 {
   "Id": 1654585493,
-  "Name": null,
+  "Name": "CompleteNightMireGauntlet-001",
   "DisplayName": "Night Mire Hair Tamer",
   "Description": "Complete the Night Mire Housing Gauntlet",
   "Title": "Badges_00002503",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NightMireGaunt001",
+  "Adjectives": [
+    "NightMireGaunt001"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

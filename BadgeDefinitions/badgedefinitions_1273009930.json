@@ -1,6 +1,6 @@
 {
   "Id": 1273009930,
-  "Name": null,
+  "Name": "Raid02_AllBosses_01",
   "DisplayName": "Gatekeeper of the Apocalypse",
   "Description": "Defeat Hunhau, Xibalba Elemental, and Voice of Death in a single raid",
   "Title": "Badges_00002530",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_AllBosses",
+  "Adjectives": [
+    "Raid2_AllBosses"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

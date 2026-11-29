@@ -1,6 +1,6 @@
 {
   "Id": 1364014114,
-  "Name": null,
+  "Name": "KillViggor",
   "DisplayName": "Memory Eraser",
   "Description": "Dispel Prince Viggor's cursed memory in Wizard City Catacombs",
   "Title": "Badges_00002031",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataViggor",
+  "Adjectives": [
+    "CataVigorBoss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

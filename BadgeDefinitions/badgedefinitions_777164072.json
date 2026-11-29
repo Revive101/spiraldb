@@ -1,6 +1,6 @@
 {
   "Id": 777164072,
-  "Name": null,
+  "Name": "KillKrokosphinx-03",
   "DisplayName": "Mark of the Krokosphinx",
   "Description": "Defeat Krokosphinx in the Marketplace of Ideas",
   "Title": "Badges_00005292",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKrokosphinx03",
+  "Adjectives": [
+    "Krokosphinx_03"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

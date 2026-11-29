@@ -1,6 +1,6 @@
 {
   "Id": 561482768,
-  "Name": null,
+  "Name": "Team5000",
   "DisplayName": "Team MVP",
   "Description": "Use \"Join a Team\" kiosk in Olde Town to help 5000 teams",
   "Title": "Badges_00002059",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TeamHelper",
+  "Adjectives": [
+    "TeamHelper"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

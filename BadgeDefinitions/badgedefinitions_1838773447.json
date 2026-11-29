@@ -1,6 +1,6 @@
 {
   "Id": 1838773447,
-  "Name": null,
+  "Name": "KillKrokopatra",
   "DisplayName": "Hero of Krokotopia",
   "Description": "Defeat Krokopatra in Krokotopia",
   "Title": "Badges_00002830",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKrokopatra",
+  "Adjectives": [
+    "Krokopatra"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

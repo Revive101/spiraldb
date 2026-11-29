@@ -1,6 +1,6 @@
 {
   "Id": 539581276,
-  "Name": null,
+  "Name": "Raid03_Win_03",
   "DisplayName": "Who's the Divine Cabalist Now?",
   "Description": "Defeat Personal Daemon & Divine Cabalist in Cabal's Revenge raid 25 times",
   "Title": "Badges_00004838",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_Win",
+  "Adjectives": [
+    "Raid3_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

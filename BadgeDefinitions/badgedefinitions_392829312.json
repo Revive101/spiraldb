@@ -1,6 +1,6 @@
 {
   "Id": 392829312,
-  "Name": null,
+  "Name": "WardQuakeCharmer",
   "DisplayName": "Quake-Proof",
   "Description": "Defeat Quake Charmer in Karamelle with each Wizard having a Ward at the end of every round",
   "Title": "Badges_00002169",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "WardQuakeCharmer",
+  "Adjectives": [
+    "WardQuakeCharmer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

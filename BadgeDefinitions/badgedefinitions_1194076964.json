@@ -1,6 +1,6 @@
 {
   "Id": 1194076964,
-  "Name": null,
+  "Name": "KillBananaSpider2",
   "DisplayName": "Banana-Fana-Pro",
   "Description": "Defeat 100 Banana Spiders",
   "Title": "Badges_00002482",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBananaSpiders",
+  "Adjectives": [
+    "Badge_BananaSpider"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

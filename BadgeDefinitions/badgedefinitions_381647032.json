@@ -1,6 +1,6 @@
 {
   "Id": 381647032,
-  "Name": null,
+  "Name": "Challenge-Rematch-EM-01",
   "DisplayName": "Eye of the Storm",
   "Description": "Win the Storm Titan rematch in Challenge Mode",
   "Title": "Badges_00005590",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "EMRematch",
+  "Adjectives": [
+    "EMRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

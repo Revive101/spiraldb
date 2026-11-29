@@ -1,6 +1,6 @@
 {
   "Id": 535587568,
-  "Name": null,
+  "Name": "KillHumango3",
   "DisplayName": "Humango Mulcher",
   "Description": "Defeat 1000 Humango",
   "Title": "Badges_00002370",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHumango",
+  "Adjectives": [
+    "Badge_Humango"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

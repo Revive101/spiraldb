@@ -1,6 +1,6 @@
 {
   "Id": 891511371,
-  "Name": null,
+  "Name": "PetCollecting-002",
   "DisplayName": "Rookie Pet Owner",
   "Description": "Collect 10 unique pets",
   "Title": "Badges_00001688",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetTomePet",
+  "Adjectives": [
+    "PetTomePet"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

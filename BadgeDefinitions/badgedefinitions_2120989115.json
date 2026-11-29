@@ -1,6 +1,6 @@
 {
   "Id": 2120989115,
-  "Name": null,
+  "Name": "KillDropBears3",
   "DisplayName": "Dropped All the Bears",
   "Description": "Defeat 500 Drop Bears",
   "Title": "Badges_00002645",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDropBears",
+  "Adjectives": [
+    "Badge_DropBears"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

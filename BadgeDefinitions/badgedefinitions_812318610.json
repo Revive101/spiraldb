@@ -1,6 +1,6 @@
 {
   "Id": 812318610,
-  "Name": null,
+  "Name": "KillFroudling3",
   "DisplayName": "Cold Iron Warrior",
   "Description": "Defeat 200 Froudlings",
   "Title": "Badges_00000569",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFroudlings",
+  "Adjectives": [
+    "Froudling"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

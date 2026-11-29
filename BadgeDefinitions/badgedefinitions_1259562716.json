@@ -1,6 +1,6 @@
 {
   "Id": 1259562716,
-  "Name": null,
+  "Name": "FinishLM-HEAP-MAIN-013",
   "DisplayName": "Spiral's Greatest Detective",
   "Description": "Complete quest: \"Peace Meal\" in Lemuria",
   "Title": "Badges_00002338",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-HEAP-MAIN-013_Complete",
+        "m_displayName": "QuestTitle_174436",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

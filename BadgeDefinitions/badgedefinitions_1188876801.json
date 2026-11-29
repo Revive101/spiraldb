@@ -21,10 +21,22 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Royal_GurnardLifeWeave",
+  "Adjectives": [
+    "Royal_Gurnard"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 7b",
+        "m_questName": "KT-WEAVE-LIFE-002",
+        "m_requirements": null
+      }
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "Id": 1516454147,
-  "Name": null,
+  "Name": "HighHPDeepSpawn",
   "DisplayName": "Fellspawn's Nightmare",
   "Description": "All Wizards retain high HP against Fellspawn Skeleton Key boss",
   "Title": "Badges_00002072",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "HighHPDeepSpawn",
+  "Adjectives": [
+    "HighHPDeepSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

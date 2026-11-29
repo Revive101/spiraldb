@@ -1,6 +1,6 @@
 {
   "Id": 1052290115,
-  "Name": null,
+  "Name": "KillElephants1",
   "DisplayName": "Elephant Tracker",
   "Description": "Defeat 50 Elephants",
   "Title": "Badges_00000534",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillElephants",
+  "Adjectives": [
+    "Elephant"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

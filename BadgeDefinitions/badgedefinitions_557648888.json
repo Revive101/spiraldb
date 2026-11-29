@@ -1,6 +1,6 @@
 {
   "Id": 557648888,
-  "Name": null,
+  "Name": "KillWhatchamagolems1",
   "DisplayName": "Candy Striker",
   "Description": "Defeat 10 Whatchamagolems",
   "Title": "Badges_00003163",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWhatchamagolems",
+  "Adjectives": [
+    "Whatchamagolem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

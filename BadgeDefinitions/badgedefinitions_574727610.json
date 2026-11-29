@@ -1,6 +1,6 @@
 {
   "Id": 574727610,
-  "Name": null,
+  "Name": "KillYoukai",
   "DisplayName": "Sword Saint",
   "Description": "Defeat Youkai in MooShu",
   "Title": "Badges_00002922",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillYoukai",
+  "Adjectives": [
+    "Youkai"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

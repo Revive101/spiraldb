@@ -1,6 +1,6 @@
 {
   "Id": 1014704315,
-  "Name": null,
+  "Name": "BossObjective-DM-DeathCard-01",
   "DisplayName": "Defeated Death",
   "Description": "Defeat Death Card in Outsiders Camp, Darkmoor without using the given spell",
   "Title": "Badges_00005935",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-DeathCard-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-DeathCard-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

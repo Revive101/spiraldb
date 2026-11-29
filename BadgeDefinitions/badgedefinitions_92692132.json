@@ -1,6 +1,6 @@
 {
   "Id": 92692132,
-  "Name": null,
+  "Name": "DefeatBelloq",
   "DisplayName": "Always Besting Belloq",
   "Description": "Defeat Belloq in the Hidden Temple Gauntlet",
   "Title": "Badges_00006188",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Belloq_SIT",
+  "Adjectives": [
+    "Belloq_SIT"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

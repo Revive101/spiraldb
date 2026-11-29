@@ -1,6 +1,6 @@
 {
   "Id": 1236924127,
-  "Name": null,
+  "Name": "BossObjective-DM-EmperorCard-01",
   "DisplayName": "Emperor Superior",
   "Description": "Defeat The Emperor Card in Outsiders Camp, Darkmoor without using the given spell",
   "Title": "Badges_00005927",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-EmperorCard-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-EmperorCard-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

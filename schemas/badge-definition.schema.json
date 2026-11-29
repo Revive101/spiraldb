@@ -68,13 +68,22 @@
       "type": "integer"
     },
     "RewardLootTable": {
-      "type": "null"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "OvercountLootTable": {
-      "type": "null"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "RegistryName": {
-      "type": "null"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "Adjectives": {
       "type": "array",
@@ -86,13 +95,19 @@
       "type": "boolean"
     },
     "Requirements": {
-      "type": "null"
+      "type": [
+        "object",
+        "null"
+      ]
     },
     "RequiredAutoAddBadges": {
       "type": "array"
     },
     "CompleteResults": {
-      "type": "null"
+      "type": [
+        "object",
+        "null"
+      ]
     }
   },
   "required": [

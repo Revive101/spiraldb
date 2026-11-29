@@ -1,6 +1,6 @@
 {
   "Id": 1169437947,
-  "Name": null,
+  "Name": "GraveyardArena-Win-Werewolf-01",
   "DisplayName": "Warrior of the Coin",
   "Description": "Win a fight in the Graveyard Arena in Graveholm, Darkmoor as the Werewolf Transformation",
   "Title": "Badges_00005907",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "GraveyardArena-Werewolf",
+  "Adjectives": [
+    "GraveyardArena-Werewolf"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

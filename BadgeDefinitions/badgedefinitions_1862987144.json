@@ -1,6 +1,6 @@
 {
   "Id": 1862987144,
-  "Name": null,
+  "Name": "KillMilli3",
   "DisplayName": "Centipede Stalker",
   "Description": "Defeat 200 Centipedes",
   "Title": "Badges_00002971",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMilli",
+  "Adjectives": [
+    "Millipede"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

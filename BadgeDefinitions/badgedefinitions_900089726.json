@@ -1,6 +1,6 @@
 {
   "Id": 900089726,
-  "Name": null,
+  "Name": "BossObjective-DM-AhkTo-02",
   "DisplayName": "Sentinulled Ahk'To",
   "Description": "Defeat Commander Ahk'To in Graveholm, Darkmoor while she's in Sentinel form",
   "Title": "Badges_00005939",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-AhkTo-HitThrough",
+  "Adjectives": [
+    "BossObjective-DM-AhkTo-HitThrough"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

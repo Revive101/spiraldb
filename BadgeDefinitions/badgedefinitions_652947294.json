@@ -1,6 +1,6 @@
 {
   "Id": 652947294,
-  "Name": null,
+  "Name": "KillLightbane",
   "DisplayName": "Main Lightbane Bane",
   "Description": "Defeat General Lightbane Skeleton Key Boss",
   "Title": "Badges_00003394",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "General_Lightbane"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

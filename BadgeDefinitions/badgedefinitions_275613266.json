@@ -1,6 +1,6 @@
 {
   "Id": 275613266,
-  "Name": null,
+  "Name": "KillGummyWorms2",
   "DisplayName": "Gummy Worm Smoosher",
   "Description": "Defeat 100 Gummy Worms",
   "Title": "Badges_00003152",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGummyWorms",
+  "Adjectives": [
+    "GummyWorm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

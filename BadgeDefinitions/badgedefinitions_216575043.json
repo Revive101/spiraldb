@@ -1,6 +1,6 @@
 {
   "Id": 216575043,
-  "Name": null,
+  "Name": "BossObjective-DM-Sanderson-03",
   "DisplayName": "Scared Late",
   "Description": "Defeat the Sanderson Sisters in Graveholm, Darkmoor by defeating Sister Scara last",
   "Title": "Badges_00006031",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Sanderson-Order",
+  "Adjectives": [
+    "BossObjective-DM-Sanderson-Order"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

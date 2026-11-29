@@ -1,6 +1,6 @@
 {
   "Id": 357864114,
-  "Name": null,
+  "Name": "Raid04_Folders_01",
   "DisplayName": "Built a Case",
   "Description": "Give Dog Tracy 25 evidence folders in The Ghastly Conspiracy raid",
   "Title": "Badges_00005668",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_Folders",
+  "Adjectives": [
+    "Raid4_Folders"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

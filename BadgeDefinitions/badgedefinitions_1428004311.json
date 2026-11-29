@@ -1,6 +1,6 @@
 {
   "Id": 1428004311,
-  "Name": null,
+  "Name": "CompleteRPGGauntlet-01",
   "DisplayName": "Beat the Lich, Became a Legend",
   "Description": "Defeat King Avernus in the Liches & Legends Gauntlet",
   "Title": "Badges_00005477",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KingAvernus",
+  "Adjectives": [
+    "KingAvernus"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

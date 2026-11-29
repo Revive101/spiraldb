@@ -1,6 +1,6 @@
 {
   "Id": 1510882748,
-  "Name": null,
+  "Name": "BossObjective-DM-HierophantD-02",
   "DisplayName": "Hierophant of Decastruction",
   "Description": "Defeat Hierophant of Destruction in Black Lagoon, Darkmoor with all combatants present through round 10",
   "Title": "Badges_00005975",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-HierophantD-Rounds",
+  "Adjectives": [
+    "BossObjective-DM-HierophantD-Rounds"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

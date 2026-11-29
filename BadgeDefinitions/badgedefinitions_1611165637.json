@@ -1,6 +1,6 @@
 {
   "Id": 1611165637,
-  "Name": null,
+  "Name": "BG-PVE-TimeClock001",
   "DisplayName": "Clock Puppet",
   "Description": "Collect 100 Clockfather Flowers",
   "Title": "Badges_00002211",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "InteractClockFather",
+  "Adjectives": [
+    "InteractClockFather"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

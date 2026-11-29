@@ -1,6 +1,6 @@
 {
   "Id": 908512615,
-  "Name": null,
+  "Name": "KillVampires2",
   "DisplayName": "Vampire Slayer",
   "Description": "Defeat 100 Vampries",
   "Title": "Badges_00005828",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillVampires",
+  "Adjectives": [
+    "Vampire"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

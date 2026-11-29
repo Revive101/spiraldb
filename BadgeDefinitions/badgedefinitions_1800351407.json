@@ -1,6 +1,6 @@
 {
   "Id": 1800351407,
-  "Name": null,
+  "Name": "KillMustacheBird2",
   "DisplayName": "Falcon Stylist",
   "Description": "Defeat 100 Follicle Falcons",
   "Title": "Badges_00002479",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMustache",
+  "Adjectives": [
+    "Badge_Mustache"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

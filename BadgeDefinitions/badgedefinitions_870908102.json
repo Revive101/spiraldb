@@ -1,6 +1,6 @@
 {
   "Id": 870908102,
-  "Name": null,
+  "Name": "Raid05_Wisps_01",
   "DisplayName": "Essential",
   "Description": "Collect 250 essence in the Blighted Veil raid",
   "Title": "Badges_00006956",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid5_CollectWisp",
+  "Adjectives": [
+    "Raid5_CollectWisp"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

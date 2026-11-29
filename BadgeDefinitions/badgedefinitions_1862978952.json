@@ -1,6 +1,6 @@
 {
   "Id": 1862978952,
-  "Name": null,
+  "Name": "KillMilli2",
   "DisplayName": "Hundred Legger Breaker",
   "Description": "Defeat 100 Centipedes",
   "Title": "Badges_00002969",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMilli",
+  "Adjectives": [
+    "Millipede"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

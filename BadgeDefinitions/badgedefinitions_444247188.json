@@ -1,6 +1,6 @@
 {
   "Id": 444247188,
-  "Name": null,
+  "Name": "Standard-DM-HierophantD-01",
   "DisplayName": "Hierophant Destructor",
   "Description": "Defeat Hierophant of Destruction 10 Times",
   "Title": "Badges_00005877",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHierophantOfDestruction",
+  "Adjectives": [
+    "Hierophant_of_Destruction"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

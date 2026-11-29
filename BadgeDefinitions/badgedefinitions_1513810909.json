@@ -1,6 +1,6 @@
 {
   "Id": 1513810909,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Tree-01",
   "DisplayName": "Lived Tree... or Died",
   "Description": "Defeat The Taking Tree in Challenge Mode",
   "Title": "Badges_00005259",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTakingTree-Challenge",
+  "Adjectives": [
+    "Taking_Tree_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

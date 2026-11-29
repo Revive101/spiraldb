@@ -1,6 +1,6 @@
 {
   "Id": 916891742,
-  "Name": null,
+  "Name": "Raid02_Dance_01",
   "DisplayName": "Death Drummer",
   "Description": "Use 50 Ixta Drums in Crying Sky Raid",
   "Title": "Badges_00002546",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_DrumStep",
+  "Adjectives": [
+    "Raid2_DrumStep"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

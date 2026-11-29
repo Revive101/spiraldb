@@ -1,6 +1,6 @@
 {
   "Id": 2130237050,
-  "Name": null,
+  "Name": "KillRats2",
   "DisplayName": "Rat Trapper",
   "Description": "Defeat 100 Rats",
   "Title": "Badges_00002886",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRats",
+  "Adjectives": [
+    "Rat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

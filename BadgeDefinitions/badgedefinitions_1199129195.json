@@ -1,6 +1,6 @@
 {
   "Id": 1199129195,
-  "Name": null,
+  "Name": "KillBullGangsters3",
   "DisplayName": "Gangbuster",
   "Description": "Defeat 1000 Bull Gangsters",
   "Title": "Badges_00002364",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "killbullGang",
+  "Adjectives": [
+    "Badge_BullGang"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

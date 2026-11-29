@@ -1,6 +1,6 @@
 {
   "Id": 41205267,
-  "Name": null,
+  "Name": "Defeat100Roaster",
   "DisplayName": "Roaster with the Moster",
   "Description": "Defeat 100 Rooster's Roasters",
   "Title": "Badges_00002260",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRoaster",
+  "Adjectives": [
+    "HG_Roaster"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

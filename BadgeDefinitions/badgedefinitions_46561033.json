@@ -1,6 +1,6 @@
 {
   "Id": 46561033,
-  "Name": null,
+  "Name": "BossObjective-DM-Beast-01",
   "DisplayName": "Eyed Hard With a Vengeance",
   "Description": "Defeat Beast With A Million Eyes in Mortal Plain, Darkmoor without failing to counter",
   "Title": "Badges_00005999",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Beast-AvoidCheat",
+  "Adjectives": [
+    "BossObjective-DM-Beast-AvoidCheat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1357203560,
-  "Name": null,
+  "Name": "KillLions1",
   "DisplayName": "Lion Leaper",
   "Description": "Defeat 50 Lions",
   "Title": "Badges_00000525",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLions",
+  "Adjectives": [
+    "Lion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

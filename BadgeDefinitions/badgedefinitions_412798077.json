@@ -1,6 +1,6 @@
 {
   "Id": 412798077,
-  "Name": null,
+  "Name": "KillTrash2",
   "DisplayName": "Trash Collector",
   "Description": "Defeat 50 Trash Monsters",
   "Title": "Badges_00002047",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CataTrashMonster",
+  "Adjectives": [
+    "CataTrash"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1046048390,
-  "Name": null,
+  "Name": "KillSeaLions2",
   "DisplayName": "Sea Lion Herder",
   "Description": "Defeat 100 Sea Lions",
   "Title": "Badges_00003062",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSeaLions",
+  "Adjectives": [
+    "Sealion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

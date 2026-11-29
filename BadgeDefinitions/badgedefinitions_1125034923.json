@@ -1,6 +1,6 @@
 {
   "Id": 1125034923,
-  "Name": null,
+  "Name": "Raid02_DefeatMobs_03",
   "DisplayName": "Destroyer of Death's Plan",
   "Description": "Defeat 100 non-boss enemies in Crying Sky raid",
   "Title": "Badges_00002541",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRaid2Mob",
+  "Adjectives": [
+    "Raid2Mob"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 892080814,
-  "Name": null,
+  "Name": "Raid_MisfortuneCollect_01",
   "DisplayName": "Soldier of Misfortune",
   "Description": "Collect 10 Wisps of Misfortune in Voracious Void raid",
   "Title": "Badges_00002428",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MisfortuneAdded_01",
+  "Adjectives": [
+    "MisfortuneAdded_01"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

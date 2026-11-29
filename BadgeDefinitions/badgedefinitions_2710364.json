@@ -1,6 +1,6 @@
 {
   "Id": 2710364,
-  "Name": null,
+  "Name": "Raid03_Win_01",
   "DisplayName": "Prospered Against the Cheater",
   "Description": "Defeat Personal Daemon & Divine Cabalist in Cabal's Revenge raid",
   "Title": "Badges_00004833",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid3_Win",
+  "Adjectives": [
+    "Raid3_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

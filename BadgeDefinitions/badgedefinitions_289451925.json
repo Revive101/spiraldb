@@ -1,6 +1,6 @@
 {
   "Id": 289451925,
-  "Name": null,
+  "Name": "BossObjective-DM-Magician-01",
   "DisplayName": "Faced the Darkness",
   "Description": "Defeat Shadow Self Magician in Black Lagoon, Darkmoor by swapping all overtimes manually",
   "Title": "Badges_00005969",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Magician-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-Magician-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

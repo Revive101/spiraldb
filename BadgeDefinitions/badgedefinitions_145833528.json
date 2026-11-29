@@ -1,6 +1,6 @@
 {
   "Id": 145833528,
-  "Name": null,
+  "Name": "KillManders2",
   "DisplayName": "Mander Malefactor",
   "Description": "Defeat 100 Manders",
   "Title": "Badges_00005252",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillManders",
+  "Adjectives": [
+    "Mander"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

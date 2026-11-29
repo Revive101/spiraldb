@@ -1,6 +1,6 @@
 {
   "Id": 1488434303,
-  "Name": null,
+  "Name": "Fishing-17",
   "DisplayName": "Clutch Catcher",
   "Description": "Catch 25 'Catch of the Day' fish",
   "Title": "Badges_00003327",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CatchOfTheDayCaught",
+  "Adjectives": [
+    "CatchOfTheDayCaught"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

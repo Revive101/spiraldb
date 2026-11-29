@@ -1,6 +1,6 @@
 {
   "Id": 1684013666,
-  "Name": null,
+  "Name": "Event-StayPuffed-SkeleKey",
   "DisplayName": "Crossed the Streams",
   "Description": "Defeat Stay-Puffed Marshfellow Skeleton Key Boss",
   "Title": "Badges_00004460",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Marshfellow_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

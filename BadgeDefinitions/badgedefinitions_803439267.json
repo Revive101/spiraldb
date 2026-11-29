@@ -1,6 +1,6 @@
 {
   "Id": 803439267,
-  "Name": null,
+  "Name": "Defeat50Ravens",
   "DisplayName": "Bird Watcher",
   "Description": "Defeat 50 Ravens",
   "Title": "Badges_00000475",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRavens",
+  "Adjectives": [
+    "Raven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

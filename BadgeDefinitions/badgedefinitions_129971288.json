@@ -1,6 +1,6 @@
 {
   "Id": 129971288,
-  "Name": null,
+  "Name": "PetGameCannonBronze",
   "DisplayName": "Cannon Game Hotshot",
   "Description": "Win 25 Pet Cannon games",
   "Title": "Badges_00003417",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameCannon_GamesCompleted",
+  "Adjectives": [
+    "PetGameCannon_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

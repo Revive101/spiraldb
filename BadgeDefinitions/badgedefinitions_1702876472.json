@@ -1,6 +1,6 @@
 {
   "Id": 1702876472,
-  "Name": null,
+  "Name": "KillDrownedDan",
   "DisplayName": "Undead Pirate's Scourge",
   "Description": "Defeat Drowned Dan Skeleton Key Boss",
   "Title": "Badges_00003392",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Drowned_Dan"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

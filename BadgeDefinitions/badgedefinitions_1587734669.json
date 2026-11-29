@@ -1,6 +1,6 @@
 {
   "Id": 1587734669,
-  "Name": null,
+  "Name": "FinishLM-URSAI-MAIN-009",
   "DisplayName": "vs. the Volcano",
   "Description": "Complete quest: \"Bald-Faced Truth\" in Lemuria",
   "Title": "Badges_00002330",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-URSAI-MAIN-009_Complete",
+        "m_displayName": "QuestTitle_17321A",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

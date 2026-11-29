@@ -1,6 +1,6 @@
 {
   "Id": 932762998,
-  "Name": null,
+  "Name": "KillDeer1",
   "DisplayName": "Weirwood Walker",
   "Description": "Defeat 50 Deer",
   "Title": "Badges_00000554",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDeer",
+  "Adjectives": [
+    "DeerKnight"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

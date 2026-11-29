@@ -1,6 +1,6 @@
 {
   "Id": 141513104,
-  "Name": null,
+  "Name": "SoloJamburglar",
   "DisplayName": "Took A Bite Out of Crime",
   "Description": "Solo Jamburglar in Sweetzburg, Karamelle in 3 rounds or less",
   "Title": "Badges_00002159",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloJamburglar",
+  "Adjectives": [
+    "SoloJamburglar"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

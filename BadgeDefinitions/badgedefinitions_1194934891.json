@@ -1,6 +1,6 @@
 {
   "Id": 1194934891,
-  "Name": null,
+  "Name": "KillBullGangsters1",
   "DisplayName": "Crimefighter",
   "Description": "Defeat 10 Bull Gangsters",
   "Title": "Badges_00002362",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "killbullGang",
+  "Adjectives": [
+    "Badge_BullGang"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

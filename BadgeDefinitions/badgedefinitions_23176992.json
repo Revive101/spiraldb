@@ -1,6 +1,6 @@
 {
   "Id": 23176992,
-  "Name": null,
+  "Name": "Any-Rematch-CL-01",
   "DisplayName": "Mithraya Went Bye-a",
   "Description": "Win the Mithraya rematch",
   "Title": "Badges_00004780",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CLRematchAny",
+  "Adjectives": [
+    "CLRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

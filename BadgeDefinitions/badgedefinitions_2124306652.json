@@ -1,6 +1,6 @@
 {
   "Id": 2124306652,
-  "Name": null,
+  "Name": "Any-Rematch-KR-01",
   "DisplayName": "The Shadow's Woes",
   "Description": "Win the Morganthe rematch",
   "Title": "Badges_00004814",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KRRematchAny",
+  "Adjectives": [
+    "KRRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

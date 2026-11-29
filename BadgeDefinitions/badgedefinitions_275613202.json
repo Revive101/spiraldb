@@ -1,6 +1,6 @@
 {
   "Id": 275613202,
-  "Name": null,
+  "Name": "KillGummyWorms3",
   "DisplayName": "Gummy Worm Crusher",
   "Description": "Defeat 1000 Gummy Worms",
   "Title": "Badges_00003154",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGummyWorms",
+  "Adjectives": [
+    "GummyWorm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

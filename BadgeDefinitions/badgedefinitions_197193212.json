@@ -1,6 +1,6 @@
 {
   "Id": 197193212,
-  "Name": null,
+  "Name": "Defeat50Bears",
   "DisplayName": "Bear Bouncer",
   "Description": "Defeat 50 Bears",
   "Title": "Badges_00000469",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBears",
+  "Adjectives": [
+    "Bear"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1230596919,
-  "Name": null,
+  "Name": "RateMyStitchRating-002",
   "DisplayName": "Stitch Trendsetter",
   "Description": "Rate 200 stitches with Maxwell Sharp in the Shopping District",
   "Title": "Badges_00002500",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "RateMyStitchRate",
+  "Adjectives": [
+    "RateMyStitchRate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

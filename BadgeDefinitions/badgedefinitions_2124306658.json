@@ -1,6 +1,6 @@
 {
   "Id": 2124306658,
-  "Name": null,
+  "Name": "Any-Rematch-KM-01",
   "DisplayName": "Aberrant Para-Redux",
   "Description": "Win the Aberrant Paradox rematch",
   "Title": "Badges_00006172",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KMRematchAny",
+  "Adjectives": [
+    "KMRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

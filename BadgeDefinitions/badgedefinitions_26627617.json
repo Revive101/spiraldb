@@ -1,6 +1,6 @@
 {
   "Id": 26627617,
-  "Name": null,
+  "Name": "KillPenguins2",
   "DisplayName": "Inspectors' Rival",
   "Description": "Defeat 100 Penguins",
   "Title": "Badges_00003053",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPenguins",
+  "Adjectives": [
+    "Penguin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

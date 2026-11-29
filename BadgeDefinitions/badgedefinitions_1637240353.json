@@ -1,6 +1,6 @@
 {
   "Id": 1637240353,
-  "Name": null,
+  "Name": "KillPenguins4",
   "DisplayName": "Inspectors' Torment",
   "Description": "Defeat 500 Penguins",
   "Title": "Badges_00003057",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPenguins",
+  "Adjectives": [
+    "Penguin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

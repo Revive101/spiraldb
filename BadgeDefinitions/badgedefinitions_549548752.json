@@ -1,6 +1,6 @@
 {
   "Id": 549548752,
-  "Name": null,
+  "Name": "KillBunyips3",
   "DisplayName": "Bunyippiee-Ki-Yay",
   "Description": "Defeat 500 Bunyips",
   "Title": "Badges_00002631",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBunyips",
+  "Adjectives": [
+    "Badge_Bunyips"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

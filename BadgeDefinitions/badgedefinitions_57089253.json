@@ -1,6 +1,6 @@
 {
   "Id": 57089253,
-  "Name": null,
+  "Name": "Challenge-G14-BP-NoxiousGasGolem-01",
   "DisplayName": "Noxious Avenger",
   "Description": "Defeat Noxious Gas Golem in Challenge Mode",
   "Title": "Badges_00006907",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillNoxiousGasGolem-Challenge",
+  "Adjectives": [
+    "Noxious_Gas_Golem_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

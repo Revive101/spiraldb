@@ -1,6 +1,6 @@
 {
   "Id": 1106503089,
-  "Name": null,
+  "Name": "Special-WL-Brandon",
   "DisplayName": "Phoned a Friend",
   "Description": "Summon Brandon against the Didgeri Dragon in the Wallaru Nightmare",
   "Title": "Badges_00002701",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DidgeriDragonBrandon",
+  "Adjectives": [
+    "DidgeriDragonBrandon"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

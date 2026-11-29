@@ -1,6 +1,6 @@
 {
   "Id": 434809981,
-  "Name": null,
+  "Name": "KillCrash1",
   "DisplayName": "Crashed and Earned... This Badge",
   "Description": "Defeat Crash the Bandit Coot 20 Times",
   "Title": "Badges_00002681",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCrash",
+  "Adjectives": [
+    "Badge_Crash"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

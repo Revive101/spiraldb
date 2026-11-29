@@ -1,6 +1,6 @@
 {
   "Id": 1361520770,
-  "Name": null,
+  "Name": "KillPigs3",
   "DisplayName": "Nightstalker",
   "Description": "Defeat 400 Pigs",
   "Title": "Badges_00002913",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPigs",
+  "Adjectives": [
+    "Pig"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

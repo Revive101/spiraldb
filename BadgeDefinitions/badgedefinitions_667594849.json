@@ -1,6 +1,6 @@
 {
   "Id": 667594849,
-  "Name": null,
+  "Name": "KillDraconians3",
   "DisplayName": "Draconian Master",
   "Description": "Defeat 200 Draconians",
   "Title": "Badges_00002941",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDraconians",
+  "Adjectives": [
+    "Draconian"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

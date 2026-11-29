@@ -1,6 +1,6 @@
 {
   "Id": 939050622,
-  "Name": null,
+  "Name": "KillBee3",
   "DisplayName": "Hive Master",
   "Description": "Defeat 200 Bees",
   "Title": "Badges_00002964",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBees",
+  "Adjectives": [
+    "Bee"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

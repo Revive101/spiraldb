@@ -1,6 +1,6 @@
 {
   "Id": 1042897756,
-  "Name": null,
+  "Name": "Raid04_Win_02",
   "DisplayName": "Ghastly Recidivist",
   "Description": "Defeat Mr. Ghastly in The Ghastly Conspiracy raid 10 times",
   "Title": "Badges_00005642",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid4_Win",
+  "Adjectives": [
+    "Raid4_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

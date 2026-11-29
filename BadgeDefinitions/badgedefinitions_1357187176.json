@@ -1,6 +1,6 @@
 {
   "Id": 1357187176,
-  "Name": null,
+  "Name": "KillLions3",
   "DisplayName": "Ruler of the Jungle",
   "Description": "Defeat 250 Lions",
   "Title": "Badges_00000533",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLions",
+  "Adjectives": [
+    "Lion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

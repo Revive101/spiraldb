@@ -1,6 +1,6 @@
 {
   "Id": 2128168775,
-  "Name": null,
+  "Name": "RoundBooger",
   "DisplayName": "Mucus Magus",
   "Description": "Defeat Oogie Bogeys in Karamelle within 4 rounds",
   "Title": "Badges_00002202",
@@ -21,10 +21,24 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "RoundBooger",
+  "Adjectives": [
+    "RoundBooger"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqInZone, Imcodec.ObjectProperty",
+        "m_zoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_B",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

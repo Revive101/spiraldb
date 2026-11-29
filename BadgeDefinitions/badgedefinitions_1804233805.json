@@ -1,6 +1,6 @@
 {
   "Id": 1804233805,
-  "Name": null,
+  "Name": "CompleteLibraryGauntlet-001",
   "DisplayName": "Forbidden Librarian",
   "Description": "Complete the Forbidden Library Housing Gauntlet",
   "Title": "Badges_00002713",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Badge_LibraryGaunt001",
+  "Adjectives": [
+    "Badge_LibraryGaunt001"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

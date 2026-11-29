@@ -1,6 +1,6 @@
 {
   "Id": 312631325,
-  "Name": null,
+  "Name": "FinishAllGHStoryQuests",
   "DisplayName": "Defeated a Great Unkindness",
   "Description": "Defeat the Coven in Grizzleheim",
   "Title": "Badges_00003890",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "GH-FORT-C03-003_Complete",
+        "m_displayName": "QuestTitle_2A45D",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

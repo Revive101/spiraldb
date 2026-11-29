@@ -1,6 +1,6 @@
 {
   "Id": 928582943,
-  "Name": null,
+  "Name": "SoloHeidi",
   "DisplayName": "Solo Burner",
   "Description": "Solo Heidi in Gutenstadt, Karamelle without a Minion sacrificing itself",
   "Title": "Badges_00002184",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloHeidi",
+  "Adjectives": [
+    "SoloHeidi"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

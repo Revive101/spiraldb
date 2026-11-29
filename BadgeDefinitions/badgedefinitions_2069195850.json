@@ -1,6 +1,6 @@
 {
   "Id": 2069195850,
-  "Name": null,
+  "Name": "KillScholomari1",
   "DisplayName": "Scholomari Scoundrel",
   "Description": "Defeat 50 Scholomari",
   "Title": "Badges_00005839",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillScholomari",
+  "Adjectives": [
+    "Scholomari"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

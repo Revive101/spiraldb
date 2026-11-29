@@ -1,6 +1,6 @@
 {
   "Id": 740907868,
-  "Name": null,
+  "Name": "Raid05_Win_03",
   "DisplayName": "Ultimate Winner of Woe",
   "Description": "Defeat Woe-xing Root in the Blighted Veil raid 25 times",
   "Title": "Badges_00006954",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid05_Win",
+  "Adjectives": [
+    "Raid05_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

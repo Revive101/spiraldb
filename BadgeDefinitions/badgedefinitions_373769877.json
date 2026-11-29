@@ -1,6 +1,6 @@
 {
   "Id": 373769877,
-  "Name": null,
+  "Name": "Challenge-AQ-SandSquid-02",
   "DisplayName": "Calamari Challenge Champion",
   "Description": "Defeat Sand Squid in Challenge Mode 5 times",
   "Title": "Badges_00005714",
@@ -21,10 +21,26 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSandSquid-Challenge",
+  "Adjectives": [
+    "KillSandSquid-Challenge"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqGlobalRegistryValue, Imcodec.ObjectProperty",
+        "m_entryName": "AQ-Chronicle",
+        "m_numericValue": 1.0,
+        "m_operatorType": "OPERATOR_EQUALS",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

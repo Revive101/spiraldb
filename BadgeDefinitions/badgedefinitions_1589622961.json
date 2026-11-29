@@ -1,6 +1,6 @@
 {
   "Id": 1589622961,
-  "Name": null,
+  "Name": "Challenge-Rematch-WC-02",
   "DisplayName": "Knocked the Daylights Out of Nightshade",
   "Description": "Win the Lord Nightshade rematch in Challenge Mode 25 times",
   "Title": "Badges_00004742",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "WCRematch",
+  "Adjectives": [
+    "WCRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

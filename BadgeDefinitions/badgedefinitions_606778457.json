@@ -1,6 +1,6 @@
 {
   "Id": 606778457,
-  "Name": null,
+  "Name": "BG-PVE-TimeClam001",
   "DisplayName": "Mussel Head",
   "Description": "Collect 100 Time Clams",
   "Title": "Badges_00002079",
@@ -21,8 +21,10 @@
   "OvercountInterval": 65536,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "InteractTimeClamMale",
+  "Adjectives": [
+    "InteractTimeClamMale"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 199114610,
-  "Name": null,
+  "Name": "Challenge-KM-Oogie-01",
   "DisplayName": "Badge of Grossness",
   "Description": "Defeat Oogie Boogies in Karamelle in Challenge Mode",
   "Title": "Badges_00006211",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeOogieBoogie",
+  "Adjectives": [
+    "Oogie_Boogie_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

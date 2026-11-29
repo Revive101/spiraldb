@@ -1,6 +1,6 @@
 {
   "Id": 2032822435,
-  "Name": null,
+  "Name": "KillSpellwrit1",
   "DisplayName": "Spell Checker",
   "Description": "Defeat 50 Spellwrit Creatures",
   "Title": "Badges_00001414",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Spellwrit",
+  "Adjectives": [
+    "Spellwrit"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

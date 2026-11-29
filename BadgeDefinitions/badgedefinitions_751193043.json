@@ -1,6 +1,6 @@
 {
   "Id": 751193043,
-  "Name": null,
+  "Name": "BossObjective-DM-Balaur-02",
   "DisplayName": "A.P. Dragonslayer",
   "Description": "Defeat Balaur in Scholomance, Darkmoor with all 4 heads empowered",
   "Title": "Badges_00005991",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Balaur-AllFour",
+  "Adjectives": [
+    "BossObjective-DM-Balaur-AllFour"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

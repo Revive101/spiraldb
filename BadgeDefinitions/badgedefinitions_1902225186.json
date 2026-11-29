@@ -1,6 +1,6 @@
 {
   "Id": 1902225186,
-  "Name": null,
+  "Name": "Any-Rematch-DS-01",
   "DisplayName": "Beat Malistaire TWICE!",
   "Description": "Win the Malistaire rematch",
   "Title": "Badges_00004769",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "DSRematchAny",
+  "Adjectives": [
+    "DSRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

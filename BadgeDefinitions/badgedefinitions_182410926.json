@@ -1,6 +1,6 @@
 {
   "Id": 182410926,
-  "Name": null,
+  "Name": "Challenge-DM-AhkTo-01",
   "DisplayName": "Ahk'To Overthrower",
   "Description": "Defeat Commander Ahk'To in Challenge Mode",
   "Title": "Badges_00005846",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCommanderAhkTo-Challenge",
+  "Adjectives": [
+    "Commander_AkhTo_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

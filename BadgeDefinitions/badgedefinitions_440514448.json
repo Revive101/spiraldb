@@ -1,6 +1,6 @@
 {
   "Id": 440514448,
-  "Name": null,
+  "Name": "FinishNV-PUERT-MAIN-009",
   "DisplayName": "Friend to Monkey & Unicorn",
   "Description": "Complete quest: \"Gone to the Dogs\" in Novus",
   "Title": "Badges_00002461",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "NV-PUERT-MAIN-009_Complete",
+        "m_displayName": "QuestTitle_17D614",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

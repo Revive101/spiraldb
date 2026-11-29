@@ -1,6 +1,6 @@
 {
   "Id": 772969768,
-  "Name": null,
+  "Name": "KillKrokosphinx-01",
   "DisplayName": "The Great Riddlemancer",
   "Description": "Defeat Krokosphinx in Selenopolis",
   "Title": "Badges_00005298",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKrokosphinx01",
+  "Adjectives": [
+    "Krokosphinx_01"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1195099910,
-  "Name": null,
+  "Name": "MaxTier-Death-JacquesScratches",
   "DisplayName": "Jacques Scratches! Spellwright",
   "Description": "Upgrade Jaques Scratches! to Tier 5",
   "Title": "Badges_00006877",
@@ -24,7 +24,27 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Jacques Scratches! - T05 - A",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Jacques Scratches! - T05 - B",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

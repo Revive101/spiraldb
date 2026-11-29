@@ -1,6 +1,6 @@
 {
   "Id": 694226048,
-  "Name": null,
+  "Name": "MaxTier-Ice-Ratstabber",
   "DisplayName": "Ratstabber Spellwright",
   "Description": "Upgrade Ratstabber to Tier 5",
   "Title": "Badges_00006881",
@@ -24,7 +24,27 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Ratstabber - T05 - A",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasSpell, Imcodec.ObjectProperty",
+        "m_spellName": "Ratstabber - T05 - B",
+        "m_hasExactSpellName": true,
+        "m_applyNOT": false,
+        "m_operator": "ROP_OR"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

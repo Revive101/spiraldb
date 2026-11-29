@@ -1,6 +1,6 @@
 {
   "Id": 440530320,
-  "Name": null,
+  "Name": "FinishNV-PUERT-MAIN-018",
   "DisplayName": "Market Manipulator",
   "Description": "Complete quest: \"What Comes Next\" in Novus",
   "Title": "Badges_00002465",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "NV-PUERT-MAIN-018_Complete",
+        "m_displayName": "QuestTitle_17D61D",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

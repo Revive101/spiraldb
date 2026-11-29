@@ -1,6 +1,6 @@
 {
   "Id": 1363183431,
-  "Name": null,
+  "Name": "Challenge-Rematch-KR-01",
   "DisplayName": "Dispelled the Shadow Queen",
   "Description": "Win the Morganthe rematch in Challenge Mode",
   "Title": "Badges_00004429",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KRRematch",
+  "Adjectives": [
+    "KRRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

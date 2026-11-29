@@ -1,6 +1,6 @@
 {
   "Id": 1880614403,
-  "Name": null,
+  "Name": "KM-FinishExplorer-001",
   "DisplayName": "Karamelle Explorer",
   "Description": "Find all Lemon-Heads for Zeke in Karamelle",
   "Title": "Badges_00002206",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "KM-KCITY-EXPLORE-001_Complete",
+        "m_displayName": "QuestTitle_170A94",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

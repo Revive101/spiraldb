@@ -1,6 +1,6 @@
 {
   "Id": 1290955239,
-  "Name": null,
+  "Name": "Challenge-WL-Montgomery-01",
   "DisplayName": "Engaged... Challenge Mode",
   "Description": "Defeat Mr. Montgomery in Challenge Mode",
   "Title": "Badges_00002668",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMontgomery-Challenge",
+  "Adjectives": [
+    "Badge_Montgomery_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

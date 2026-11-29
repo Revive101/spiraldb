@@ -1,6 +1,6 @@
 {
   "Id": 191286175,
-  "Name": null,
+  "Name": "KillSamoorai1",
   "DisplayName": "Ronin Hunter",
   "Description": "Defeat 50 Samoorai",
   "Title": "Badges_00002915",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSamoorai",
+  "Adjectives": [
+    "Samoorai"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

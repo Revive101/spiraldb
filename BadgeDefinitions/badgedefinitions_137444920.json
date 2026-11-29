@@ -1,6 +1,6 @@
 {
   "Id": 137444920,
-  "Name": null,
+  "Name": "KillManders3",
   "DisplayName": "Mander Monster",
   "Description": "Defeat 250 Manders",
   "Title": "Badges_00005254",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillManders",
+  "Adjectives": [
+    "Mander"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

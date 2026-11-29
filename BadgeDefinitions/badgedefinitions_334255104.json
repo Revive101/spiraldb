@@ -1,6 +1,6 @@
 {
   "Id": 334255104,
-  "Name": null,
+  "Name": "KillGargoyles1",
   "DisplayName": "Gargoyle Foiler",
   "Description": "Defeat 50 Gargoyles",
   "Title": "Badges_00005818",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGargoyles",
+  "Adjectives": [
+    "Gargoyle"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

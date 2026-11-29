@@ -1,6 +1,6 @@
 {
   "Id": 66254123,
-  "Name": null,
+  "Name": "Challenge-KM-Paradox-01",
   "DisplayName": "Sweet Nothing",
   "Description": "Defeat Aberrant Paradox in Karamelle in Challenge Mode",
   "Title": "Badges_00006216",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeParadox",
+  "Adjectives": [
+    "Aberrant_Paradox_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

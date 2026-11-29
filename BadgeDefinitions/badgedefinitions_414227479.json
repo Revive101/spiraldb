@@ -1,6 +1,6 @@
 {
   "Id": 414227479,
-  "Name": null,
+  "Name": "FinishLM-SKY-MAIN-006",
   "DisplayName": "Wizard of Tomorrow",
   "Description": "Complete quest: \"Down to Earth Again\" in Lemuria",
   "Title": "Badges_00002336",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "LM-SKY-MAIN-006_Complete",
+        "m_displayName": "QuestTitle_174424",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

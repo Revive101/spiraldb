@@ -1,6 +1,6 @@
 {
   "Id": 1263526679,
-  "Name": null,
+  "Name": "BossObjective-DM-Goliath-01",
   "DisplayName": "Stepped On Goliath",
   "Description": "Defeat Goliath in Graveholm, Darkmoor without an Aura on you",
   "Title": "Badges_00005997",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Goliath-NoNegAura",
+  "Adjectives": [
+    "BossObjective-DM-Goliath-NoNegAura"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

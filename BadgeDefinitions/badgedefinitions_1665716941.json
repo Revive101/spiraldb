@@ -1,6 +1,6 @@
 {
   "Id": 1665716941,
-  "Name": null,
+  "Name": "KillPolarBears2",
   "DisplayName": "Osky Wrestler",
   "Description": "Defeat 100 Polar Bears",
   "Title": "Badges_00003071",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPolarBears",
+  "Adjectives": [
+    "PolarBear"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

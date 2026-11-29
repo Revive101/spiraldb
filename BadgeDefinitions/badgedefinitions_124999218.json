@@ -1,6 +1,6 @@
 {
   "Id": 124999218,
-  "Name": null,
+  "Name": "KillLoremagus",
   "DisplayName": "Loremagus Master",
   "Description": "Defeat High Loremagus Skeleton Key Boss",
   "Title": "Badges_00003390",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "High_Loremagus"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1589834759,
-  "Name": null,
+  "Name": "KillWhatchamagolems2",
   "DisplayName": "Candy Scrapper",
   "Description": "Defeat 100 Whatchamagolems",
   "Title": "Badges_00003166",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWhatchamagolems",
+  "Adjectives": [
+    "Whatchamagolem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

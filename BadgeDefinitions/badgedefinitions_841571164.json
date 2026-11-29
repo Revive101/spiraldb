@@ -1,6 +1,6 @@
 {
   "Id": 841571164,
-  "Name": null,
+  "Name": "Raid02_Win_02",
   "DisplayName": "Conqueror of Death",
   "Description": "Defeat Hunhau in Crying Sky raid 10 times",
   "Title": "Badges_00002528",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid2_Win",
+  "Adjectives": [
+    "Raid2_Win"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

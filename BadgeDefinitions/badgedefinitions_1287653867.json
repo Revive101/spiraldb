@@ -1,6 +1,6 @@
 {
   "Id": 1287653867,
-  "Name": null,
+  "Name": "HPBundozer",
   "DisplayName": "1 n' 100",
   "Description": "Defeat The Bundozer in Karamelle with a teammate at Full HP and another at 1% or less",
   "Title": "Badges_00002177",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "HPBundozer",
+  "Adjectives": [
+    "HPBundozer"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

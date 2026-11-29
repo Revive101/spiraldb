@@ -1,6 +1,6 @@
 {
   "Id": 1523465660,
-  "Name": null,
+  "Name": "BossObjective-DM-HierophantD-01",
   "DisplayName": "Played Fortune's Hand",
   "Description": "Defeat Hierophant of Destruction in Black Lagoon, Darkmoor after using all 8 tarot spells",
   "Title": "Badges_00005973",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-HierophantD-TerotSpells",
+  "Adjectives": [
+    "BossObjective-DM-HierophantD-TerotSpells"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

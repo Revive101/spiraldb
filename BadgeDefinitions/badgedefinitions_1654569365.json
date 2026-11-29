@@ -1,6 +1,6 @@
 {
   "Id": 1654569365,
-  "Name": null,
+  "Name": "CompleteNightMireGauntlet-025",
   "DisplayName": "Night Mire Hair Razer",
   "Description": "Defeat Mulleted Dr. Neaux in Night Mire Gauntlet 25 times",
   "Title": "Badges_00002504",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NightMireGaunt001",
+  "Adjectives": [
+    "NightMireGaunt001"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1446106200,
-  "Name": null,
+  "Name": "Defeat200Ravens",
   "DisplayName": "Bird is the Word",
   "Description": "Defeat 200 Ravens",
   "Title": "Badges_00000481",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRavens",
+  "Adjectives": [
+    "Raven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

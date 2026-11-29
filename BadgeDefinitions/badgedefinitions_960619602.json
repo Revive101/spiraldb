@@ -1,6 +1,6 @@
 {
   "Id": 960619602,
-  "Name": null,
+  "Name": "Empyrea2-Kill-StormTitan-1",
   "DisplayName": "Stormbreaker",
   "Description": "Defeat the Storm Titan in Empyrea",
   "Title": "Badges_00001793",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillStormTitan",
+  "Adjectives": [
+    "EMStormTitan"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1295477674,
-  "Name": null,
+  "Name": "KillWC-GolemIron",
   "DisplayName": "Golem Tower Champion",
   "Description": "Defeat the Iron Golem in the Golem Tower",
   "Title": "Badges_00002763",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGolemSteel",
+  "Adjectives": [
+    "Iron_Golem"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

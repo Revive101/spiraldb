@@ -1,6 +1,6 @@
 {
   "Id": 1723279489,
-  "Name": null,
+  "Name": "KillIrks3",
   "DisplayName": "Irk Scourger",
   "Description": "Defeat 500 Irks",
   "Title": "Badges_00002474",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillIrks",
+  "Adjectives": [
+    "Badge_Irk"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

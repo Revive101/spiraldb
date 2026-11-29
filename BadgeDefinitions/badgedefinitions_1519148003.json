@@ -1,6 +1,6 @@
 {
   "Id": 1519148003,
-  "Name": null,
+  "Name": "Event-Deckathalon-Balance-02",
   "DisplayName": "Alhazred's Antagonist",
   "Description": "Defeat Alhazred in Balance Deckathalon",
   "Title": "Badges_00003452",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TT-Balance-Tower-Boss",
+  "Adjectives": [
+    "balance-tower-boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

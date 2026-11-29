@@ -1,6 +1,6 @@
 {
   "Id": 287574541,
-  "Name": null,
+  "Name": "GuildMuseum-Khrysalis-01",
   "DisplayName": "Khrysalis Prima Materialist",
   "Description": "Collect 100 Prima Materia for the Khrysalis Gallery in the Guild Museum",
   "Title": "Badges_00005472",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KhrysalisPrimaMateria",
+  "Adjectives": [
+    "KhrysalisPrimaMateria"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

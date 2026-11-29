@@ -1,6 +1,6 @@
 {
   "Id": 344652305,
-  "Name": null,
+  "Name": "KillChameleons3",
   "DisplayName": "Light-Seer",
   "Description": "Defeat 250 Chameleons",
   "Title": "Badges_00005247",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChameleons",
+  "Adjectives": [
+    "Chameleon"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

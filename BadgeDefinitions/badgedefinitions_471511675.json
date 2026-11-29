@@ -1,6 +1,6 @@
 {
   "Id": 471511675,
-  "Name": null,
+  "Name": "KillGoblin1",
   "DisplayName": "Goblin Smasher",
   "Description": "Defeat 50 Goblins",
   "Title": "Badges_00000506",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGoblin",
+  "Adjectives": [
+    "Goblin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

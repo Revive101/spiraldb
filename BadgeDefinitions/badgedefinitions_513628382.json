@@ -1,6 +1,6 @@
 {
   "Id": 513628382,
-  "Name": null,
+  "Name": "Any-Rematch-MS-02",
   "DisplayName": "Oni Undoer",
   "Description": "Win the Jade Oni rematch 20 times",
   "Title": "Badges_00004762",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MSRematchAny",
+  "Adjectives": [
+    "MSRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

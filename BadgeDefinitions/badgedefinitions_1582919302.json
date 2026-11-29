@@ -1,6 +1,6 @@
 {
   "Id": 1582919302,
-  "Name": null,
+  "Name": "KillSeaLions4",
   "DisplayName": "Sea Lion Stalker",
   "Description": "Defeat 500 Sea Lions",
   "Title": "Badges_00003066",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSeaLions",
+  "Adjectives": [
+    "Sealion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1921824661,
-  "Name": null,
+  "Name": "Challenge-DM-HierophantD-01",
   "DisplayName": "Higherphant of Destruction",
   "Description": "Defeat Hierophant of Destruction in Challenge Mode",
   "Title": "Badges_00005880",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHierophantOfDestruction-Challenge",
+  "Adjectives": [
+    "Hierophant_of_Destruction_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

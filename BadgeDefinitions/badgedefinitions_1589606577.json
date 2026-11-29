@@ -1,6 +1,6 @@
 {
   "Id": 1589606577,
-  "Name": null,
+  "Name": "Challenge-Rematch-WC-01",
   "DisplayName": "Smited Nightshade",
   "Description": "Win the Lord Nightshade rematch in Challenge Mode",
   "Title": "Badges_00004409",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "WCRematch",
+  "Adjectives": [
+    "WCRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

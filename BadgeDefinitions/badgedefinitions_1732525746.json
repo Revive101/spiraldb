@@ -1,6 +1,6 @@
 {
   "Id": 1732525746,
-  "Name": null,
+  "Name": "Challenge-KM-JudgeVeg-02",
   "DisplayName": "Vegicidal Maniac",
   "Description": "Defeat Judge Veg in Karamelle in Challenge Mode 15 times",
   "Title": "Badges_00006208",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillChallengeJudgeVeg",
+  "Adjectives": [
+    "Judge_Veg_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -5,8 +5,8 @@
   "Description": "Help Party Group members with 6 mainline quests from Celestia through Khrysalis for Balance Weaving",
   "Title": "Badges_00006165",
   "Info": "Badges_00006121",
-  "ProgressInfo": "",
-  "Max": 1,
+  "ProgressInfo": "Badges_00005373",
+  "Max": 6,
   "Index": 5023,
   "Outline": "GUI/Art/Art_Badge05.dds",
   "Image": "GUI/QuestButtons/Location_CL_Orary.dds",
@@ -21,10 +21,22 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MainlineHelperBalanceWeaveCelestia",
+  "Adjectives": [
+    "MainlineHelper"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResCompleteQuestGoal, Imcodec.ObjectProperty",
+        "m_goalName": "Goal 6a",
+        "m_questName": "KT-WEAVE-BALANCE-005",
+        "m_requirements": null
+      }
+    ]
+  }
 }

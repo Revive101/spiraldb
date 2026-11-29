@@ -1,6 +1,6 @@
 {
   "Id": 1849251845,
-  "Name": null,
+  "Name": "HealMillion",
   "DisplayName": "Elixir Vitae",
   "Description": "Heal one million damage with one spell",
   "Title": "Badges_00001302",
@@ -22,9 +22,24 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "HealOneMillion"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqNumeric, Imcodec.ObjectProperty",
+        "m_numericValue": 1000000.0,
+        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

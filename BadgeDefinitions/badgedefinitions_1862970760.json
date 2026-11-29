@@ -1,6 +1,6 @@
 {
   "Id": 1862970760,
-  "Name": null,
+  "Name": "KillMilli1",
   "DisplayName": "Centipede Impeder",
   "Description": "Defeat 50 Centipedes",
   "Title": "Badges_00002966",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMilli",
+  "Adjectives": [
+    "Millipede"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

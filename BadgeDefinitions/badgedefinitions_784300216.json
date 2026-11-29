@@ -1,6 +1,6 @@
 {
   "Id": 784300216,
-  "Name": null,
+  "Name": "Challenge-Rematch-KM-01",
   "DisplayName": "Challenged Nothing",
   "Description": "Win the Aberrant Paradox rematch in Challenge Mode",
   "Title": "Badges_00006177",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KMRematch",
+  "Adjectives": [
+    "KMRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

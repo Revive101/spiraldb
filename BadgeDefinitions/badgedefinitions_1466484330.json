@@ -1,6 +1,6 @@
 {
   "Id": 1466484330,
-  "Name": null,
+  "Name": "BossObjective-DM-GrayGolem-02",
   "DisplayName": "No Charm Needed",
   "Description": "Defeat Gray Man Golems in Graveholm, Darkmoor without casting a Helpful Charm",
   "Title": "Badges_00005981",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-GrayGolem-NoCharm",
+  "Adjectives": [
+    "BossObjective-DM-GrayGolem-NoCharm"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

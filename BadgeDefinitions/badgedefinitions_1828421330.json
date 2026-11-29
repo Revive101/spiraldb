@@ -1,6 +1,6 @@
 {
   "Id": 1828421330,
-  "Name": null,
+  "Name": "Event-Deckathalon-Myth-02",
   "DisplayName": "Cyrus' Superior",
   "Description": "Defeat Cyrus Drake in Myth Deckathalon",
   "Title": "Badges_00003444",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TT-Myth-Tower-Boss",
+  "Adjectives": [
+    "myth-tower-boss"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

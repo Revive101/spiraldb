@@ -1,6 +1,6 @@
 {
   "Id": 295063073,
-  "Name": null,
+  "Name": "KillPenguins3",
   "DisplayName": "Inspectors' Nightmare",
   "Description": "Defeat 250 Penguins",
   "Title": "Badges_00003055",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillPenguins",
+  "Adjectives": [
+    "Penguin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

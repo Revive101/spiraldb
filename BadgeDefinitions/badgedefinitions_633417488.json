@@ -1,6 +1,6 @@
 {
   "Id": 633417488,
-  "Name": null,
+  "Name": "BossObjective-DM-Strigoi-03",
   "DisplayName": "Won One-By-One",
   "Description": "Defeat Count Strigoi in Mortal Plain, Darkmoor within the same round as all his minions using only single-target spells",
   "Title": "Badges_00005957",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Strigoi-NoAOE",
+  "Adjectives": [
+    "BossObjective-DM-Strigoi-NoAOE"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

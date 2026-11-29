@@ -1,6 +1,6 @@
 {
   "Id": 459478278,
-  "Name": null,
+  "Name": "Raid_PetTokenCollect_01",
   "DisplayName": "Pet Detective",
   "Description": "Collect the Pet Token in Voracious Void raid",
   "Title": "Badges_00002429",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_CollectTokenPet",
+  "Adjectives": [
+    "Raid_CollectTokenPet"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

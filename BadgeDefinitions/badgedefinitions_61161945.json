@@ -1,6 +1,6 @@
 {
   "Id": 61161945,
-  "Name": null,
+  "Name": "CastleRating-001",
   "DisplayName": "Castle Tourist",
   "Description": "Tour and rate 10 castles",
   "Title": "Badges_00002117",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CastleToursRate",
+  "Adjectives": [
+    "CastleToursRate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

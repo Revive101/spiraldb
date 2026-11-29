@@ -1,6 +1,6 @@
 {
   "Id": 1736133077,
-  "Name": null,
+  "Name": "Challenge-DM-KillBalaur-02",
   "DisplayName": "Over-Balaured",
   "Description": "Defeat Balaur in Challenge Mode 5 Times",
   "Title": "Badges_00005890",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBalaur-Challenge",
+  "Adjectives": [
+    "Balaur_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

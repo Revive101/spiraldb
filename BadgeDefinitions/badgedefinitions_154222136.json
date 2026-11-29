@@ -1,6 +1,6 @@
 {
   "Id": 154222136,
-  "Name": null,
+  "Name": "KillManders1",
   "DisplayName": "Mean to Manders",
   "Description": "Defeat 50 Manders",
   "Title": "Badges_00005249",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillManders",
+  "Adjectives": [
+    "Mander"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

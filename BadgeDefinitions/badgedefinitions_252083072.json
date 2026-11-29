@@ -1,6 +1,6 @@
 {
   "Id": 252083072,
-  "Name": null,
+  "Name": "BossObjective-DM-Vampires-02",
   "DisplayName": "Fought 'Pire With 'Pire",
   "Description": "Use a drain spell against a vampire in Mortal Plain, Darkmoor",
   "Title": "Badges_00005947",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Vampires-Vampire",
+  "Adjectives": [
+    "BossObjective-DM-Vampires-Vampire"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

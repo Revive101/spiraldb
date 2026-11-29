@@ -1,6 +1,6 @@
 {
   "Id": 1779411382,
-  "Name": null,
+  "Name": "SoloTreemugger",
   "DisplayName": "Mano a Muggo",
   "Description": "Solo & Defeat Treemugger in Gumdrop Forest, Karamelle on Round 14",
   "Title": "Badges_00002180",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "SoloTreemugger",
+  "Adjectives": [
+    "SoloTreemugger"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

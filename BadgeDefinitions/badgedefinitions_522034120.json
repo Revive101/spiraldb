@@ -1,6 +1,6 @@
 {
   "Id": 522034120,
-  "Name": null,
+  "Name": "Challenge-KT-SE-Khonsu-01",
   "DisplayName": "Khonsu Challenger",
   "Description": "Defeat Khonsu in Challenge Mode",
   "Title": "Badges_00005283",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillKhonsu-Challenge",
+  "Adjectives": [
+    "Khonsu_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

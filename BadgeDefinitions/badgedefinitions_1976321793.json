@@ -1,6 +1,6 @@
 {
   "Id": 1976321793,
-  "Name": null,
+  "Name": "BossObjective-DM-Barghest-02",
   "DisplayName": "Leader of the Pack",
   "Description": "Defeat Lord Barghest in Howling Lands, Darkmoor with all 3 helpers",
   "Title": "Badges_00005963",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Barghest-FullHelp",
+  "Adjectives": [
+    "BossObjective-DM-Barghest-FullHelp"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1842672772,
-  "Name": null,
+  "Name": "BossObjective-DM-HermitCard-01",
   "DisplayName": "More Powerful Than a Hermit",
   "Description": "Defeat The Hermit Card in Outsiders Camp, Darkmoor without using the given spell",
   "Title": "Badges_00005931",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-HermitCard-NoGiven",
+  "Adjectives": [
+    "BossObjective-DM-HermitCard-NoGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

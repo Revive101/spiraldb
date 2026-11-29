@@ -1,6 +1,6 @@
 {
   "Id": 1704932855,
-  "Name": null,
+  "Name": "WayoftheNinjaPig50",
   "DisplayName": "Ninja Master",
   "Description": "Complete 50 Way of the Ninja Pig Courses",
   "Title": "Badges_00000936",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameObstacleCourse_GamesCompleted",
+  "Adjectives": [
+    "PetGameObstacleCourse_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

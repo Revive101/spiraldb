@@ -1,6 +1,6 @@
 {
   "Id": 1181217620,
-  "Name": null,
+  "Name": "FinishNV-CONA-EXPLORE-002",
   "DisplayName": "Toad Runner",
   "Description": "Find all Toadflax for Eloise in Novus",
   "Title": "Badges_00002469",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "NV-CONA-EXPLORE-002_Complete",
+        "m_displayName": "QuestTitle_00001939",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

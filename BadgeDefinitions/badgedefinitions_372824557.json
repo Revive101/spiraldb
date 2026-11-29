@@ -1,6 +1,6 @@
 {
   "Id": 372824557,
-  "Name": null,
+  "Name": "KillGummyBears3",
   "DisplayName": "Gummy Drubber",
   "Description": "Defeat 1000 Gummy Bears",
   "Title": "Badges_00003148",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGummyBears",
+  "Adjectives": [
+    "GummyBear"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

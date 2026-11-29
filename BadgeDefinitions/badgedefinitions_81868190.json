@@ -1,6 +1,6 @@
 {
   "Id": 81868190,
-  "Name": null,
+  "Name": "DefeatRaidMoose01",
   "DisplayName": "Soldier of Moosefortune",
   "Description": "Defeat Moosetaur Bandit in Voracious Void raid",
   "Title": "Badges_00002416",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillMoosefortune",
+  "Adjectives": [
+    "Moosefortune"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

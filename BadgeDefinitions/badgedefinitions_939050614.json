@@ -1,6 +1,6 @@
 {
   "Id": 939050614,
-  "Name": null,
+  "Name": "KillBee2",
   "DisplayName": "Bee Stinger",
   "Description": "Defeat 100 Bees",
   "Title": "Badges_00002962",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBees",
+  "Adjectives": [
+    "Bee"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

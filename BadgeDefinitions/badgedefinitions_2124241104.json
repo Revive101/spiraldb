@@ -1,6 +1,6 @@
 {
   "Id": 2124241104,
-  "Name": null,
+  "Name": "Any-Rematch-KT-02",
   "DisplayName": "Krokopatra Conqueror",
   "Description": "Win the Krokopatra rematch 25 times",
   "Title": "Badges_00004746",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KTRematchAny",
+  "Adjectives": [
+    "KTRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

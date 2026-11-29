@@ -1,6 +1,6 @@
 {
   "Id": 1967670445,
-  "Name": null,
+  "Name": "AVKnight3",
   "DisplayName": "Knight Errant",
   "Description": "Complete quest: \"'Twas Brillig\" in Avalon",
   "Title": "Badges_00000574",
@@ -24,7 +24,32 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "AV-CAER-C09-001_Complete",
+        "m_displayName": "",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
-  "CompleteResults": null
+  "CompleteResults": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ResultList, Imcodec.ObjectProperty",
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResShowGUI, Imcodec.ObjectProperty",
+        "m_guiDisplay": 1,
+        "m_guiFile": "AVBadge3.gui",
+        "m_requirements": null
+      }
+    ]
+  }
 }

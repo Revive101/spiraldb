@@ -1,6 +1,6 @@
 {
   "Id": 1039449460,
-  "Name": null,
+  "Name": "Challenge-G14-BP-BillyTheCutter-02",
   "DisplayName": "Cutdown Billy",
   "Description": "Defeat Billy the Cutter in Challenge Mode 15 times",
   "Title": "Badges_00006943",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillBillyCutter-Challenge",
+  "Adjectives": [
+    "Billy_The_Cutter_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

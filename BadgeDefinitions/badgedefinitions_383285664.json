@@ -1,6 +1,6 @@
 {
   "Id": 383285664,
-  "Name": null,
+  "Name": "Challenge-G14-BP-TheMonster-02",
   "DisplayName": "Who's the Monster Now?",
   "Description": "Defeat The Monster in Challenge Mode 25 times",
   "Title": "Badges_00006930",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTheMonster-Challenge",
+  "Adjectives": [
+    "The_Monster_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

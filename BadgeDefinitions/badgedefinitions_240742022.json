@@ -1,6 +1,6 @@
 {
   "Id": 240742022,
-  "Name": null,
+  "Name": "KillSeaLions1",
   "DisplayName": "Sea Lion Tamer",
   "Description": "Defeat 50 Sea Lions",
   "Title": "Badges_00003059",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillSeaLions",
+  "Adjectives": [
+    "Sealion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

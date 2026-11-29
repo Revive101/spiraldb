@@ -1,6 +1,6 @@
 {
   "Id": 2006119509,
-  "Name": null,
+  "Name": "Collect_PowerStars_01",
   "DisplayName": "Star Seeker",
   "Description": "Collect 10 Power Stars in Voracious Void raid",
   "Title": "Badges_00002417",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_PowerStar_Collected",
+  "Adjectives": [
+    "Raid_PowerStar_Collected"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1575917637,
-  "Name": null,
+  "Name": "Challenge-G14-BP-DoctorJackall-02",
   "DisplayName": "Maniacal Jackal Battler",
   "Description": "Defeat Doctor Jackall in Challenge Mode 10 times",
   "Title": "Badges_00006920",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillDoctorJackall-Challenge",
+  "Adjectives": [
+    "Doctor_Jackall_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

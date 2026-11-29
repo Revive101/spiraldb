@@ -1,6 +1,6 @@
 {
   "Id": 633417496,
-  "Name": null,
+  "Name": "BossObjective-DM-Strigoi-01",
   "DisplayName": "Bit the Hand that Feeds",
   "Description": "Defeat Count Strigoi in Mortal Plain, Darkmoor without dealing any damage to him directly",
   "Title": "Badges_00005953",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Strigoi-NoDamage",
+  "Adjectives": [
+    "BossObjective-DM-Strigoi-NoDamage"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

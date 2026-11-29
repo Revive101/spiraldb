@@ -1,6 +1,6 @@
 {
   "Id": 803926165,
-  "Name": null,
+  "Name": "KillGiants2",
   "DisplayName": "Giant Smasher",
   "Description": "Defeat 100 Giants",
   "Title": "Badges_00002817",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGiants",
+  "Adjectives": [
+    "Giant"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

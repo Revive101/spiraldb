@@ -1,6 +1,6 @@
 {
   "Id": 694775570,
-  "Name": null,
+  "Name": "DefeatOrangeIguanaChampion",
   "DisplayName": "Orange You Glad I Beat Iguanas",
   "Description": "Defeat Orange Iguana Champion in the Hidden Temple Gauntlet",
   "Title": "Badges_00006198",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Orange_Iguana_Champion",
+  "Adjectives": [
+    "Orange_Iguana_Champion"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

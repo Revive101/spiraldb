@@ -1,6 +1,6 @@
 {
   "Id": 283020103,
-  "Name": null,
+  "Name": "KillTritops2",
   "DisplayName": "Primeval Purger",
   "Description": "Defeat 100 Tritops",
   "Title": "Badges_00000980",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTritops",
+  "Adjectives": [
+    "ThunderHorn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

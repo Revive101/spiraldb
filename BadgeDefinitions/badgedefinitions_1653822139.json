@@ -1,6 +1,6 @@
 {
   "Id": 1653822139,
-  "Name": null,
+  "Name": "Raid05_FinalBossSpawn_01",
   "DisplayName": "Woe-xing Uprooter",
   "Description": "Reach the central chamber of the Pagoda in the Blighted Veil raid",
   "Title": "Badges_00006948",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid05_FinalBossSpawn",
+  "Adjectives": [
+    "Raid05_FinalBossSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

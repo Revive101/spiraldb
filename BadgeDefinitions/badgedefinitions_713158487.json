@@ -1,6 +1,6 @@
 {
   "Id": 713158487,
-  "Name": null,
+  "Name": "Raid_CompleteAllBosses_01",
   "DisplayName": "1% of the 1%",
   "Description": "Defeat Thundering Elf, Millispeeder and the Nullity in a single raid",
   "Title": "Badges_00002430",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_CompleteAllBosses",
+  "Adjectives": [
+    "Raid_CompleteAllBosses"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

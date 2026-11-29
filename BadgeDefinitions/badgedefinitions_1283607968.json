@@ -1,6 +1,6 @@
 {
   "Id": 1283607968,
-  "Name": null,
+  "Name": "BossObjective-DM-CareBears-02",
   "DisplayName": "Bringer of Misfortune",
   "Description": "Defeat the Were-Bears Who Care in Howling Lands, Darkmoor after Lucky Bear hits his jackpot",
   "Title": "Badges_00006011",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-CareBears-Lucky",
+  "Adjectives": [
+    "BossObjective-DM-CareBears-Lucky"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

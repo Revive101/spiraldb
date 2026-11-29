@@ -1,6 +1,6 @@
 {
   "Id": 2034272067,
-  "Name": null,
+  "Name": "Challenge-Rematch-AZ-01",
   "DisplayName": "Attacked Huac",
   "Description": "Win the Huac Cries Blood rematch in Challenge Mode",
   "Title": "Badges_00004809",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "AZRematch",
+  "Adjectives": [
+    "AZRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

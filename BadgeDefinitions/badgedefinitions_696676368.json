@@ -1,6 +1,6 @@
 {
   "Id": 696676368,
-  "Name": null,
+  "Name": "CollectEssence20000",
   "DisplayName": "Pockets Full of Animus",
   "Description": "Collect 20000 Animus",
   "Title": "Badges_00003377",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CollectEssence",
+  "Adjectives": [
+    "CollectEssence"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1344034113,
-  "Name": null,
+  "Name": "KillWingedSorrow-01",
   "DisplayName": "Clipped the Wings of Sorrow",
   "Description": "Defeat Winged Sorrow in Black Lagoon, Darkmoor",
   "Title": "Badges_00005899",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWingedSorrow",
+  "Adjectives": [
+    "Winged_Sorrow"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

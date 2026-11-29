@@ -1,6 +1,6 @@
 {
   "Id": 636940494,
-  "Name": null,
+  "Name": "KillFleets1",
   "DisplayName": "Defeated the Whole Spiral",
   "Description": "Defeat Invading Fleets 15 Times",
   "Title": "Badges_00002673",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFleets",
+  "Adjectives": [
+    "Badge_Fleets"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

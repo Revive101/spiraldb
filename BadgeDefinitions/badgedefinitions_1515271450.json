@@ -1,6 +1,6 @@
 {
   "Id": 1515271450,
-  "Name": null,
+  "Name": "Event-Borr-SkeleKey",
   "DisplayName": "Borr, What Was He Good For?",
   "Description": "Defeat King Borr Skeleton Key Boss",
   "Title": "Badges_00004465",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Borr_SKB"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

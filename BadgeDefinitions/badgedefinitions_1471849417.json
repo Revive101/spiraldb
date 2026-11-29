@@ -1,6 +1,6 @@
 {
   "Id": 1471849417,
-  "Name": null,
+  "Name": "FlawlessDeepSpawn",
   "DisplayName": "Fellspawn Foe",
   "Description": "Defeat Fellspawn Skeleton Key boss with no Wizards getting defeated",
   "Title": "Badges_00002071",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "FlawlessDeepSpawn",
+  "Adjectives": [
+    "FlawlessDeepSpawn"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

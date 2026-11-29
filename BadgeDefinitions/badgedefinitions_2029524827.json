@@ -1,6 +1,6 @@
 {
   "Id": 2029524827,
-  "Name": null,
+  "Name": "NoAOEBooger",
   "DisplayName": "Booger Boxer",
   "Description": "Defeat Oogie Bogeys in Karamelle without casting an AOE/Divided target spell",
   "Title": "Badges_00002200",
@@ -21,10 +21,24 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "NoAOEBooger",
+  "Adjectives": [
+    "NoAOEBooger"
+  ],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqInZone, Imcodec.ObjectProperty",
+        "m_zoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_B",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

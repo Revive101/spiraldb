@@ -1,6 +1,6 @@
 {
   "Id": 1633855262,
-  "Name": null,
+  "Name": "Any-Rematch-EM-02",
   "DisplayName": "Thrashed the Titan",
   "Description": "Win the Storm Titan rematch 35 times",
   "Title": "Badges_00005588",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "EMRematchAny",
+  "Adjectives": [
+    "EMRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

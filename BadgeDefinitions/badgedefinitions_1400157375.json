@@ -1,6 +1,6 @@
 {
   "Id": 1400157375,
-  "Name": null,
+  "Name": "GraveyardArena-Win-Gargoyle-01",
   "DisplayName": "Warrior of the Sword",
   "Description": "Win a fight in the Graveyard Arena in Graveholm, Darkmoor as the Gargoyle Transformation",
   "Title": "Badges_00005903",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "GraveyardArena-Gargoyle",
+  "Adjectives": [
+    "GraveyardArena-Gargoyle"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

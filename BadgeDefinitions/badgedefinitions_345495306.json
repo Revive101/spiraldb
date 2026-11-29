@@ -1,6 +1,6 @@
 {
   "Id": 345495306,
-  "Name": null,
+  "Name": "KillGobblers2",
   "DisplayName": "Gobbler Catcher",
   "Description": "Defeat 50 Gobblers",
   "Title": "Badges_00002824",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGobbler",
+  "Adjectives": [
+    "Gobbler"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

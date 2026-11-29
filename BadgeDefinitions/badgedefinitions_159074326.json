@@ -1,6 +1,6 @@
 {
   "Id": 159074326,
-  "Name": null,
+  "Name": "KillParasaur2",
   "DisplayName": "Paleontologist",
   "Description": "Defeat 100 Parasaurs",
   "Title": "Badges_00000966",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillParasaurs",
+  "Adjectives": [
+    "MoonSkull"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1481059002,
-  "Name": null,
+  "Name": "PetGameCannonSilver",
   "DisplayName": "Cannon Game Ace",
   "Description": "Win 50 Pet Cannon games",
   "Title": "Badges_00003419",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "PetGameCannon_GamesCompleted",
+  "Adjectives": [
+    "PetGameCannon_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

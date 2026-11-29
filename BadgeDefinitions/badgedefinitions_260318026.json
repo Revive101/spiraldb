@@ -1,12 +1,12 @@
 {
   "Id": 260318026,
-  "Name": null,
+  "Name": "KillTOHGauntletBoss",
   "DisplayName": "Liberator of the Helephant",
   "Description": "Defeat Lyon Lorestriker in the Tower of the Helephant",
   "Title": "Badges_00000513",
   "Info": "Badges_00003911",
   "ProgressInfo": "",
-  "Max": 0,
+  "Max": 1,
   "Index": 166,
   "Outline": "GUI/Art/Art_Badge05.dds",
   "Image": "GUI/QuestButtons/Location_PA_Helephant_Tower.dds",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "LyonLorestriker"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

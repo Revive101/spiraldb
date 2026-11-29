@@ -1,6 +1,6 @@
 {
   "Id": 2120408695,
-  "Name": null,
+  "Name": "Standard-KT-SE-Loon-01",
   "DisplayName": "Feather Buster",
   "Description": "Defeat Loon Knight 10 Times",
   "Title": "Badges_00005272",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillLoonKnight",
+  "Adjectives": [
+    "Loon_Knight"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

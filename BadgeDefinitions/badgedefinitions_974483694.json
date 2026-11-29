@@ -1,6 +1,6 @@
 {
   "Id": 974483694,
-  "Name": null,
+  "Name": "KillGreatOne",
   "DisplayName": "Greatest One",
   "Description": "Defeat The Great One in the Halls of Taweret",
   "Title": "Badges_00005362",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "TheGreatOne",
+  "Adjectives": [
+    "TheGreatOne"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

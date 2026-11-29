@@ -1,6 +1,6 @@
 {
   "Id": 1228965711,
-  "Name": null,
+  "Name": "Challenge-Rematch-MB-01",
   "DisplayName": "Out-Matched Meowiarty",
   "Description": "Win the Meowiarty rematch in Challenge Mode",
   "Title": "Badges_00004413",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "MBRematch",
+  "Adjectives": [
+    "MBRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

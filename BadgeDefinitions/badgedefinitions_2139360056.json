@@ -1,6 +1,6 @@
 {
   "Id": 2139360056,
-  "Name": null,
+  "Name": "PetLending-01",
   "DisplayName": "Generous Pet Lender",
   "Description": "Lend 10 pets",
   "Title": "Badges_00003315",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "LendPet",
+  "Adjectives": [
+    "LendPet"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

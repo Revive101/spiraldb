@@ -1,6 +1,6 @@
 {
   "Id": 880948521,
-  "Name": null,
+  "Name": "KillCowGangster3",
   "DisplayName": "Extremely Irregulator",
   "Description": "Defeat 1000 Cow Gangsters",
   "Title": "Badges_00002367",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillCowGang",
+  "Adjectives": [
+    "Badge_CowGang"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

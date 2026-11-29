@@ -1,6 +1,6 @@
 {
   "Id": 1586362684,
-  "Name": null,
+  "Name": "BossObjective-DM-Hierophant-01",
   "DisplayName": "The Way of Velma",
   "Description": "Defeat Hierophant in Black Lagoon, Darkmoor using only Velma's spells to buff",
   "Title": "Badges_00005971",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "BossObjective-DM-Hierophant-UseGiven",
+  "Adjectives": [
+    "BossObjective-DM-Hierophant-UseGiven"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

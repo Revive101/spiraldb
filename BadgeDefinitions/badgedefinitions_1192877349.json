@@ -1,6 +1,6 @@
 {
   "Id": 1192877349,
-  "Name": null,
+  "Name": "KillNeighborhoodWatch3",
   "DisplayName": "The Worst Neighbor",
   "Description": "Defeat 1000 Neighborhood Watch",
   "Title": "Badges_00002361",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillNeighborWatch",
+  "Adjectives": [
+    "Badge_Watch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 103206247,
-  "Name": null,
+  "Name": "KillVampires1",
   "DisplayName": "Vampire Hunter",
   "Description": "Defeat 50 Vampires",
   "Title": "Badges_00005825",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillVampires",
+  "Adjectives": [
+    "Vampire"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

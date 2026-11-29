@@ -1,6 +1,6 @@
 {
   "Id": 1948299765,
-  "Name": null,
+  "Name": "FinishWC-UNICORN-CATA-SIDE-001",
   "DisplayName": "Doomsday De-bunker",
   "Description": "Help the Dump Foreman clear an \"infinistation\" in the Wizard City Drains",
   "Title": "Badges_00002043",
@@ -24,7 +24,22 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "WC-UNICORN-CATA-SIDE-001_Complete",
+        "m_displayName": "Defeating a Dead Horse",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

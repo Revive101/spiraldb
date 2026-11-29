@@ -1,6 +1,6 @@
 {
   "Id": 356534093,
-  "Name": null,
+  "Name": "Challenge-Rematch-ZF-02",
   "DisplayName": "Caught a Tse-Tse By the Snaketail",
   "Description": "Win the Tse-Tse rematch in Challenge Mode 30 times",
   "Title": "Badges_00004793",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "ZFRematch",
+  "Adjectives": [
+    "ZFRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1804841686,
-  "Name": null,
+  "Name": "GrumpyGobblerBronze",
   "DisplayName": "Grumpy Gobbler Hotshot",
   "Description": "Win 25 Grumpy Gobbler games",
   "Title": "Badges_00003412",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "GrumpyGobblers_GamesCompleted",
+  "Adjectives": [
+    "PetGameSiege_GamesCompleted"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

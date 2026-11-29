@@ -1,6 +1,6 @@
 {
   "Id": 490723755,
-  "Name": null,
+  "Name": "CountCopyQhat",
   "DisplayName": "Qhat of all Trades",
   "Description": "Defeat a full team of Moon Copy Qhats in Karamelle with at least one Copy Qhat minion on your team",
   "Title": "Badges_00002210",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CountCopyQhat",
+  "Adjectives": [
+    "CountCopyQhat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

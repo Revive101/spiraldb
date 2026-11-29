@@ -1,6 +1,6 @@
 {
   "Id": 257310044,
-  "Name": null,
+  "Name": "KillTundraTrolls4",
   "DisplayName": "Tundra Troll Toll Taker",
   "Description": "Defeat 500 Tundra Trolls",
   "Title": "Badges_00003084",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillTundraTrolls",
+  "Adjectives": [
+    "TundraTroll"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

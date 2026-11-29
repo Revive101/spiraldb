@@ -1,6 +1,6 @@
 {
   "Id": 156575799,
-  "Name": null,
+  "Name": "KillWeres2",
   "DisplayName": "Were Devil",
   "Description": "Defeat 100 Weres",
   "Title": "Badges_00005835",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillWeres",
+  "Adjectives": [
+    "Werewolf"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

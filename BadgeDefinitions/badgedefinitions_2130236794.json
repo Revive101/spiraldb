@@ -1,6 +1,6 @@
 {
   "Id": 2130236794,
-  "Name": null,
+  "Name": "KillRats1",
   "DisplayName": "Rat Catcher",
   "Description": "Defeat 50 Rats",
   "Title": "Badges_00002883",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillRats",
+  "Adjectives": [
+    "Rat"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1948272768,
-  "Name": null,
+  "Name": "FinishAR-PreDM-MAIN-001",
   "DisplayName": "Scholar of Applied Magicks",
   "Description": "Receive a promotion in the Arcanum",
   "Title": "Badges_00005792",
@@ -24,7 +24,21 @@
   "RegistryName": null,
   "Adjectives": [],
   "AutoAdd": false,
-  "Requirements": null,
+  "Requirements": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.RequirementList, Imcodec.ObjectProperty",
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasGoal, Imcodec.ObjectProperty",
+        "m_questName": "AR-PreDM-MAIN-001",
+        "m_goalName": "Goal 2",
+        "m_requiredStatus": "DontCare",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "RequiredAutoAddBadges": [],
   "CompleteResults": null
 }

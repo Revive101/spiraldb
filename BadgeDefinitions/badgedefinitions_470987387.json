@@ -1,6 +1,6 @@
 {
   "Id": 470987387,
-  "Name": null,
+  "Name": "KillGoblin3",
   "DisplayName": "Napoleon Complex",
   "Description": "Defeat 250 Goblins",
   "Title": "Badges_00000508",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillGoblin",
+  "Adjectives": [
+    "Goblin"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

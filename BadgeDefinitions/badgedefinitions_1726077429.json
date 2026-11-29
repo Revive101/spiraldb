@@ -1,6 +1,6 @@
 {
   "Id": 1726077429,
-  "Name": null,
+  "Name": "RaidManaChestActivate01",
   "DisplayName": "Manamana",
   "Description": "Activate 15 Mana Chests in Voracious Void raid",
   "Title": "Badges_00002423",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "Raid_ManaChestActivate",
+  "Adjectives": [
+    "Raid_ManaChestActivate"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

@@ -1,6 +1,6 @@
 {
   "Id": 1337241150,
-  "Name": null,
+  "Name": "KillHoneyBadgers1",
   "DisplayName": "Badger of Pride",
   "Description": "Defeat 10 Honey Badgers",
   "Title": "Badges_00003156",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillHoneyBadgers",
+  "Adjectives": [
+    "HoneyBadger"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

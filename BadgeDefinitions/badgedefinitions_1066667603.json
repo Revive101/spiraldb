@@ -1,6 +1,6 @@
 {
   "Id": 1066667603,
-  "Name": null,
+  "Name": "KillEmuRiders3",
   "DisplayName": "Emu Rioter",
   "Description": "Defeat 500 Emu Riders",
   "Title": "Badges_00002610",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillEmuRiders",
+  "Adjectives": [
+    "Badge_EmuRiders"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

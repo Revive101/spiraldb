@@ -1,6 +1,6 @@
 {
   "Id": 1774406288,
-  "Name": null,
+  "Name": "KillVonBracken",
   "DisplayName": "Bracken Clearer",
   "Description": "Defeat Baron Von Bracken Skeleton Key Boss",
   "Title": "Badges_00003386",
@@ -22,7 +22,9 @@
   "RewardLootTable": null,
   "OvercountLootTable": null,
   "RegistryName": null,
-  "Adjectives": [],
+  "Adjectives": [
+    "Baron_Von_Bracken"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

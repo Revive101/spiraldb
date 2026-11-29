@@ -1,6 +1,6 @@
 {
   "Id": 1633789726,
-  "Name": null,
+  "Name": "Any-Rematch-EM-01",
   "DisplayName": "Clashed with the Titan",
   "Description": "Win the Storm Titan rematch",
   "Title": "Badges_00005586",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "EMRematchAny",
+  "Adjectives": [
+    "EMRematchAny"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

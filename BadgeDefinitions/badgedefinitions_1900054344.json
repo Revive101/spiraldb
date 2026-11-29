@@ -1,6 +1,6 @@
 {
   "Id": 1900054344,
-  "Name": null,
+  "Name": "Challenge-Rematch-CL-01",
   "DisplayName": "Bested Mithraya",
   "Description": "Win the Mithraya rematch in Challenge Mode",
   "Title": "Badges_00004421",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "CLRematch",
+  "Adjectives": [
+    "CLRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

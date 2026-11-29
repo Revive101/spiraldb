@@ -1,6 +1,6 @@
 {
   "Id": 1900126022,
-  "Name": null,
+  "Name": "Challenge-WL-DoomMoon-02",
   "DisplayName": "Doomshakalaka",
   "Description": "Defeat Invading Fleets in Challenge Mode 50 Times",
   "Title": "Badges_00002678",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillFleets-Challenge",
+  "Adjectives": [
+    "Badge_Fleets_Challenge"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

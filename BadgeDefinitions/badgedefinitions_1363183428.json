@@ -1,6 +1,6 @@
 {
   "Id": 1363183428,
-  "Name": null,
+  "Name": "Challenge-Rematch-KT-01",
   "DisplayName": "Stopped Krokopatra",
   "Description": "Win the Krokopatra rematch in Challenge Mode",
   "Title": "Badges_00004411",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KTRematch",
+  "Adjectives": [
+    "KTRematch"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],

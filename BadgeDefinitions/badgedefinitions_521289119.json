@@ -1,6 +1,6 @@
 {
   "Id": 521289119,
-  "Name": null,
+  "Name": "Standard-CL-QueenCalypso-01",
   "DisplayName": "Calypso-a-go-go!",
   "Description": "Defeat Queen Calypso 45 times",
   "Title": "Badges_00005611",
@@ -21,8 +21,10 @@
   "OvercountInterval": 0,
   "RewardLootTable": null,
   "OvercountLootTable": null,
-  "RegistryName": null,
-  "Adjectives": [],
+  "RegistryName": "KillQueenCalypso",
+  "Adjectives": [
+    "Badge_QueenCalypso"
+  ],
   "AutoAdd": false,
   "Requirements": null,
   "RequiredAutoAddBadges": [],
