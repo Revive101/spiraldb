@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_MED_KeyLimes_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_KeyLimes mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220209",
+      "ItemName": "Diamond Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220210",
+      "ItemName": "Flaming Jalapeno",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220211",
+      "ItemName": "Cheese",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220212",
+      "ItemName": "Fries",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220219",
+      "ItemName": "Heavenly Bubblegum",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220240",
+      "ItemName": "Green Banana",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342125",
+      "ItemName": "Water-Mole Statue",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

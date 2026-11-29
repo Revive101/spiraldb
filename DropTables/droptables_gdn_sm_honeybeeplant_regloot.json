@@ -1,0 +1,43 @@
+{
+  "Name": "GDN_SM_HoneyBeePlant_RegLoot",
+  "Description": "Gardening: GDN_SM_HoneyBeePlant mature harvest, reagents",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "106932",
+      "ItemName": "Acorn",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106935",
+      "ItemName": "Deep Mushroom",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106939",
+      "ItemName": "Cat Tail",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106959",
+      "ItemName": "Red Mandrake",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106967",
+      "ItemName": "Lava Lily",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

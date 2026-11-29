@@ -1,0 +1,58 @@
+{
+  "Name": "GDN_LG_GivingTree_RegLoot",
+  "Description": "Gardening: GDN_MED_GivingTree mature harvest, reagents",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "106938",
+      "ItemName": "Diamond",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106959",
+      "ItemName": "Red Mandrake",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106964",
+      "ItemName": "Spring",
+      "Notes": ""
+    },
+    {
+      "ItemId": "106965",
+      "ItemName": "Black Lotus",
+      "Notes": ""
+    },
+    {
+      "ItemId": "258581",
+      "ItemName": "Kelp",
+      "Notes": ""
+    },
+    {
+      "ItemId": "258583",
+      "ItemName": "Pearl",
+      "Notes": ""
+    },
+    {
+      "ItemId": "258584",
+      "ItemName": "Golden Pearl",
+      "Notes": ""
+    },
+    {
+      "ItemId": "258587",
+      "ItemName": "Shell",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

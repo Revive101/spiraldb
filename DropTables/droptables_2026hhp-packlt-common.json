@@ -1,0 +1,448 @@
+{
+  "Name": "2026HHP-PackLT-Common",
+  "Description": "Holiday Husky Hoard Pack (by chance per pack)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1763238",
+      "ItemName": "Radical Wizard Skis (7 Day)",
+      "Notes": "1 in 21 per pack"
+    },
+    {
+      "ItemId": "1763235",
+      "ItemName": "Wild Wizard Skis (7 Day)",
+      "Notes": "1 in 21 per pack"
+    },
+    {
+      "ItemId": "1763212",
+      "ItemName": "Cool Wizard Skis (7 Day)",
+      "Notes": "1 in 21 per pack"
+    },
+    {
+      "ItemId": "733180",
+      "ItemName": "Candy-Caned Yams",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470175",
+      "ItemName": "Blue Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1248061",
+      "ItemName": "Chili Peppermint",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470176",
+      "ItemName": "Green Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1248062",
+      "ItemName": "Choco-Latkes",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470177",
+      "ItemName": "Mixed Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1248063",
+      "ItemName": "Assaulted Caramels",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1248064",
+      "ItemName": "Gingerbread House",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1248065",
+      "ItemName": "Tuti-Fruiti Cake",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470174",
+      "ItemName": "Red Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "106953",
+      "ItemName": "Black Coal",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "106958",
+      "ItemName": "Crystal Vial",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1038926056",
+      "ItemName": "Evil Snowman",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1070935258",
+      "ItemName": "Evil Snowman",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220333",
+      "ItemName": "Rock and Roll Candy",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220332",
+      "ItemName": "Jar of Jelly Beans",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220331",
+      "ItemName": "Gummy Humongofrog",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220324",
+      "ItemName": "Glowing Rock Candy",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1392756",
+      "ItemName": "Krampus Wallpaper",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "160385",
+      "ItemName": "Snowy Pine",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "160386",
+      "ItemName": "Small Snowy Pine",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220220",
+      "ItemName": "Gummy Firecat",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220251",
+      "ItemName": "Lollipop",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220283",
+      "ItemName": "Nutty Candy bar",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220284",
+      "ItemName": "Glowing Taffy",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220285",
+      "ItemName": "Gummy Bloodbat",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "220289",
+      "ItemName": "Rock Candy",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "473718",
+      "ItemName": "Gummy Wyrms",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537496",
+      "ItemName": "Large Snowflake",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537497",
+      "ItemName": "Small Snowflake",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537534",
+      "ItemName": "Night Snow Wallpaper",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "733129",
+      "ItemName": "Pyramints",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470178",
+      "ItemName": "Pink Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "724295",
+      "ItemName": "Blue Holiday Ornament",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "724294",
+      "ItemName": "Green Holiday Ornament",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "724293",
+      "ItemName": "Red Holiday Ornament",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "724292",
+      "ItemName": "Yellow Holiday Ornament",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "470179",
+      "ItemName": "Yellow Candy-cane (1 Day)",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "641698",
+      "ItemName": "Chocolate Crickets",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537554",
+      "ItemName": "Small Snowy Evergreen",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537553",
+      "ItemName": "Large Snowy Evergreen",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "537552",
+      "ItemName": "Snow Pile",
+      "Notes": "1 in 20 per pack"
+    },
+    {
+      "ItemId": "1763236",
+      "ItemName": "Wild Wizard Skis (1 Day)",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1763239",
+      "ItemName": "Radical Wizard Skis (1 Day)",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1763213",
+      "ItemName": "Cool Wizard Skis (1 Day)",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1638003",
+      "ItemName": "Yuletide Snowman Banner",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1638002",
+      "ItemName": "Krampus Banner",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1623044",
+      "ItemName": "Snowflake Banner",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1617316",
+      "ItemName": "Krampus Standard",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126808",
+      "ItemName": "Santa Boots",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126807",
+      "ItemName": "Santa Robe",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126806",
+      "ItemName": "Santa Hat",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126814",
+      "ItemName": "Nutcracker Wand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126815",
+      "ItemName": "Gingerbread Wand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126816",
+      "ItemName": "Candy Wand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126817",
+      "ItemName": "Candle Wand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126818",
+      "ItemName": "Star Staff",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126819",
+      "ItemName": "Ornamental Paper Staff",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126820",
+      "ItemName": "Mint Staff",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "126821",
+      "ItemName": "Sweet Staff",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "537499",
+      "ItemName": "Color Light Strand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "589102",
+      "ItemName": "Hot Ginger Snaps",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "641700",
+      "ItemName": "Antheneum Delight",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "713140",
+      "ItemName": "Snow Apples",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "724297",
+      "ItemName": "Holiday Fireplace",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1617314",
+      "ItemName": "Yuletide Gift Standard",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1617313",
+      "ItemName": "Snowflake Standard",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1511145",
+      "ItemName": "Candy Cane Book Stand",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1511118",
+      "ItemName": "Winter Mint",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1448476",
+      "ItemName": "Gravy Boat",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1448471",
+      "ItemName": "Roasted Veggies",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1448470",
+      "ItemName": "Lobster",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1448467",
+      "ItemName": "Festive Sundae",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1359625",
+      "ItemName": "Beast Wellington",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1359605",
+      "ItemName": "Jiggy Pudding",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1864620671",
+      "ItemName": "Krampus",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1617994873",
+      "ItemName": "Reindeer Knight",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "1257589",
+      "ItemName": "Ninja Fig Bars",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "733185",
+      "ItemName": "Mince Pie",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "733179",
+      "ItemName": "Ninja Figgy Pudding",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "733177",
+      "ItemName": "Gingerbread Wizard",
+      "Notes": "1 in 19 per pack"
+    },
+    {
+      "ItemId": "733176",
+      "ItemName": "Snow Apple Cider",
+      "Notes": "1 in 10 per pack"
+    },
+    {
+      "ItemId": "1317842",
+      "ItemName": "Kan Davasi Delight",
+      "Notes": "1 in 10 per pack"
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:33:45.465978Z",
+  "ModifiedAt": "2026-11-26T22:33:45.465978Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

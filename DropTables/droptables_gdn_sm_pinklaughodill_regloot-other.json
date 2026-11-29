@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_SM_PinkLaughODill_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_PinkLaughodil mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "342095",
+      "ItemName": "Fish Fountain",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342125",
+      "ItemName": "Water-Mole Statue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "146715614",
+      "ItemName": "Ice Armor",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2071079533",
+      "ItemName": "Spirit Armor",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1888280525",
+      "ItemName": "Subdue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1473791989",
+      "ItemName": "Calm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "78329030",
+      "ItemName": "Soothe",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

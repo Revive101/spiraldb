@@ -1,0 +1,348 @@
+{
+  "Name": "GDN_SM_JewelStar_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelStar_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "100428",
+      "ItemName": "Crystal Spider",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160815",
+      "ItemName": "Crystal Cluster",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160817",
+      "ItemName": "Crystal Storage Case",
+      "Notes": ""
+    },
+    {
+      "ItemId": "160818",
+      "ItemName": "Crystal Storage Rack",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220274",
+      "ItemName": "Star Fruit",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220287",
+      "ItemName": "Star Lollipop",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220317",
+      "ItemName": "Star Cookie",
+      "Notes": ""
+    },
+    {
+      "ItemId": "225417",
+      "ItemName": "Queen Spider",
+      "Notes": ""
+    },
+    {
+      "ItemId": "225428",
+      "ItemName": "Purple Spider",
+      "Notes": ""
+    },
+    {
+      "ItemId": "470472",
+      "ItemName": "Crystal Guide Bobblehead",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473517",
+      "ItemName": "Pixie Stix",
+      "Notes": ""
+    },
+    {
+      "ItemId": "473518",
+      "ItemName": "Gobbler Stoppers",
+      "Notes": ""
+    },
+    {
+      "ItemId": "537603",
+      "ItemName": "Frozen Snails",
+      "Notes": ""
+    },
+    {
+      "ItemId": "538029",
+      "ItemName": "Giant Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641566",
+      "ItemName": "Purple Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641600",
+      "ItemName": "Crystal Custard",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641701",
+      "ItemName": "Crystal Bites",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641702",
+      "ItemName": "Crystalweb Candy",
+      "Notes": ""
+    },
+    {
+      "ItemId": "739130",
+      "ItemName": "Crystal Skull",
+      "Notes": ""
+    },
+    {
+      "ItemId": "739158",
+      "ItemName": "Green Crystal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "789459",
+      "ItemName": "Wiki Peas",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1248052",
+      "ItemName": "Sugar Khrystals",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1248053",
+      "ItemName": "Punk Rock Candy",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1248060",
+      "ItemName": "Honeycrisp Apples",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350308",
+      "ItemName": "Novice's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350309",
+      "ItemName": "Adept's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350310",
+      "ItemName": "Expert's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350312",
+      "ItemName": "Master's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350313",
+      "ItemName": "Artisan's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360500",
+      "ItemName": "Balance-It Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360501",
+      "ItemName": "Death-Shot Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360502",
+      "ItemName": "Fire-Shot Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360503",
+      "ItemName": "Ice-Shot Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360504",
+      "ItemName": "Life-Shot Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360505",
+      "ItemName": "Myth-Shot Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360506",
+      "ItemName": "Storm-Shot Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360507",
+      "ItemName": "Balance-Giver Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360508",
+      "ItemName": "Death-Giver Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360509",
+      "ItemName": "Fire-Giver Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360510",
+      "ItemName": "Ice-Giver Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360511",
+      "ItemName": "Life-Giver Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360512",
+      "ItemName": "Myth-Giver Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360513",
+      "ItemName": "Storm-Giver Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360516",
+      "ItemName": "Unbalancer Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360517",
+      "ItemName": "Death-Proof Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360518",
+      "ItemName": "Fire-Proof Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360519",
+      "ItemName": "Ice-Proof Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360520",
+      "ItemName": "Life-Proof Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360521",
+      "ItemName": "Myth-Proof Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360522",
+      "ItemName": "Storm-Proof Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360560",
+      "ItemName": "Sharp-Shot Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360578",
+      "ItemName": "Pain-Giver Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360587",
+      "ItemName": "Lively Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360611",
+      "ItemName": "Armor Breaker Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360612",
+      "ItemName": "Defender Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360613",
+      "ItemName": "Critical Striker Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360614",
+      "ItemName": "Balance Assailant Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360615",
+      "ItemName": "Death Assailant Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360616",
+      "ItemName": "Fire Assailant Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360617",
+      "ItemName": "Ice Assailant Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360618",
+      "ItemName": "Life Assailant Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360619",
+      "ItemName": "Myth Assailant Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360620",
+      "ItemName": "Storm Assailant Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360622",
+      "ItemName": "Spell-Proof Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1360623",
+      "ItemName": "Stun Recalcitrant Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1369582",
+      "ItemName": "Accelerated Learner Opal",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

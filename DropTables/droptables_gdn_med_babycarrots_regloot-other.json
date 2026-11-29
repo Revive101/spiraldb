@@ -1,0 +1,43 @@
+{
+  "Name": "GDN_MED_BabyCarrots_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_BabyCarrots mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "211112",
+      "ItemName": "Toy Train Set",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220191",
+      "ItemName": "Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220200",
+      "ItemName": "Flaming Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240082",
+      "ItemName": "Baby Carrot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342095",
+      "ItemName": "Fish Fountain",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

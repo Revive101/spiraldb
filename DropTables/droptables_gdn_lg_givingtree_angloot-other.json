@@ -1,0 +1,63 @@
+{
+  "Name": "GDN_LG_GivingTree_AngLoot-Other",
+  "Description": "Gardening: GDN_MED_GivingTree_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160836",
+      "ItemName": "Snowflake Obelisk",
+      "Notes": ""
+    },
+    {
+      "ItemId": "206113",
+      "ItemName": "Pot of Soup",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240079",
+      "ItemName": "Hambrosia",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1627265116",
+      "ItemName": "Disarm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2048942658",
+      "ItemName": "Steal Charm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "286699852",
+      "ItemName": "Steal Ward",
+      "Notes": ""
+    },
+    {
+      "ItemId": "514203989",
+      "ItemName": "Balanceblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "861689574",
+      "ItemName": "Earthquake",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

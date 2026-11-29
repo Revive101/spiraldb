@@ -1,0 +1,33 @@
+{
+  "Name": "GDN_LG_BreadFruitBush_AngLoot-Other",
+  "Description": "Gardening: GDN_LG_BreadFruitBush_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "206109",
+      "ItemName": "Sandwich Station",
+      "Notes": ""
+    },
+    {
+      "ItemId": "206113",
+      "ItemName": "Pot of Soup",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220267",
+      "ItemName": "Golden Wheat Bread",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

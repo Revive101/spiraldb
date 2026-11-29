@@ -1,0 +1,53 @@
+{
+  "Name": "GDN_MED_DeadlyFlyTrap_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_DeadlyFlyTrap mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160219",
+      "ItemName": "Dragon Skull",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342120",
+      "ItemName": "Crab Claw Statue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "321411391",
+      "ItemName": "Scarecrow",
+      "Notes": ""
+    },
+    {
+      "ItemId": "90582419",
+      "ItemName": "Feint",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1888309488",
+      "ItemName": "Plague",
+      "Notes": ""
+    },
+    {
+      "ItemId": "75023254",
+      "ItemName": "Curse",
+      "Notes": ""
+    },
+    {
+      "ItemId": "45884029",
+      "ItemName": "Infection",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

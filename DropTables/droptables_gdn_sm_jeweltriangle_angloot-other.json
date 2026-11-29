@@ -1,0 +1,798 @@
+{
+  "Name": "GDN_SM_JewelTriangle_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_JewelTriangle_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "470471",
+      "ItemName": "Boris Blackrock Bobblehead",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1212045",
+      "ItemName": "Balance Tower Roof Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233567",
+      "ItemName": "Death Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233568",
+      "ItemName": "Fire Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233569",
+      "ItemName": "Life Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233570",
+      "ItemName": "Ice Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233571",
+      "ItemName": "Myth Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1233572",
+      "ItemName": "Storm Tower Roof Castle Block",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350308",
+      "ItemName": "Novice's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350309",
+      "ItemName": "Adept's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350310",
+      "ItemName": "Expert's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350312",
+      "ItemName": "Master's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1350313",
+      "ItemName": "Artisan's Socket Wrench",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357056",
+      "ItemName": "Chipped Accurate Ruby +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357057",
+      "ItemName": "Flawed Accurate Ruby +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357058",
+      "ItemName": "Blemished Accurate Ruby +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357065",
+      "ItemName": "Chipped Accurate Sapphire +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357066",
+      "ItemName": "Flawed Accurate Sapphire +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357067",
+      "ItemName": "Blemished Accurate Sapphire +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357074",
+      "ItemName": "Chipped Accurate Amethyst +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357075",
+      "ItemName": "Flawed Accurate Amethyst +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357076",
+      "ItemName": "Blemished Accurate Amethyst +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357083",
+      "ItemName": "Chipped Accurate Peridot +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357084",
+      "ItemName": "Flawed Accurate Peridot +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357085",
+      "ItemName": "Blemished Accurate Peridot +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357092",
+      "ItemName": "Chipped Accurate Jade +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357093",
+      "ItemName": "Flawed Accurate Jade +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357094",
+      "ItemName": "Blemished Accurate Jade +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357101",
+      "ItemName": "Chipped Accurate Onyx +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357102",
+      "ItemName": "Flawed Accurate Onyx +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357103",
+      "ItemName": "Blemished Accurate Onyx +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357110",
+      "ItemName": "Chipped Accurate Citrine +3%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357111",
+      "ItemName": "Flawed Accurate Citrine +4%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357112",
+      "ItemName": "Blemished Accurate Citrine +5%",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357203",
+      "ItemName": "Fire Cat Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357204",
+      "ItemName": "Fire Elf Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357206",
+      "ItemName": "Frost Beetle Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357207",
+      "ItemName": "Snow Serpent Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357209",
+      "ItemName": "Thunder Snake Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357210",
+      "ItemName": "Lightning Bats Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357212",
+      "ItemName": "Blood Bat Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357213",
+      "ItemName": "Troll Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357215",
+      "ItemName": "Imp Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357216",
+      "ItemName": "Leprechaun Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357218",
+      "ItemName": "Dark Sprite Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357220",
+      "ItemName": "Dream Shield Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357221",
+      "ItemName": "Scarab Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1357222",
+      "ItemName": "Scorpion Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358590",
+      "ItemName": "Sunbird Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358591",
+      "ItemName": "Wyldfire Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358592",
+      "ItemName": "Evil Snowman Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358593",
+      "ItemName": "Blizzard Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358594",
+      "ItemName": "Storm Shark Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358595",
+      "ItemName": "Windstorm Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358596",
+      "ItemName": "Cyclops Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358597",
+      "ItemName": "Time of Legend Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358598",
+      "ItemName": "Sprite Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358599",
+      "ItemName": "Satyr Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358600",
+      "ItemName": "Banshee Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358601",
+      "ItemName": "Deer Knight Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358602",
+      "ItemName": "Locust Swarm Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358603",
+      "ItemName": "Spectral Blast Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358604",
+      "ItemName": "Meteor Strike Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358605",
+      "ItemName": "Phoenix Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358607",
+      "ItemName": "Ice Wyvern Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358609",
+      "ItemName": "Colossus Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358610",
+      "ItemName": "Kraken Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358612",
+      "ItemName": "Stormzilla Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358613",
+      "ItemName": "Humongofrog Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358615",
+      "ItemName": "Earthquake Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358616",
+      "ItemName": "Seraph Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358617",
+      "ItemName": "Centaur Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358619",
+      "ItemName": "Skeletal Pirate Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358621",
+      "ItemName": "Wraith Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358622",
+      "ItemName": "Power Play Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358624",
+      "ItemName": "Hydra Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358626",
+      "ItemName": "Quench Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358628",
+      "ItemName": "Fire Dragon Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358635",
+      "ItemName": "Melt Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358637",
+      "ItemName": "Frost Giant Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358641",
+      "ItemName": "Draw Health Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358642",
+      "ItemName": "Ice Guardian Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358644",
+      "ItemName": "Dissipate Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358646",
+      "ItemName": "Storm Lord Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358650",
+      "ItemName": "Purloin Power Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358651",
+      "ItemName": "Water Elemental Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358653",
+      "ItemName": "Vaporize Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358660",
+      "ItemName": "Buff Minion Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358665",
+      "ItemName": "Minotaur Minion Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358667",
+      "ItemName": "Entangle Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358670",
+      "ItemName": "Brilliant Light Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358673",
+      "ItemName": "Drain Health Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358674",
+      "ItemName": "Sprite Guardian Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358676",
+      "ItemName": "Strangle Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358678",
+      "ItemName": "Scarecrow Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358682",
+      "ItemName": "Steal Health Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358683",
+      "ItemName": "Animate Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358685",
+      "ItemName": "Unbalance Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358688",
+      "ItemName": "Availing Hands Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358691",
+      "ItemName": "Purloin Health Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358693",
+      "ItemName": "Spectral Minion Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358712",
+      "ItemName": "Orthrus Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358926",
+      "ItemName": "Take Power Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358927",
+      "ItemName": "Fire Elemental Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358973",
+      "ItemName": "Fireblade Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358974",
+      "ItemName": "Iceblade Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358975",
+      "ItemName": "Stormblade Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358976",
+      "ItemName": "Mythblade Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358977",
+      "ItemName": "Lifeblade Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358978",
+      "ItemName": "Deathblade Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1358979",
+      "ItemName": "Balanceblade Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376280",
+      "ItemName": "Fire Wall Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376281",
+      "ItemName": "Glacial Wall Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376282",
+      "ItemName": "Cloud Wall Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376284",
+      "ItemName": "Energy Wall Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376285",
+      "ItemName": "Silencing Wall Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1376286",
+      "ItemName": "Shield Wall Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405759",
+      "ItemName": "Primordial Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405760",
+      "ItemName": "Radical Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405761",
+      "ItemName": "Epic Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405763",
+      "ItemName": "Brace Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405764",
+      "ItemName": "Magnify Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405765",
+      "ItemName": "Flawless Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405766",
+      "ItemName": "Adapt Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405767",
+      "ItemName": "Renew Opal",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405768",
+      "ItemName": "Firespear Ruby",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405769",
+      "ItemName": "Icespear Sapphire",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405770",
+      "ItemName": "Stormspear Amethyst",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405771",
+      "ItemName": "Mythspear Peridot",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405772",
+      "ItemName": "Lifespear Jade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405773",
+      "ItemName": "Deathspear Onyx",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405774",
+      "ItemName": "Elemental Spear Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1405775",
+      "ItemName": "Spirit Spear Citrine",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1163661757",
+      "ItemName": "Mass Death Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1313042323",
+      "ItemName": "Mass Fire Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2017171798",
+      "ItemName": "Mass Ice Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1514368819",
+      "ItemName": "Mass Life Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "727496649",
+      "ItemName": "Mass Storm Prism",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2002710598",
+      "ItemName": "Deathspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "429058485",
+      "ItemName": "Dragonspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196898529",
+      "ItemName": "Firespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "811458871",
+      "ItemName": "Icespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196886251",
+      "ItemName": "Lifespear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "196801772",
+      "ItemName": "Mythspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2068523261",
+      "ItemName": "Spirit Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1997392499",
+      "ItemName": "Stormspear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "228491667",
+      "ItemName": "Elemental Spear",
+      "Notes": ""
+    },
+    {
+      "ItemId": "393337853",
+      "ItemName": "Mega Calm",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1756272386",
+      "ItemName": "Mega Distract",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1632444352",
+      "ItemName": "Mega Pacify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "415448413",
+      "ItemName": "Mega Soothe",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1732211405",
+      "ItemName": "Mega Subdue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "36395063",
+      "ItemName": "Mega Taunt",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2021800313",
+      "ItemName": "Mega Tranquilize",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,83 @@
+{
+  "Name": "GDN_LG_CouchPotatoes_RegLoot-Other",
+  "Description": "Gardening: GDN_LG_CouchPotatoes mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160666",
+      "ItemName": "Litter",
+      "Notes": ""
+    },
+    {
+      "ItemId": "206109",
+      "ItemName": "Sandwich Station",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220302",
+      "ItemName": "Shanta Pudding",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220308",
+      "ItemName": "Golden Pizza",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220328",
+      "ItemName": "Taco Town Special",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220332",
+      "ItemName": "Jar of Jelly Beans",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240102",
+      "ItemName": "Killer Tomato",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1464615780",
+      "ItemName": "Conviction",
+      "Notes": ""
+    },
+    {
+      "ItemId": "257072529",
+      "ItemName": "Empower",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "927785577",
+      "ItemName": "Amplify",
+      "Notes": ""
+    },
+    {
+      "ItemId": "152469527",
+      "ItemName": "Infallible",
+      "Notes": ""
+    },
+    {
+      "ItemId": "388167581",
+      "ItemName": "Vengeance",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

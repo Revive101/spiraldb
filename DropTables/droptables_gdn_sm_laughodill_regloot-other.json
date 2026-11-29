@@ -1,0 +1,58 @@
+{
+  "Name": "GDN_SM_LaughODill_RegLoot-Other",
+  "Description": "Gardening: GDN_SM_Laughodil mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "342095",
+      "ItemName": "Fish Fountain",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342125",
+      "ItemName": "Water-Mole Statue",
+      "Notes": ""
+    },
+    {
+      "ItemId": "409735328",
+      "ItemName": "Death Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "658114073",
+      "ItemName": "Fire Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "658134547",
+      "ItemName": "Life Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "658283538",
+      "ItemName": "Myth Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "406792873",
+      "ItemName": "Storm Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "657683180",
+      "ItemName": "Snow Shield",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

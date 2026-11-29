@@ -1,0 +1,63 @@
+{
+  "Name": "GDN_SM_FishOnAVine_AngLoot-Other",
+  "Description": "Gardening: GDN_SM_FishOnAVine_Angel elder harvest, other",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "220268",
+      "ItemName": "Medium Fish",
+      "Notes": ""
+    },
+    {
+      "ItemId": "220306",
+      "ItemName": "Large Fish",
+      "Notes": ""
+    },
+    {
+      "ItemId": "240081",
+      "ItemName": "Crab Apples",
+      "Notes": ""
+    },
+    {
+      "ItemId": "342095",
+      "ItemName": "Fish Fountain",
+      "Notes": ""
+    },
+    {
+      "ItemId": "641610",
+      "ItemName": "Crab Knight Cakes",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1568839551",
+      "ItemName": "Tempest",
+      "Notes": ""
+    },
+    {
+      "ItemId": "270649859",
+      "ItemName": "Storm Shark",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1277882654",
+      "ItemName": "Fire Shark",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1277396459",
+      "ItemName": "Snow Shark",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

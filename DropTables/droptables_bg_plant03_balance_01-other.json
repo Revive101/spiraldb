@@ -1,0 +1,38 @@
+{
+  "Name": "BG_Plant03_Balance_01-Other",
+  "Description": "Gardening: GDN_SM_BG_BalanceMoon_Blossom_01 mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "2005864849",
+      "ItemName": "Hasty Harvest 3",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1506692433",
+      "ItemName": "Dragonblade",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2011259971",
+      "ItemName": "Iron Curse",
+      "Notes": ""
+    },
+    {
+      "ItemId": "2098936418",
+      "ItemName": "Elemental Golem",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

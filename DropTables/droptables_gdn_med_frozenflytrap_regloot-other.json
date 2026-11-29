@@ -1,0 +1,58 @@
+{
+  "Name": "GDN_MED_FrozenFlyTrap_RegLoot-Other",
+  "Description": "Gardening: GDN_MED_FrozenFlyTrap mature harvest, other",
+  "RollChance": 0.1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "160836",
+      "ItemName": "Snowflake Obelisk",
+      "Notes": ""
+    },
+    {
+      "ItemId": "1698635320",
+      "ItemName": "Glacial Shield",
+      "Notes": ""
+    },
+    {
+      "ItemId": "476300466",
+      "ItemName": "Colossus",
+      "Notes": ""
+    },
+    {
+      "ItemId": "117878678",
+      "ItemName": "Blizzard",
+      "Notes": ""
+    },
+    {
+      "ItemId": "406082332",
+      "ItemName": "Elemental Trap",
+      "Notes": ""
+    },
+    {
+      "ItemId": "286699852",
+      "ItemName": "Steal Ward",
+      "Notes": ""
+    },
+    {
+      "ItemId": "801574444",
+      "ItemName": "Frostbite",
+      "Notes": ""
+    },
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield",
+      "Notes": ""
+    }
+  ],
+  "CreatedAt": "2026-11-26T22:31:03.415218Z",
+  "ModifiedAt": "2026-11-26T22:31:03.415218Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
