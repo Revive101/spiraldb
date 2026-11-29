@@ -1,0 +1,28 @@
+{
+  "ZoneName": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room7",
+  "Events": [],
+  "Teleports": [
+    {
+      "TriggerName": "ToPARoom5",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "FromPARoom7",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room6"
+      }
+    },
+    {
+      "TriggerName": "ToPARoom7",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "-9375.826,2087.131,201.7244,-1.305682",
+        "m_destinationZone": "Wysteria/PA_Z01_Pegasus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ZoneName": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4",
+  "Events": [],
+  "Teleports": [
+    {
+      "TriggerName": "ToPARoom3",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "FromPARoom4",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room3"
+      }
+    },
+    {
+      "TriggerName": "ToPARoom5",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Start",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room5"
+      }
+    },
+    {
+      "TriggerName": "GoTo1",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target location1",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    },
+    {
+      "TriggerName": "To2",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target location2",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    },
+    {
+      "TriggerName": "To3",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target location3",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    },
+    {
+      "TriggerName": "To4",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target location4",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    },
+    {
+      "TriggerName": "To5",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target location5",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    },
+    {
+      "TriggerName": "ToEnd",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Target locationEnd",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room4"
+      }
+    }
+  ]
+}

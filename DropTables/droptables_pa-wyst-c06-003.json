@@ -1,0 +1,25 @@
+{
+  "Name": "PA-WYST-C06-003",
+  "Description": "",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0.0,
+  "PityCounter": 0.0,
+  "MinGold": 120,
+  "MaxGold": 120,
+  "ExperienceAmount": 1515,
+  "TrainingPoints": 0,
+  "GrantsPotionSlot": false,
+  "Items": [
+    {
+      "ItemId": "432327120",
+      "ItemName": "Tower Shield (Treasure Card)",
+      "Notes": "treasure card",
+      "Requirements": null
+    }
+  ],
+  "CreatedAt": "2026-11-23T00:05:34.717688Z",
+  "ModifiedAt": "2026-11-23T00:05:34.717688Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,25 @@
+{
+  "Name": "PA-WYST-C12-001",
+  "Description": "",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0.0,
+  "PityCounter": 0.0,
+  "MinGold": 135,
+  "MaxGold": 135,
+  "ExperienceAmount": 1765,
+  "TrainingPoints": 0,
+  "GrantsPotionSlot": false,
+  "Items": [
+    {
+      "ItemId": "469715",
+      "ItemName": "Spiral Cup",
+      "Notes": "",
+      "Requirements": null
+    }
+  ],
+  "CreatedAt": "2026-11-23T00:06:04.677601Z",
+  "ModifiedAt": "2026-11-23T00:06:04.677601Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
