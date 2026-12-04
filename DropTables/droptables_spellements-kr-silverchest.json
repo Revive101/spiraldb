@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements-KR-SilverChest",
+  "Description": "Khrysalis silver chest spellements",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640629",
+      "ItemName": "King Artorius (Fire)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640630",
+      "ItemName": "King Artorius (Ice)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640633",
+      "ItemName": "King Artorius (Storm)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640632",
+      "ItemName": "King Artorius (Myth)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640631",
+      "ItemName": "King Artorius (Life)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640628",
+      "ItemName": "King Artorius (Death)",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1640627",
+      "ItemName": "King Artorius (Balance)",
+      "Notes": "spellement"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:42:18.931763Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

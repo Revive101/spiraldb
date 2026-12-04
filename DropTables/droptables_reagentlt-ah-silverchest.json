@@ -1,0 +1,53 @@
+{
+  "Name": "ReagentLT-AH-SilverChest",
+  "Description": "Ahmarra silver chest reagents",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "106942",
+      "ItemName": "Leather Straps",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1350237",
+      "ItemName": "Orichalcum",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "276291",
+      "ItemName": "Fish Fin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1350018",
+      "ItemName": "Titanium",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "1350013",
+      "ItemName": "Copper",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "473724",
+      "ItemName": "Turquoise",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258579",
+      "ItemName": "Scales",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:48:54.154879Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

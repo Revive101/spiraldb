@@ -1,0 +1,28 @@
+{
+  "Name": "TC-DS-SilverChest",
+  "Description": "Dragonspyre silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1602678957",
+      "ItemName": "Sniper",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "2084798352",
+      "ItemName": "Sandstorm",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:07:12.112856Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

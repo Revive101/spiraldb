@@ -1,0 +1,68 @@
+{
+  "Name": "ReagentLT-AV-SilverChest",
+  "Description": "Avalon silver chest reagents",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "106938",
+      "ItemName": "Diamond",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106934",
+      "ItemName": "Fossil",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258584",
+      "ItemName": "Golden Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106970",
+      "ItemName": "Grendelweed",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258586",
+      "ItemName": "Sunstone",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258582",
+      "ItemName": "Aether",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106966",
+      "ItemName": "Black Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106968",
+      "ItemName": "Fire Blossom",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "537977",
+      "ItemName": "Vine",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "537982",
+      "ItemName": "Amber Dust",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:36:33.700991Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

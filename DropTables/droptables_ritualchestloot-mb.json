@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-MB",
+  "Description": "Cantrip ritual chest: one spellement of MB spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552052",
+      "ItemName": "Immolate",
+      "Notes": "Spellement: Immolate"
+    },
+    {
+      "ItemId": "1552053",
+      "ItemName": "Ice Wyvern",
+      "Notes": "Spellement: Ice Wyvern"
+    },
+    {
+      "ItemId": "1552056",
+      "ItemName": "Kraken",
+      "Notes": "Spellement: Kraken"
+    },
+    {
+      "ItemId": "1552231",
+      "ItemName": "Cyclops Minion",
+      "Notes": "Spellement: Minion Myth 002"
+    },
+    {
+      "ItemId": "1552054",
+      "ItemName": "Seraph",
+      "Notes": "Spellement: Seraph"
+    },
+    {
+      "ItemId": "1552051",
+      "ItemName": "Vampire",
+      "Notes": "Spellement: Vampire"
+    },
+    {
+      "ItemId": "1552050",
+      "ItemName": "Gearhead Destroyer",
+      "Notes": "Spellement: GearheadDestroyer_Trainable"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

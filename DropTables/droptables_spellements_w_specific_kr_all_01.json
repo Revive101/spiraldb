@@ -1,0 +1,33 @@
+{
+  "Name": "Spellements_W_Specific_KR_All_01",
+  "Description": "KR silver chest spellements (Moon Cliffs)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640628",
+      "ItemName": "King Artorius (Death)",
+      "Notes": "Rank 8 Death"
+    },
+    {
+      "ItemId": "1640630",
+      "ItemName": "King Artorius (Ice)",
+      "Notes": "Rank 8 Ice"
+    },
+    {
+      "ItemId": "1640633",
+      "ItemName": "King Artorius (Storm)",
+      "Notes": "Rank 8 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

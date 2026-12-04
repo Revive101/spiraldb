@@ -1,0 +1,58 @@
+{
+  "Name": "WoodenChestLoot-CL",
+  "Description": "Celestia wooden chests (the underwater one too)",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "258581",
+      "ItemName": "Kelp",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "928845983",
+      "ItemName": "Polymorph Elemental (Storm)",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "258588",
+      "ItemName": "Aquamarine",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106965",
+      "ItemName": "Black Lotus",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106966",
+      "ItemName": "Black Pearl",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "276291",
+      "ItemName": "Fish Fin",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "106959",
+      "ItemName": "Red Mandrake",
+      "Notes": "reagent"
+    },
+    {
+      "ItemId": "258579",
+      "ItemName": "Scales",
+      "Notes": "reagent"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:28:01.153322Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

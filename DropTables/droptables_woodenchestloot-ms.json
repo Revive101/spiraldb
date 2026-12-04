@@ -1,0 +1,38 @@
+{
+  "Name": "WoodenChestLoot-MS",
+  "Description": "MooShu wooden chest",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "787641644",
+      "ItemName": "Storm Trap",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "113647540",
+      "ItemName": "Elemental Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1142291661",
+      "ItemName": "Mana Burn",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "90573842",
+      "ItemName": "Giant",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:03:55.208248Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

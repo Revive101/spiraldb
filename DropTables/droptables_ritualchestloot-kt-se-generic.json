@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-KT-SE-Generic",
+  "Description": "Cantrip ritual chest: one spellement of KT-SE spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1669481",
+      "ItemName": "Ammut",
+      "Notes": "Spellement: Soul Burner"
+    },
+    {
+      "ItemId": "1674173",
+      "ItemName": "Shu",
+      "Notes": "Spellement: Shu"
+    },
+    {
+      "ItemId": "1674174",
+      "ItemName": "Heqet",
+      "Notes": "Spellement: Heqet"
+    },
+    {
+      "ItemId": "1674175",
+      "ItemName": "Thoth",
+      "Notes": "Spellement: Thoth"
+    },
+    {
+      "ItemId": "1674176",
+      "ItemName": "Taweret",
+      "Notes": "Spellement: Taweret"
+    },
+    {
+      "ItemId": "1674177",
+      "ItemName": "Anubis",
+      "Notes": "Spellement: Anubis"
+    },
+    {
+      "ItemId": "1669485",
+      "ItemName": "Chameleon Clash",
+      "Notes": "Spellement: Chameleon Clash"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

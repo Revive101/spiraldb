@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-ZF",
+  "Description": "Cantrip ritual chest: one spellement of ZF spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640641",
+      "ItemName": "Efreet",
+      "Notes": "Spellement: Efreet"
+    },
+    {
+      "ItemId": "1640645",
+      "ItemName": "Snow Angel",
+      "Notes": "Spellement: Snow Angel"
+    },
+    {
+      "ItemId": "1640658",
+      "ItemName": "Leviathan",
+      "Notes": "Spellement: Leviathan"
+    },
+    {
+      "ItemId": "1640653",
+      "ItemName": "Medusa",
+      "Notes": "Spellement: Medusa"
+    },
+    {
+      "ItemId": "1640649",
+      "ItemName": "Rebirth",
+      "Notes": "Spellement: Rebirth"
+    },
+    {
+      "ItemId": "1640637",
+      "ItemName": "Skeletal Dragon",
+      "Notes": "Spellement: Skeletal Dragon"
+    },
+    {
+      "ItemId": "1640626",
+      "ItemName": "Ra",
+      "Notes": "Spellement: Ra"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

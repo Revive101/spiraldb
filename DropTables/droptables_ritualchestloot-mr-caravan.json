@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-MR-Caravan",
+  "Description": "Cantrip ritual chest: one spellement of MR spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688486",
+      "ItemName": "Scorching Scimitars",
+      "Notes": "Spellement: Scorching Scimitars"
+    },
+    {
+      "ItemId": "1688488",
+      "ItemName": "Climaclysm",
+      "Notes": "Spellement: Climaclysm"
+    },
+    {
+      "ItemId": "1688483",
+      "ItemName": "Iron Sultan",
+      "Notes": "Spellement: Iron Sultan"
+    },
+    {
+      "ItemId": "1688484",
+      "ItemName": "Snake Charmer",
+      "Notes": "Spellement: Snake Charmer"
+    },
+    {
+      "ItemId": "1688485",
+      "ItemName": "Lamassu",
+      "Notes": "Spellement: Llamasu"
+    },
+    {
+      "ItemId": "1688487",
+      "ItemName": "Qismah's Curse",
+      "Notes": "Spellement: Qismahs Curse"
+    },
+    {
+      "ItemId": "1688482",
+      "ItemName": "Sand Wurm",
+      "Notes": "Spellement: Sand Worm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:41:34.582097Z",
+  "ModifiedAt": "2026-11-24T21:41:34.582097Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

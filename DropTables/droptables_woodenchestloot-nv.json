@@ -1,0 +1,53 @@
+{
+  "Name": "WoodenChestLoot-NV",
+  "Description": "Novus wooden chest",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1897131657",
+      "ItemName": "Balefrost",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "196898529",
+      "ItemName": "Firespear",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "903204776",
+      "ItemName": "Fire Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "903192494",
+      "ItemName": "Life Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1236949328",
+      "ItemName": "Pacify",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "406792873",
+      "ItemName": "Storm Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1997392499",
+      "ItemName": "Stormspear",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:42:50.531650Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

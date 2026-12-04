@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements_W_Specific_AV_All_01",
+  "Description": "AV silver chest spellements (Caer Lyon, Catacombs, Dun Dara, High Road, Lake Shore, The Wild)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640654",
+      "ItemName": "Basilisk",
+      "Notes": "Rank 9 Myth"
+    },
+    {
+      "ItemId": "1640634",
+      "ItemName": "Chimera",
+      "Notes": "Rank 9 Balance"
+    },
+    {
+      "ItemId": "1640638",
+      "ItemName": "Dr. Von's Monster",
+      "Notes": "Rank 9 Death"
+    },
+    {
+      "ItemId": "1640650",
+      "ItemName": "Gnomes!",
+      "Notes": "Rank 9 Life"
+    },
+    {
+      "ItemId": "1640642",
+      "ItemName": "Rain of Fire",
+      "Notes": "Rank 9 Fire"
+    },
+    {
+      "ItemId": "1640657",
+      "ItemName": "Sirens",
+      "Notes": "Rank 9 Storm"
+    },
+    {
+      "ItemId": "1640646",
+      "ItemName": "Woolly Mammoth",
+      "Notes": "Rank 9 Ice"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

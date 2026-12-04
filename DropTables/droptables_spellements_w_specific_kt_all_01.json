@@ -1,0 +1,93 @@
+{
+  "Name": "Spellements_W_Specific_KT_All_01",
+  "Description": "KT silver chest spellements (wiki: Ahnic Family Tomb, Chamber of Fire, Djeserit Family Tomb, Grand Arena, Grand Exposition, Hall of Champions, Halls of Taweret, Karanahn Barracks, Palace of Fire, Royal Hall, Tomb of the Forgotten (Krokotopia), Underground Market, Vivarium)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1669481",
+      "ItemName": "Ammut",
+      "Notes": "Rank 7 Fire"
+    },
+    {
+      "ItemId": "1674177",
+      "ItemName": "Anubis",
+      "Notes": "Rank 7 Death"
+    },
+    {
+      "ItemId": "1552022",
+      "ItemName": "Banshee",
+      "Notes": "Rank 3 Death"
+    },
+    {
+      "ItemId": "1669485",
+      "ItemName": "Chameleon Clash",
+      "Notes": "Rank 7 Balance"
+    },
+    {
+      "ItemId": "1552049",
+      "ItemName": "Cyclops",
+      "Notes": "Rank 3 Myth"
+    },
+    {
+      "ItemId": "1552047",
+      "ItemName": "Evil Snowman",
+      "Notes": "Rank 3 Ice"
+    },
+    {
+      "ItemId": "1674174",
+      "ItemName": "Heqet",
+      "Notes": "Rank 7 Storm"
+    },
+    {
+      "ItemId": "1552021",
+      "ItemName": "Locust Swarm",
+      "Notes": "Rank 3 Balance"
+    },
+    {
+      "ItemId": "1552048",
+      "ItemName": "Nature's Wrath",
+      "Notes": "Rank 3 Life"
+    },
+    {
+      "ItemId": "1674173",
+      "ItemName": "Shu",
+      "Notes": "Rank 7 Ice"
+    },
+    {
+      "ItemId": "1552046",
+      "ItemName": "Storm Shark",
+      "Notes": "Rank 3 Storm"
+    },
+    {
+      "ItemId": "1552045",
+      "ItemName": "Sunbird",
+      "Notes": "Rank 3 Fire"
+    },
+    {
+      "ItemId": "1674176",
+      "ItemName": "Taweret",
+      "Notes": "Rank 7 Life"
+    },
+    {
+      "ItemId": "1674175",
+      "ItemName": "Thoth",
+      "Notes": "Rank 7 Myth"
+    },
+    {
+      "ItemId": "1494697",
+      "ItemName": "Troll",
+      "Notes": "Rank 2 Myth"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

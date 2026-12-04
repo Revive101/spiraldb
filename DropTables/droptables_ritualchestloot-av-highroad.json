@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-AV-HighRoad",
+  "Description": "Cantrip ritual chest: one spellement of AV spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640642",
+      "ItemName": "Rain of Fire",
+      "Notes": "Spellement: Rain of Fire"
+    },
+    {
+      "ItemId": "1640646",
+      "ItemName": "Woolly Mammoth",
+      "Notes": "Spellement: Woolly Mammoth"
+    },
+    {
+      "ItemId": "1640657",
+      "ItemName": "Sirens",
+      "Notes": "Spellement: Sirens"
+    },
+    {
+      "ItemId": "1640654",
+      "ItemName": "Basilisk",
+      "Notes": "Spellement: Basilisk"
+    },
+    {
+      "ItemId": "1640650",
+      "ItemName": "Gnomes!",
+      "Notes": "Spellement: Gnomes"
+    },
+    {
+      "ItemId": "1640638",
+      "ItemName": "Dr. Von's Monster",
+      "Notes": "Spellement: Katzenstein's Monster"
+    },
+    {
+      "ItemId": "1640634",
+      "ItemName": "Chimera",
+      "Notes": "Spellement: Chimera"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:41:34.582097Z",
+  "ModifiedAt": "2026-11-24T21:41:34.582097Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

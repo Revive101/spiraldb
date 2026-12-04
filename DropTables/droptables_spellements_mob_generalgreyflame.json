@@ -1,0 +1,28 @@
+{
+  "Name": "Spellements_Mob_GeneralGreyflame",
+  "Description": "General Greyflame: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1492249",
+      "ItemName": "Nightbringer",
+      "Notes": "Rank 0 Sun"
+    },
+    {
+      "ItemId": "1492247",
+      "ItemName": "Daybreaker",
+      "Notes": "Rank 2 Sun"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

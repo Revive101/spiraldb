@@ -1,0 +1,28 @@
+{
+  "Name": "TC-KR-SilverChest",
+  "Description": "Khrysalis silver chest treasure cards and housing items",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "310718941",
+      "ItemName": "Giant Spider",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1212036",
+      "ItemName": "Khrysalis Desert Shadows Theme",
+      "Notes": "item"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:42:18.931763Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

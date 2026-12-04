@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-MS",
+  "Description": "Cantrip ritual chest: one spellement of MS spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552058",
+      "ItemName": "Phoenix",
+      "Notes": "Spellement: Phoenix"
+    },
+    {
+      "ItemId": "1552004",
+      "ItemName": "Blight Hound",
+      "Notes": "Spellement: HeckHoundIce_Trainable"
+    },
+    {
+      "ItemId": "1552060",
+      "ItemName": "Stormzilla",
+      "Notes": "Spellement: Stormzilla"
+    },
+    {
+      "ItemId": "1552059",
+      "ItemName": "Minotaur",
+      "Notes": "Spellement: Minotaur"
+    },
+    {
+      "ItemId": "1552005",
+      "ItemName": "Earth Walker",
+      "Notes": "Spellement: EarthWalker_Trainable"
+    },
+    {
+      "ItemId": "1552057",
+      "ItemName": "Skeletal Pirate",
+      "Notes": "Spellement: Skeletal Pirate"
+    },
+    {
+      "ItemId": "1492526",
+      "ItemName": "Spectral Blast",
+      "Notes": "Spellement: Spectral Blast"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

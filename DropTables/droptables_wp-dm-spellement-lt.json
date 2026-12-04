@@ -1,0 +1,53 @@
+{
+  "Name": "WP-DM-Spellement-LT",
+  "Description": "BoosterPack-Set-162 Drops: Darkmoor World Pack spellements",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1702505",
+      "ItemName": "Mortality",
+      "Notes": "Rank 10 Death"
+    },
+    {
+      "ItemId": "1702602",
+      "ItemName": "The Chariot",
+      "Notes": "Rank 10 Fire"
+    },
+    {
+      "ItemId": "1702473",
+      "ItemName": "The Emperor",
+      "Notes": "Rank 10 Myth"
+    },
+    {
+      "ItemId": "1702727",
+      "ItemName": "The Hierophant",
+      "Notes": "Rank 10 Ice"
+    },
+    {
+      "ItemId": "1702368",
+      "ItemName": "The Tower",
+      "Notes": "Rank 10 Storm"
+    },
+    {
+      "ItemId": "1702329",
+      "ItemName": "The World",
+      "Notes": "Rank 10 Life"
+    },
+    {
+      "ItemId": "1702603",
+      "ItemName": "Wheel of Fortune",
+      "Notes": "Rank 10 Balance"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:49:21.391736Z",
+  "ModifiedAt": "2026-11-24T21:49:21.391736Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

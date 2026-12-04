@@ -1,0 +1,113 @@
+{
+  "Name": "TC-LM-SilverChest",
+  "Description": "Lemuria silver chest treasure cards and housing items",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "532383261",
+      "ItemName": "Virulence",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "169311564",
+      "ItemName": "Dissipate",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1473562491",
+      "ItemName": "Melt",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "84793606",
+      "ItemName": "Satyr",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "2017171798",
+      "ItemName": "Mass Ice Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1313042323",
+      "ItemName": "Mass Fire Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "789248401",
+      "ItemName": "Power Link",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1974779768",
+      "ItemName": "Strangle",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "397526782",
+      "ItemName": "Unbalance",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1514368819",
+      "ItemName": "Mass Life Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1810482127",
+      "ItemName": "Quench",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1036904809",
+      "ItemName": "Furnace",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1480811175",
+      "ItemName": "Mass Myth Prism",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "73527153",
+      "ItemName": "Dryad",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1536033",
+      "ItemName": "Lemuria Forest Theme",
+      "Notes": "item"
+    },
+    {
+      "ItemId": "1911013456",
+      "ItemName": "Pierce",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "927001136",
+      "ItemName": "Fortify",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "550828518",
+      "ItemName": "Unicorn",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1001937537",
+      "ItemName": "Galvanic Field",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:41:26.887114Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

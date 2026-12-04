@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements-EM-SilverChest",
+  "Description": "Empyrea silver chest spellements",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688320",
+      "ItemName": "Scion of Fire",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688400",
+      "ItemName": "Scion of Ice",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688403",
+      "ItemName": "Scion of Storm",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688402",
+      "ItemName": "Scion of Myth",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688401",
+      "ItemName": "Scion of Life",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688399",
+      "ItemName": "Scion of Death",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1688398",
+      "ItemName": "Scion of Balance",
+      "Notes": "spellement"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:34:35.139115Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

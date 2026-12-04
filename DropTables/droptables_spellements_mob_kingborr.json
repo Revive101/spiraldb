@@ -1,0 +1,33 @@
+{
+  "Name": "Spellements_Mob_KingBorr",
+  "Description": "King Borr: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1507378",
+      "ItemName": "Ratatoskr's Spin",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1507373",
+      "ItemName": "Grendel's Amends",
+      "Notes": "Rank 5 Myth"
+    },
+    {
+      "ItemId": "1507399",
+      "ItemName": "Hammer of Thor",
+      "Notes": "Rank 5 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

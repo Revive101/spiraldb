@@ -1,0 +1,78 @@
+{
+  "Name": "WoodenChestLoot-WC",
+  "Description": "Wizard City wooden chest",
+  "RollChance": 0.5,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "658114073",
+      "ItemName": "Fire Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1496155666",
+      "ItemName": "Frost Beetle",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "2143801613",
+      "ItemName": "Scarab",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "657683180",
+      "ItemName": "Snow Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "111756214",
+      "ItemName": "Fire Cat",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1058261230",
+      "ItemName": "Blood Bat",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1161906569",
+      "ItemName": "Imp",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "658283538",
+      "ItemName": "Myth Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "2062203684",
+      "ItemName": "Thunder Snake",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "460737973",
+      "ItemName": "Keen Eyes",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "406792873",
+      "ItemName": "Storm Shield",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "658115525",
+      "ItemName": "Dark Sprite",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T00:38:23.674076Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

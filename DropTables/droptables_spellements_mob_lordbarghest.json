@@ -1,0 +1,28 @@
+{
+  "Name": "Spellements_Mob_LordBarghest",
+  "Description": "Lord Barghest: the spellements it drops",
+  "RollChance": 0.25,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1702505",
+      "ItemName": "Mortality",
+      "Notes": "Rank 10 Death"
+    },
+    {
+      "ItemId": "1702368",
+      "ItemName": "The Tower",
+      "Notes": "Rank 10 Storm"
+    }
+  ],
+  "CreatedAt": "2026-11-24T21:50:37.443391Z",
+  "ModifiedAt": "2026-11-24T21:50:37.443391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

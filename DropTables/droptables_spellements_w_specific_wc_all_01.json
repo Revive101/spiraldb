@@ -1,0 +1,88 @@
+{
+  "Name": "Spellements_W_Specific_WC_All_01",
+  "Description": "WC silver chest spellements (Colossus Boulevard, Cyclops Lane, Firecat Alley, Triton Avenue)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1494696",
+      "ItemName": "Blood Bat",
+      "Notes": "Rank 1 Myth"
+    },
+    {
+      "ItemId": "1494689",
+      "ItemName": "Dark Sprite",
+      "Notes": "Rank 1 Death"
+    },
+    {
+      "ItemId": "1492248",
+      "ItemName": "Fire Cat",
+      "Notes": "Rank 1 Fire"
+    },
+    {
+      "ItemId": "1494693",
+      "ItemName": "Fire Elf",
+      "Notes": "Rank 2 Fire"
+    },
+    {
+      "ItemId": "1494687",
+      "ItemName": "Frost Beetle",
+      "Notes": "Rank 1 Ice"
+    },
+    {
+      "ItemId": "1494692",
+      "ItemName": "Ghoul",
+      "Notes": "Rank 2 Death"
+    },
+    {
+      "ItemId": "1494695",
+      "ItemName": "Imp",
+      "Notes": "Rank 1 Life"
+    },
+    {
+      "ItemId": "1494688",
+      "ItemName": "Leprechaun",
+      "Notes": "Rank 2 Life"
+    },
+    {
+      "ItemId": "1494698",
+      "ItemName": "Lightning Bats",
+      "Notes": "Rank 2 Storm"
+    },
+    {
+      "ItemId": "1494690",
+      "ItemName": "Scarab",
+      "Notes": "Rank 1 Balance"
+    },
+    {
+      "ItemId": "1494691",
+      "ItemName": "Scorpion",
+      "Notes": "Rank 2 Balance"
+    },
+    {
+      "ItemId": "1494694",
+      "ItemName": "Snow Serpent",
+      "Notes": "Rank 2 Ice"
+    },
+    {
+      "ItemId": "1494699",
+      "ItemName": "Thunder Snake",
+      "Notes": "Rank 1 Storm"
+    },
+    {
+      "ItemId": "1494697",
+      "ItemName": "Troll",
+      "Notes": "Rank 2 Myth"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

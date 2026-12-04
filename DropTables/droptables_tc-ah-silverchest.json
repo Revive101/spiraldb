@@ -1,0 +1,38 @@
+{
+  "Name": "TC-AH-SilverChest",
+  "Description": "Ahmarra silver chest treasure cards",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1117414250",
+      "ItemName": "Leviathan",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "36309010",
+      "ItemName": "Ra",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1038557867",
+      "ItemName": "Rain of Fire",
+      "Notes": "treasure card"
+    },
+    {
+      "ItemId": "1569220793",
+      "ItemName": "Gnomes!",
+      "Notes": "treasure card"
+    }
+  ],
+  "CreatedAt": "2026-11-25T02:48:54.154879Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

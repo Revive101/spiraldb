@@ -1,0 +1,53 @@
+{
+  "Name": "Spellements-DM-SilverChest",
+  "Description": "Darkmoor silver chest spellements",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1702505",
+      "ItemName": "Mortality",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702368",
+      "ItemName": "The Tower",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702602",
+      "ItemName": "The Chariot",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702727",
+      "ItemName": "The Hierophant",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702329",
+      "ItemName": "The World",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702473",
+      "ItemName": "The Emperor",
+      "Notes": "spellement"
+    },
+    {
+      "ItemId": "1702603",
+      "ItemName": "Wheel of Fortune",
+      "Notes": "spellement"
+    }
+  ],
+  "CreatedAt": "2026-11-25T01:48:06.577027Z",
+  "ModifiedAt": "2026-11-25T02:50:31.874680Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

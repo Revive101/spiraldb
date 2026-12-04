@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-DS",
+  "Description": "Cantrip ritual chest: one spellement of DS spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1552063",
+      "ItemName": "Helephant",
+      "Notes": "Spellement: Helephant"
+    },
+    {
+      "ItemId": "1552064",
+      "ItemName": "Colossus",
+      "Notes": "Spellement: Colossus"
+    },
+    {
+      "ItemId": "1552066",
+      "ItemName": "Triton",
+      "Notes": "Spellement: Triton"
+    },
+    {
+      "ItemId": "1552006",
+      "ItemName": "Stone Colossus",
+      "Notes": "Spellement: ColossusStone_Trainable"
+    },
+    {
+      "ItemId": "1552065",
+      "ItemName": "Centaur",
+      "Notes": "Spellement: Centaur"
+    },
+    {
+      "ItemId": "1552062",
+      "ItemName": "Wraith",
+      "Notes": "Spellement: Wraith"
+    },
+    {
+      "ItemId": "1552061",
+      "ItemName": "Hydra",
+      "Notes": "Spellement: Hydra"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "Spellements_W_Specific_MR_All_01",
+  "Description": "MR silver chest spellements (Caravan)",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1688488",
+      "ItemName": "Climaclysm",
+      "Notes": "Rank 4 Ice"
+    },
+    {
+      "ItemId": "1688483",
+      "ItemName": "Iron Sultan",
+      "Notes": "Rank 4 Storm"
+    },
+    {
+      "ItemId": "1688485",
+      "ItemName": "Lamassu",
+      "Notes": "Rank 4 Life"
+    },
+    {
+      "ItemId": "1688487",
+      "ItemName": "Qismah's Curse",
+      "Notes": "Rank 4 Death"
+    },
+    {
+      "ItemId": "1688482",
+      "ItemName": "Sand Wurm",
+      "Notes": "Rank 4 Balance"
+    },
+    {
+      "ItemId": "1688486",
+      "ItemName": "Scorching Scimitars",
+      "Notes": "Rank 4 Fire"
+    }
+  ],
+  "CreatedAt": "2026-11-24T22:36:49.960607Z",
+  "ModifiedAt": "2026-11-24T22:36:49.960607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

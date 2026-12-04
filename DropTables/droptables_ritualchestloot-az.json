@@ -1,0 +1,53 @@
+{
+  "Name": "RitualChestLoot-AZ",
+  "Description": "Cantrip ritual chest: one spellement of AZ spells per roll",
+  "RollChance": 1,
+  "Weight": 100,
+  "NoneChance": 0,
+  "PityCounter": 0,
+  "MinGold": 0,
+  "MaxGold": 0,
+  "ExperienceAmount": 0,
+  "TrainingPoints": 0,
+  "Items": [
+    {
+      "ItemId": "1640643",
+      "ItemName": "Sun Serpent",
+      "Notes": "Spellement: Sun Serpent"
+    },
+    {
+      "ItemId": "1640647",
+      "ItemName": "Lord of Winter",
+      "Notes": "Spellement: Lord of Winter"
+    },
+    {
+      "ItemId": "1640656",
+      "ItemName": "Storm Owl",
+      "Notes": "Spellement: Storm Owl"
+    },
+    {
+      "ItemId": "1640655",
+      "ItemName": "Celestial Calendar",
+      "Notes": "Spellement: Celestial Calendar"
+    },
+    {
+      "ItemId": "1640651",
+      "ItemName": "Spinysaur",
+      "Notes": "Spellement: Spinysaur"
+    },
+    {
+      "ItemId": "1640639",
+      "ItemName": "Avenging Fossil",
+      "Notes": "Spellement: Avenging Fossil"
+    },
+    {
+      "ItemId": "1640635",
+      "ItemName": "Sabertooth",
+      "Notes": "Spellement: Sabertooth"
+    }
+  ],
+  "CreatedAt": "2026-11-23T05:23:58.092937Z",
+  "ModifiedAt": "2026-11-23T05:23:58.092937Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
