@@ -1,0 +1,25 @@
+{
+  "Name": "PA-WYST-C11-002",
+  "Description": "",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0.0,
+  "PityCounter": 0.0,
+  "MinGold": 130,
+  "MaxGold": 130,
+  "ExperienceAmount": 1615,
+  "TrainingPoints": 0,
+  "GrantsPotionSlot": false,
+  "Items": [
+    {
+      "ItemId": "73527153",
+      "ItemName": "Dryad (Treasure Card)",
+      "Notes": "treasure card",
+      "Requirements": null
+    }
+  ],
+  "CreatedAt": "2026-11-23T00:06:01.781404Z",
+  "ModifiedAt": "2026-11-23T00:06:01.781404Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

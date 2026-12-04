@@ -1,0 +1,25 @@
+{
+  "Name": "PA-WYST-C07-002",
+  "Description": "",
+  "RollChance": 1.0,
+  "Weight": 100,
+  "NoneChance": 0.0,
+  "PityCounter": 0.0,
+  "MinGold": 120,
+  "MaxGold": 120,
+  "ExperienceAmount": 1515,
+  "TrainingPoints": 0,
+  "GrantsPotionSlot": false,
+  "Items": [
+    {
+      "ItemId": "1627265116",
+      "ItemName": "Disarm (Treasure Card)",
+      "Notes": "treasure card",
+      "Requirements": null
+    }
+  ],
+  "CreatedAt": "2026-11-23T00:05:40.719475Z",
+  "ModifiedAt": "2026-11-23T00:05:40.719475Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

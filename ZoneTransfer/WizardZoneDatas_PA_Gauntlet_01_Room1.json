@@ -1,0 +1,17 @@
+{
+  "ZoneName": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room1",
+  "Events": [],
+  "Teleports": [
+    {
+      "TriggerName": "ToPARoom2",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "Start",
+        "m_destinationZone": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room2"
+      }
+    }
+  ]
+}

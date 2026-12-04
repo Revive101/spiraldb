@@ -1,0 +1,28 @@
+{
+  "ZoneName": "Wysteria/PA_Hub",
+  "Events": [],
+  "Teleports": [
+    {
+      "TriggerName": "Teleport to Shop Wand",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "-547.5436,-121.9088,30.13172,-1.575825",
+        "m_destinationZone": "Wysteria/Interiors/PA_Store02"
+      }
+    },
+    {
+      "TriggerName": "Teleportto Deck",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "-513.0043,-121.7351,30.13172,-1.575825",
+        "m_destinationZone": "Wysteria/Interiors/PA_Store04"
+      }
+    }
+  ]
+}

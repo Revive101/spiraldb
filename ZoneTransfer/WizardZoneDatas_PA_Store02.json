@@ -1,0 +1,17 @@
+{
+  "ZoneName": "Wysteria/Interiors/PA_Store02",
+  "Events": [],
+  "Teleports": [
+    {
+      "TriggerName": "BackToStreet",
+      "Teleport": {
+        "m_exitTeleporter": 0,
+        "m_teleporterTag": 0,
+        "m_teleportType": "TELEPORT_STATIC",
+        "m_transitionID": 0,
+        "m_destinationLoc": "From_Shop_Wands",
+        "m_destinationZone": "Wysteria/PA_Hub"
+      }
+    }
+  ]
+}
