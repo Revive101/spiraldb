@@ -296,7 +296,18 @@
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA-MagicTextbook instance",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Wysteria/Interiors/PA_Library_Archive"
+          }
+        ]
+      },
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,

@@ -30,7 +30,9 @@
       "m_locationName": "ZoneLocName_469535",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Piggle_Fountain.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "PA-PiggleFountain"
+      ],
       "m_genericEvents": null,
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -45,7 +47,7 @@
       "m_requiresMagicWeavingSchool": "",
       "m_behaviors": null,
       "m_itemAdjectives": [
-        "PA-PiggleFountState.AdjRef"
+        "PA-PiggleFountain.AdjRef"
       ],
       "m_itemTotal": 1
     },

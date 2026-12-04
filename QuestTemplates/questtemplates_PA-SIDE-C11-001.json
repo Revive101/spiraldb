@@ -28,7 +28,7 @@
         "m_tallyResults": null
       },
       "m_locationName": "ZoneLocName_469535",
-      "m_displayImage1": "GUI/QuestButtons/Art_Quest_PA_Vines.dds",
+      "m_displayImage1": "GUI/QuestButtons/Location_PA_Tanglewood_way.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": null,
@@ -137,7 +137,18 @@
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA-DoorVines instance",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Wysteria/PA_Z02_Tanglewood"
+          }
+        ]
+      },
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,
@@ -147,7 +158,7 @@
         "m_tallyResults": null
       },
       "m_locationName": "ZoneLocName_469535",
-      "m_displayImage1": "GUI/QuestButtons/Art_Quest_PA_Vines.dds",
+      "m_displayImage1": "GUI/QuestButtons/Art_Quest_VineDoor.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": null,
@@ -176,7 +187,18 @@
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA_TW_QLight_A03_Glass",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Wysteria/PA_Z02_Tanglewood"
+          }
+        ]
+      },
       "m_goalRequirements": null,
       "m_tallyCounter": null,
       "m_locationName": "ZoneLocName_465129",
@@ -342,7 +364,16 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": null,
+      "m_activateResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA_TW_QLight_A03_Glass",
+            "m_useQuestAsOriginator": false,
+            "m_requirements": null
+          }
+        ]
+      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",

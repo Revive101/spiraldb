@@ -62,7 +62,7 @@
                 "m_interpolationDuration": 1,
                 "m_cameraOffsetX": 101.72,
                 "m_cameraOffsetY": -2457.33,
-                "m_cameraOffsetZ": -307.95,
+                "m_cameraOffsetZ": -358.45,
                 "m_pitch": 0.0,
                 "m_yaw": -3.1241,
                 "m_roll": 0,
@@ -122,7 +122,16 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": null,
+      "m_activateResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA_PP_QLight_A03_Glass",
+            "m_useQuestAsOriginator": false,
+            "m_requirements": null
+          }
+        ]
+      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",

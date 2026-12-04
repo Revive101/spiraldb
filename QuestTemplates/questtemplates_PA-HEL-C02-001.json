@@ -43,7 +43,16 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": null,
+      "m_activateResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA_PP_QLight_A01_Glass",
+            "m_useQuestAsOriginator": false,
+            "m_requirements": null
+          }
+        ]
+      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": true,
       "m_requiresMagicWeavingSchool": "",
@@ -549,7 +558,7 @@
                 "m_interpolationDuration": 1,
                 "m_cameraOffsetX": -466.75,
                 "m_cameraOffsetY": -21.06,
-                "m_cameraOffsetZ": 214.55,
+                "m_cameraOffsetZ": 164.05,
                 "m_pitch": 0.0,
                 "m_yaw": -1.4661,
                 "m_roll": 0,
@@ -1097,7 +1106,7 @@
                 "m_interpolationDuration": 1,
                 "m_cameraOffsetX": 383.23,
                 "m_cameraOffsetY": 32.6,
-                "m_cameraOffsetZ": 167.76,
+                "m_cameraOffsetZ": 167.56,
                 "m_pitch": 0.0,
                 "m_yaw": -1.6406,
                 "m_roll": 0,
@@ -1195,6 +1204,17 @@
             "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
             "m_eventName": "HideGhostKogasha",
             "m_subEventName": "",
+            "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "PA_PP_QLight_A01_Glass",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Wysteria/PA_Z01_Pegasus",
+            "m_bShowsObject": false,
+            "m_persist": false,
             "m_requirements": null
           }
         ]
@@ -1306,19 +1326,19 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 469552,
-                "m_cameraName": "",
+                "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 1,
-                "m_cameraOffsetX": 0,
-                "m_cameraOffsetY": 0,
-                "m_cameraOffsetZ": 0,
-                "m_pitch": 0,
-                "m_yaw": 0,
+                "m_cameraOffsetX": -845.31,
+                "m_cameraOffsetY": 741.47,
+                "m_cameraOffsetZ": 163.85,
+                "m_pitch": 0.0,
+                "m_yaw": -1.6581,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
                 "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "",
+                "m_cameraZoneName": "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room7",
                 "m_duration": 0,
                 "m_delay": 0,
                 "m_cameraHidePlayers": 2,
@@ -1388,21 +1408,7 @@
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "PA_PP_QLight_A01_Glass",
-            "m_dynaModRemove": false,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "",
-            "m_zoneName": "Wysteria/PA_Z01_Pegasus",
-            "m_bShowsObject": false,
-            "m_persist": false,
-            "m_requirements": null
-          }
-        ]
-      },
+      "m_completeResults": null,
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,
@@ -1572,7 +1578,7 @@
             "m_interpolationDuration": 1,
             "m_cameraOffsetX": 426.58,
             "m_cameraOffsetY": -552.88,
-            "m_cameraOffsetZ": 149.95,
+            "m_cameraOffsetZ": 99.45,
             "m_pitch": 0.0,
             "m_yaw": -0.9774,
             "m_roll": 0,
