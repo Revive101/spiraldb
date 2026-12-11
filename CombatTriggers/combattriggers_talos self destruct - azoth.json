@@ -1,0 +1,24 @@
+{
+  "Name": "Talos Self Destruct - Azoth",
+  "Description": "Copper Colossus: Draw Power on round 4.",
+  "Cheats": [
+    {
+      "Name": "draw power",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 190605399,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.660486Z",
+  "ModifiedAt": "2026-12-10T21:51:33.660486Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

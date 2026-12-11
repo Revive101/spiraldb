@@ -1,0 +1,37 @@
+{
+  "Name": "AR_SpellMob_ShadowTrickster",
+  "Description": "Shadow Trickster: Dark Tribute on its first turn; Steal Pips after its attack.",
+  "Cheats": [
+    {
+      "Name": "first turn",
+      "When": "RoundStart",
+      "ListRounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 987227092,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "steal pips",
+      "When": "SelfCasts",
+      "Casts": [
+        "2028188079"
+      ],
+      "Actions": [
+        {
+          "Spell": 1473099408,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.659793Z",
+  "ModifiedAt": "2026-12-10T21:51:33.659793Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
