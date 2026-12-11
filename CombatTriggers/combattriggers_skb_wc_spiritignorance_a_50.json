@@ -1,0 +1,137 @@
+{
+  "Name": "SKB_WC_SpiritIgnorance_A_50",
+  "Description": "Spirit of Ignorance (Tier 2): a -99% Tower Shield, renewed when a single hit breaks it; school shields after it is taken otherwise; Disarm at blades; Cleanse Ward at traps; a 100,000 Shadow deferred strike every fifth round.",
+  "Cheats": [
+    {
+      "Name": "powerfulest spell",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002372",
+      "Actions": [
+        {
+          "Spell": 547801934,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield broken",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "LacksEffects": [
+        "547801934"
+      ],
+      "HadEffects": [
+        "547801934"
+      ],
+      "Actions": [
+        {
+          "Spell": 547801934,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "where'd it go",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Damage"
+      ],
+      "LacksEffects": [
+        "547801934"
+      ],
+      "HadEffects": [
+        "547801934"
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00002363",
+      "Actions": [
+        {
+          "SetFlag": "schools"
+        }
+      ]
+    },
+    {
+      "Name": "i know your schools",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "schools",
+      "Times": 1,
+      "Line": "CombatMessages_00002344",
+      "Actions": [
+        {
+          "Spell": 92966274,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "not this time",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "92966274"
+      ],
+      "HadEffects": [
+        "92966274"
+      ],
+      "Line": "CombatMessages_00002364",
+      "Actions": [
+        {
+          "Spell": 92966274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "can't charm your way out",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002339",
+      "Actions": [
+        {
+          "Spell": 1185700500,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "your traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002341",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "two rounds till you go down",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00002353",
+      "Actions": [
+        {
+          "Spell": 84894327,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.224416Z",
+  "ModifiedAt": "2026-12-08T19:28:04.224416Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

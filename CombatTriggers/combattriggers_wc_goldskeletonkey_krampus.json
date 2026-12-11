@@ -1,0 +1,181 @@
+{
+  "Name": "WC_GoldSkeletonKey_Krampus",
+  "Description": "Krampus (tier 3): punishes a late wizard, may steal a blade-caster's charms, cleanses a Feint twice, moves his jinxes off himself, calls in helpers from round 5 and replaces the fallen.",
+  "Cheats": [
+    {
+      "Name": "punctuality",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00001011",
+      "Actions": [
+        {
+          "Spell": 1676243775,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 568607004,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a gift for krampus",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001010",
+      "Actions": [
+        {
+          "Spell": 1949696183,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a gift for krampus, now and then",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Chance": 0.125,
+      "Line": "CombatMessages_00001010",
+      "Actions": [
+        {
+          "Spell": 1949696183,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "krampus sees all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "90582419",
+        "92933523",
+        "358518163"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00001009",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        },
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "krampus is everywhere",
+      "When": "RoundStart",
+      "AlliesAtLeast": 1,
+      "HasEffects": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00001012",
+      "Actions": [
+        {
+          "Spell": 1413580065,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "season of krampus",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00001013",
+      "Pick": 3,
+      "Actions": [
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        },
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        },
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        }
+      ]
+    },
+    {
+      "Name": "season of krampus again",
+      "When": "RoundStart",
+      "From": 6,
+      "AlliesAtMost": 0,
+      "Chance": 0.33,
+      "Line": "CombatMessages_00001013",
+      "Pick": 3,
+      "Actions": [
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        },
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        },
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        }
+      ]
+    },
+    {
+      "Name": "helper down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1384814,
+        1384823
+      ],
+      "Actions": [
+        {
+          "SetFlag": "replace helper"
+        }
+      ]
+    },
+    {
+      "Name": "another helper",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "replace helper",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spawn": 1384814
+        },
+        {
+          "Spawn": 1384823
+        },
+        {
+          "ClearFlag": "replace helper"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.415937Z",
+  "ModifiedAt": "2026-12-07T23:43:34.803527Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

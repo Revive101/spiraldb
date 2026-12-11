@@ -1,0 +1,150 @@
+{
+  "Name": "WC_WoodenSkeletonKey_Krampus",
+  "Description": "Krampus (tier 1): punishes a late wizard, may steal a blade-caster's charms, cleanses a Feint twice, moves his jinxes off himself, calls in helpers from round 5 and replaces the fallen.",
+  "Cheats": [
+    {
+      "Name": "punctuality",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00001011",
+      "Actions": [
+        {
+          "Spell": 890210692,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a gift for krampus",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001010",
+      "Actions": [
+        {
+          "Spell": 1949696183,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a gift for krampus, now and then",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Chance": 0.125,
+      "Line": "CombatMessages_00001010",
+      "Actions": [
+        {
+          "Spell": 1949696183,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "krampus sees all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "90582419",
+        "92933523",
+        "358518163"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00001009",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        },
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "krampus is everywhere",
+      "When": "RoundStart",
+      "Every": 3,
+      "HasEffects": [
+        "Trap",
+        "Weakness",
+        "DoT"
+      ],
+      "Line": "CombatMessages_00001012",
+      "Actions": [
+        {
+          "Spell": 1413580065,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "season of krampus",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00001013",
+      "Pick": 3,
+      "Actions": [
+        {
+          "Spawn": 1407166
+        },
+        {
+          "Spawn": 1407167
+        },
+        {
+          "Spawn": 1407166
+        },
+        {
+          "Spawn": 1407167
+        },
+        {
+          "Spawn": 1407166
+        },
+        {
+          "Spawn": 1407167
+        }
+      ]
+    },
+    {
+      "Name": "helper down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1407166,
+        1407167
+      ],
+      "Actions": [
+        {
+          "SetFlag": "replace helper"
+        }
+      ]
+    },
+    {
+      "Name": "another helper",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "replace helper",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spawn": 1407166
+        },
+        {
+          "Spawn": 1407167
+        },
+        {
+          "ClearFlag": "replace helper"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:43:34.805192Z",
+  "ModifiedAt": "2026-12-07T23:43:34.805192Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,23 @@
+{
+  "Name": "Epic_WC_FairyMinion_Fire_100",
+  "Description": "Fire fairy (rank 14): under a quarter health, Immolates the wizard who last attacked her.",
+  "Cheats": [
+    {
+      "Name": "ashes to ashes",
+      "When": "HealthBelow",
+      "HealthBelow": 0.25,
+      "Times": 1,
+      "Line": "CombatMessages_00000744",
+      "Actions": [
+        {
+          "Spell": 887642999,
+          "Target": "LastAttacker"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.411725Z",
+  "ModifiedAt": "2026-12-07T23:43:34.794374Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

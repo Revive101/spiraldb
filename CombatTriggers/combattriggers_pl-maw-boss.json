@@ -1,0 +1,170 @@
+{
+  "Name": "PL-MAW-Boss",
+  "Description": "Simon the Sayer: no attacks on rounds 1-3, 7-9, ... (Insane Bolt on whoever does); Golems from round 2 and two rounds after one falls; disarms a blade; Feints a ward; Daniel's curses on Simon and heals for the wizards.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1543708838,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "simon says no attacks",
+      "When": "RoundStart",
+      "Every": 6,
+      "From": 1,
+      "Line": "CombatMessages_00000852",
+      "Actions": [
+        {
+          "SetFlag": "no attacks"
+        }
+      ]
+    },
+    {
+      "Name": "simon says you can attack now",
+      "When": "RoundStart",
+      "Every": 6,
+      "From": 4,
+      "Line": "CombatMessages_00000853",
+      "Actions": [
+        {
+          "ClearFlag": "no attacks"
+        }
+      ]
+    },
+    {
+      "Name": "simon didn't say",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "AOE"
+      ],
+      "OnAllies": true,
+      "Flag": "no attacks",
+      "Line": "CombatMessages_00000851",
+      "Actions": [
+        {
+          "Spell": 547717988,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "i have my friends too",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000841",
+      "Actions": [
+        {
+          "Spell": 2068722281,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "a golem fell",
+      "When": "AllyDefeated",
+      "Allies": [
+        1353501,
+        1353502
+      ],
+      "Actions": [
+        {
+          "SetFlag": "golem fell"
+        }
+      ]
+    },
+    {
+      "Name": "another golem",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 2,
+      "FromFlag": "golem fell",
+      "Line": "CombatMessages_00000841",
+      "Actions": [
+        {
+          "Spell": 2068722281,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "none of that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000843",
+      "Actions": [
+        {
+          "Spell": 1089924648,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "my pet knows tricks",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield",
+        "Prism"
+      ],
+      "Line": "CombatMessages_00000842",
+      "Actions": [
+        {
+          "Spell": 434583926,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "daniel: curse",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 760874684,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "daniel: curse again",
+      "When": "RoundStart",
+      "From": 4,
+      "Chance": 0.33,
+      "Actions": [
+        {
+          "Spell": 760874684,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "daniel: fairy",
+      "When": "RoundStart",
+      "From": 4,
+      "Chance": 0.125,
+      "Actions": [
+        {
+          "Spell": 30253641,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:43:34.798344Z",
+  "ModifiedAt": "2026-12-07T23:43:34.798344Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

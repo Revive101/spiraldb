@@ -1,0 +1,257 @@
+{
+  "Name": "SquidTrigger",
+  "Description": "Luska Charmbeak: inks wizards from the sun's circle on (more as his health falls) and Feints the rest; strips everyone's wards and strikes a wizard who is not inked and targets him; cleanses a trap.",
+  "Cheats": [
+    {
+      "Name": "cleanse trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ink: sun, eye and star",
+      "Group": "ink",
+      "When": "RoundStart",
+      "HealthBelow": 0.5,
+      "Line": "WizardBossFights_00000071",
+      "Actions": [
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "ink: sun and eye",
+      "Group": "ink",
+      "When": "RoundStart",
+      "HealthBelow": 0.75,
+      "Line": "WizardBossFights_00000071",
+      "Actions": [
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "ink: sun",
+      "Group": "ink",
+      "When": "RoundStart",
+      "Line": "WizardBossFights_00000071",
+      "Actions": [
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "more ink",
+      "When": "HealthBelow",
+      "HealthBelow": 0.75,
+      "Times": 1,
+      "Line": "WizardBossFights_00000064",
+      "Actions": [
+        {
+          "SetFlag": "more ink"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strip",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthAbove": 0.75,
+      "TriggerPositions": [
+        1,
+        2,
+        3
+      ],
+      "Line": "WizardBossFights_00000065",
+      "Actions": [
+        {
+          "Spell": 1032421454,
+          "Target": "Self"
+        },
+        {
+          "Spell": 280662739,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strip, below three quarters",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthBelow": 0.75,
+      "HealthAbove": 0.5,
+      "TriggerPositions": [
+        2,
+        3
+      ],
+      "Line": "WizardBossFights_00000065",
+      "Actions": [
+        {
+          "Spell": 1032421454,
+          "Target": "Self"
+        },
+        {
+          "Spell": 280662739,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strip, below half",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthBelow": 0.5,
+      "TriggerPositions": [
+        3
+      ],
+      "Line": "WizardBossFights_00000065",
+      "Actions": [
+        {
+          "Spell": 1032421454,
+          "Target": "Self"
+        },
+        {
+          "Spell": 280662739,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strike",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthAbove": 0.75,
+      "TriggerPositions": [
+        1,
+        2,
+        3
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1814329639,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 890210692,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strike, below three quarters",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthBelow": 0.75,
+      "HealthAbove": 0.5,
+      "TriggerPositions": [
+        2,
+        3
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1814329639,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 890210692,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me: strike, below half",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthBelow": 0.5,
+      "TriggerPositions": [
+        3
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1814329639,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 890210692,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.413185Z",
+  "ModifiedAt": "2026-12-07T23:43:34.799641Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,192 @@
+{
+  "Name": "TriHealTrigger",
+  "Description": "Spellhammer Sorcerer: the Waterworks' trap and blade cycles; punishes a hit on a boss without a trap (trap cycle) or by a wizard without a blade (blade cycle) with Scarecrow.",
+  "Cheats": [
+    {
+      "Name": "trap cycle",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithoutAllies": [
+        439075
+      ],
+      "Line": "WizardBossFights_00000063",
+      "Actions": [
+        {
+          "Spell": 63228094,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1564006704,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:trap cycle"
+        },
+        {
+          "ClearFlag": "team:blade cycle"
+        }
+      ]
+    },
+    {
+      "Name": "trap cycle again",
+      "When": "RoundStart",
+      "Every": 8,
+      "From": 8,
+      "WithoutAllies": [
+        439075
+      ],
+      "Line": "WizardBossFights_00000063",
+      "Actions": [
+        {
+          "Spell": 63228094,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1564006704,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:trap cycle"
+        },
+        {
+          "ClearFlag": "team:blade cycle"
+        }
+      ]
+    },
+    {
+      "Name": "blade cycle",
+      "When": "RoundStart",
+      "Every": 8,
+      "From": 4,
+      "WithoutAllies": [
+        439075
+      ],
+      "Line": "WizardBossFights_00000062",
+      "Actions": [
+        {
+          "Spell": 225216664,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 197011855,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:blade cycle"
+        },
+        {
+          "ClearFlag": "team:trap cycle"
+        }
+      ]
+    },
+    {
+      "Name": "no charms in the light",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Curse"
+      ],
+      "SingleTarget": true,
+      "WithoutAllies": [
+        439075
+      ],
+      "Flag": "team:trap cycle",
+      "Actions": [
+        {
+          "Spell": 1564006704,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "not da boss: light",
+      "When": "AllyDefeated",
+      "Allies": [
+        439075
+      ],
+      "Flag": "team:trap cycle",
+      "Line": "WizardBossFights_00000095",
+      "Actions": [
+        {
+          "Spell": 63228094,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1564006704,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "not da boss: dark",
+      "When": "AllyDefeated",
+      "Allies": [
+        439075
+      ],
+      "Flag": "team:blade cycle",
+      "Line": "WizardBossFights_00000095",
+      "Actions": [
+        {
+          "Spell": 225216664,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 197011855,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no traps",
+      "When": "Damaged",
+      "LacksEffects": [
+        "Trap"
+      ],
+      "Flag": "team:trap cycle",
+      "Line": "WizardBossFights_00000093",
+      "Actions": [
+        {
+          "Spell": 1503349264,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no traps in the dark",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flag": "team:blade cycle",
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no blades",
+      "When": "Damaged",
+      "TriggerLacksEffects": [
+        "Blade"
+      ],
+      "Flag": "team:blade cycle",
+      "Line": "WizardBossFights_00000094",
+      "Actions": [
+        {
+          "Spell": 1503349264,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.414047Z",
+  "ModifiedAt": "2026-12-07T23:05:34.414047Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
