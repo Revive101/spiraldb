@@ -1,0 +1,310 @@
+{
+  "Name": "KM_Gnome_Mugger_A_01",
+  "Description": "Treemugger: pips burned, Impede and Blinding Light on round 1; each round's end, pips burned and as many pips given as the round's number (up to 14).",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001581",
+      "Actions": [
+        {
+          "Spell": 1863780109,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "rage",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001582",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 161904631,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 82987470,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fall down",
+      "When": "EnemyCasts",
+      "TriggerLacksEffects": [
+        "161904631"
+      ],
+      "Line": "CombatMessages_00001583",
+      "Actions": [
+        {
+          "Spell": 161904631,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 1",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086701,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 2",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086689,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 3",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086693,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 4",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086713,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 5",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086717,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 6",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086705,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 7",
+      "When": "RoundEnd",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086709,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 8",
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086665,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 9",
+      "When": "RoundEnd",
+      "Rounds": [
+        9
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807086669,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 10",
+      "When": "RoundEnd",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807088749,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 11",
+      "When": "RoundEnd",
+      "Rounds": [
+        11
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807088877,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 12",
+      "When": "RoundEnd",
+      "Rounds": [
+        12
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807089005,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 13",
+      "When": "RoundEnd",
+      "Rounds": [
+        13
+      ],
+      "Line": "CombatMessages_00001584",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807089133,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "punch: round 14",
+      "When": "RoundEnd",
+      "Rounds": [
+        14
+      ],
+      "Line": "CombatMessages_00001585",
+      "Actions": [
+        {
+          "Spell": 1417174012,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1807089261,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.203931Z",
+  "ModifiedAt": "2026-12-10T21:27:11.203931Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

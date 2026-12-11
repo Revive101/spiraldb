@@ -1,0 +1,77 @@
+{
+  "Name": "KM_Cat_WarriorF_F_02",
+  "Description": "Copy Qhat's copy: another copy of herself whenever her side has an open circle; a copy fighting for the wizards, called back when it falls.",
+  "Cheats": [
+    {
+      "Name": "endless",
+      "ForMobs": [
+        1505771
+      ],
+      "When": "RoundStart",
+      "TeamFull": false,
+      "Line": "CombatMessages_00001566",
+      "Actions": [
+        {
+          "Spell": 724475168,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gonna get you",
+      "ForMobs": [
+        1505771
+      ],
+      "When": "EnemyCasts",
+      "Rounds": [
+        1
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00001563",
+      "Actions": [
+        {
+          "Spell": 1345715302,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gonna get you: pass",
+      "ForMobs": [
+        1505771
+      ],
+      "When": "EnemyPasses",
+      "Rounds": [
+        1
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00001563",
+      "Actions": [
+        {
+          "Spell": 1345715302,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "more where she came from",
+      "ForMobs": [
+        1514410
+      ],
+      "When": "Defeated",
+      "Line": "CombatMessages_00001564",
+      "Actions": [
+        {
+          "Spell": 1345715302,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.200356Z",
+  "ModifiedAt": "2026-12-11T01:22:00.743988Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

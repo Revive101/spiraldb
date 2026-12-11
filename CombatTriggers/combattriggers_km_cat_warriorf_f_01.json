@@ -1,0 +1,46 @@
+{
+  "Name": "KM_Cat_WarriorF_F_01",
+  "Description": "Copy Qhat: Mana Burn on a late wizard; remarks on her copies' casts.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001562",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no, don't",
+      "When": "AllyCasts",
+      "Casts": [
+        "27019458"
+      ],
+      "Allies": [
+        1505771
+      ],
+      "Line": "CombatMessages_00001565",
+      "Actions": []
+    },
+    {
+      "Name": "stop that",
+      "When": "AllyCasts",
+      "Casts": [
+        "1699292036"
+      ],
+      "Allies": [
+        1505771
+      ],
+      "Line": "CombatMessages_00001567",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.200006Z",
+  "ModifiedAt": "2026-12-11T01:22:00.743377Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

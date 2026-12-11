@@ -1,0 +1,384 @@
+{
+  "Name": "KM_Nothing_Divine_A_01",
+  "Description": "Aberrant Paradox: Aberrations replaced twice as they fall; he rises again while any is left; an Emulate global and its cursed cards every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1350355735,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cleared",
+      "When": "RoundStart",
+      "From": 2,
+      "AlliesAtMost": 0,
+      "Actions": [
+        {
+          "SetFlag": "cleared"
+        }
+      ]
+    },
+    {
+      "Name": "not yet",
+      "When": "Defeated",
+      "NotFlag": "cleared",
+      "Actions": [
+        {
+          "Spell": 838600055,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: myth for 1515951",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515951,
+        1704799
+      ],
+      "Actions": [
+        {
+          "Spell": 2109528196,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: death for 1515952",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515952,
+        1704800
+      ],
+      "Actions": [
+        {
+          "Spell": 189245741,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: life for 1515953",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515953,
+        1704804
+      ],
+      "Actions": [
+        {
+          "Spell": 2092752462,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: shadow for 1515954",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515954,
+        1704802
+      ],
+      "Actions": [
+        {
+          "Spell": 1125527250,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: balance for 1515956",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515956,
+        1704798
+      ],
+      "Actions": [
+        {
+          "Spell": 1669217383,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wave: balance for 1515955",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515955,
+        1704801
+      ],
+      "Actions": [
+        {
+          "Spell": 1669217383,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "emulate fire: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.143,
+      "Actions": [
+        {
+          "Spell": 1564263899,
+          "Target": "Self"
+        },
+        {
+          "Spell": 202674627,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate fire",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.143,
+      "Actions": [
+        {
+          "Spell": 1564263899,
+          "Target": "Self"
+        },
+        {
+          "Spell": 202674627,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate ice: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.167,
+      "Actions": [
+        {
+          "Spell": 2086234393,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1844128647,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate ice",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.167,
+      "Actions": [
+        {
+          "Spell": 2086234393,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1844128647,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate storm: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.2,
+      "Actions": [
+        {
+          "Spell": 237565793,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1713186348,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate storm",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.2,
+      "Actions": [
+        {
+          "Spell": 237565793,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1713186348,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate myth: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 1537658587,
+          "Target": "Self"
+        },
+        {
+          "Spell": 437558519,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate myth",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 1537658587,
+          "Target": "Self"
+        },
+        {
+          "Spell": 437558519,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate life: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.333,
+      "Actions": [
+        {
+          "Spell": 1567412187,
+          "Target": "Self"
+        },
+        {
+          "Spell": 404001123,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate life",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.333,
+      "Actions": [
+        {
+          "Spell": 1567412187,
+          "Target": "Self"
+        },
+        {
+          "Spell": 404001123,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate death: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1561509985,
+          "Target": "Self"
+        },
+        {
+          "Spell": 136151128,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate death",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1561509985,
+          "Target": "Self"
+        },
+        {
+          "Spell": 136151128,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate balance: round 1",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1513595275,
+          "Target": "Self"
+        },
+        {
+          "Spell": 663835953,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "emulate balance",
+      "Group": "emulate",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "Actions": [
+        {
+          "Spell": 1513595275,
+          "Target": "Self"
+        },
+        {
+          "Spell": 663835953,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.208937Z",
+  "ModifiedAt": "2026-12-11T00:28:23.277934Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

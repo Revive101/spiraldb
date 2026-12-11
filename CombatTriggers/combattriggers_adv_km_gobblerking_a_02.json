@@ -1,0 +1,135 @@
+{
+  "Name": "Adv_KM_GobblerKing_A_02",
+  "Description": "Oogie Boogies: each that falls calls up its opposite and the Gobbler King's burp; each greets a late wizard with a spell.",
+  "Cheats": [
+    {
+      "Name": "late: impede",
+      "ForMobs": [
+        1704812
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001605",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "late: fuel",
+      "ForMobs": [
+        1704805
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 2563718,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "late: stun",
+      "ForMobs": [
+        1704808
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "late: pigsie",
+      "ForMobs": [
+        1704809
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1900505840,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "falls: Balance",
+      "ForMobs": [
+        1704812
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1670448311,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1987979178,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "falls: Ice",
+      "ForMobs": [
+        1704805
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1670448311,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 769333910,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "falls: Storm",
+      "ForMobs": [
+        1704808
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1670448311,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 119610989,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "falls: Death",
+      "ForMobs": [
+        1704809
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1670448311,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1024859712,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.199537Z",
+  "ModifiedAt": "2026-12-10T21:27:11.199537Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

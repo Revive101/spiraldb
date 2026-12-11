@@ -1,0 +1,231 @@
+{
+  "Name": "KM_Chicken_Miner_A_01",
+  "Description": "The Quake Charmer: Earthquake at the ends of round 1 and every fifth round, an Afterquake the round after; TNT every third round; an Immolate beside a wizard his attack hits a second time.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001569",
+      "Actions": [
+        {
+          "Spell": 620628977,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shake things up",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001570",
+      "Actions": [
+        {
+          "Spell": 425481960,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shake things up: fifth",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "CombatMessages_00001570",
+      "Actions": [
+        {
+          "Spell": 425481960,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "what's shakin'",
+      "When": "RoundEnd",
+      "Every": 5,
+      "From": 6,
+      "Line": "CombatMessages_00001572",
+      "Actions": [
+        {
+          "Spell": 1847470661,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "tnt",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00001571",
+      "Actions": [
+        {
+          "Spell": 878836305,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "boom-chicka-boom: 0",
+      "Group": "hit 0",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        0
+      ],
+      "Flag": "hit 0",
+      "Line": "CombatMessages_00001573",
+      "Actions": [
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 1
+        }
+      ]
+    },
+    {
+      "Name": "first hit: 0",
+      "Group": "hit 0",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        0
+      ],
+      "NotFlag": "hit 0",
+      "Actions": [
+        {
+          "SetFlag": "hit 0"
+        }
+      ]
+    },
+    {
+      "Name": "boom-chicka-boom: 1",
+      "Group": "hit 1",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        1
+      ],
+      "Flag": "hit 1",
+      "Line": "CombatMessages_00001573",
+      "Actions": [
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "first hit: 1",
+      "Group": "hit 1",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        1
+      ],
+      "NotFlag": "hit 1",
+      "Actions": [
+        {
+          "SetFlag": "hit 1"
+        }
+      ]
+    },
+    {
+      "Name": "boom-chicka-boom: 2",
+      "Group": "hit 2",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        2
+      ],
+      "Flag": "hit 2",
+      "Line": "CombatMessages_00001573",
+      "Actions": [
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "first hit: 2",
+      "Group": "hit 2",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        2
+      ],
+      "NotFlag": "hit 2",
+      "Actions": [
+        {
+          "SetFlag": "hit 2"
+        }
+      ]
+    },
+    {
+      "Name": "boom-chicka-boom: 3",
+      "Group": "hit 3",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        3
+      ],
+      "Flag": "hit 3",
+      "Line": "CombatMessages_00001573",
+      "Actions": [
+        {
+          "Spell": 117900031,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "first hit: 3",
+      "Group": "hit 3",
+      "When": "SelfCasts",
+      "Casts": [
+        "620628977"
+      ],
+      "TriggerPositions": [
+        3
+      ],
+      "NotFlag": "hit 3",
+      "Actions": [
+        {
+          "SetFlag": "hit 3"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.200899Z",
+  "ModifiedAt": "2026-12-11T00:28:02.009899Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

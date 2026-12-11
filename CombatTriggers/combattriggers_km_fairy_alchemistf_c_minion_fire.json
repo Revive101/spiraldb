@@ -1,0 +1,79 @@
+{
+  "Name": "KM_Fairy_AlchemistF_C_Minion_Fire",
+  "Description": "Fire Elemental: Scald, Mass Fuel, Choke, then Wicked Bull and its own end.",
+  "Cheats": [
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "ListRounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "mass fuel",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1710457537,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "choke",
+      "When": "RoundStart",
+      "ListRounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 74757411,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "wicked bull",
+      "When": "RoundStart",
+      "ListRounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 1676291521,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "burns out",
+      "When": "RoundEnd",
+      "ListRounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 821478408,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.202180Z",
+  "ModifiedAt": "2026-12-10T21:27:11.202180Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

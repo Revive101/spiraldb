@@ -1,0 +1,115 @@
+{
+  "Name": "KM_GoldSkeletonKey_Marshmallow_Critter_B_01",
+  "Description": "Stay-Puffed Marshfellow: a Deferred Bomb and Hot Potato cards on round 1 and every fourth; a Cleanse Ward for a Feint; three steps for blades and globals; the bomb passed to a minion; Banish for a Triage; his side revived when the bomb fells a minion.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001768",
+      "Actions": [
+        {
+          "Spell": 248168361,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hot potato",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 1,
+      "Line": "CombatMessages_00001769",
+      "Actions": [
+        {
+          "Spell": 528989753,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1060444649,
+          "Target": "SameTarget"
+        },
+        {
+          "Spell": 823183655,
+          "Target": "SameTarget"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1924801312,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blades",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1052298331,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 2078137459,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pass the potato",
+      "When": "RoundStart",
+      "HasEffects": [
+        "528989753"
+      ],
+      "Line": "CombatMessages_00001771",
+      "Actions": [
+        {
+          "Spell": 2112900328,
+          "Target": "RandomAlly",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "not how you play",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1907249548",
+        "382441647"
+      ],
+      "Line": "CombatMessages_00001770",
+      "Actions": [
+        {
+          "Spell": 343003124,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 343003124,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.493078Z",
+  "ModifiedAt": "2026-12-11T01:53:05.699486Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
