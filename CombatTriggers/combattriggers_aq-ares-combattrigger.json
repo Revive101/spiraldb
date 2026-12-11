@@ -1,0 +1,42 @@
+{
+  "Name": "AQ-Ares-CombatTrigger",
+  "Description": "Ares Savage Spear: Amplify on round 1 and whenever he has no aura; a 0-pip Natural Attack on whoever strikes him with a single-target damage spell.",
+  "Cheats": [
+    {
+      "Name": "amplify",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Actions": [
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "you dare strike me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Steal"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000181",
+      "Actions": [
+        {
+          "Spell": 1328579610,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.073251Z",
+  "ModifiedAt": "2026-12-08T18:48:02.985492Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

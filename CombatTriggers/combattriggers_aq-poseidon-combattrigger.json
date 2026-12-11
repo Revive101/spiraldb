@@ -1,0 +1,74 @@
+{
+  "Name": "AQ-Poseidon-CombatTrigger",
+  "Description": "Poseidon: spends his turn on Infallible on round 1 and whenever he has no aura; a Natural Attack that clears his traps on whoever casts a single-target harmful charm, trap or prism on him, even a fizzled one.",
+  "Cheats": [
+    {
+      "Name": "infallible",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Line": "WizardBossFights_00000185",
+      "Actions": [
+        {
+          "Spell": 588677141,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "drink from the depths",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse",
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000186",
+      "Actions": [
+        {
+          "Spell": 447110540,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "drink from the depths: fizzled",
+      "When": "EnemyFizzles",
+      "Casts": [
+        "Weakness",
+        "Curse",
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "Line": "WizardBossFights_00000186",
+      "Actions": [
+        {
+          "Spell": 447110540,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat: for poseidon",
+      "When": "EnemyDefeated",
+      "Caster": 808327,
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 60506288,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.086180Z",
+  "ModifiedAt": "2026-12-08T18:48:02.991983Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

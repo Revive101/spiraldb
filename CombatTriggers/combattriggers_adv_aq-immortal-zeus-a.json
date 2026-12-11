@@ -1,0 +1,52 @@
+{
+  "Name": "Adv_AQ-Immortal-Zeus-A",
+  "Description": "Zeus Sky Father (challenge): Athena Battle Sight on whoever curses him; a Minotaur on whoever gets a helpful ward; a Natural Attack on a spell of five pips or more.",
+  "Cheats": [
+    {
+      "Name": "silence an immortal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000708",
+      "Actions": [
+        {
+          "Spell": 461836636,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "your punishment shall be swift",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000690",
+      "Actions": [
+        {
+          "Spell": 1981344029,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "you hesitate too much",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 5,
+      "Line": "WizardBossFights_00000182",
+      "Actions": [
+        {
+          "Spell": 1850717298,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.866298Z",
+  "ModifiedAt": "2026-12-08T00:37:15.866298Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,56 @@
+{
+  "Name": "Adv_AQ-Satyr-Death",
+  "Description": "Death Satyr (challenge): Weakness on whoever gets a helpful charm or aura; Monk of Mourning at a harmful aura; Attenuate on whoever is healed.",
+  "Cheats": [
+    {
+      "Name": "reduce me",
+      "Group": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003799",
+      "Actions": [
+        {
+          "Spell": 139234604,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "only weakness",
+      "Group": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003798",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "recovery comes reduction",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00003797",
+      "Actions": [
+        {
+          "Spell": 289170159,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.017481Z",
+  "ModifiedAt": "2026-12-08T19:28:04.017481Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

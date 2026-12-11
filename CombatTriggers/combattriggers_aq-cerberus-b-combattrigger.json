@@ -1,0 +1,67 @@
+{
+  "Name": "AQ-Cerberus-B-CombatTrigger",
+  "Description": "Cerberus (balance head): clears its wards for three Tower Shields on round 1 and every 5th round after while the fire head stands; cleanses a trap; strikes whoever attacks another head.",
+  "Cheats": [
+    {
+      "Name": "three shields",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 1,
+      "WithAllies": [
+        808326,
+        1692650
+      ],
+      "Actions": [
+        {
+          "Spell": 336943123,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1579470427,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1579470427,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1579470427,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guard me",
+      "When": "AllyDamaged",
+      "ExceptCasts": [
+        "Steal"
+      ],
+      "Line": "WizardBossFights_00000192",
+      "Actions": [
+        {
+          "Spell": 17264814,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.082752Z",
+  "ModifiedAt": "2026-12-08T00:47:38.611495Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,24 @@
+{
+  "Name": "Adv_AQ-Cerberus-C",
+  "Description": "Cerberus (fire head): strikes whoever attacks another head.",
+  "Cheats": [
+    {
+      "Name": "guard me",
+      "When": "AllyDamaged",
+      "ExceptCasts": [
+        "Steal"
+      ],
+      "Line": "WizardBossFights_00000192",
+      "Actions": [
+        {
+          "Spell": 285700270,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:47:38.612211Z",
+  "ModifiedAt": "2026-12-08T00:47:38.612211Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

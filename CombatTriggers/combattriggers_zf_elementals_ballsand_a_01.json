@@ -1,0 +1,24 @@
+{
+  "Name": "ZF_Elementals_BallSand_A_01",
+  "Description": "Rock of Ages Elemental: summons a Time Ravaged Lion, Rhino and Zebra on round 1.",
+  "Cheats": [
+    {
+      "Name": "ravages of age",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003842",
+      "Actions": [
+        {
+          "Spell": 1272538872,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.088739Z",
+  "ModifiedAt": "2026-12-07T23:54:53.088739Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

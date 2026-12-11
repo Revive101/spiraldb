@@ -1,0 +1,200 @@
+{
+  "Name": "Adv_AQ-Immortal-Kronus",
+  "Description": "Cronus: a +40% trap of a random school on a wizard every round; Lord of Night every fourth round; marks himself when trapped and clears traps and mark when struck by a single-target spell; strikes back in the opposite school when attacked untrapped.",
+  "Cheats": [
+    {
+      "Name": "lord of night",
+      "When": "RoundStart",
+      "Every": 4,
+      "Actions": [
+        {
+          "Spell": 2067156952,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cronus trap",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "Spell": 1914517123,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "marked",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "NotFlag": "marked",
+      "Actions": [
+        {
+          "Spell": 350226902,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "marked"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse traps and mark",
+      "When": "Damaged",
+      "SingleTarget": true,
+      "Flag": "marked",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "marked"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: fire (a ice natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1779725745,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: ice (a fire natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 522745146,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: storm (a myth natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1996780832,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: myth (a storm natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1040423339,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: life (a death natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 689989401,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: death (a life natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1593865531,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: balance (a storm natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1040423339,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attacks alone: shadow (a storm natural attack)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Shadow"
+      ],
+      "LackedEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000191",
+      "Actions": [
+        {
+          "Spell": 1040423339,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:47:38.613385Z",
+  "ModifiedAt": "2026-12-11T16:02:11.804352Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

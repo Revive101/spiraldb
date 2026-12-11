@@ -1,0 +1,38 @@
+{
+  "Name": "Adv_AQ-Minotaur-Death",
+  "Description": "Death Minotaur: spends his first turn on Death Rampage (+60% Death, unseen); a +75% Death Trap on whoever heals.",
+  "Cheats": [
+    {
+      "Name": "death rampage",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2044517386,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "with life comes death",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "WizardBossFights_00000188",
+      "Actions": [
+        {
+          "Spell": 1584545975,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:47:38.614054Z",
+  "ModifiedAt": "2026-12-08T00:47:38.614054Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,62 @@
+{
+  "Name": "AQ-Hades-CombatTrigger",
+  "Description": "Hades the Unseen: spends his turn on Impending Doom; Triage when it is pushed off with Shift; Hades Heal for his side when a wizard falls (once per Immortal) or Zeus does.",
+  "Cheats": [
+    {
+      "Name": "sands of your time",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "WizardBossFights_00000189",
+      "Actions": [
+        {
+          "Spell": 764371217,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "triage",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90320179"
+      ],
+      "Actions": [
+        {
+          "Spell": 1907249548,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat",
+      "When": "EnemyDefeated",
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 60506288,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat: zeus",
+      "When": "AllyDefeated",
+      "Allies": [
+        808328
+      ],
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 60506288,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.085203Z",
+  "ModifiedAt": "2026-12-08T00:37:15.859933Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
