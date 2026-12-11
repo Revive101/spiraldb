@@ -1,0 +1,36 @@
+{
+  "Name": "DM_WingedSorrow_Boss_A_01",
+  "Description": "Winged Sorrow: an Exit Combat card for every wizard on round 1; Mass Chromatic Weakness at times at a round's end.",
+  "Cheats": [
+    {
+      "Name": "music is truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003970",
+      "Actions": [
+        {
+          "Spell": 1122357025,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "winds of change",
+      "When": "RoundEnd",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003975",
+      "Actions": [
+        {
+          "Spell": 1766001104,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.420938Z",
+  "ModifiedAt": "2026-12-11T05:23:56.664448Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

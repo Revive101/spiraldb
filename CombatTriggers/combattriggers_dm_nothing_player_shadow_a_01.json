@@ -1,0 +1,200 @@
+{
+  "Name": "DM_Nothing_Player_Shadow_A_01",
+  "Description": "Shadow Self Magician: invulnerable until every heal over time is on it and every damage over time on the wizards (moved by blades and traps); more of each, and the invulnerability back, every second round from 4.",
+  "Cheats": [
+    {
+      "Name": "mirror",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003963",
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "painful truths",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003965",
+      "Actions": [
+        {
+          "Spell": 500891066,
+          "Target": "Self"
+        },
+        {
+          "Spell": 500891062,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "again",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 4,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 500891066,
+          "Target": "Self"
+        },
+        {
+          "Spell": 500891062,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "invulnerable again",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 4,
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "exposed"
+        }
+      ]
+    },
+    {
+      "Name": "truth beyond the lie",
+      "When": "EnemyCasts",
+      "From": 2,
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "EnemiesLackEffects": [
+        "HoT"
+      ],
+      "HasEffects": [
+        "HoT"
+      ],
+      "LacksEffects": [
+        "DoT"
+      ],
+      "NotFlag": "exposed",
+      "Line": "CombatMessages_00003968",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "exposed"
+        }
+      ]
+    },
+    {
+      "Name": "truth beyond the lie: own move",
+      "When": "SelfCasts",
+      "From": 2,
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "EnemiesLackEffects": [
+        "HoT"
+      ],
+      "HasEffects": [
+        "HoT"
+      ],
+      "LacksEffects": [
+        "DoT"
+      ],
+      "NotFlag": "exposed",
+      "Line": "CombatMessages_00003968",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "exposed"
+        }
+      ]
+    },
+    {
+      "Name": "truth beyond the lie: round end",
+      "When": "RoundEnd",
+      "From": 2,
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "EnemiesLackEffects": [
+        "HoT"
+      ],
+      "HasEffects": [
+        "HoT"
+      ],
+      "LacksEffects": [
+        "DoT"
+      ],
+      "NotFlag": "exposed",
+      "Line": "CombatMessages_00003968",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "exposed"
+        }
+      ]
+    },
+    {
+      "Name": "push hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003967",
+      "Actions": [
+        {
+          "Spell": 157305101,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "steal dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00003967",
+      "Actions": [
+        {
+          "Spell": 742419762,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shadow lingers",
+      "When": "Defeated",
+      "EnemiesLackEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00003966",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.406037Z",
+  "ModifiedAt": "2026-12-11T02:05:03.084921Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

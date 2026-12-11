@@ -1,0 +1,281 @@
+{
+  "Name": "DM_Scholomari_PriestessF_A_01",
+  "Description": "The Hierophant: a +35% blade of her charm's school from her minion; Chain Lightning at times after a wizard's turn; Velma gives a wizard one of her cards at times.",
+  "Cheats": [
+    {
+      "Name": "disobey: Fire",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Fire"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: Ice",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Ice"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 2032132496,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: Storm",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Storm"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: Myth",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Myth"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 603644867,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: Life",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Life"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 603728324,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: Death",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:Death"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 2039221321,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: All",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 52978152,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "disobey: global",
+      "Group": "disobey",
+      "When": "SelfCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": [
+        {
+          "Spell": 2032132496,
+          "Target": "Creature",
+          "Caster": 1655960
+        }
+      ]
+    },
+    {
+      "Name": "my turn",
+      "When": "EnemyCasts",
+      "Chance": 0.25,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003959",
+      "Actions": [
+        {
+          "Spell": 1298343624,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "velma: take this",
+      "Group": "velma",
+      "When": "EnemyCasts",
+      "Chance": 0.05,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003979",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 903367652,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1353047185,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1081538716,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "velma: think not",
+      "Group": "velma",
+      "When": "EnemyCasts",
+      "Chance": 0.05,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003980",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 903367652,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1353047185,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1081538716,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "velma: to school",
+      "Group": "velma",
+      "When": "EnemyCasts",
+      "Chance": 0.05,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003981",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 903367652,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1353047185,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1081538716,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "velma: no more",
+      "Group": "velma",
+      "When": "EnemyCasts",
+      "Chance": 0.05,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003982",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 903367652,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1353047185,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1081538716,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "velma: give up",
+      "Group": "velma",
+      "When": "EnemyCasts",
+      "Chance": 0.05,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003983",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 903367652,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1353047185,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1081538716,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.406961Z",
+  "ModifiedAt": "2026-12-11T05:23:56.648732Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

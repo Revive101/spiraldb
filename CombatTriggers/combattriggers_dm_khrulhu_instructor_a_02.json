@@ -1,0 +1,52 @@
+{
+  "Name": "DM_Khrulhu_Instructor_A_02",
+  "Description": "Preceptor of Order: Ice Wyvern for a charm, Woolly Mammoth for a curse; Ice Armor after his shields.",
+  "Cheats": [
+    {
+      "Name": "unyielding",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004190",
+      "Actions": [
+        {
+          "Spell": 911745037,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "thorough",
+      "When": "SelfCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004189",
+      "Actions": [
+        {
+          "Spell": 435074014,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "forceful",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00004191",
+      "Actions": [
+        {
+          "Spell": 399157024,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.401461Z",
+  "ModifiedAt": "2026-12-10T21:41:37.401461Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

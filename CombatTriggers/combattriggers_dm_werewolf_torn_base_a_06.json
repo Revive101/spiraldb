@@ -1,0 +1,68 @@
+{
+  "Name": "DM_Werewolf_Torn_Base_A_06",
+  "Description": "Mysterious Werewolf: two Bladestorms and three Curses in a four-round cycle; a parting attack when defeated, then it leaves.",
+  "Cheats": [
+    {
+      "Name": "claws",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003881",
+      "Actions": [
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        },
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pack",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003882",
+      "Actions": [
+        {
+          "Spell": 1218520866,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1218520866,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1218520866,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "get you yet",
+      "When": "Defeated",
+      "Line": "CombatMessages_00003885",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2090104282,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1804196021,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.420593Z",
+  "ModifiedAt": "2026-12-10T21:41:37.420593Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

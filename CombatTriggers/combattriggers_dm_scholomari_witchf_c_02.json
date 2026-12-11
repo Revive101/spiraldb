@@ -1,0 +1,23 @@
+{
+  "Name": "DM_Scholomari_WitchF_C_02",
+  "Description": "Sister Scara: Mega Taunt on a sister at the end of every odd round.",
+  "Cheats": [
+    {
+      "Name": "over here",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00003940",
+      "Actions": [
+        {
+          "Spell": 673929269,
+          "Target": "RandomOfSide"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.408751Z",
+  "ModifiedAt": "2026-12-10T21:41:37.408751Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

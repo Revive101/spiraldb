@@ -1,0 +1,57 @@
+{
+  "Name": "DM_MortalPlains_01",
+  "Description": "The vampires: a Balanceblade when drained and still standing, healed to full when drained to death; Solar Urticaria for a sun spell.",
+  "Cheats": [
+    {
+      "Name": "drained",
+      "When": "Damaged",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00003986",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drained to death",
+      "When": "Defeated",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00003986",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not the sun",
+      "When": "Damaged",
+      "Casts": [
+        "2062835293",
+        "2066",
+        "141079815",
+        "119326103",
+        "2109842312",
+        "512610848"
+      ],
+      "Line": "CombatMessages_00003985",
+      "Actions": [
+        {
+          "Spell": 415951031,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.403409Z",
+  "ModifiedAt": "2026-12-10T21:41:37.403409Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,32 @@
+{
+  "Name": "DM_Scholomari_WitchF_A_01",
+  "Description": "Sister MorbidMary: marks a wizard at the end of every odd round (Mana Burn, Leprechaun or Hungry Caterpillar).",
+  "Cheats": [
+    {
+      "Name": "weakest",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00003941",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 993468498,
+          "Target": "WeakestEnemy"
+        },
+        {
+          "Spell": 354099295,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.407868Z",
+  "ModifiedAt": "2026-12-11T02:05:03.088408Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

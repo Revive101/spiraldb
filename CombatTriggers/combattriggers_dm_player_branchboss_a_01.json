@@ -1,0 +1,54 @@
+{
+  "Name": "DM_Player_BranchBoss_A_01",
+  "Description": "Jack of Knaves: For Science and a random spell every third round.",
+  "Cheats": [
+    {
+      "Name": "science",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003901",
+      "Actions": [
+        {
+          "Spell": 1967471727,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up",
+      "When": "RoundStart",
+      "Every": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1473609790,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1758796463,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 935660138,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 875215502,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1376928199,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1871902211,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.397221Z",
+  "ModifiedAt": "2026-12-10T21:51:33.397221Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,348 @@
+{
+  "Name": "DM_Dox_Base_B_01",
+  "Description": "Entrance Exam: seven shields or four heals over time on itself on round 1 (challenge: weaknesses or damage over time on the wizards); revives at 50% if defeated with them; 20% of max health to every wizard for each blade or trap on it.",
+  "Cheats": [
+    {
+      "Name": "shields",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "effect",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1581722348,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heals",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "effect",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1826232001,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "weaknesses",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "effect ch",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1809848620,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scalds",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "effect ch",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1517290242,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "scalded"
+        }
+      ]
+    },
+    {
+      "Name": "drive home: shields",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "revive",
+      "When": "Defeated",
+      "HadEffects": [
+        "1581722348"
+      ],
+      "Line": "CombatMessages_00003962",
+      "Actions": [
+        {
+          "Spell": 911601537,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1581722348,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1450723693,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "drive home: heals",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "revive",
+      "When": "Defeated",
+      "HadEffects": [
+        "1826232001"
+      ],
+      "Line": "CombatMessages_00003962",
+      "Actions": [
+        {
+          "Spell": 911601537,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1826232001,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1938122172,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "drive home: weaknesses",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "revive",
+      "When": "Defeated",
+      "EnemiesHaveEffects": [
+        "1809848620"
+      ],
+      "Line": "CombatMessages_00003962",
+      "Actions": [
+        {
+          "Spell": 911601537,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drive home: scalds",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "revive",
+      "When": "Defeated",
+      "EnemiesHaveEffects": [
+        "1517290242"
+      ],
+      "Line": "CombatMessages_00003962",
+      "Actions": [
+        {
+          "Spell": 911601537,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "scalds gone",
+      "ForMobs": [
+        1705287
+      ],
+      "When": "RoundStart",
+      "EnemiesLackEffects": [
+        "1517290242"
+      ],
+      "Flag": "scalded",
+      "Actions": [
+        {
+          "ClearFlag": "scalded"
+        },
+        {
+          "SetFlag": "scald"
+        }
+      ]
+    },
+    {
+      "Name": "scald",
+      "ForMobs": [
+        1705287
+      ],
+      "When": "RoundStart",
+      "Every": 3,
+      "FromFlag": "scald",
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "conventional",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap"
+      ],
+      "OnSelf": true,
+      "NotFlag": "laugh 1",
+      "Line": "CombatMessages_00003960",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "laugh 1"
+        }
+      ]
+    },
+    {
+      "Name": "conventional 2",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Flag": "laugh 1",
+      "NotFlag": "laugh 2",
+      "Line": "CombatMessages_00003960",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "laugh 2"
+        }
+      ]
+    },
+    {
+      "Name": "grim laughter",
+      "ForMobs": [
+        1705038
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Flag": "laugh 2",
+      "Line": "CombatMessages_00003961",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "conventional",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Blade Dilution"
+      ],
+      "OnSelf": true,
+      "NotFlag": "laugh 1",
+      "Line": "CombatMessages_00003960",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "laugh 1"
+        }
+      ]
+    },
+    {
+      "Name": "conventional 2",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Blade Dilution"
+      ],
+      "OnSelf": true,
+      "Flag": "laugh 1",
+      "NotFlag": "laugh 2",
+      "Line": "CombatMessages_00003960",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "laugh 2"
+        }
+      ]
+    },
+    {
+      "Name": "grim laughter",
+      "ForMobs": [
+        1705287
+      ],
+      "Group": "conventional",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Blade Dilution"
+      ],
+      "OnSelf": true,
+      "Flag": "laugh 2",
+      "Line": "CombatMessages_00003961",
+      "Actions": [
+        {
+          "Spell": 1342722351,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.393471Z",
+  "ModifiedAt": "2026-12-11T05:23:56.629224Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

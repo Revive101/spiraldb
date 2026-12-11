@@ -1,0 +1,179 @@
+{
+  "Name": "DM_Vampire_Bat_D_01",
+  "Description": "Kain von Shane: Supercharge, Chromatic Dispel and Monster Mash in a three-round cycle; Dark Tribute for a Feint; Disarm for a charm; Vampire for a heal; the vampires' answers.",
+  "Cheats": [
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004172",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000543",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000568",
+      "Actions": [
+        {
+          "Spell": 1564216338,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cycle reset",
+      "When": "Damaged",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00004176",
+      "Actions": [
+        {
+          "ClearFlag": "step 1"
+        },
+        {
+          "ClearFlag": "step 2"
+        },
+        {
+          "SetFlag": "delayed"
+        }
+      ]
+    },
+    {
+      "Name": "delayed",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Flag": "delayed",
+      "Actions": [
+        {
+          "ClearFlag": "delayed"
+        }
+      ]
+    },
+    {
+      "Name": "monster mash",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Flag": "step 2",
+      "Line": "CombatMessages_00004175",
+      "Actions": [
+        {
+          "Spell": 674655375,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "step 1"
+        },
+        {
+          "ClearFlag": "step 2"
+        }
+      ]
+    },
+    {
+      "Name": "chromatic dispel",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Flag": "step 1",
+      "Line": "CombatMessages_00004174",
+      "Actions": [
+        {
+          "Spell": 1866943464,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "step 2"
+        }
+      ]
+    },
+    {
+      "Name": "supercharge",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00004173",
+      "Actions": [
+        {
+          "Spell": 1478284873,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "step 1"
+        }
+      ]
+    },
+    {
+      "Name": "drained",
+      "When": "Damaged",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00004177",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drained to death",
+      "When": "Defeated",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00004177",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not the sun",
+      "When": "Damaged",
+      "Casts": [
+        "2062835293",
+        "2066",
+        "141079815",
+        "119326103",
+        "2109842312",
+        "512610848"
+      ],
+      "Line": "CombatMessages_00004178",
+      "Actions": [
+        {
+          "Spell": 415951031,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.412629Z",
+  "ModifiedAt": "2026-12-11T02:04:17.458305Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

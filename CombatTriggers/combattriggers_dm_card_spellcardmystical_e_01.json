@@ -1,0 +1,28 @@
+{
+  "Name": "DM_Card_SpellCardMystical_E_01",
+  "Description": "Death Card: on round 1, its curse and the card that answers it for every wizard.",
+  "Cheats": [
+    {
+      "Name": "your truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003984",
+      "Actions": [
+        {
+          "Spell": 2033606250,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1212192856,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.392586Z",
+  "ModifiedAt": "2026-12-10T21:41:37.392586Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,19 @@
+{
+  "Name": "DM_Werebear_Base_B_01",
+  "Description": "Moonbeam Bear: its line with its attacks.",
+  "Cheats": [
+    {
+      "Name": "scare-stare",
+      "When": "SelfCasts",
+      "Casts": [
+        "2064573242"
+      ],
+      "Line": "CombatMessages_00003998",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.414178Z",
+  "ModifiedAt": "2026-12-10T21:41:37.414178Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

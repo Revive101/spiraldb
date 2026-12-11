@@ -1,0 +1,46 @@
+{
+  "Name": "DM_Werewolf_Torn_Base_A_02",
+  "Description": "The accused villager: Bladestorm, Mass Tower Shield or Pigsie every odd round; when defeated, healed to full and gone.",
+  "Cheats": [
+    {
+      "Name": "odd rounds",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        },
+        {
+          "Spell": 85393254,
+          "Target": "Self"
+        },
+        {
+          "Spell": 680193765,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defeated",
+      "When": "Defeated",
+      "Line": "CombatMessages_00003886",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2127696416,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.420098Z",
+  "ModifiedAt": "2026-12-10T21:41:37.420098Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

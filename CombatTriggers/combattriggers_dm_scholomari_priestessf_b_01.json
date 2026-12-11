@@ -1,0 +1,87 @@
+{
+  "Name": "DM_Scholomari_PriestessF_B_01",
+  "Description": "Hierophant of Destruction: a forced effect each cycle, cleared at the cycle's end for 10% of max health each; Chain Lightning at times.",
+  "Cheats": [
+    {
+      "Name": "disobey",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003956",
+      "Actions": []
+    },
+    {
+      "Name": "cast what i tell you",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003957",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 211049911,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1444144084,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1172967336,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1172967330,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "willful student",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003958",
+      "Actions": [
+        {
+          "Spell": 255246297,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 110596987,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1471856458,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1471856464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "my turn",
+      "When": "EnemyCasts",
+      "Chance": 0.25,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003959",
+      "Actions": [
+        {
+          "Spell": 1298343624,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.407496Z",
+  "ModifiedAt": "2026-12-10T21:41:37.407496Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

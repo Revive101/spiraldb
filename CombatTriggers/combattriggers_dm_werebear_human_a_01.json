@@ -1,0 +1,170 @@
+{
+  "Name": "DM_Werebear_Human_A_01",
+  "Description": "Sunburn Bear: Time of Legend, Balance of Power and Circle of Thorns in turn, each followed by a bear's attack; all three bears on round 8; then a random bear every second round.",
+  "Cheats": [
+    {
+      "Name": "global 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004125",
+      "Actions": [
+        {
+          "Spell": 1148139729,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "bear 1",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004128",
+      "Actions": [
+        {
+          "Pass": true
+        },
+        {
+          "Spell": 2064573242,
+          "Target": "RandomEnemy",
+          "Caster": 1705034
+        }
+      ]
+    },
+    {
+      "Name": "global 2",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004126",
+      "Actions": [
+        {
+          "Spell": 717993721,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "bear 2",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00004129",
+      "Actions": [
+        {
+          "Pass": true
+        },
+        {
+          "Spell": 2064575290,
+          "Target": "RandomEnemy",
+          "Caster": 1705035
+        }
+      ]
+    },
+    {
+      "Name": "global 3",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00004127",
+      "Actions": [
+        {
+          "Spell": 1746585356,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "bear 3",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00004130",
+      "Actions": [
+        {
+          "Pass": true
+        },
+        {
+          "Spell": 2064569146,
+          "Target": "RandomEnemy",
+          "Caster": 1705047
+        }
+      ]
+    },
+    {
+      "Name": "how lucky again",
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00004130",
+      "Actions": []
+    },
+    {
+      "Name": "triple bear",
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00003998",
+      "Actions": [
+        {
+          "Pass": true
+        },
+        {
+          "Spell": 2064573242,
+          "Target": "RandomEnemy",
+          "Caster": 1705034
+        },
+        {
+          "Spell": 2064575290,
+          "Target": "RandomEnemy",
+          "Caster": 1705035
+        },
+        {
+          "Spell": 2064569146,
+          "Target": "RandomEnemy",
+          "Caster": 1705047
+        }
+      ]
+    },
+    {
+      "Name": "random bear",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 10,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2064573242,
+          "Target": "RandomEnemy",
+          "Caster": 1705034
+        },
+        {
+          "Spell": 2064575290,
+          "Target": "RandomEnemy",
+          "Caster": 1705035
+        },
+        {
+          "Spell": 2064569146,
+          "Target": "RandomEnemy",
+          "Caster": 1705047
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.415632Z",
+  "ModifiedAt": "2026-12-11T05:23:56.657565Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

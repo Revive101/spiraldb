@@ -1,0 +1,203 @@
+{
+  "Name": "DM_Werewolf_Base_A_07",
+  "Description": "Alpha Wolf: unhurt until four damage over time, then four jinxes, then four curses are on him at once; each phase costs him a quarter of his health.",
+  "Cheats": [
+    {
+      "Name": "supplements",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004007",
+      "Actions": [
+        {
+          "Spell": 1835827618,
+          "Target": "Self"
+        },
+        {
+          "Spell": 945884935,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "little bites",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "NotFlags": [
+        "phase 2"
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00004008",
+      "Actions": []
+    },
+    {
+      "Name": "not my supplements",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "DoT": 4
+      },
+      "NotFlag": "phase 2",
+      "Line": "CombatMessages_00004009",
+      "Actions": [
+        {
+          "Spell": 59355030,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131480900,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phase 2"
+        }
+      ]
+    },
+    {
+      "Name": "too smart",
+      "When": "EnemyCasts",
+      "Flag": "phase 2",
+      "Times": 1,
+      "Line": "CombatMessages_00004010",
+      "Actions": []
+    },
+    {
+      "Name": "supplements back",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "HoT"
+      ],
+      "HadEffects": [
+        "HoT"
+      ],
+      "NotFlag": "phase 2",
+      "Actions": [
+        {
+          "Spell": 1835827618,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shields back",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Shield"
+      ],
+      "HadEffects": [
+        "Shield"
+      ],
+      "Flag": "phase 2",
+      "NotFlag": "phase 3",
+      "Actions": [
+        {
+          "Spell": 2131480900,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "too soon",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "945884935"
+      ],
+      "NotFlag": "dominated",
+      "Actions": [
+        {
+          "Spell": 2022486178,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 945884935,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "who put that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Flag": "phase 2",
+      "NotFlag": "phase 3",
+      "Line": "CombatMessages_00004011",
+      "Actions": []
+    },
+    {
+      "Name": "dominate",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "Trap": 4
+      },
+      "Flag": "phase 2",
+      "NotFlag": "phase 3",
+      "Line": "CombatMessages_00004012",
+      "Actions": [
+        {
+          "Spell": 59355030,
+          "Target": "Self"
+        },
+        {
+          "Spell": 501434947,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phase 3"
+        }
+      ]
+    },
+    {
+      "Name": "weakling",
+      "When": "EnemyCasts",
+      "Flag": "phase 3",
+      "Times": 1,
+      "Line": "CombatMessages_00004013",
+      "Actions": []
+    },
+    {
+      "Name": "muscles",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Flag": "phase 3",
+      "NotFlag": "dominated",
+      "Line": "CombatMessages_00004014",
+      "Actions": []
+    },
+    {
+      "Name": "only weakness",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "Weakness": 4
+      },
+      "Flag": "phase 3",
+      "NotFlag": "dominated",
+      "Line": "CombatMessages_00004015",
+      "Actions": [
+        {
+          "Spell": 59355030,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "dominated"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.416990Z",
+  "ModifiedAt": "2026-12-11T02:05:33.288475Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

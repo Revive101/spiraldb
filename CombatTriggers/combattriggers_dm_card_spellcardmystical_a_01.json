@@ -1,0 +1,32 @@
+{
+  "Name": "DM_Card_SpellCardMystical_A_01",
+  "Description": "The Emperor Card: on round 1, its curse and the card that answers it for every wizard.",
+  "Cheats": [
+    {
+      "Name": "your truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003984",
+      "Actions": [
+        {
+          "Spell": 789816632,
+          "Target": "Self"
+        },
+        {
+          "Spell": 782566888,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1309176601,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.391440Z",
+  "ModifiedAt": "2026-12-11T02:04:17.433929Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

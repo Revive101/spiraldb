@@ -1,0 +1,63 @@
+{
+  "Name": "DM_ArchFiend_Base_A_02",
+  "Description": "Mr. Carver: every round, a line and, before his next turn, Imp or The World.",
+  "Cheats": [
+    {
+      "Name": "imp",
+      "When": "RoundStart",
+      "Every": 1,
+      "FromFlag": "imp",
+      "Actions": [
+        {
+          "Spell": 856937306,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "imp"
+        }
+      ]
+    },
+    {
+      "Name": "the world",
+      "When": "RoundStart",
+      "Every": 1,
+      "FromFlag": "world",
+      "Actions": [
+        {
+          "Spell": 776602124,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "world"
+        }
+      ]
+    },
+    {
+      "Name": "help",
+      "Group": "line",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004284",
+      "Actions": [
+        {
+          "SetFlag": "imp"
+        }
+      ]
+    },
+    {
+      "Name": "help yourself",
+      "Group": "line",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00004285",
+      "Actions": [
+        {
+          "SetFlag": "world"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.391094Z",
+  "ModifiedAt": "2026-12-11T05:23:56.625232Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

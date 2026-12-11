@@ -1,0 +1,81 @@
+{
+  "Name": "DM_Player_BranchBoss_A_02",
+  "Description": "Broken Branch King: marks a wizard; a +100% Hex on them every third round, +200% below 600 health; Meteor Strike when they fall.",
+  "Cheats": [
+    {
+      "Name": "are you the king",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003906",
+      "Actions": [
+        {
+          "Spell": 673362723,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "check",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00003909",
+      "Actions": [
+        {
+          "Spell": 1087469580,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "673362723"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "checkmate",
+      "When": "RoundEnd",
+      "Every": 3,
+      "EnemyHealthBelow": 0.1,
+      "Line": "CombatMessages_00003910",
+      "Actions": [
+        {
+          "Spell": 2133755892,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "673362723"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "kingdom",
+      "When": "EnemyDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00003907",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "strongest piece",
+      "When": "AllyDefeated",
+      "Allies": [
+        1702065
+      ],
+      "Line": "CombatMessages_00003908",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.397838Z",
+  "ModifiedAt": "2026-12-10T21:51:33.397838Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,42 @@
+{
+  "Name": "DM_Human_Werewolf_A_09",
+  "Description": "The Wolf-Man Infiltrator: the Mysterious Werewolf's four-round cycle.",
+  "Cheats": [
+    {
+      "Name": "mass tower shield",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Caster": 1705266,
+      "Line": "CombatMessages_00003731",
+      "Actions": [
+        {
+          "Spell": 85393254,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bladestorm",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Caster": 1705266,
+      "Line": "CombatMessages_00003881",
+      "Actions": [
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.400712Z",
+  "ModifiedAt": "2026-12-10T21:41:37.400712Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

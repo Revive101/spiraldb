@@ -1,0 +1,153 @@
+{
+  "Name": "DM_Vampire_Count_A_01",
+  "Description": "Count Strigoi: three Ascended Guards; a Heartbeat for each guard hurt; revives fallen guards; Confusion and a heal on round 3; must fall from full health in one round.",
+  "Cheats": [
+    {
+      "Name": "ascended",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004184",
+      "Actions": [
+        {
+          "Spell": 310873131,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drained",
+      "When": "Damaged",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00003986",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drained to death",
+      "When": "Defeated",
+      "Casts": [
+        "Steal"
+      ],
+      "Line": "CombatMessages_00003986",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not the sun",
+      "When": "Damaged",
+      "Casts": [
+        "2062835293",
+        "2066",
+        "141079815",
+        "119326103",
+        "2109842312",
+        "512610848"
+      ],
+      "Line": "CombatMessages_00004277",
+      "Actions": [
+        {
+          "Spell": 415951031,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "master's boon",
+      "When": "AllyDamaged",
+      "Line": "CombatMessages_00004263",
+      "Actions": [
+        {
+          "Spell": 1991156741,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hunger returns",
+      "When": "AllyDefeated",
+      "Allies": [
+        1712497
+      ],
+      "Line": "CombatMessages_00004182",
+      "Actions": [
+        {
+          "Spell": 718725325,
+          "Target": "Ally",
+          "Ally": 1712497
+        }
+      ]
+    },
+    {
+      "Name": "dangers beyond",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004185",
+      "Actions": [
+        {
+          "Spell": 351474253,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 261845412,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "overstuffed",
+      "When": "RoundStart",
+      "HealthAbove": 0.999,
+      "Line": "CombatMessages_00004180",
+      "Actions": [
+        {
+          "ClearFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "hunger pangs",
+      "When": "RoundStart",
+      "HealthBelow": 0.999,
+      "Line": "CombatMessages_00004275",
+      "Actions": [
+        {
+          "Spell": 41441599,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "Flag": "hurt",
+      "Line": "CombatMessages_00004183",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.413429Z",
+  "ModifiedAt": "2026-12-10T21:41:37.413429Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
