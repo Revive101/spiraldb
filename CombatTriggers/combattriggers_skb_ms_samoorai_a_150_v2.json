@@ -1,0 +1,91 @@
+{
+  "Name": "SKB_MS_Samoorai_A_150_V2",
+  "Description": "Takanobu the Masterless (tier 4): disarms blades, prisms Storm shields, Tempest at all-enemies spells, Darkwind with 6 pips, Supercharge with 5.",
+  "Cheats": [
+    {
+      "Name": "disarm the blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000634",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "disarm the caster",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000634",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "prism the shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Storm Shield"
+      ],
+      "Line": "CombatMessages_00000635",
+      "Actions": [
+        {
+          "Spell": 96869679,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "control your energy",
+      "When": "EnemyCasts",
+      "OnAllies": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003297",
+      "Actions": [
+        {
+          "Spell": 1456246127,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "omen wind",
+      "When": "RoundStart",
+      "PipsAtLeast": 6,
+      "Line": "CombatMessages_00000637",
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "kiai",
+      "When": "RoundEnd",
+      "PipsAtLeast": 5,
+      "Line": "CombatMessages_00000636",
+      "Actions": [
+        {
+          "Spell": 2111866231,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.240889Z",
+  "ModifiedAt": "2026-12-08T05:01:16.264448Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

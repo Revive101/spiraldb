@@ -1,0 +1,248 @@
+{
+  "Name": "SKB_MS_PigMinion_A_150_V2",
+  "Description": "Bladeless Ronin (tier 4): by circle, an all-enemies blade dispel of the school that hit their side, for each of them hit.",
+  "Cheats": [
+    {
+      "Name": "unbalance (Balance)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Positions": [
+        0
+      ],
+      "Line": "CombatMessages_00000638",
+      "Actions": [
+        {
+          "Spell": 584633621,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "unbalance (Balance) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Positions": [
+        0
+      ],
+      "Line": "CombatMessages_00000638",
+      "Actions": [
+        {
+          "Spell": 584633621,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "quench (Fire)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 2084546845,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "quench (Fire) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 2084546845,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "melt (Ice)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 481217823,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "melt (Ice) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 481217823,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dissipate (Storm)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 1065252513,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dissipate (Storm) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 1065252513,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "vaporize (Myth)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 1311179383,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "vaporize (Myth) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 1311179383,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "entangle (Life)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 740289663,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "entangle (Life) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 740289663,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "strangle (Death)",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 740292393,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "strangle (Death) (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 740292393,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.240255Z",
+  "ModifiedAt": "2026-12-11T16:02:12.253299Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
