@@ -1,0 +1,38 @@
+{
+  "Name": "ME-GTAV01-FoxKnight",
+  "Description": "Lady Tanselle: Time of Legend on round 1; three Dream Wisps at its end.",
+  "Cheats": [
+    {
+      "Name": "saga",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000648",
+      "Actions": [
+        {
+          "Spell": 1148139729,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wisps",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000645",
+      "Actions": [
+        {
+          "Spawn": 1654429,
+          "Count": 3
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.639750Z",
+  "ModifiedAt": "2026-12-10T21:51:33.639750Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

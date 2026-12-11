@@ -1,0 +1,37 @@
+{
+  "Name": "ME-GTAV01-BadgerKnight",
+  "Description": "Sir Dunc: Balefrost on round 1; The Tall Wall at its end.",
+  "Cheats": [
+    {
+      "Name": "weather",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000651",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "join my side",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000649",
+      "Actions": [
+        {
+          "Spawn": 1654431
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.638835Z",
+  "ModifiedAt": "2026-12-10T21:51:33.638835Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

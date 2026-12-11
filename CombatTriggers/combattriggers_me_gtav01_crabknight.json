@@ -1,0 +1,22 @@
+{
+  "Name": "ME_GTAV01_CrabKnight",
+  "Description": "Sir Claudus: Dark Tribute at times.",
+  "Cheats": [
+    {
+      "Name": "sharpen",
+      "When": "RoundStart",
+      "Chance": 0.33,
+      "Line": "CombatMessages_00000659",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.641923Z",
+  "ModifiedAt": "2026-12-10T21:51:33.641923Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
