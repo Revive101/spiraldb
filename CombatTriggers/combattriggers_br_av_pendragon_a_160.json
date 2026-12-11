@@ -1,0 +1,52 @@
+{
+  "Name": "BR_AV_Pendragon_A_160",
+  "Description": "Pendragon: a 1,000 Scarecrow when hurt by a spell of more than 3 pips (a full heal first when it fells him); Medusa at late wizards (standard).",
+  "Cheats": [
+    {
+      "Name": "power feeds me",
+      "When": "Damaged",
+      "CastsPipsAtLeast": 4,
+      "Line": "CombatMessages_00002937",
+      "Actions": [
+        {
+          "Spell": 463492169,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power feeds me (fallen)",
+      "When": "Defeated",
+      "CastsPipsAtLeast": 4,
+      "Line": "CombatMessages_00002937",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 463492169,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "stragglers",
+      "ForMobs": [
+        1663260
+      ],
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00002940",
+      "Actions": [
+        {
+          "Spell": 2028234611,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.500335Z",
+  "ModifiedAt": "2026-12-08T16:45:19.500335Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

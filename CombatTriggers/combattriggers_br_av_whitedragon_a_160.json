@@ -1,0 +1,276 @@
+{
+  "Name": "BR_AV_WhiteDragon_A_160",
+  "Description": "White Dragon: answers multi-target blades, wards, heals and attacks on him with Shadow removals matching how many effects the spell placed; a full heal at all-enemies attacks.",
+  "Cheats": [
+    {
+      "Name": "aoe disarm (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 1
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1063191407,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aoe disarm (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 2
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1054802799,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aoe pierce (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Shield": 1
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1105325324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aoe pierce (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Shield": 2
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1080159500,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aoe remove hot (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "HoT": 1
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 102667431,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aoe remove hot (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "HoT": 2
+      },
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 102665383,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "frost giant",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal",
+        "HoT"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 166090060,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "triage (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 1
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 394618746,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "triage (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 2
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 394618722,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "triage (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 3
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 394618730,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blessing",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 1
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1744091377,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 2
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1744091383,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 3
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 1744091381,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 1
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 731187518,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 2
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 731187710,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 3
+      },
+      "OnSelf": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002939",
+      "Actions": [
+        {
+          "Spell": 731187646,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.501686Z",
+  "ModifiedAt": "2026-12-08T16:45:19.501686Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

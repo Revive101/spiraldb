@@ -1,0 +1,37 @@
+{
+  "Name": "AV-MorgantheCombatTrigger",
+  "Description": "Young Morganthe: at random, Earthquake at wards a wizard casts; Mana Burn at a wizard who reaches 8 pips.",
+  "Cheats": [
+    {
+      "Name": "no more of that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Ward"
+      ],
+      "Chance": 0.5,
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 1699344601,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "new strategy",
+      "When": "RoundStart",
+      "EnemyPipsAtLeast": 8,
+      "Line": "WizardBossFights_00000060",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "MostPips"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.496083Z",
+  "ModifiedAt": "2026-12-08T16:45:19.496083Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

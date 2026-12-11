@@ -1,0 +1,335 @@
+{
+  "Name": "BR_AV_BlackDragon_A_160",
+  "Description": "Black Dragon: answers single-target blades, wards, heals and attacks on him with Shadow removals matching how many effects the spell placed; a full heal at single-target attacks.",
+  "Cheats": [
+    {
+      "Name": "disarm (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 1
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 22564810,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "disarm (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 2
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 114625554,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "disarm (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 3
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 114625562,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "disarm (global)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 22564810,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pierce (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Shield": 1
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 399299614,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "pierce (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Shield": 2
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 399299590,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "pierce (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Shield": 3
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 399299598,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "remove hot (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "HoT": 1
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 531206046,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "remove hot (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "HoT": 2
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 506040222,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "remove hot (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "HoT": 3
+      },
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 514428830,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal",
+        "HoT"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 119326103,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "triage (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 1
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 394618746,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "triage (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 2
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 394618722,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "triage (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "DoT": 3
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 394618730,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blessing",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 1
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 1744091377,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 2
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 1744091383,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse ward (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Trap": 3
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 1744091381,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (1)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 1
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 731187518,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (2)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 2
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 731187710,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm (3)",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Weakness": 3
+      },
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002938",
+      "Actions": [
+        {
+          "Spell": 731187646,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.499654Z",
+  "ModifiedAt": "2026-12-08T16:45:19.499654Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

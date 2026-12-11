@@ -1,0 +1,81 @@
+{
+  "Name": "AV-WellDweller-CombatTrigger",
+  "Description": "Flevur Flave: Gnomes! on round 1; steals the charm or ward a wizard casts on their side.",
+  "Cheats": [
+    {
+      "Name": "gnomes",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1569220793,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "steal charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 2048942658,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "steal charm (team)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "MultiTarget": true,
+      "Actions": [
+        {
+          "Spell": 2048942658,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 286699852,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward (team)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "MultiTarget": true,
+      "Actions": [
+        {
+          "Spell": 286699852,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.498101Z",
+  "ModifiedAt": "2026-12-08T16:45:19.498101Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
