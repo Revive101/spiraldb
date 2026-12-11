@@ -1,0 +1,155 @@
+{
+  "Name": "WL_Dingo_Crash_A_01",
+  "Description": "Crash the Bandit Coot: Empower (a school pip) every second round's end; a school's attack for each two pips of it at every round's end.",
+  "Cheats": [
+    {
+      "Name": "power-ups",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00002982",
+      "Actions": [
+        {
+          "Spell": 1944537118,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Balance",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Balance": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 1829426808,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Balance": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Fire",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Fire": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 141079815,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Fire": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Ice",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Ice": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 1695700605,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Ice": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Storm",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Storm": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 990349312,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Storm": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Myth",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Myth": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 119326103,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Myth": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Life",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Life": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 474579317,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Life": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Death",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Death": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 250531677,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Death": -2
+          }
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.694921Z",
+  "ModifiedAt": "2026-12-11T01:52:48.984354Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

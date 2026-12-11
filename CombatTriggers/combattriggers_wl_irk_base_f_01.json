@@ -1,0 +1,145 @@
+{
+  "Name": "WL_Irk_Base_F_01",
+  "Description": "Rage: Combustion, recast if replaced; Triage or Scald by the wizards' pips; Detonate for a spell over six pips; answers pacify and threat spells.",
+  "Cheats": [
+    {
+      "Name": "combustion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003017",
+      "Actions": [
+        {
+          "Spell": 1552306018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "combustion: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 1552306018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "EnemyPipsAtLeast": 6,
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "triage",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 1907249548,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "DoT"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "detonate",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 7,
+      "Actions": [
+        {
+          "Spell": 2033788231,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "firecharm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Aura"
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1682457287,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pacify",
+      "Group": "pacify",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Pacify"
+      ],
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 1236958192,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1168620005,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pacify again",
+      "Group": "pacify",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Pacify"
+      ],
+      "Actions": [
+        {
+          "Spell": 1236958192,
+          "Target": "Self"
+        },
+        {
+          "Spell": 426483971,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "threat",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Taunt"
+      ],
+      "Actions": [
+        {
+          "Spell": 90594324,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 2040394379,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.627224Z",
+  "ModifiedAt": "2026-12-10T21:37:35.627224Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,39 @@
+{
+  "Name": "WL_Kangaroo_Drover_E_01",
+  "Description": "Hugh: Sirens for a heal on all; Steal Pips at the end of round 3.",
+  "Cheats": [
+    {
+      "Name": "swan song",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002976",
+      "Actions": [
+        {
+          "Spell": 1564229357,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "surrender your pips",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002975",
+      "Actions": [
+        {
+          "Spell": 81906935,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.628924Z",
+  "ModifiedAt": "2026-12-10T21:37:35.628924Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

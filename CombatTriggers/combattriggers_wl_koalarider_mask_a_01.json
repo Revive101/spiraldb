@@ -1,0 +1,41 @@
+{
+  "Name": "WL_KoalaRider_Mask_A_01",
+  "Description": "Lord Very-Tall: Power Play (no power pips) and Mana Burn on round 1; Power Play recast if replaced.",
+  "Cheats": [
+    {
+      "Name": "puny plan",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002946",
+      "Actions": [
+        {
+          "Spell": 1047179409,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1543708838,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 1047179409,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.630298Z",
+  "ModifiedAt": "2026-12-10T21:37:35.630298Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

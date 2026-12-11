@@ -1,0 +1,276 @@
+{
+  "Name": "Adv_WL_Ship_VA_A_01",
+  "Description": "Valencian Naval Fleet: the Doom Moon's gambits and the wizards' marks; a harmful ward or damage over time on its side answered; restored until all nine marks.",
+  "Cheats": [
+    {
+      "Name": "gambit: dog tracy",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Blade": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002921",
+      "Actions": [
+        {
+          "Spell": 1765870677,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1141112667,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: solomon crane",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "Weakness": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002916",
+      "Actions": [
+        {
+          "Spell": 375239586,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1005257059,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: duck savage",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Shield": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002925",
+      "Actions": [
+        {
+          "Spell": 1397644442,
+          "Target": "Self"
+        },
+        {
+          "Spell": 442791098,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: mandar",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "Trap": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002910",
+      "Actions": [
+        {
+          "Spell": 1149185175,
+          "Target": "Self"
+        },
+        {
+          "Spell": 92644648,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: buck gordon",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "DoT": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002923",
+      "Actions": [
+        {
+          "Spell": 1477383284,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1951374792,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: the bantam",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "HoT": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002915",
+      "Actions": [
+        {
+          "Spell": 612684654,
+          "Target": "Self"
+        },
+        {
+          "Spell": 92969776,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: stallion: charms",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Blade": 2
+      },
+      "SideTotalAtLeast": {
+        "Weakness": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002919",
+      "Actions": [
+        {
+          "Spell": 610129427,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1201337502,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: stallion: wards",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Shield": 2
+      },
+      "SideTotalAtLeast": {
+        "Trap": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002919",
+      "Actions": [
+        {
+          "Spell": 650874745,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1201394846,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "gambit: the shadoe",
+      "Group": "shadoe",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "Lead": true,
+      "Flag": "team:shadow 1",
+      "Line": "CombatMessages_00002913",
+      "Actions": [
+        {
+          "Spell": 1393504778,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "team:shadow 1"
+        },
+        {
+          "Spell": 951815112,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "shadow use",
+      "Group": "shadoe",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "Lead": true,
+      "Line": "CombatMessages_00002912",
+      "Actions": [
+        {
+          "SetFlag": "team:shadow 1"
+        }
+      ]
+    },
+    {
+      "Name": "life surpasses myth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002776",
+      "Actions": [
+        {
+          "Spell": 1894322550,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm douses fire",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00002778",
+      "Actions": [
+        {
+          "Spell": 2007099799,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all marks",
+      "Group": "fall",
+      "When": "Defeated",
+      "EnemyHasAtLeast": {
+        "1141112667": 1,
+        "1005257059": 1,
+        "442791098": 1,
+        "92644648": 1,
+        "1951374792": 1,
+        "92969776": 1,
+        "1201337502": 1,
+        "1201394846": 1,
+        "951815112": 1
+      },
+      "Actions": [
+        {
+          "SetFlag": "all marks"
+        }
+      ]
+    },
+    {
+      "Name": "restored",
+      "Group": "fall",
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T01:50:19.095566Z",
+  "ModifiedAt": "2026-12-11T01:50:19.095566Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,215 @@
+{
+  "Name": "Adv_WL_Dingo_Crash_A_01",
+  "Description": "Crash the Bandit Coot: Empower (a school pip) at each round's end, then a school's attack and its extra for each two pips of it; once defeated, restored to full with Equalize, recast if replaced.",
+  "Cheats": [
+    {
+      "Name": "power-ups",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00002982",
+      "Actions": [
+        {
+          "Spell": 1944537118,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Balance",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Balance": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 1829426808,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1944537118,
+          "Target": "Self"
+        },
+        {
+          "SchoolPips": {
+            "Balance": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Fire",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Fire": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 141079815,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1062429372,
+          "Target": "Self"
+        },
+        {
+          "SchoolPips": {
+            "Fire": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Ice",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Ice": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 1695700605,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 293309238,
+          "Target": "Self"
+        },
+        {
+          "SchoolPips": {
+            "Ice": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Storm",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Storm": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 990349312,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1498374989,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Storm": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Myth",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Myth": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 119326103,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1888031094,
+          "Target": "Self"
+        },
+        {
+          "SchoolPips": {
+            "Myth": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Life",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Life": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 474579317,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1328372945,
+          "Target": "Self"
+        },
+        {
+          "SchoolPips": {
+            "Life": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "crash attack: Death",
+      "When": "RoundEnd",
+      "SchoolPipsAtLeast": {
+        "Death": 2
+      },
+      "Line": "CombatMessages_00002981",
+      "Actions": [
+        {
+          "Spell": 250531677,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1767763196,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SchoolPips": {
+            "Death": -2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "lives again",
+      "When": "Defeated",
+      "Times": 1,
+      "Line": "CombatMessages_00003033",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 484472858,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "again"
+        }
+      ]
+    },
+    {
+      "Name": "equalize: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "again",
+      "Actions": [
+        {
+          "Spell": 484472858,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.622093Z",
+  "ModifiedAt": "2026-12-11T01:52:48.978323Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

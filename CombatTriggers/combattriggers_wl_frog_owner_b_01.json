@@ -1,0 +1,75 @@
+{
+  "Name": "WL_Frog_Owner_B_01",
+  "Description": "Wally: Brace and three Wallys (one real) on round 1; Colossafrog for a fake one hit; the real one hit ends the game.",
+  "Cheats": [
+    {
+      "Name": "where is wally",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002950",
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1202962898,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1660379602,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1660379602,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "didn't find wally",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        1616637
+      ],
+      "Line": "CombatMessages_00002951",
+      "Actions": [
+        {
+          "Spell": 164715309,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "found me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        1616639
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002952",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "Spell": 343003124,
+          "Target": "EachAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.626012Z",
+  "ModifiedAt": "2026-12-10T21:37:35.626012Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

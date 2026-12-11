@@ -1,0 +1,24 @@
+{
+  "Name": "WL_Dingo_BaseF_A_01",
+  "Description": "Matilda Collie: Leprechaun on herself when damaged.",
+  "Cheats": [
+    {
+      "Name": "healthiness",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00002989",
+      "Actions": [
+        {
+          "Spell": 1752647217,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.624017Z",
+  "ModifiedAt": "2026-12-10T21:37:35.624017Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

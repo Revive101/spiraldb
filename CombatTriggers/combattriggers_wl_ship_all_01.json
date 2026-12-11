@@ -1,0 +1,234 @@
+{
+  "Name": "WL_Ship_All_01",
+  "Description": "Naval Fleets: the Doom Moon fires a gambit (6,000 Moon on the fleets) for each set of effects the wizards gather; a fallen fleet is replaced, four times.",
+  "Cheats": [
+    {
+      "Name": "gambit: dog tracy",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Blade": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002921",
+      "Actions": [
+        {
+          "Spell": 1765870677,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: solomon crane",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "Weakness": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002916",
+      "Actions": [
+        {
+          "Spell": 375239586,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: duck savage",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Shield": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002925",
+      "Actions": [
+        {
+          "Spell": 1397644442,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: mandar",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "Trap": 4
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002910",
+      "Actions": [
+        {
+          "Spell": 1149185175,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: buck gordon",
+      "When": "EnemyCasts",
+      "SideTotalAtLeast": {
+        "DoT": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002923",
+      "Actions": [
+        {
+          "Spell": 1477383284,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: the bantam",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "HoT": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002915",
+      "Actions": [
+        {
+          "Spell": 612684654,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: stallion: charms",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Blade": 2
+      },
+      "SideTotalAtLeast": {
+        "Weakness": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002919",
+      "Actions": [
+        {
+          "Spell": 610129427,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: stallion: wards",
+      "When": "EnemyCasts",
+      "EnemiesTotalAtLeast": {
+        "Shield": 2
+      },
+      "SideTotalAtLeast": {
+        "Trap": 2
+      },
+      "Lead": true,
+      "Line": "CombatMessages_00002919",
+      "Actions": [
+        {
+          "Spell": 650874745,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gambit: the shadoe",
+      "Group": "shadoe",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "Lead": true,
+      "Flag": "team:shadow 1",
+      "Line": "CombatMessages_00002913",
+      "Actions": [
+        {
+          "Spell": 1393504778,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "team:shadow 1"
+        }
+      ]
+    },
+    {
+      "Name": "shadow use",
+      "Group": "shadoe",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "Lead": true,
+      "Line": "CombatMessages_00002912",
+      "Actions": [
+        {
+          "SetFlag": "team:shadow 1"
+        }
+      ]
+    },
+    {
+      "Name": "respawn 1",
+      "Group": "respawn",
+      "When": "Defeated",
+      "NotFlag": "team:respawn 1",
+      "Actions": [
+        {
+          "Spell": 1817023603,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:respawn 1"
+        }
+      ]
+    },
+    {
+      "Name": "respawn 2",
+      "Group": "respawn",
+      "When": "Defeated",
+      "Flag": "team:respawn 1",
+      "NotFlag": "team:respawn 2",
+      "Actions": [
+        {
+          "Spell": 1817023603,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:respawn 2"
+        }
+      ]
+    },
+    {
+      "Name": "respawn 3",
+      "Group": "respawn",
+      "When": "Defeated",
+      "Flag": "team:respawn 2",
+      "NotFlag": "team:respawn 3",
+      "Actions": [
+        {
+          "Spell": 1817023603,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:respawn 3"
+        }
+      ]
+    },
+    {
+      "Name": "respawn 4",
+      "Group": "respawn",
+      "When": "Defeated",
+      "Flag": "team:respawn 3",
+      "NotFlag": "team:respawn 4",
+      "Actions": [
+        {
+          "Spell": 1817023603,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:respawn 4"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T01:50:19.107534Z",
+  "ModifiedAt": "2026-12-11T01:50:19.107534Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

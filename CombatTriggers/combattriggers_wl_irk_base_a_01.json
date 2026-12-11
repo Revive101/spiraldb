@@ -1,0 +1,194 @@
+{
+  "Name": "WL_Irk_Base_A_01",
+  "Description": "Paranoia: Astraphobia, recast if replaced; a shield for each single blade; the Elemental or Spirit Shield for those blades.",
+  "Cheats": [
+    {
+      "Name": "astraphobia",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "astraphobia: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "elemental blade",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "635344572"
+      ],
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 751181746,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spirit blade",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1893711069"
+      ],
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 878360657,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Fire",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Fire"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1731855964,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Ice",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Ice"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1731424937,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Storm",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Storm"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 406790657,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Myth",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Myth"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1732025431,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Life",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Life"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 1731876438,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Death",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Death"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 409737272,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: Balance",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Balance"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00003020",
+      "Actions": [
+        {
+          "Spell": 909851316,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.626531Z",
+  "ModifiedAt": "2026-12-11T01:37:02.781993Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

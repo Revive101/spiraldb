@@ -1,0 +1,34 @@
+{
+  "Name": "WL_Kangaroo_Drover_E_02",
+  "Description": "Jack: Shift Chaney (1,050) on a wizard casting a spell of rank 7 or more; a heal over time below 80%.",
+  "Cheats": [
+    {
+      "Name": "bear the claws",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 7,
+      "Line": "CombatMessages_00002977",
+      "Actions": [
+        {
+          "Spell": 472600862,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "accelerated healing",
+      "When": "HealthBelow",
+      "HealthBelow": 0.8,
+      "Line": "CombatMessages_00002978",
+      "Actions": [
+        {
+          "Spell": 613844634,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.629311Z",
+  "ModifiedAt": "2026-12-10T21:37:35.629311Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

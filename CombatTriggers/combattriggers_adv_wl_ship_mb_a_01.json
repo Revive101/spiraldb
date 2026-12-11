@@ -1,0 +1,42 @@
+{
+  "Name": "Adv_WL_Ship_MB_A_01",
+  "Description": "Marleybonian Naval Fleet: restored until all nine marks.",
+  "Cheats": [
+    {
+      "Name": "all marks",
+      "Group": "fall",
+      "When": "Defeated",
+      "EnemyHasAtLeast": {
+        "1141112667": 1,
+        "1005257059": 1,
+        "442791098": 1,
+        "92644648": 1,
+        "1951374792": 1,
+        "92969776": 1,
+        "1201337502": 1,
+        "1201394846": 1,
+        "951815112": 1
+      },
+      "Actions": [
+        {
+          "SetFlag": "all marks"
+        }
+      ]
+    },
+    {
+      "Name": "restored",
+      "Group": "fall",
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T01:50:19.093320Z",
+  "ModifiedAt": "2026-12-11T01:50:19.093320Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

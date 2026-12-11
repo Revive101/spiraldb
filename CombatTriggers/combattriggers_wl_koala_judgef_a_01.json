@@ -1,0 +1,179 @@
+{
+  "Name": "WL_Koala_JudgeF_A_01",
+  "Description": "Judge Judi: a rule every second round (only her cadets, no heals, single-target attacks only, no attacks); Sirocco Djinni for breaking it.",
+  "Cheats": [
+    {
+      "Name": "the law",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002954",
+      "Actions": []
+    },
+    {
+      "Name": "rule: witnesses",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "WithAllies": [
+        1619122
+      ],
+      "Line": "CombatMessages_00002958",
+      "Actions": [
+        {
+          "SetFlag": "witnesses"
+        },
+        {
+          "ClearFlag": "speed it up"
+        },
+        {
+          "ClearFlag": "be direct"
+        },
+        {
+          "ClearFlag": "pipe down"
+        }
+      ]
+    },
+    {
+      "Name": "rule: speed it up",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00002956",
+      "Actions": [
+        {
+          "SetFlag": "speed it up"
+        },
+        {
+          "ClearFlag": "witnesses"
+        },
+        {
+          "ClearFlag": "be direct"
+        },
+        {
+          "ClearFlag": "pipe down"
+        }
+      ]
+    },
+    {
+      "Name": "rule: be direct",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00002957",
+      "Actions": [
+        {
+          "SetFlag": "be direct"
+        },
+        {
+          "ClearFlag": "witnesses"
+        },
+        {
+          "ClearFlag": "speed it up"
+        },
+        {
+          "ClearFlag": "pipe down"
+        }
+      ]
+    },
+    {
+      "Name": "rule: pipe down",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00002959",
+      "Actions": [
+        {
+          "SetFlag": "pipe down"
+        },
+        {
+          "ClearFlag": "witnesses"
+        },
+        {
+          "ClearFlag": "speed it up"
+        },
+        {
+          "ClearFlag": "be direct"
+        }
+      ]
+    },
+    {
+      "Name": "contempt: witnesses",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "WithAllies": [
+        1619122
+      ],
+      "Flag": "witnesses",
+      "Line": "CombatMessages_00002955",
+      "Actions": [
+        {
+          "Spell": 1166147461,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "contempt: speed it up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Flag": "speed it up",
+      "Line": "CombatMessages_00002955",
+      "Actions": [
+        {
+          "Spell": 1166147461,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "contempt: be direct",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "MultiTarget": true,
+      "Flag": "be direct",
+      "Line": "CombatMessages_00002955",
+      "Actions": [
+        {
+          "Spell": 1166147461,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "contempt: pipe down",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Flag": "pipe down",
+      "Line": "CombatMessages_00002955",
+      "Actions": [
+        {
+          "Spell": 1166147461,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.631515Z",
+  "ModifiedAt": "2026-12-11T01:53:33.279201Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

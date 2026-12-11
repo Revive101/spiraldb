@@ -1,0 +1,231 @@
+{
+  "Name": "Adv_WL_Dog_NavyCaptain_A_01",
+  "Description": "Mr. Montgomery: one more blade each round for seven rounds, then Self Sacrifice; Storm Lord at every round's end; his Shadow on round 6.",
+  "Cheats": [
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 3",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1601563251,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 6",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1601563251,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 7",
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1601563251,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1599042381,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sacrifice",
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00003023",
+      "Actions": [
+        {
+          "Spell": 1884684752,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm lord",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00003022",
+      "Actions": [
+        {
+          "Spell": 1599042381,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "disposables",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00003032",
+      "Actions": [
+        {
+          "Spell": 1863620049,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.623016Z",
+  "ModifiedAt": "2026-12-10T21:37:35.623016Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
