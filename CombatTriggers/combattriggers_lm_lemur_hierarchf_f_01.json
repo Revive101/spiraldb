@@ -1,0 +1,148 @@
+{
+  "Name": "LM_Lemur_HierarchF_F_01",
+  "Description": "Snow Queen: Icewind on a Chosen One every second round; only the Chosen One's attacks on her go unanswered.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001962",
+      "Actions": [
+        {
+          "Spell": 1663879219,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no feinting",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "Line": "CombatMessages_00001967",
+      "Actions": [
+        {
+          "Spell": 1018758999,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "let it snow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001968",
+      "Actions": [
+        {
+          "Spell": 1516713894,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm rages",
+      "When": "RoundStart",
+      "Chance": 0.33,
+      "Line": "CombatMessages_00001969",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1383332981,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1342890614,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "chosen one",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00001963",
+      "Actions": [
+        {
+          "Spell": 615070883,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "let it slide",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "TriggerHasEffects": [
+        "615070883"
+      ],
+      "Line": "CombatMessages_00001964",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "didn't choose you",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001966",
+      "Actions": [
+        {
+          "Spell": 2101172664,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "focus on me",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        1530876
+      ],
+      "Line": "CombatMessages_00002010",
+      "Actions": [
+        {
+          "Spell": 789816632,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bad choice",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "Line": "CombatMessages_00001965",
+      "Actions": [
+        {
+          "Spell": 789816632,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.280795Z",
+  "ModifiedAt": "2026-12-10T21:35:06.280795Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

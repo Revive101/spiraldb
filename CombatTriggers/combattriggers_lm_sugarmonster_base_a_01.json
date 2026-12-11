@@ -1,0 +1,73 @@
+{
+  "Name": "LM_SugarMonster_Base_A_01",
+  "Description": "Sugarr: rises at 75% if defeated before his Sugar Cubes (felling the wizard who did it); S'More Machine for a fallen cube; Sugar Rush when damaged.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002013",
+      "Actions": [
+        {
+          "Spell": 431966943,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "bite left",
+      "When": "Defeated",
+      "WithAllies": [
+        1530889
+      ],
+      "Line": "CombatMessages_00002016",
+      "Actions": [
+        {
+          "Spell": 840466244,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1019087961,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "aftertaste",
+      "When": "AllyDefeated",
+      "Allies": [
+        1530889
+      ],
+      "Line": "CombatMessages_00002017",
+      "Actions": [
+        {
+          "Spell": 431966943,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "sugarr rush",
+      "When": "Damaged",
+      "Line": "CombatMessages_00002014",
+      "Actions": [
+        {
+          "Spell": 1703462777,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.287435Z",
+  "ModifiedAt": "2026-12-10T21:35:06.287435Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

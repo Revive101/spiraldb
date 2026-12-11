@@ -1,0 +1,74 @@
+{
+  "Name": "LM_Draconian_Base_A_01",
+  "Description": "Power Draconian: Equalize, recast for any global; Blessing on his side for an all-enemies spell; Power Stunner every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001895",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "power equalize",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001898",
+      "Actions": [
+        {
+          "Spell": 526415898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bubble morph",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00001899",
+      "Actions": [
+        {
+          "Spell": 526415898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "power recharge",
+      "When": "Damaged",
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001897",
+      "Actions": [
+        {
+          "Spell": 1131057749,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "power stunner",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00001960",
+      "Actions": [
+        {
+          "Spell": 356800941,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.278033Z",
+  "ModifiedAt": "2026-12-10T21:35:06.278033Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

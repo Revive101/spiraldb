@@ -1,0 +1,137 @@
+{
+  "Name": "LM_Duck_HeroineF_A_01",
+  "Description": "Duck Savage: Frozen Armor on round 1, a Fortify once it is gone; steals back stolen wards; lengthens her allies' heals over time and removes their damage over time.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001863",
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "duck of bronze",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001864",
+      "Actions": [
+        {
+          "Spell": 782566888,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "991342922"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001866",
+      "Actions": [
+        {
+          "Spell": 531030646,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a doctor",
+      "When": "AllyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001868",
+      "Actions": [
+        {
+          "Spell": 507214697,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "a doctor: all",
+      "When": "AllyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001868",
+      "Actions": [
+        {
+          "Spell": 1802442209,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "antidote",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnAllies": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001867",
+      "Actions": [
+        {
+          "Spell": 1498819280,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "antidote: all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001867",
+      "Actions": [
+        {
+          "Spell": 1516713894,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no limits",
+      "When": "RoundStart",
+      "From": 2,
+      "LacksEffects": [
+        "782566888",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001865",
+      "Actions": [
+        {
+          "Spell": 1058059056,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fists of bronze",
+      "When": "SelfCasts",
+      "Casts": [
+        "1285252825"
+      ],
+      "Line": "CombatMessages_00001869",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.279126Z",
+  "ModifiedAt": "2026-12-10T21:35:06.279126Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

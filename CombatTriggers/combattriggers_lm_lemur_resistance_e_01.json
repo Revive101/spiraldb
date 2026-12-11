@@ -1,0 +1,154 @@
+{
+  "Name": "LM_Lemur_Resistance_E_01",
+  "Description": "Hierarch Lucien: lessons: a blade in round 2 (Tower Shield; Weakness if not), a heal in round 3 (Lightning Strike; Black Mantle if not); Beguile on round 3.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001975",
+      "Actions": [
+        {
+          "Spell": 297008630,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 591686509,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blades",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001918",
+      "Actions": []
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Rounds": [
+        2
+      ],
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00001977",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no blade",
+      "When": "EnemyCasts",
+      "Rounds": [
+        2
+      ],
+      "ExceptCasts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00001978",
+      "Actions": [
+        {
+          "Spell": 980510719,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no blade: pass",
+      "When": "EnemyPasses",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001978",
+      "Actions": [
+        {
+          "Spell": 980510719,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "heals",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001917",
+      "Actions": []
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Rounds": [
+        3
+      ],
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00001977",
+      "Actions": [
+        {
+          "Spell": 189221944,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no heal",
+      "When": "EnemyCasts",
+      "Rounds": [
+        3
+      ],
+      "ExceptCasts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00001978",
+      "Actions": [
+        {
+          "Spell": 1379491543,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no heal: pass",
+      "When": "EnemyPasses",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001978",
+      "Actions": [
+        {
+          "Spell": 1379491543,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "beguile",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002009",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.281488Z",
+  "ModifiedAt": "2026-12-11T00:32:15.854246Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

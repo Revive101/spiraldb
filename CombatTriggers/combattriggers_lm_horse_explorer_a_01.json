@@ -1,0 +1,72 @@
+{
+  "Name": "LM_Horse_Explorer_A_01",
+  "Description": "Stallion Quartermane: Blessing at times for a hero at low health; steals pips from a wizard holding many.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001857",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "never say die",
+      "When": "RoundStart",
+      "AllyHealthBelow": 0.2,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001862",
+      "Actions": [
+        {
+          "Spell": 530133976,
+          "Target": "WeakestAlly"
+        }
+      ]
+    },
+    {
+      "Name": "pips for the queen: many",
+      "Group": "pips",
+      "When": "RoundStart",
+      "EnemyPipsAtLeast": 14,
+      "Line": "CombatMessages_00001861",
+      "Actions": [
+        {
+          "Spell": 2086659378,
+          "Target": "MostPips",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "pips for the queen",
+      "Group": "pips",
+      "When": "RoundStart",
+      "EnemyPipsAtLeast": 10,
+      "Line": "CombatMessages_00001861",
+      "Actions": [
+        {
+          "Spell": 2086659392,
+          "Target": "MostPips",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "good show",
+      "When": "SelfCasts",
+      "Casts": [
+        "1087783478"
+      ],
+      "Line": "CombatMessages_00001858",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.280068Z",
+  "ModifiedAt": "2026-12-11T01:21:22.519142Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

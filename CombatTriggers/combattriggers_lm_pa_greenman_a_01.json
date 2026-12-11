@@ -1,0 +1,151 @@
+{
+  "Name": "LM_PA_GreenMan_A_01",
+  "Description": "Mandrake: a Fortify on round 1, stronger after each round he is damaged; Leafstorm and Enfeeble each round's end at full health, Blessing below; Dragonspear for a heal.",
+  "Cheats": [
+    {
+      "Name": "unstoppable",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001909",
+      "Actions": [
+        {
+          "Spell": 1057010480,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "damaged",
+      "When": "Damaged",
+      "Actions": [
+        {
+          "SetFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "weaker",
+      "When": "RoundEnd",
+      "Flag": "hurt",
+      "Line": "CombatMessages_00001909",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1057796912,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1057534768,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058321200,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058059056,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058845488,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058583344,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1059369776,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1059107632,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "knew you would",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001993",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001908",
+      "Actions": [
+        {
+          "Spell": 513419917,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "power of mandrake",
+      "When": "RoundEnd",
+      "HealthAbove": 0.999,
+      "Line": "CombatMessages_00001910",
+      "Actions": [
+        {
+          "Spell": 1302841655,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 539569992,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "not full",
+      "When": "RoundEnd",
+      "HealthBelow": 0.999,
+      "Actions": [
+        {
+          "Spell": 1650901013,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mali-magic",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00001995",
+      "Actions": [
+        {
+          "Spell": 1986892432,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.285360Z",
+  "ModifiedAt": "2026-12-11T01:21:22.525126Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

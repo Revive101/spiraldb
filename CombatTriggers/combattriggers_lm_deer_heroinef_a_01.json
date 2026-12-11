@@ -1,0 +1,162 @@
+{
+  "Name": "LM_Deer_HeroineF_A_01",
+  "Description": "The Shadoe: Dark Fiend, Card Limits, a Shadow Sentinel and Equalize on round 1; Equalize recast for a global; a trap stolen off an ally; at times the Seraph's attack and Dark Fiend.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001886",
+      "Actions": [
+        {
+          "Spell": 511308575,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 273453885,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "mind talisman",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001996",
+      "Actions": [
+        {
+          "Spell": 527693986,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shoulder the burden",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001887",
+      "Actions": [
+        {
+          "Spell": 482898093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "synthesizer",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001888",
+      "Actions": [
+        {
+          "Spell": 1973388728,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "solves nothing",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00001889",
+      "Actions": [
+        {
+          "Spell": 1973388728,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001890",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "says no",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnAllies": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001891",
+      "Actions": [
+        {
+          "Spell": 54122057,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "believe in you",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002882",
+      "Actions": [
+        {
+          "Spell": 1058439688,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "shoulder no more",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001893",
+      "Actions": [
+        {
+          "Spell": 924919988,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "hahahaha",
+      "When": "SelfCasts",
+      "Casts": [
+        "924919988"
+      ],
+      "Line": "CombatMessages_00001894",
+      "Actions": [
+        {
+          "Spell": 273453885,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.276480Z",
+  "ModifiedAt": "2026-12-11T01:21:22.515369Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

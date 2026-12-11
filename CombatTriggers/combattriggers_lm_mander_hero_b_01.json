@@ -1,0 +1,79 @@
+{
+  "Name": "LM_Mander_Hero_B_01",
+  "Description": "Mandar: Frenzy at the end of round 2 (Frenzy Quicken if it is replaced); Earthquake every seventh round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001870",
+      "Actions": [
+        {
+          "Spell": 351474253,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "savage sword",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001871",
+      "Actions": [
+        {
+          "Spell": 998212243,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "earthquake",
+      "When": "RoundStart",
+      "Every": 7,
+      "Line": "CombatMessages_00001874",
+      "Actions": [
+        {
+          "Spell": 1847470661,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "you'll pay",
+      "When": "EnemyCasts",
+      "From": 3,
+      "LacksEffects": [
+        "998212243"
+      ],
+      "HadEffects": [
+        "998212243"
+      ],
+      "Line": "CombatMessages_00001873",
+      "Actions": [
+        {
+          "Spell": 983539451,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "grom",
+      "When": "RoundStart",
+      "HealthBelow": 0.5,
+      "Times": 1,
+      "Line": "CombatMessages_00001872",
+      "Actions": [
+        {
+          "Spell": 1650901013,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.282546Z",
+  "ModifiedAt": "2026-12-10T21:35:06.282546Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

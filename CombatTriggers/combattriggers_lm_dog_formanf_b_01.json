@@ -1,0 +1,51 @@
+{
+  "Name": "LM_Dog_FormanF_B_01",
+  "Description": "Rogue Engineer: a Card Limit for every wizard on round 1 and every third round from 4; Legion Shield at each round's end she lacks a shield.",
+  "Cheats": [
+    {
+      "Name": "hands up",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001842",
+      "Actions": [
+        {
+          "Spell": 232487593,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "minimalism",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 4,
+      "Line": "CombatMessages_00001843",
+      "Actions": [
+        {
+          "Spell": 232487593,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "raise the shields",
+      "When": "RoundEnd",
+      "LacksEffects": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00001844",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.276961Z",
+  "ModifiedAt": "2026-12-10T21:35:06.276961Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

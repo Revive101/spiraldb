@@ -1,0 +1,68 @@
+{
+  "Name": "LM_Deer_Hero_A_01",
+  "Description": "Buck Gordon: a blade from an ally doubled into a Fire blade; Rain of Fire after a warning, unless damaged.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001875",
+      "Actions": [
+        {
+          "Spell": 1735246765,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "all right",
+      "When": "AllyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001880",
+      "Actions": [
+        {
+          "Spell": 2098080587,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "going down",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00001877",
+      "Actions": []
+    },
+    {
+      "Name": "here it comes",
+      "When": "RoundEnd",
+      "Every": 3,
+      "UndamagedThisRound": true,
+      "Line": "CombatMessages_00001879",
+      "Actions": [
+        {
+          "Spell": 1038559747,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "oh, come on",
+      "Period": 3,
+      "When": "Damaged",
+      "Rounds": [
+        3
+      ],
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001878",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.275710Z",
+  "ModifiedAt": "2026-12-10T21:35:06.275710Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

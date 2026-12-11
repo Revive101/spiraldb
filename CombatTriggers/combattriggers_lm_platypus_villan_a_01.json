@@ -1,0 +1,94 @@
+{
+  "Name": "LM_Platypus_Villan_A_01",
+  "Description": "Morg: Guardian Spirit, a Tower Shield and a Power Nova through his minions on rounds 1-3; Detonate for a damage over time; Regenerate once they are gone.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "TeamFull": false,
+      "Line": "CombatMessages_00001971",
+      "Actions": [
+        {
+          "Spell": 1395741809,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "merciless",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001974",
+      "Actions": [
+        {
+          "Spell": 30480473,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "serve forever",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001915",
+      "Actions": [
+        {
+          "Spell": 1529598853,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "protect you",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001973",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "stars burn",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001972",
+      "Actions": [
+        {
+          "Spell": 360829802,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "true power",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00001916",
+      "Actions": [
+        {
+          "Spell": 1797342617,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.286011Z",
+  "ModifiedAt": "2026-12-10T21:35:06.286011Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
