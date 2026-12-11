@@ -1,0 +1,378 @@
+{
+  "Name": "CodeTrigger_DrownedDan_150_05",
+  "Description": "Drowned Dan's code 1-5-2-7: its numbers revealed as the Sams fall, and entered by spells of those pip costs.",
+  "Cheats": [
+    {
+      "Name": "first number",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002286",
+      "Actions": [
+        {
+          "SetFlag": "revealed 1"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 4",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "revealed 3",
+      "NotFlag": "pending 4",
+      "Actions": [
+        {
+          "SetFlag": "pending 4"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 4 (after 3)",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "pending 3",
+      "NotFlag": "pending 4",
+      "Actions": [
+        {
+          "SetFlag": "pending 4"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 3",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "revealed 2",
+      "NotFlag": "pending 3",
+      "Actions": [
+        {
+          "SetFlag": "pending 3"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 3 (after 2)",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "pending 2",
+      "NotFlag": "pending 3",
+      "Actions": [
+        {
+          "SetFlag": "pending 3"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 2",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "revealed 1",
+      "NotFlag": "pending 2",
+      "Actions": [
+        {
+          "SetFlag": "pending 2"
+        }
+      ]
+    },
+    {
+      "Name": "a sam sinks: number 2 (after 1)",
+      "Group": "next number",
+      "When": "AllyDefeated",
+      "Flag": "pending 1",
+      "NotFlag": "pending 2",
+      "Actions": [
+        {
+          "SetFlag": "pending 2"
+        }
+      ]
+    },
+    {
+      "Name": "number 2",
+      "When": "RoundStart",
+      "Flag": "pending 2",
+      "NotFlag": "revealed 2",
+      "Line": "CombatMessages_00002293",
+      "Actions": [
+        {
+          "SetFlag": "revealed 2"
+        }
+      ]
+    },
+    {
+      "Name": "number 3",
+      "When": "RoundStart",
+      "Flag": "pending 3",
+      "NotFlag": "revealed 3",
+      "Line": "CombatMessages_00002310",
+      "Actions": [
+        {
+          "SetFlag": "revealed 3"
+        }
+      ]
+    },
+    {
+      "Name": "number 4",
+      "When": "RoundStart",
+      "Flag": "pending 4",
+      "NotFlag": "revealed 4",
+      "Line": "CombatMessages_00002311",
+      "Actions": [
+        {
+          "SetFlag": "revealed 4"
+        }
+      ]
+    },
+    {
+      "Name": "number 1 right",
+      "ForMobs": [
+        1549357,
+        1549358,
+        1549359
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 1,
+      "CastsPipsBelow": 2,
+      "OnSelf": true,
+      "Flag": "revealed 1",
+      "NotFlag": "entered 1",
+      "Line": "CombatMessages_00002287",
+      "Actions": [
+        {
+          "SetFlag": "entered 1"
+        }
+      ]
+    },
+    {
+      "Name": "number 1 right (tier 4)",
+      "ForMobs": [
+        1549360
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 1,
+      "CastsPipsBelow": 2,
+      "OnSelf": true,
+      "Flag": "revealed 1",
+      "NotFlag": "entered 1",
+      "Line": "CombatMessages_00002287",
+      "Actions": [
+        {
+          "SetFlag": "entered 1"
+        }
+      ]
+    },
+    {
+      "Name": "number 2 right",
+      "ForMobs": [
+        1549357,
+        1549358,
+        1549359
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 5,
+      "CastsPipsBelow": 6,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 2",
+        "entered 1"
+      ],
+      "NotFlag": "entered 2",
+      "Line": "CombatMessages_00002288",
+      "Actions": [
+        {
+          "SetFlag": "entered 2"
+        }
+      ]
+    },
+    {
+      "Name": "number 2 right (tier 4)",
+      "ForMobs": [
+        1549360
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 5,
+      "CastsPipsBelow": 6,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 2",
+        "entered 1"
+      ],
+      "NotFlag": "entered 2",
+      "Line": "CombatMessages_00002288",
+      "Actions": [
+        {
+          "SetFlag": "entered 2"
+        }
+      ]
+    },
+    {
+      "Name": "number 3 right",
+      "ForMobs": [
+        1549357,
+        1549358,
+        1549359
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 2,
+      "CastsPipsBelow": 3,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 3",
+        "entered 2"
+      ],
+      "NotFlag": "entered 3",
+      "Line": "CombatMessages_00002290",
+      "Actions": [
+        {
+          "SetFlag": "entered 3"
+        }
+      ]
+    },
+    {
+      "Name": "number 3 right (tier 4)",
+      "ForMobs": [
+        1549360
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 2,
+      "CastsPipsBelow": 3,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 3",
+        "entered 2"
+      ],
+      "NotFlag": "entered 3",
+      "Line": "CombatMessages_00002290",
+      "Actions": [
+        {
+          "SetFlag": "entered 3"
+        }
+      ]
+    },
+    {
+      "Name": "number 4 right",
+      "ForMobs": [
+        1549357,
+        1549358,
+        1549359
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 7,
+      "CastsPipsBelow": 8,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 4",
+        "entered 3"
+      ],
+      "NotFlag": "entered 4",
+      "Line": "CombatMessages_00002291",
+      "Actions": [
+        {
+          "SetFlag": "entered 4"
+        },
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "number 4 right (tier 4)",
+      "ForMobs": [
+        1549360
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 7,
+      "CastsPipsBelow": 8,
+      "OnSelf": true,
+      "Flags": [
+        "revealed 4",
+        "entered 3"
+      ],
+      "NotFlag": "entered 4",
+      "Line": "CombatMessages_00002291",
+      "Actions": [
+        {
+          "SetFlag": "entered 4"
+        },
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "incorrect",
+      "ForMobs": [
+        1549357,
+        1549358,
+        1549359
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "NotFlag": "entered 4",
+      "Line": "CombatMessages_00002289",
+      "Actions": [
+        {
+          "ClearFlag": "entered 1"
+        },
+        {
+          "ClearFlag": "entered 2"
+        },
+        {
+          "ClearFlag": "entered 3"
+        }
+      ]
+    },
+    {
+      "Name": "incorrect (tier 4)",
+      "ForMobs": [
+        1549360
+      ],
+      "Group": "code",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "NotFlag": "entered 4",
+      "Line": "CombatMessages_00002289",
+      "Actions": [
+        {
+          "ClearFlag": "entered 1"
+        },
+        {
+          "ClearFlag": "entered 2"
+        },
+        {
+          "ClearFlag": "entered 3"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:42:17.545659Z",
+  "ModifiedAt": "2026-12-08T05:42:17.545659Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,87 @@
+{
+  "Name": "BR_MS_DeathOni_A_50",
+  "Description": "Death Oni: Putrefaction on blades, Oni's Morbidity on HoTs, Spirit Shield after his shields, Doom Oni at four shields.",
+  "Cheats": [
+    {
+      "Name": "mock death",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002182",
+      "Actions": [
+        {
+          "Spell": 321677896,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "mock death (all)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002182",
+      "Actions": [
+        {
+          "Spell": 321677896,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death oni's rules",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002183",
+      "Actions": [
+        {
+          "Spell": 858548746,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "think you're tough",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "Shield": 4
+      },
+      "Line": "CombatMessages_00002184",
+      "Actions": [
+        {
+          "Spell": 1175954229,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "spirits of the dead",
+      "When": "SelfCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "HasFewerThan": {
+        "Shield": 4
+      },
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00002185",
+      "Actions": [
+        {
+          "Spell": 1126949769,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.235487Z",
+  "ModifiedAt": "2026-12-08T03:00:57.235487Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,601 @@
+{
+  "Name": "BR_ZF_TseTse_A_100",
+  "Description": "Tse-Tse Snaketail: polymorphs into a random form at the end of round 1 and again when first defeated; each form cheats its own way.",
+  "Cheats": [
+    {
+      "Name": "master of disguise",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003311",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1697198050,
+          "Target": "Self"
+        },
+        {
+          "Spell": 352838627,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2093472629,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1076515212,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "morphed"
+        }
+      ]
+    },
+    {
+      "Name": "another guise: revive",
+      "When": "Defeated",
+      "Times": 1,
+      "Line": "CombatMessages_00003312",
+      "Actions": [
+        {
+          "Spell": 557816223,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "another guise: form",
+      "When": "Defeated",
+      "Times": 1,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1697198050,
+          "Target": "Self"
+        },
+        {
+          "Spell": 352838627,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2093472629,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1076515212,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "morphed"
+        }
+      ]
+    },
+    {
+      "Name": "damage cap",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "598169698"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "NotFlag": "remembered",
+      "Actions": [
+        {
+          "Spell": 598169698,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets (A)",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order A",
+      "NotFlag": "remembered",
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 1481939206,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180645281,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180529058,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets (B)",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order B",
+      "NotFlag": "remembered",
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 180633003,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1616257965,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1476895539,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets (C)",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order C",
+      "NotFlag": "remembered",
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180529058,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1616257965,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets: choose A",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "NotFlag": "remembered",
+      "Chance": 0.3333333333333333,
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 1481939206,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180645281,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180529058,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "order A"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets: choose B",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "NotFlag": "remembered",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 180633003,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1616257965,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1476895539,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "order B"
+        }
+      ]
+    },
+    {
+      "Name": "never forgets: choose C",
+      "Group": "blades",
+      "When": "RoundStart",
+      "Every": 2,
+      "Forms": [
+        1663482
+      ],
+      "NotFlag": "remembered",
+      "Chance": 1.0,
+      "Line": "CombatMessages_00003326",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 180529058,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1616257965,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "order C"
+        }
+      ]
+    },
+    {
+      "Name": "A hit 1: Death",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order A",
+      "NotFlag": "hit 1",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 1"
+        }
+      ]
+    },
+    {
+      "Name": "A hit 2: Life",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order A",
+        "hit 1"
+      ],
+      "NotFlag": "hit 2",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 2"
+        }
+      ]
+    },
+    {
+      "Name": "A hit 3: Myth",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order A",
+        "hit 2"
+      ],
+      "NotFlag": "hit 3",
+      "Line": "CombatMessages_00003328",
+      "Actions": [
+        {
+          "SetFlag": "hit 3"
+        },
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "remembered"
+        }
+      ]
+    },
+    {
+      "Name": "B hit 1: Fire",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order B",
+      "NotFlag": "hit 1",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 1"
+        }
+      ]
+    },
+    {
+      "Name": "B hit 2: Ice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order B",
+        "hit 1"
+      ],
+      "NotFlag": "hit 2",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 2"
+        }
+      ]
+    },
+    {
+      "Name": "B hit 3: Storm",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order B",
+        "hit 2"
+      ],
+      "NotFlag": "hit 3",
+      "Line": "CombatMessages_00003328",
+      "Actions": [
+        {
+          "SetFlag": "hit 3"
+        },
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "remembered"
+        }
+      ]
+    },
+    {
+      "Name": "C hit 1: Balance",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flag": "order C",
+      "NotFlag": "hit 1",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 1"
+        }
+      ]
+    },
+    {
+      "Name": "C hit 2: Myth",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order C",
+        "hit 1"
+      ],
+      "NotFlag": "hit 2",
+      "Line": "CombatMessages_00003327",
+      "Actions": [
+        {
+          "SetFlag": "hit 2"
+        }
+      ]
+    },
+    {
+      "Name": "C hit 3: Ice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Forms": [
+        1663482
+      ],
+      "Flags": [
+        "order C",
+        "hit 2"
+      ],
+      "NotFlag": "hit 3",
+      "Line": "CombatMessages_00003328",
+      "Actions": [
+        {
+          "SetFlag": "hit 3"
+        },
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "remembered"
+        }
+      ]
+    },
+    {
+      "Name": "gonna hurt",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "morphed",
+      "Forms": [
+        1663484
+      ],
+      "Line": "CombatMessages_00003313",
+      "Actions": [
+        {
+          "Spell": 573217865,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2111866231,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927088203,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "charging"
+        },
+        {
+          "ClearFlag": "morphed"
+        }
+      ]
+    },
+    {
+      "Name": "charge",
+      "When": "RoundEnd",
+      "Forms": [
+        1663484
+      ],
+      "Flag": "charging",
+      "Line": "CombatMessages_00003314",
+      "Actions": [
+        {
+          "Spell": 1858218733,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "charging"
+        }
+      ]
+    },
+    {
+      "Name": "catnap",
+      "ForMobs": [
+        1663253
+      ],
+      "When": "Damaged",
+      "Forms": [
+        1663483
+      ],
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00003315",
+      "Actions": [
+        {
+          "Spell": 1402787321,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "catnap (challenge)",
+      "ForMobs": [
+        1592128
+      ],
+      "When": "Damaged",
+      "Forms": [
+        1663483
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00003315",
+      "Actions": [
+        {
+          "Spell": 1402787321,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spider: immune",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "455179500"
+      ],
+      "Forms": [
+        1663485
+      ],
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "spider"
+        }
+      ]
+    },
+    {
+      "Name": "spider: shadowblade",
+      "When": "RoundEnd",
+      "Forms": [
+        1663485
+      ],
+      "Actions": [
+        {
+          "Spell": 735039043,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow queen",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "spider",
+      "Forms": [
+        1663485
+      ],
+      "Line": "CombatMessages_00003320",
+      "Actions": [
+        {
+          "Spell": 651693143,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1421871744,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "spider"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.503728Z",
+  "ModifiedAt": "2026-12-11T16:02:12.359184Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

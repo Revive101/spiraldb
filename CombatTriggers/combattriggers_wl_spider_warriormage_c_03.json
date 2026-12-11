@@ -1,0 +1,53 @@
+{
+  "Name": "WL_Spider_WarriorMage_C_03",
+  "Description": "Zolomon: Weakness for each charm; a spider spell every third round.",
+  "Cheats": [
+    {
+      "Name": "hunter's web",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002990",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "multiverse",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002991",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1906675443,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 185282768,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 194740784,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1122914161,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1767442726,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.632451Z",
+  "ModifiedAt": "2026-12-10T21:37:35.632451Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

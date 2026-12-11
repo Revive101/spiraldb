@@ -1,0 +1,103 @@
+{
+  "Name": "MR_Human_Overlord_Boss_01",
+  "Description": "Overlord Xerxes: drains his conscripts to full health on round 1; Sacrifice for a Feint; steals every blade for a blade or damage global.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000906",
+      "Actions": [
+        {
+          "Spell": 876832616,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "drain the conscripts",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00000909",
+      "Actions": [
+        {
+          "Spell": 1512771579,
+          "Target": "EachAlly"
+        }
+      ]
+    },
+    {
+      "Name": "alone",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00000909",
+      "Actions": [
+        {
+          "Spell": 530168744,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000907",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint: minion",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000907",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000908",
+      "Actions": [
+        {
+          "Spell": 1406532128,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.155248Z",
+  "ModifiedAt": "2026-12-10T22:16:34.782016Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

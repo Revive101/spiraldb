@@ -1,0 +1,81 @@
+{
+  "Name": "PL-Ygor-Boss",
+  "Description": "Ygor: Late Plague on a late wizard; Breeze Shield on himself on round 1 and every sixth round; his pet's Power Link when he or his minion is attacked.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1154479273,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "don't hurt me",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001456",
+      "Actions": [
+        {
+          "Spell": 599264106,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "why are we fighting",
+      "When": "RoundStart",
+      "Every": 6,
+      "Line": "Spells_00001458",
+      "Actions": [
+        {
+          "Spell": 599264106,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "book, please help (ygor)",
+      "Group": "power link",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "AOE"
+      ],
+      "OnSelf": true,
+      "Line": "Spells_00001459",
+      "Actions": [
+        {
+          "Spell": 1047271692,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "book, please help (his minion)",
+      "Group": "power link",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "AOE"
+      ],
+      "OnAllies": true,
+      "Line": "Spells_00001459",
+      "Actions": [
+        {
+          "Spell": 1047271692,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.725143Z",
+  "ModifiedAt": "2026-12-10T06:54:08.725143Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

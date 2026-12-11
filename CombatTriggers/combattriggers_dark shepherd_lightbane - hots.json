@@ -1,0 +1,141 @@
+{
+  "Name": "Dark Shepherd_Lightbane - HOTs",
+  "Description": "General Lightbane's HOTs phase (Dark Shepherd): Mending Seraph and his Shadowblade, then the shadow strike; his turns on the phase's spells; a response cast at HoT and the minion's sacrifice at DoT.",
+  "Cheats": [
+    {
+      "Name": "beware (tier 1)",
+      "ForMobs": [
+        1621267
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002897",
+      "Actions": [
+        {
+          "Spawn": 1621303
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002897",
+      "Actions": [
+        {
+          "Spawn": 1621304
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 3)",
+      "ForMobs": [
+        1621269
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002897",
+      "Actions": [
+        {
+          "Spawn": 1621305
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow strike",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1804823207,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1415872877,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 235734848,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "his turn",
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2005928387,
+          "Target": "RandomAlly",
+          "Instead": true
+        },
+        {
+          "Spell": 248210062,
+          "Target": "RandomAlly",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "your magic feeds the shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002905",
+      "Actions": [
+        {
+          "Spell": 398073711,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 524645757,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.341621Z",
+  "ModifiedAt": "2026-12-08T21:08:39.095402Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

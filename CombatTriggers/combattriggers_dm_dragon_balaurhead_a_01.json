@@ -1,0 +1,110 @@
+{
+  "Name": "DM_Dragon_BalaurHead_A_01",
+  "Description": "Balaur (Balance): the only targetable head at first; Balance of Power; seven power pips at the end of round 1 and every fourth; the next head wakes when it falls.",
+  "Cheats": [
+    {
+      "Name": "release",
+      "When": "RoundStart",
+      "Flag": "team:forced",
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "team:forced"
+        }
+      ]
+    },
+    {
+      "Name": "feint removed",
+      "When": "RoundStart",
+      "HasEffects": [
+        "90582150",
+        "203556948"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the world turns",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004092",
+      "Actions": [
+        {
+          "Spell": 45332151,
+          "Target": "EachAlly"
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:forced"
+        }
+      ]
+    },
+    {
+      "Name": "spring",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004094",
+      "Actions": [
+        {
+          "Spell": 1660449258,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "star",
+      "When": "RoundEnd",
+      "Every": 4,
+      "From": 1,
+      "Line": "CombatMessages_00004101",
+      "Actions": [
+        {
+          "Spell": 105328451,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "next head",
+      "When": "Defeated",
+      "Line": "CombatMessages_00004098",
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705044
+        },
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705293
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:forced"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.394107Z",
+  "ModifiedAt": "2026-12-11T02:05:33.261620Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

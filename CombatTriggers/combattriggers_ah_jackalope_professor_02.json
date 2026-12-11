@@ -1,0 +1,28 @@
+{
+  "Name": "AH_Jackalope_Professor_02",
+  "Description": "Jaki Whisperwind: two power pips for anyone of her side casting a pip spell.",
+  "Cheats": [
+    {
+      "Name": "more pips",
+      "When": "AllyCasts",
+      "Casts": [
+        "257345937",
+        "275860385",
+        "1484841148",
+        "Empower",
+        "Donate Power"
+      ],
+      "Line": "CombatMessages_00004608",
+      "Actions": [
+        {
+          "Spell": 568155935,
+          "Target": "Mover"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T06:19:39.523761Z",
+  "ModifiedAt": "2026-12-11T06:19:39.523761Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

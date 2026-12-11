@@ -1,0 +1,333 @@
+{
+  "Name": "GR_AZ_Death_SideBoss_A",
+  "Description": "Xibalba Elemental: Equalize; a Brace against all but one school, changed (and the hitter sent off) each time it is damaged; Deer Knight each round's end.",
+  "Cheats": [
+    {
+      "Name": "death",
+      "ForMobs": [
+        1607012
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002827",
+      "Actions": [
+        {
+          "Spell": 1512762314,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 355242286",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.143,
+      "Line": "CombatMessages_00002835",
+      "Actions": [
+        {
+          "Spell": 355242286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 514159993",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.167,
+      "Line": "CombatMessages_00002829",
+      "Actions": [
+        {
+          "Spell": 514159993,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 506331205",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.2,
+      "Line": "CombatMessages_00002830",
+      "Actions": [
+        {
+          "Spell": 506331205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 231386029",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002831",
+      "Actions": [
+        {
+          "Spell": 231386029,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 515841365",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.333,
+      "Line": "CombatMessages_00002832",
+      "Actions": [
+        {
+          "Spell": 515841365,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 514078033",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002834",
+      "Actions": [
+        {
+          "Spell": 514078033,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace 210125681",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002833",
+      "Actions": [
+        {
+          "Spell": 210125681,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ahh",
+      "ForMobs": [
+        1607012
+      ],
+      "When": "Damaged",
+      "Line": "CombatMessages_00002828",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2127696416,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 355242286",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.143,
+      "Line": "CombatMessages_00002835",
+      "Actions": [
+        {
+          "Spell": 355242286,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 514159993",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.167,
+      "Line": "CombatMessages_00002829",
+      "Actions": [
+        {
+          "Spell": 514159993,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 506331205",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00002830",
+      "Actions": [
+        {
+          "Spell": 506331205,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 231386029",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002831",
+      "Actions": [
+        {
+          "Spell": 231386029,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 515841365",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00002832",
+      "Actions": [
+        {
+          "Spell": 515841365,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 514078033",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002834",
+      "Actions": [
+        {
+          "Spell": 514078033,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "new brace 210125681",
+      "ForMobs": [
+        1607012
+      ],
+      "Group": "new brace",
+      "When": "Damaged",
+      "Flag": "new aura",
+      "Line": "CombatMessages_00002833",
+      "Actions": [
+        {
+          "Spell": 210125681,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "new aura"
+        }
+      ]
+    },
+    {
+      "Name": "death comes",
+      "ForMobs": [
+        1607012
+      ],
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00002836",
+      "Actions": [
+        {
+          "Spell": 194680648,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.667882Z",
+  "ModifiedAt": "2026-12-10T21:48:46.667882Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

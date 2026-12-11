@@ -1,0 +1,38 @@
+{
+  "Name": "KR_Morganthe_02",
+  "Description": "Death Morganthe: the Shadow Morganthe strike every fourth round (when the forms before her have fallen); removes prisms put on her.",
+  "Cheats": [
+    {
+      "Name": "shadow morganthe",
+      "When": "RoundStart",
+      "Every": 4,
+      "WithoutAllies": [
+        1283364
+      ],
+      "Actions": [
+        {
+          "Spell": 802243006,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse the prism",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Prism"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.965848Z",
+  "ModifiedAt": "2026-12-08T18:07:39.965848Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

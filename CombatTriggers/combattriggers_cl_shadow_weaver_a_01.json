@@ -1,0 +1,60 @@
+{
+  "Name": "CL_Shadow_Weaver_A_01",
+  "Description": "Shadow Weavers: one casts Sandstorm on round 1 and every second round's end; the other answers a blade or damage global with a Balanceblade.",
+  "Cheats": [
+    {
+      "Name": "no need of turns",
+      "ForMobs": [
+        1669452
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003515",
+      "Actions": [
+        {
+          "Spell": 1829994384,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no need of turns, again",
+      "ForMobs": [
+        1669452
+      ],
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00003515",
+      "Actions": [
+        {
+          "Spell": 1829994384,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "i can do that too",
+      "ForMobs": [
+        1669491
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00003516",
+      "Actions": [
+        {
+          "Spell": 719477982,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:16:00.825359Z",
+  "ModifiedAt": "2026-12-08T01:16:00.825359Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,37 @@
+{
+  "Name": "EM_BreakFree",
+  "Description": "Medulla's crew: freed when they fall.",
+  "Cheats": [
+    {
+      "Name": "pork",
+      "ForMobs": [
+        1391469
+      ],
+      "When": "Defeated",
+      "Line": "CombatMessages_00001175",
+      "Actions": []
+    },
+    {
+      "Name": "sparck",
+      "ForMobs": [
+        1391468
+      ],
+      "When": "Defeated",
+      "Line": "CombatMessages_00001177",
+      "Actions": []
+    },
+    {
+      "Name": "beans",
+      "ForMobs": [
+        1391467
+      ],
+      "When": "Defeated",
+      "Line": "CombatMessages_00001179",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.809934Z",
+  "ModifiedAt": "2026-12-10T21:33:36.809934Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,23 @@
+{
+  "Name": "DM_Player_BranchBoss_A_05",
+  "Description": "Empress of Flames: Scald on round 1 and every sixth.",
+  "Cheats": [
+    {
+      "Name": "rage burns",
+      "When": "RoundStart",
+      "Every": 6,
+      "From": 1,
+      "Line": "CombatMessages_00003918",
+      "Actions": [
+        {
+          "Spell": 1018087321,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.406356Z",
+  "ModifiedAt": "2026-12-10T21:41:37.406356Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,161 @@
+{
+  "Name": "NV_Void_Elemental_A_01",
+  "Description": "The Abyss: Doom and Gloom and Guardian Spirit on round 1; Beguile on each circle in turn; Heal Shield every third round; punishes heals.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002277",
+      "Actions": [
+        {
+          "Spell": 1402464141,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fears no attack",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002459",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1661162562,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "secret: circle 0",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002265",
+      "Actions": [
+        {
+          "Spell": 1437049085,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "secret: circle 1",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00002265",
+      "Actions": [
+        {
+          "Spell": 1437049085,
+          "Target": "EnemyAt",
+          "Position": 1
+        }
+      ]
+    },
+    {
+      "Name": "secret: circle 2",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00002265",
+      "Actions": [
+        {
+          "Spell": 1437049085,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "secret: circle 3",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00002265",
+      "Actions": [
+        {
+          "Spell": 1437049085,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "defend itself",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002256",
+      "Actions": [
+        {
+          "Spell": 1355579341,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cannot allow",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 4,
+      "Line": "CombatMessages_00002255",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "these heals",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002460",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1031098960,
+          "Target": "Self"
+        },
+        {
+          "Spell": 23303614,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356800941,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1601563251,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 436548989,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.165372Z",
+  "ModifiedAt": "2026-12-11T01:36:24.517161Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,540 @@
+{
+  "Name": "DM_Werewolf_Lord_A_01",
+  "Description": "Lord Barghest: a long Scald; Bruno's form at the end of round 3, his own with Incindiate four rounds later, both sooner for charms; a second trap is cleared; the villagers' Quicken, Guardian Spirit and Fortify for the wizards.",
+  "Cheats": [
+    {
+      "Name": "trap: first",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "NotFlag": "trapped",
+      "Line": "CombatMessages_00003893",
+      "Actions": [
+        {
+          "SetFlag": "trapped"
+        }
+      ]
+    },
+    {
+      "Name": "trap: second",
+      "ForMobs": [
+        1705032
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Flag": "trapped",
+      "Line": "CombatMessages_00003895",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        },
+        {
+          "Spell": 55434460,
+          "Target": "EachAlly"
+        },
+        {
+          "ClearFlag": "trapped"
+        }
+      ]
+    },
+    {
+      "Name": "trap: second",
+      "ForMobs": [
+        1705286
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Flag": "trapped",
+      "Line": "CombatMessages_00003895",
+      "Actions": [
+        {
+          "Spell": 2007432494,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "trapped"
+        }
+      ]
+    },
+    {
+      "Name": "trap: spent",
+      "When": "Damaged",
+      "HadEffects": [
+        "Trap"
+      ],
+      "Flag": "trapped",
+      "Line": "CombatMessages_00003885",
+      "Actions": [
+        {
+          "ClearFlag": "trapped"
+        }
+      ]
+    },
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003897",
+      "Actions": [
+        {
+          "Spell": 1626145646,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "snarl",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "NotFlags": [
+        "snarl",
+        "human",
+        "wolf again"
+      ],
+      "Line": "CombatMessages_00003896",
+      "Actions": [
+        {
+          "SetFlag": "snarl"
+        }
+      ]
+    },
+    {
+      "Name": "bruno early",
+      "Group": "human",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "snarl",
+      "Line": "CombatMessages_00003898",
+      "Actions": [
+        {
+          "Spell": 1309476192,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1626145646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "bruno",
+      "Group": "human",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "NotFlags": [
+        "human",
+        "wolf again"
+      ],
+      "Line": "CombatMessages_00003898",
+      "Actions": [
+        {
+          "Spell": 1309476192,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1626145646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "hrumph 1",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flag": "human",
+      "NotFlag": "hrumph 1",
+      "Line": "CombatMessages_00003899",
+      "Actions": [
+        {
+          "SetFlag": "hrumph 1"
+        }
+      ]
+    },
+    {
+      "Name": "hrumph 2",
+      "ForMobs": [
+        1705032
+      ],
+      "When": "EnemyCasts",
+      "From": 1,
+      "FromFlag": "hrumph 1",
+      "Casts": [
+        "Blade"
+      ],
+      "NotFlag": "hrumph 2",
+      "Line": "CombatMessages_00003899",
+      "Actions": [
+        {
+          "SetFlag": "hrumph 2"
+        }
+      ]
+    },
+    {
+      "Name": "hrumph 3",
+      "ForMobs": [
+        1705032
+      ],
+      "When": "EnemyCasts",
+      "From": 1,
+      "FromFlag": "hrumph 2",
+      "Casts": [
+        "Blade"
+      ],
+      "NotFlag": "hrumph 3",
+      "Line": "CombatMessages_00003899",
+      "Actions": [
+        {
+          "SetFlag": "hrumph 3"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 3",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "human",
+      "Flag": "hrumph 3",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 3",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "human",
+      "Flag": "hrumph 3",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 2",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "human",
+      "Flag": "hrumph 2",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 2",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "human",
+      "Flag": "hrumph 2",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 1",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "human",
+      "Flag": "hrumph 1",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 1",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "human",
+      "Flag": "hrumph 1",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 0",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 4,
+      "FromFlag": "human",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 0",
+      "ForMobs": [
+        1705032
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 4,
+      "FromFlag": "human",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 1",
+      "ForMobs": [
+        1705286
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "human",
+      "Flag": "hrumph 1",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 1",
+      "ForMobs": [
+        1705286
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "human",
+      "Flag": "hrumph 1",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "fortify 0",
+      "ForMobs": [
+        1705286
+      ],
+      "Group": "fortify",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "human",
+      "Line": "CombatMessages_00003915",
+      "Actions": [
+        {
+          "Spell": 1236255529,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "coin flips 0",
+      "ForMobs": [
+        1705286
+      ],
+      "Group": "wolf",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "human",
+      "Line": "CombatMessages_00003900",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "SetFlag": "wolf again"
+        }
+      ]
+    },
+    {
+      "Name": "quicken again",
+      "When": "RoundEnd",
+      "Flag": "wolf again",
+      "Times": 1,
+      "Line": "CombatMessages_00003917",
+      "Actions": [
+        {
+          "Spell": 1036252775,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "quicken",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003916",
+      "Actions": [
+        {
+          "Spell": 1036252775,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "guardian spirit",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003914",
+      "Actions": [
+        {
+          "Spell": 365876391,
+          "Target": "EachEnemy",
+          "ByTrigger": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.419392Z",
+  "ModifiedAt": "2026-12-11T05:23:56.662557Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

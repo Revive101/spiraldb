@@ -1,0 +1,24 @@
+{
+  "Name": "Adv_AQ-Immortal-Poseidon-A",
+  "Description": "Poseidon (challenge): Infallible on round 1.",
+  "Cheats": [
+    {
+      "Name": "infallible",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000185",
+      "Actions": [
+        {
+          "Spell": 588677141,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.865855Z",
+  "ModifiedAt": "2026-12-08T00:37:15.865855Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

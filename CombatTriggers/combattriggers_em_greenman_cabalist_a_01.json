@@ -1,0 +1,79 @@
+{
+  "Name": "EM_Greenman_Cabalist_A_01",
+  "Description": "Poison Oak: a 20,000 damage over time on every wizard (and heal over time on his side) on round 1; swaps traps for a Feint; Incindiate at the end of round 30.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001152",
+      "Actions": [
+        {
+          "Spell": 728374273,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wings of fate",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001154",
+      "Actions": [
+        {
+          "Spell": 867887265,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001153",
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "incindiate",
+      "When": "RoundEnd",
+      "Rounds": [
+        30
+      ],
+      "Line": "CombatMessages_00001155",
+      "Actions": [
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "life trap",
+      "When": "SelfCasts",
+      "Casts": [
+        "1645204025"
+      ],
+      "Actions": [
+        {
+          "Spell": 221202744,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.815504Z",
+  "ModifiedAt": "2026-12-10T21:33:36.815504Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

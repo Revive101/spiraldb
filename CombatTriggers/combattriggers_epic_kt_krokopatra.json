@@ -1,0 +1,244 @@
+{
+  "Name": "Epic_KT_Krokopatra",
+  "Description": "Krokopatra: replaces fallen Thralls; Beguile on the most-bladed wizard (and, at rank 8, on one about to attack all enemies); Windstorm and Supercharge now and then; at rank 14, Insane Bolt when alone and Astraphobia.",
+  "Cheats": [
+    {
+      "Name": "rank 8: beguile the area attacker",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundStart",
+      "WizardsAtLeast": 2,
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "QueuedAoE"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: a thrall fell",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "SetFlag": "thrall fell"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: more fodder",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "thrall fell",
+      "Line": "CombatMessages_00000449",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spawn": 1336746
+        },
+        {
+          "Spawn": 1336748
+        },
+        {
+          "Spawn": 1336750
+        },
+        {
+          "ClearFlag": "thrall fell"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: winds of destruction",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundStart",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00000710",
+      "Actions": [
+        {
+          "Spell": 1829994132,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: beguile again",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "beguiled",
+      "Actions": [
+        {
+          "ClearFlag": "beguiled"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: redirect all that potential",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "NotFlag": "beguiled",
+      "Line": "CombatMessages_00000458",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "MostBlades"
+        },
+        {
+          "SetFlag": "beguiled"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: crackling with rage",
+      "ForMobs": [
+        1340295
+      ],
+      "When": "RoundStart",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00000711",
+      "Actions": [
+        {
+          "Spell": 1810589044,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: a thrall fell",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "SetFlag": "thrall fell"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: more fodder",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "thrall fell",
+      "Line": "CombatMessages_00000449",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spawn": 1336747
+        },
+        {
+          "Spawn": 1336749
+        },
+        {
+          "Spawn": 1336751
+        },
+        {
+          "ClearFlag": "thrall fell"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: ride the lightning",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00000713",
+      "Actions": [
+        {
+          "Spell": 1755954502,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: redirect all that potential",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000458",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "MostBlades"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: winds of destruction",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00000710",
+      "Actions": [
+        {
+          "Spell": 1829994132,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: crackling with rage",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00000711",
+      "Actions": [
+        {
+          "Spell": 2111866231,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: storm brewing",
+      "ForMobs": [
+        1340317
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000712",
+      "Actions": [
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:07:55.312805Z",
+  "ModifiedAt": "2026-12-08T01:13:10.792179Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

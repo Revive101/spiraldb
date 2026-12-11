@@ -1,0 +1,91 @@
+{
+  "Name": "CL-MultiBossSpellQuest",
+  "Description": "Volkir, Grisletusk, Sothmekhet and Helios: a +35% Hex on a wizard who casts a charm, global or ward.",
+  "Cheats": [
+    {
+      "Name": "a charm",
+      "ForMobs": [
+        283291,
+        283292,
+        283296
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura"
+      ],
+      "Line": "WizardBossFights_00000024",
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a ward",
+      "ForMobs": [
+        283291,
+        283292,
+        283296
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Shield"
+      ],
+      "Line": "WizardBossFights_00000023",
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a charm (grisletusk)",
+      "ForMobs": [
+        283295
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura"
+      ],
+      "Line": "WizardBossFights_00000024",
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "a ward (grisletusk)",
+      "ForMobs": [
+        283295
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Ward"
+      ],
+      "Line": "WizardBossFights_00000023",
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.498623Z",
+  "ModifiedAt": "2026-12-08T05:27:24.498623Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

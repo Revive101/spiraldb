@@ -1,0 +1,194 @@
+{
+  "Name": "PL-WardenV-Boss",
+  "Description": "Warden Vissarovich: Frostbite on a late wizard; Frozen Armor on round 1; then a nine-round cycle of his moves (Iceblade, Hailstorm, Blizzard, Amplify, Woolly Mammoth or a pass, his pet's Availing Hands with a Balanceblade, a pass, Judgement, Tower Shield), repeating with two Iceblades.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1625015765,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "suit up",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000825",
+      "Actions": [
+        {
+          "Spell": 1337342610,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "cold discipline",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000826",
+      "Actions": [
+        {
+          "Spell": 1045295820,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "cold discipline (repeated)",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 11,
+      "Line": "CombatMessages_00000826",
+      "Actions": [
+        {
+          "Spell": 1582166724,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "basstille",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 3,
+      "Line": "CombatMessages_00000828",
+      "Actions": [
+        {
+          "Spell": 1830249355,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "challenging authority",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 4,
+      "Line": "CombatMessages_00000829",
+      "Actions": [
+        {
+          "Spell": 126627734,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "such rabble",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 5,
+      "Line": "CombatMessages_00000830",
+      "Actions": [
+        {
+          "Spell": 927512169,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "smash one",
+      "Group": "mammoth",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 6,
+      "PipsAtLeast": 7,
+      "Line": "CombatMessages_00000831",
+      "Actions": [
+        {
+          "Spell": 1713326560,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "smash one (no pips)",
+      "Group": "mammoth",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 6,
+      "Line": "CombatMessages_00000831",
+      "Actions": [
+        {
+          "Pass": true
+        }
+      ]
+    },
+    {
+      "Name": "not by being weak",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 7,
+      "Line": "CombatMessages_00000832",
+      "Actions": [
+        {
+          "Spell": 484998026,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1538644858,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "bides his time",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 8,
+      "Line": "CombatMessages_00000833",
+      "Actions": [
+        {
+          "Pass": true
+        }
+      ]
+    },
+    {
+      "Name": "polarian justice",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 9,
+      "Line": "CombatMessages_00000834",
+      "Actions": [
+        {
+          "Spell": 998131405,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "tower defense",
+      "When": "RoundStart",
+      "Every": 9,
+      "From": 10,
+      "Line": "CombatMessages_00000827",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.724527Z",
+  "ModifiedAt": "2026-12-10T06:54:08.724527Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

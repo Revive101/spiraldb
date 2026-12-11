@@ -1,0 +1,21 @@
+{
+  "Name": "Adv_AQ-Bear-Gladiator",
+  "Description": "Gladiator Dimachaerus: every round, a Natural Attack on the wizard with the least health, its extra effect by that wizard's school.",
+  "Cheats": [
+    {
+      "Name": "i can smell your weakness",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00003785",
+      "Actions": [
+        {
+          "Spell": 188952939,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.088319Z",
+  "ModifiedAt": "2026-12-08T00:37:15.862926Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

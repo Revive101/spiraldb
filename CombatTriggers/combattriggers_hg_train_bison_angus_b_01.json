@@ -1,0 +1,48 @@
+{
+  "Name": "HG_TRAIN_Bison_Angus_B_01",
+  "Description": "N. Bison: Confusion on every wizard on round 1; his attack (20% of max health) when damaged.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001784",
+      "Actions": [
+        {
+          "Spell": 351474253,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "psycho power",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001785",
+      "Actions": [
+        {
+          "Spell": 358654718,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "deflection",
+      "When": "Damaged",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001786",
+      "Actions": [
+        {
+          "Spell": 197217431,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.296459Z",
+  "ModifiedAt": "2026-12-10T21:47:42.296459Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

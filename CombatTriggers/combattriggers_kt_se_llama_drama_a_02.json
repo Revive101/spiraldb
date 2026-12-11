@@ -1,0 +1,52 @@
+{
+  "Name": "KT_SE_Llama_Drama_A_02",
+  "Description": "The Bard: at times a Storm Trap or Storm Fuel on a wizard; Windstorm every third round; Insane Bolt at the end of round 12 and every other round after.",
+  "Cheats": [
+    {
+      "Name": "storm trap or fuel",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003446",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1520225837,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 943740392,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "windstorm",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003447",
+      "Actions": [
+        {
+          "Spell": 1829994132,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "insane bolt",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 12,
+      "Line": "CombatMessages_00003448",
+      "Actions": [
+        {
+          "Spell": 1885860871,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.114315Z",
+  "ModifiedAt": "2026-12-10T20:41:50.114315Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

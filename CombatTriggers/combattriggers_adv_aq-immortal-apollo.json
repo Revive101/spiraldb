@@ -1,0 +1,41 @@
+{
+  "Name": "Adv_AQ-Immortal-Apollo",
+  "Description": "Apollo Bright One (challenge): Lifeblade on himself when trapped; Link on whoever puts a DoT on him.",
+  "Cheats": [
+    {
+      "Name": "too bright for that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003783",
+      "Actions": [
+        {
+          "Spell": 910278324,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "i can do better",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003782",
+      "Actions": [
+        {
+          "Spell": 2404620,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.863720Z",
+  "ModifiedAt": "2026-12-08T00:37:15.863720Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

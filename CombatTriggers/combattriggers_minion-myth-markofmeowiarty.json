@@ -1,0 +1,59 @@
+{
+  "Name": "Minion-Myth-MarkOfMeowiarty",
+  "Description": "Street Cat: lengthens the enemies' damage over time three times by two rounds, once by three, then leaves; passes while no enemy has one.",
+  "Cheats": [
+    {
+      "Name": "nothing to stretch",
+      "Group": "turn",
+      "When": "RoundStart",
+      "EnemiesLackEffects": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Pass": true
+        }
+      ]
+    },
+    {
+      "Name": "dot dot dot",
+      "Group": "turn",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1258057980,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1258057980,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1258057980,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1249669372,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 2022486178,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T22:56:15.304452Z",
+  "ModifiedAt": "2026-12-07T22:56:15.304452Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

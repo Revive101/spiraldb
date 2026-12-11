@@ -1,0 +1,40 @@
+{
+  "Name": "TheifPWGauntlet",
+  "Description": "Taurus the Clever: Smoke Screen every third round; disarms whoever is given a charm and hands Ervin a Deathblade.",
+  "Cheats": [
+    {
+      "Name": "smoke screen",
+      "When": "RoundStart",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 305778176,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "this would look better on Ervin",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "Line": "WizardBossFights_00000111",
+      "Actions": [
+        {
+          "Spell": 449645256,
+          "Target": "Recipient"
+        },
+        {
+          "Spell": 2136741217,
+          "Target": "Ally",
+          "Ally": 469537
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T21:48:02.935071Z",
+  "ModifiedAt": "2026-12-07T22:23:43.515614Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

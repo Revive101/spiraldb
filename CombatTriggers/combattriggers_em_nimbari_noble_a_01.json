@@ -1,0 +1,63 @@
+{
+  "Name": "EM_Nimbari_Noble_A_01",
+  "Description": "Vanitus: Justicons on round 2; drains one for damage while they stand; falls to his own spell when damaged without them.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001264",
+      "Actions": [
+        {
+          "Spell": 978877195,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "justicons",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001284",
+      "Actions": [
+        {
+          "Spell": 263677646,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "drain",
+      "Group": "hit",
+      "When": "Damaged",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001266",
+      "Actions": [
+        {
+          "Spell": 743066733,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "alone",
+      "Group": "hit",
+      "When": "Damaged",
+      "From": 2,
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00001265",
+      "Actions": [
+        {
+          "Spell": 2011040725,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.821326Z",
+  "ModifiedAt": "2026-12-10T21:33:36.821326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

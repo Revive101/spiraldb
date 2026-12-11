@@ -1,0 +1,31 @@
+{
+  "Name": "AZ_MalistaireUndyingCombatTrigger",
+  "Description": "Malistaire the Undying: defeats himself the round after his minions fall.",
+  "Cheats": [
+    {
+      "Name": "minions down",
+      "When": "AlliesDefeated",
+      "Actions": [
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "undone",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "alone",
+      "Actions": [
+        {
+          "Spell": 821478408,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.160398Z",
+  "ModifiedAt": "2026-12-08T17:05:30.160398Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,73 @@
+{
+  "Name": "EM_Beastman_Warrior_C_Boss_01",
+  "Description": "Adrok: Healing Current on an ally after his attack; Beets summoned at the end of rounds with no trap on him.",
+  "Cheats": [
+    {
+      "Name": "healing current",
+      "When": "SelfCasts",
+      "Casts": [
+        "1390615397"
+      ],
+      "Actions": [
+        {
+          "Spell": 2033316751,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001142",
+      "Actions": [
+        {
+          "Spell": 899196036,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fizzle",
+      "When": "SelfFizzles",
+      "Line": "CombatMessages_00001143",
+      "Actions": [
+        {
+          "Spell": 743740871,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beets",
+      "When": "RoundEnd",
+      "WithoutAllies": [
+        1430691
+      ],
+      "LacksEffects": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00001098",
+      "Actions": [
+        {
+          "Spell": 1188277081,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001097",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.808420Z",
+  "ModifiedAt": "2026-12-10T22:17:24.581772Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

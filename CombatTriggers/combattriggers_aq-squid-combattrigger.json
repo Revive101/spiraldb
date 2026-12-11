@@ -1,0 +1,23 @@
+{
+  "Name": "AQ-Squid-CombatTrigger",
+  "Description": "Small Sand Squid Tentacle: Aftershock when a wizard heals.",
+  "Cheats": [
+    {
+      "Name": "aftershock",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 759235403,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.087588Z",
+  "ModifiedAt": "2026-12-07T23:54:53.087588Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

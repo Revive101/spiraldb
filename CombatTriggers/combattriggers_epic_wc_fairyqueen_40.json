@@ -1,0 +1,142 @@
+{
+  "Name": "Epic_WC_FairyQueen_40",
+  "Description": "Fairy Queen (rank 7): summons two fairies, and two more four rounds after one falls; may Enfeeble whoever gets a blade or casts a global; swaps traps when Feinted; avenges Rattlebones.",
+  "Cheats": [
+    {
+      "Name": "protect your queen",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001415",
+      "Pick": 2,
+      "Actions": [
+        {
+          "Spawn": 1214677
+        },
+        {
+          "Spawn": 1214675
+        },
+        {
+          "Spawn": 1214676
+        },
+        {
+          "Spawn": 1214678
+        },
+        {
+          "Spawn": 1214679
+        },
+        {
+          "Spawn": 1214680
+        },
+        {
+          "Spawn": 1214681
+        }
+      ]
+    },
+    {
+      "Name": "a fairy fell",
+      "When": "AllyDefeated",
+      "Allies": [
+        1214677,
+        1214675,
+        1214676,
+        1214678,
+        1214679,
+        1214680,
+        1214681
+      ],
+      "Actions": [
+        {
+          "SetFlag": "fairy fell"
+        }
+      ]
+    },
+    {
+      "Name": "protect your queen again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "fairy fell",
+      "Line": "Spells_00001415",
+      "Pick": 2,
+      "Actions": [
+        {
+          "Spawn": 1214677
+        },
+        {
+          "Spawn": 1214675
+        },
+        {
+          "Spawn": 1214676
+        },
+        {
+          "Spawn": 1214678
+        },
+        {
+          "Spawn": 1214679
+        },
+        {
+          "Spawn": 1214680
+        },
+        {
+          "Spawn": 1214681
+        },
+        {
+          "ClearFlag": "fairy fell"
+        }
+      ]
+    },
+    {
+      "Name": "never as charming",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000677",
+      "Actions": [
+        {
+          "Spell": 584503694,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "why don't we trade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "90582419",
+        "92933523",
+        "358518163"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000674",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "rattlebones will be avenged",
+      "When": "EnemyJoins",
+      "WithoutAllies": [
+        1340305
+      ],
+      "Line": "CombatMessages_00000683",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:43:34.796196Z",
+  "ModifiedAt": "2026-12-07T23:43:34.796196Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

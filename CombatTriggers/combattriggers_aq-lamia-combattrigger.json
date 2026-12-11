@@ -1,0 +1,68 @@
+{
+  "Name": "AQ-Lamia-CombatTrigger",
+  "Description": "Lamia: a +35% Death global on round 1, recast when replaced; Scarecrow about every fourth round while no wizard has tried to replace it, and from round 30 regardless.",
+  "Cheats": [
+    {
+      "Name": "lamia's doom",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 413673089,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not the master down here",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "WizardBossFights_00000183",
+      "Actions": [
+        {
+          "Spell": 413673089,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "replaced"
+        }
+      ]
+    },
+    {
+      "Name": "slow to take in the world",
+      "Group": "scarecrow",
+      "When": "RoundStart",
+      "Every": 4,
+      "NotFlag": "replaced",
+      "Line": "WizardBossFights_00000184",
+      "Actions": [
+        {
+          "Spell": 166788920,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "slow to take in the world, from round 30",
+      "Group": "scarecrow",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 32,
+      "Line": "WizardBossFights_00000184",
+      "Actions": [
+        {
+          "Spell": 166788920,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.085729Z",
+  "ModifiedAt": "2026-12-08T00:37:15.860400Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

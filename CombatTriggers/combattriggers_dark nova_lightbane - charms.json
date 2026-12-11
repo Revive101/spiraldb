@@ -1,0 +1,141 @@
+{
+  "Name": "Dark Nova_Lightbane - Charms",
+  "Description": "General Lightbane's Charms phase (Dark Nova): Charming Shrike and his Shadowblade, then the shadow strike; his turns on the phase's spells; a response cast at Blade and the minion's sacrifice at Weakness.",
+  "Cheats": [
+    {
+      "Name": "beware (tier 1)",
+      "ForMobs": [
+        1621267
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002892",
+      "Actions": [
+        {
+          "Spawn": 1621297
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002892",
+      "Actions": [
+        {
+          "Spawn": 1621298
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 3)",
+      "ForMobs": [
+        1621269
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002892",
+      "Actions": [
+        {
+          "Spawn": 1621299
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow strike",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1804823207,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1415872877,
+          "Target": "ShadowTarget"
+        },
+        {
+          "Spell": 713874524,
+          "Target": "SameTarget"
+        }
+      ]
+    },
+    {
+      "Name": "his turn",
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1506692433,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "Spell": 1333881380,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "your magic feeds the shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002905",
+      "Actions": [
+        {
+          "Spell": 432480597,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 524645757,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.338327Z",
+  "ModifiedAt": "2026-12-08T18:34:58.338327Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

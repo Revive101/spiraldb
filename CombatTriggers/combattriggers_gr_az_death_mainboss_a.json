@@ -1,0 +1,197 @@
+{
+  "Name": "GR_AZ_Death_MainBoss_A",
+  "Description": "Hunhau: a school spell each round; Meteor Strike that fells every wizard when a gambit of four curses, jinxes or damage over time on a wizard, or four charms, wards or heals on him, is met.",
+  "Cheats": [
+    {
+      "Name": "hunhau 2058300501",
+      "Group": "school",
+      "When": "RoundStart",
+      "Chance": 0.167,
+      "Line": "CombatMessages_00002839",
+      "Actions": [
+        {
+          "Spell": 2058300501,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hunhau 1558988527",
+      "Group": "school",
+      "When": "RoundStart",
+      "Chance": 0.2,
+      "Line": "CombatMessages_00002840",
+      "Actions": [
+        {
+          "Spell": 1558988527,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hunhau 1010510931",
+      "Group": "school",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002841",
+      "Actions": [
+        {
+          "Spell": 1010510931,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hunhau 1195162049",
+      "Group": "school",
+      "When": "RoundStart",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00002842",
+      "Actions": [
+        {
+          "Spell": 1195162049,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hunhau 1670248674",
+      "Group": "school",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002843",
+      "Actions": [
+        {
+          "Spell": 1670248674,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hunhau 591146075",
+      "Group": "school",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00002844",
+      "Actions": [
+        {
+          "Spell": 591146075,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: curses",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "EnemyHasAtLeast": {
+        "Weakness": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: jinxes",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "EnemyHasAtLeast": {
+        "Trap": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: dots",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "EnemyHasAtLeast": {
+        "DoT": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: charms",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "HasAtLeast": {
+        "Blade": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: wards",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "HasAtLeast": {
+        "Shield": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: hots",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "HasAtLeast": {
+        "HoT": 4
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "suffering ends: both",
+      "Group": "gambit",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "Weakness"
+      ],
+      "HasAtLeast": {
+        "Blade": 1,
+        "Shield": 1,
+        "HoT": 1
+      },
+      "Line": "CombatMessages_00002846",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.666261Z",
+  "ModifiedAt": "2026-12-10T21:48:46.666261Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

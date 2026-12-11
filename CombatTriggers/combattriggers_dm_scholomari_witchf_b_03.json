@@ -1,0 +1,19 @@
+{
+  "Name": "DM_Scholomari_WitchF_B_03",
+  "Description": "Sister Darkthought: her line with Chain Lightning.",
+  "Cheats": [
+    {
+      "Name": "suffering",
+      "When": "SelfCasts",
+      "Casts": [
+        "1298343624"
+      ],
+      "Line": "CombatMessages_00004075",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.408431Z",
+  "ModifiedAt": "2026-12-10T21:41:37.408431Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

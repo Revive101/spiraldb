@@ -1,0 +1,73 @@
+{
+  "Name": "AV_MC_Wraith_Model",
+  "Description": "Malificus Mangemort: a storm card every fourth round; his side's school answers to charms, auras, curses, heals and damage over time.",
+  "Cheats": [
+    {
+      "Name": "dropped something",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00003750",
+      "Actions": [
+        {
+          "Spell": 518754922,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "how did you get that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1575071538"
+      ],
+      "Line": "CombatMessages_00003771",
+      "Actions": []
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002774",
+      "Actions": [
+        {
+          "Spell": 651370901,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00002774",
+      "Actions": [
+        {
+          "Spell": 1831689579,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002775",
+      "Actions": [
+        {
+          "Spell": 651305365,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.663696Z",
+  "ModifiedAt": "2026-12-10T21:48:46.663696Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

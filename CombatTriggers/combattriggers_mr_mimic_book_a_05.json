@@ -1,0 +1,51 @@
+{
+  "Name": "MR_Mimic_Book_A_05",
+  "Description": "Tome of Righteousness: Mana Burn on every wizard when a book falls before the others; Wings of Fate for a heal.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000980",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "falls first",
+      "When": "Defeated",
+      "WithAllies": [
+        1402231,
+        1402230
+      ],
+      "Line": "CombatMessages_00000981",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000890",
+      "Actions": [
+        {
+          "Spell": 1106087120,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.156603Z",
+  "ModifiedAt": "2026-12-10T21:29:50.156603Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

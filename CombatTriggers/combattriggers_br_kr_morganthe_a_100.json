@@ -1,0 +1,71 @@
+{
+  "Name": "BR_KR_Morganthe_A_100",
+  "Description": "Morganthe: gives the wizards Shadow Empower and a Shadow creature card by school; her Shadow attack every round; a Shadow pip every third round.",
+  "Cheats": [
+    {
+      "Name": "feed the darkness: empower",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003290",
+      "Actions": [
+        {
+          "Spell": 654573647,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "feed the darkness: creatures",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003290",
+      "Actions": [
+        {
+          "Spell": 654942531,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "embraced darkness",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004260",
+      "Actions": []
+    },
+    {
+      "Name": "submit to shadow",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00003291",
+      "Actions": [
+        {
+          "Spell": 1706957261,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the shadow is mine",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00004259",
+      "Actions": [
+        {
+          "Spell": 1276490956,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.957567Z",
+  "ModifiedAt": "2026-12-08T18:07:39.957567Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

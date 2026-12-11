@@ -1,0 +1,256 @@
+{
+  "Name": "AQ-Eagles-Sisyphus",
+  "Description": "Sisyphus Stone Thrower: an Equalize damage cap that grows with each of his throws (500, 1,000, 3,000, 9,999), recast when replaced; a Natural Attack every third round (sooner with more wizards) and a Rock Put for its target; pushes harmful charms and wards back to their caster.",
+  "Cheats": [
+    {
+      "Name": "equalize 500",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003855",
+      "Actions": [
+        {
+          "Spell": 476085274,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cap 500"
+        }
+      ]
+    },
+    {
+      "Name": "boulder you than me: one wizard",
+      "When": "RoundEnd",
+      "Every": 3,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00003854",
+      "Actions": [
+        {
+          "Spell": 1103160749,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 882899278,
+          "Target": "SameTarget"
+        },
+        {
+          "SetFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "boulder you than me: two wizards",
+      "When": "RoundEnd",
+      "Every": 2,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00003854",
+      "Actions": [
+        {
+          "Spell": 1103160749,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 882899278,
+          "Target": "SameTarget"
+        },
+        {
+          "SetFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "boulder you than me: three or more",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 3,
+      "Line": "CombatMessages_00003854",
+      "Actions": [
+        {
+          "Spell": 1103160749,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 882899278,
+          "Target": "SameTarget"
+        },
+        {
+          "SetFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "equalize after a throw: 1000",
+      "When": "RoundEnd",
+      "Flags": [
+        "threw",
+        "cap 500"
+      ],
+      "Line": "CombatMessages_00003855",
+      "Actions": [
+        {
+          "Spell": 509638682,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cap 1000"
+        },
+        {
+          "ClearFlag": "cap 500"
+        },
+        {
+          "ClearFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "equalize after a throw: 3000",
+      "When": "RoundEnd",
+      "Flags": [
+        "threw",
+        "cap 1000"
+      ],
+      "Line": "CombatMessages_00003855",
+      "Actions": [
+        {
+          "Spell": 526415898,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cap 3000"
+        },
+        {
+          "ClearFlag": "cap 1000"
+        },
+        {
+          "ClearFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "equalize after a throw: 9999",
+      "When": "RoundEnd",
+      "Flags": [
+        "threw",
+        "cap 3000"
+      ],
+      "Line": "CombatMessages_00003855",
+      "Actions": [
+        {
+          "Spell": 1973388728,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cap 9999"
+        },
+        {
+          "ClearFlag": "cap 3000"
+        },
+        {
+          "ClearFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "equalize after a throw: 9999 again",
+      "When": "RoundEnd",
+      "Flags": [
+        "threw",
+        "cap 9999"
+      ],
+      "Line": "CombatMessages_00003855",
+      "Actions": [
+        {
+          "Spell": 1973388728,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "threw"
+        }
+      ]
+    },
+    {
+      "Name": "equalize recast: 500",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "cap 500",
+      "Actions": [
+        {
+          "Spell": 476085274,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize recast: 1000",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "cap 1000",
+      "Actions": [
+        {
+          "Spell": 509638682,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize recast: 3000",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "cap 3000",
+      "Actions": [
+        {
+          "Spell": 526415898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize recast: 9999",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "cap 9999",
+      "Actions": [
+        {
+          "Spell": 1973388728,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pushed away",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse",
+        "Trap",
+        "Prism",
+        "AuraNegative"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003853",
+      "Actions": [
+        {
+          "Spell": 495002662,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1948755133,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.859291Z",
+  "ModifiedAt": "2026-12-08T00:47:38.615411Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

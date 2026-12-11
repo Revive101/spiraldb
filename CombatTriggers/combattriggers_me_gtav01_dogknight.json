@@ -1,0 +1,57 @@
+{
+  "Name": "ME_GTAV01_DogKnight",
+  "Description": "Sir Steffan: a heal and a Balanceblade each round; three Conscripted Manders at the end of round 1; Weakness for a jinx on him.",
+  "Cheats": [
+    {
+      "Name": "apple a day",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00003295",
+      "Actions": [
+        {
+          "Spell": 530133976,
+          "Target": "Self"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "manders",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000654",
+      "Actions": [
+        {
+          "Spawn": 1654433,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "hamstrung",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "ExceptCasts": [
+        "453158534"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000653",
+      "Actions": [
+        {
+          "Spell": 1117009517,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.642304Z",
+  "ModifiedAt": "2026-12-10T21:51:33.642304Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

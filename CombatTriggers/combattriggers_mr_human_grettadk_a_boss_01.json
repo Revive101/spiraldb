@@ -1,0 +1,70 @@
+{
+  "Name": "MR_Human_GrettaDK_A_Boss_01",
+  "Description": "Gretta Darkkettle: Beguile every third round; Sacrifice for a Feint; Mass Infection every fifth round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001003",
+      "Actions": [
+        {
+          "Spell": 858080044,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "beguile",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "WizardsAtLeast": 2,
+      "Line": "CombatMessages_00001005",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "203556948",
+        "453158534"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001004",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass infection",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "CombatMessages_00001006",
+      "Actions": [
+        {
+          "Spell": 1211824803,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.154741Z",
+  "ModifiedAt": "2026-12-10T21:29:50.154741Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,192 @@
+{
+  "Name": "MR_Djinn_MageF_B_Boss_01",
+  "Description": "Eerkala: Curse and Weakness for a blade or damage global; a stronger Berserk for each trap; Diablo Qarin every fifth round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000948",
+      "Actions": [
+        {
+          "Spell": 1052298331,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000951",
+      "Actions": [
+        {
+          "Spell": 1644343655,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1204556169,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00000949",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1149410832,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149404688,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149406736,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149416976,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149419024,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149412880,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149414928,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149425168,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149427216,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "supernova",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1493403952"
+      ],
+      "Times": 2,
+      "Line": "CombatMessages_00000950",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1149419024,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "diablo qarin: 1",
+      "When": "RoundStart",
+      "Every": 5,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00000952",
+      "Actions": [
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "diablo qarin: 2",
+      "When": "RoundStart",
+      "Every": 5,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00000952",
+      "Actions": [
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "diablo qarin: 3",
+      "When": "RoundStart",
+      "Every": 5,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00000952",
+      "Actions": [
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "diablo qarin: 4",
+      "When": "RoundStart",
+      "Every": 5,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00000952",
+      "Actions": [
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 791611966,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.151707Z",
+  "ModifiedAt": "2026-12-10T22:01:15.799974Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

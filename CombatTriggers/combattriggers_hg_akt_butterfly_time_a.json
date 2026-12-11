@@ -1,0 +1,128 @@
+{
+  "Name": "HG_AKT_Butterfly_Time_A",
+  "Description": "Time Butterfly: Young Morganthe, then Morganthe and Roberto, then all three with the Broodmother; the turn order swaps and a power pip every second round; revives its side while summons remain.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000932",
+      "Actions": [
+        {
+          "Spell": 1863780109,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "time",
+      "When": "RoundStart",
+      "Every": 2,
+      "Actions": [
+        {
+          "Spell": 1983639969,
+          "Target": "Self"
+        },
+        {
+          "Spell": 587816220,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "AlliesAtLeast": 1,
+      "NotFlag": "phase 3 over",
+      "Actions": [
+        {
+          "Spell": 1022053292,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "phase 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1817695891,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "phase 2",
+      "When": "AlliesDefeated",
+      "NotFlag": "phase 2",
+      "Actions": [
+        {
+          "Spell": 1817695891,
+          "Target": "Self"
+        },
+        {
+          "Spell": 820783162,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phase 2"
+        }
+      ]
+    },
+    {
+      "Name": "phase 3",
+      "When": "AlliesDefeated",
+      "Flag": "phase 2",
+      "NotFlag": "phase 3",
+      "Actions": [
+        {
+          "Spell": 1817695891,
+          "Target": "Self"
+        },
+        {
+          "Spell": 820783162,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1672140092,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phase 3"
+        }
+      ]
+    },
+    {
+      "Name": "over",
+      "When": "AlliesDefeated",
+      "Flag": "phase 3",
+      "Actions": [
+        {
+          "SetFlag": "phase 3 over"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.290170Z",
+  "ModifiedAt": "2026-12-10T21:47:42.290170Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

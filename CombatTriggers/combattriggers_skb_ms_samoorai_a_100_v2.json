@@ -1,0 +1,104 @@
+{
+  "Name": "SKB_MS_Samoorai_A_100_V2",
+  "Description": "Takanobu the Masterless (tiers 1 to 3): disarms blades, prisms elemental shields, Supercharge at the end of a round with 5 pips (tier 1: 5 or 7), Darkwind at the start of one with 6.",
+  "Cheats": [
+    {
+      "Name": "disarm the blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000634",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "disarm the caster",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000634",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "prism the shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Storm Shield",
+        "Volcanic Shield",
+        "Glacial Shield"
+      ],
+      "Line": "CombatMessages_00000635",
+      "Actions": [
+        {
+          "Spell": 96869679,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "kiai (tier 1)",
+      "ForMobs": [
+        1336565
+      ],
+      "When": "RoundEnd",
+      "PipsIn": [
+        5,
+        7
+      ],
+      "Line": "CombatMessages_00000636",
+      "Actions": [
+        {
+          "Spell": 2111866231,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "kiai (tiers 2 and 3)",
+      "ForMobs": [
+        1549414,
+        1549345
+      ],
+      "When": "RoundEnd",
+      "PipsIn": [
+        5
+      ],
+      "Line": "CombatMessages_00000636",
+      "Actions": [
+        {
+          "Spell": 2111866231,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "omen wind",
+      "When": "RoundStart",
+      "PipsAtLeast": 6,
+      "Line": "CombatMessages_00000637",
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.238477Z",
+  "ModifiedAt": "2026-12-08T03:00:57.238477Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

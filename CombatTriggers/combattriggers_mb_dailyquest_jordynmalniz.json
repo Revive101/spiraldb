@@ -1,0 +1,66 @@
+{
+  "Name": "MB_DailyQuest_JordynMalniz",
+  "Description": "Jordyn Malniz: summons a Cold Confusion, and another a round or two after it falls.",
+  "Cheats": [
+    {
+      "Name": "cold confusion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1872231920,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cold confusion fell",
+      "When": "AllyDefeated",
+      "Allies": [
+        1384249
+      ],
+      "Actions": [
+        {
+          "SetFlag": "minion fell"
+        }
+      ]
+    },
+    {
+      "Name": "another cold confusion",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "minion fell",
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1872231920,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "minion fell"
+        }
+      ]
+    },
+    {
+      "Name": "another cold confusion, later",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "minion fell",
+      "Actions": [
+        {
+          "Spell": 1872231920,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "minion fell"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.704786Z",
+  "ModifiedAt": "2026-12-08T01:44:00.704786Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

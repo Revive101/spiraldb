@@ -1,0 +1,67 @@
+{
+  "Name": "AH_Turtle_FanaticBoss_A_01",
+  "Description": "Shellcrafter: a blade in a three-round cycle; Resurrected Lament every third round.",
+  "Cheats": [
+    {
+      "Name": "love and hate 1",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004722",
+      "Actions": [
+        {
+          "Spell": 1666068788,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "love and hate 2",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004722",
+      "Actions": [
+        {
+          "Spell": 651386672,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "love and hate 3",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004722",
+      "Actions": [
+        {
+          "Spell": 1143725836,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "torment",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00004723",
+      "Actions": [
+        {
+          "Spell": 175337948,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.697013Z",
+  "ModifiedAt": "2026-12-10T21:45:23.697013Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

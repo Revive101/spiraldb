@@ -1,0 +1,96 @@
+{
+  "Name": "LM_Chicken_Hero_A_01",
+  "Description": "The Bantam: his attack and three rounds pacified; converts a blade on another into a Balance blade of half; Mass Sacred Charge the round after his warning at 12 pips.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001851",
+      "Actions": [
+        {
+          "Spell": 334242429,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1570689433,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "need a minute",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 1,
+      "Line": "CombatMessages_00001852",
+      "Actions": [
+        {
+          "Spell": 1495896680,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "taking that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "Line": "CombatMessages_00001853",
+      "Actions": [
+        {
+          "Spell": 1605904094,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "angel",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001854",
+      "Actions": [
+        {
+          "Spell": 381362612,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "get ready",
+      "When": "RoundEnd",
+      "PipsAtLeast": 12,
+      "NotFlag": "angel",
+      "Line": "CombatMessages_00001855",
+      "Actions": [
+        {
+          "SetFlag": "angel"
+        }
+      ]
+    },
+    {
+      "Name": "angel to the rescue",
+      "When": "RoundStart",
+      "Flag": "angel",
+      "Line": "CombatMessages_00001856",
+      "Actions": [
+        {
+          "Spell": 80499105,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ClearFlag": "angel"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.274017Z",
+  "ModifiedAt": "2026-12-11T01:21:22.512724Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

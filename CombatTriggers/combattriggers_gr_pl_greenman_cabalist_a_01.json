@@ -1,0 +1,108 @@
+{
+  "Name": "GR_PL_Greenman_Cabalist_A_01",
+  "Description": "Poison Oak: a triple shield of the school that hit him.",
+  "Cheats": [
+    {
+      "Name": "adapts: Fire",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 1440691712,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Ice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 802572678,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Storm",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 565127515,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Myth",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 348075731,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Life",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 1419720202,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Death",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 1733239612,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "adapts: Balance",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Line": "CombatMessages_00003275",
+      "Actions": [
+        {
+          "Spell": 306709295,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.678495Z",
+  "ModifiedAt": "2026-12-11T16:02:12.307457Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

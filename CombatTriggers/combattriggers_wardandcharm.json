@@ -1,0 +1,69 @@
+{
+  "Name": "WardAndCharm",
+  "Description": "Mithraya: Smoke Screen on round 1; Smoke Mantle on every caster until she carries a trap and a wizard a blade.",
+  "Cheats": [
+    {
+      "Name": "smoke screen",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 305778176,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "smoke mantle",
+      "Group": "mantle",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "Spell": 2122291479,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "smoke mantle (no blade)",
+      "Group": "mantle",
+      "When": "EnemyCasts",
+      "EnemiesLackEffects": [
+        "Blade"
+      ],
+      "HasEffects": [
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "Spell": 2122291479,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "the cards align",
+      "Group": "mantle",
+      "When": "EnemyCasts",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "HasEffects": [
+        "Trap"
+      ],
+      "TimesPerRound": 1,
+      "Line": "WizardBossFights_00000048",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.501428Z",
+  "ModifiedAt": "2026-12-08T05:27:24.501428Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

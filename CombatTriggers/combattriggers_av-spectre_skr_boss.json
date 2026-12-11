@@ -1,0 +1,69 @@
+{
+  "Name": "AV-Spectre_SKR_Boss",
+  "Description": "Lambent Fire (tier 1): a Firespear after each of his attacks; steals universal blades; Immolate at universal traps.",
+  "Cheats": [
+    {
+      "Name": "fire pierces all",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00000602",
+      "Actions": [
+        {
+          "Spell": 257030551,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "your edge is mine",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000598",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "your edge is mine (all)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000598",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "world shall burn",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000601",
+      "Actions": [
+        {
+          "Spell": 2031697996,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.497265Z",
+  "ModifiedAt": "2026-12-08T16:45:19.497265Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

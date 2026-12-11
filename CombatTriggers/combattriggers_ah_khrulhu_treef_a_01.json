@@ -1,0 +1,21 @@
+{
+  "Name": "AH_Khrulhu_TreeF_A_01",
+  "Description": "Tree Clan Branch: another branch when it falls, while its side stands.",
+  "Cheats": [
+    {
+      "Name": "another branch",
+      "When": "Defeated",
+      "AlliesAtLeast": 1,
+      "Actions": [
+        {
+          "Spell": 493332063,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.688865Z",
+  "ModifiedAt": "2026-12-10T21:45:23.688865Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

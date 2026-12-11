@@ -1,0 +1,41 @@
+{
+  "Name": "LM_Mimic_Book_D_03",
+  "Description": "Blank Pages: Brace while The Writer stands; Furnace when he falls.",
+  "Cheats": [
+    {
+      "Name": "my work lives on",
+      "When": "RoundStart",
+      "WithAllies": [
+        1530885
+      ],
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001984",
+      "Actions": [
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not ready",
+      "When": "AllyDefeated",
+      "Allies": [
+        1530885
+      ],
+      "Line": "CombatMessages_00001985",
+      "Actions": [
+        {
+          "Spell": 1434578903,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.283031Z",
+  "ModifiedAt": "2026-12-10T21:35:06.283031Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

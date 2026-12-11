@@ -1,0 +1,53 @@
+{
+  "Name": "MR_Durvish_Bontau_01",
+  "Description": "Admiral Bontau: Choking Fog and Vitality Drain in turn; Virulent Plague for a single-target attack, sometimes.",
+  "Cheats": [
+    {
+      "Name": "cloud their vision",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "CombatMessages_00000898",
+      "Actions": [
+        {
+          "Spell": 2122291479,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "weaken that one",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 2,
+      "Line": "CombatMessages_00000900",
+      "Actions": [
+        {
+          "Spell": 1511307640,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "to their knees",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000899",
+      "Actions": [
+        {
+          "Spell": 1507921725,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.152694Z",
+  "ModifiedAt": "2026-12-10T21:29:50.152694Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

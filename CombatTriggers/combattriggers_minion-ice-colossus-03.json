@@ -1,0 +1,67 @@
+{
+  "Name": "Minion-Ice-Colossus-03",
+  "Description": "Icepatch Colossus: Ice Trap and Ice Fuel in turn, Arctic Trap, then it leaves.",
+  "Cheats": [
+    {
+      "Name": "trap",
+      "When": "RoundStart",
+      "ListRounds": [
+        1,
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 415162663,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "fuel",
+      "When": "RoundStart",
+      "ListRounds": [
+        2,
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 894908387,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "arctic",
+      "When": "RoundStart",
+      "ListRounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 1480922641,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "leave",
+      "When": "RoundEnd",
+      "ListRounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 2022486178,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.614753Z",
+  "ModifiedAt": "2026-12-10T21:51:33.614753Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

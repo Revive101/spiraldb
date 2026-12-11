@@ -1,0 +1,39 @@
+{
+  "Name": "G14-BP-Gas_Minion",
+  "Description": "Gas Elementals: (standard) given up to the Golem the round after one falls to half health.",
+  "Cheats": [
+    {
+      "Name": "half health",
+      "ForMobs": [
+        1302671
+      ],
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "NotFlag": "team:drain",
+      "Actions": [
+        {
+          "SetFlag": "team:drain"
+        }
+      ]
+    },
+    {
+      "Name": "taken",
+      "ForMobs": [
+        1302671
+      ],
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "team:drain",
+      "Actions": [
+        {
+          "Spell": 1884684752,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.701414Z",
+  "ModifiedAt": "2026-12-08T01:44:00.701414Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

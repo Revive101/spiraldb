@@ -1,0 +1,22 @@
+{
+  "Name": "NV_Horse_HordeOfficer_A_02",
+  "Description": "Golden Horde Colonel: Donate Power on an ally every second round's end.",
+  "Cheats": [
+    {
+      "Name": "empower the horde",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00002407",
+      "Actions": [
+        {
+          "Spell": 1484841148,
+          "Target": "RandomAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.160150Z",
+  "ModifiedAt": "2026-12-10T21:36:14.160150Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

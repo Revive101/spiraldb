@@ -1,0 +1,68 @@
+{
+  "Name": "PL-Pyromancer-Elemental",
+  "Description": "Detolli's Scorcher: passes on its first round (retail's Brimstone Revenant fails), Mass Fire Prism on its second, and gives Detolli its power at the end of its third.",
+  "Cheats": [
+    {
+      "Name": "fire and brimstone",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "NotFlag": "second",
+      "Line": "CombatMessages_00000816",
+      "Actions": [
+        {
+          "Pass": true
+        },
+        {
+          "SetFlag": "second"
+        }
+      ]
+    },
+    {
+      "Name": "you know nothing of fire",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Flag": "second",
+      "NotFlag": "third",
+      "Line": "CombatMessages_00000818",
+      "Actions": [
+        {
+          "Spell": 637639811,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "third"
+        }
+      ]
+    },
+    {
+      "Name": "its third round",
+      "Group": "cycle",
+      "When": "RoundStart",
+      "Flag": "third",
+      "NotFlag": "sacrifice",
+      "Actions": [
+        {
+          "SetFlag": "sacrifice"
+        }
+      ]
+    },
+    {
+      "Name": "give me a boost",
+      "When": "RoundEnd",
+      "Flag": "sacrifice",
+      "Line": "CombatMessages_00000819",
+      "Actions": [
+        {
+          "Spell": 1842220044,
+          "Target": "Ally",
+          "Ally": 1340785
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.719511Z",
+  "ModifiedAt": "2026-12-10T06:54:08.719511Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

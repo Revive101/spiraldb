@@ -1,0 +1,22 @@
+{
+  "Name": "KR_Atlach_Trigger_01",
+  "Description": "Atlach-Leng: a Crypt Spider every other round from round 3.",
+  "Cheats": [
+    {
+      "Name": "children of leng",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 3,
+      "Line": "WizardBossFights_00000207",
+      "Actions": [
+        {
+          "Spawn": 1223072
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.958182Z",
+  "ModifiedAt": "2026-12-08T18:07:39.958182Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

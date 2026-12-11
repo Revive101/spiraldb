@@ -1,0 +1,212 @@
+{
+  "Name": "PA-Dispel-CT",
+  "Description": "Nergal the Burned Lion: Weakness with his turn on round 1 and every 4 rounds; every other hit, a dispel of its school on the attacker.",
+  "Cheats": [
+    {
+      "Name": "shadow fire",
+      "ForMobs": [
+        469931
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000140",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "shadow fire (focus)",
+      "ForMobs": [
+        469931
+      ],
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 5,
+      "Line": "WizardBossFights_00000140",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Threat",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Fire)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 1810489711,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Ice)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 2832525,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Storm)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 457669964,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Myth)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 386320936,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Life)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 1967006754,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Death)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 1967013752,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "no more of that (Balance)",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Flag": "every other",
+      "Line": "WizardBossFights_00000139",
+      "Actions": [
+        {
+          "Spell": 115459838,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "every other"
+        }
+      ]
+    },
+    {
+      "Name": "every other time",
+      "ForMobs": [
+        469931
+      ],
+      "Group": "dispel",
+      "When": "Damaged",
+      "Actions": [
+        {
+          "SetFlag": "every other"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.506107Z",
+  "ModifiedAt": "2026-12-11T16:02:12.362042Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

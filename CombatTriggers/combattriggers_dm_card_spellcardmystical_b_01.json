@@ -1,0 +1,28 @@
+{
+  "Name": "DM_Card_SpellCardMystical_B_01",
+  "Description": "Reversed Strength Card: on round 1, its curse and the card that answers it for every wizard.",
+  "Cheats": [
+    {
+      "Name": "your truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003984",
+      "Actions": [
+        {
+          "Spell": 1369775440,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 116889977,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.391746Z",
+  "ModifiedAt": "2026-12-10T21:41:37.391746Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

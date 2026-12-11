@@ -1,0 +1,92 @@
+{
+  "Name": "WL_Unicorn_Warlord_A_01",
+  "Description": "Luigi di Mario: shadow pips taken and Blinding Light; a power-up after his attacks; Centaur or Earth Walker after fire damage.",
+  "Cheats": [
+    {
+      "Name": "shadow pips",
+      "When": "RoundStart",
+      "EnemyShadowPipsAtLeast": 1,
+      "Line": "CombatMessages_00002949",
+      "Actions": [
+        {
+          "Spell": 2089454274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1261981915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power-ups",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00002947",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1538644858,
+          "Target": "Self"
+        },
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 957307932,
+          "Target": "Self"
+        },
+        {
+          "Spell": 451690219,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the flower",
+      "When": "SelfCasts",
+      "Casts": [
+        "Fire"
+      ],
+      "Line": "CombatMessages_00002948",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 382287574,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1858570780,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the flower: wizards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Fire"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002948",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 382287574,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1858570780,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.632921Z",
+  "ModifiedAt": "2026-12-11T01:37:35.735156Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

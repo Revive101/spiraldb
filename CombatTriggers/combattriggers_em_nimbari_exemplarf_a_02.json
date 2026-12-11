@@ -1,0 +1,34 @@
+{
+  "Name": "EM_Nimbari_ExemplarF_A_02",
+  "Description": "Exemplar Commander: Giles summoned whenever he is not there.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "giles",
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1437140
+      ],
+      "Actions": [
+        {
+          "Spell": 269135417,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.820422Z",
+  "ModifiedAt": "2026-12-10T21:33:36.820422Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

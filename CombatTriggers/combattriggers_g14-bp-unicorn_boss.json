@@ -1,0 +1,144 @@
+{
+  "Name": "G14-BP-Unicorn_Boss",
+  "Description": "Margherita Vizzini: a Mythblade and Natural Attack on whoever hits her; Storm Prism and Triton for the first caster of a two-wizard fight and whoever fells a Scratcher; Pierce and Disarm after her attacks; Time of Legend and Myth Traps below half health.",
+  "Cheats": [
+    {
+      "Name": "riposte",
+      "When": "Damaged",
+      "Line": "CombatMessages_00000490",
+      "Actions": [
+        {
+          "Spell": 910652597,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1424452385,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "crab alley: two wizards",
+      "When": "EnemyCasts",
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Times": 1,
+      "Line": "CombatMessages_00000491",
+      "Actions": [
+        {
+          "Spell": 96869679,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1843616250,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "crab alley: a scratcher fell",
+      "When": "AllyDefeated",
+      "Allies": [
+        1302666
+      ],
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00000491",
+      "Actions": [
+        {
+          "Spell": 96869679,
+          "Target": "Mover"
+        },
+        {
+          "Spell": 1843616250,
+          "Target": "Mover"
+        }
+      ]
+    },
+    {
+      "Name": "disarm your words",
+      "When": "SelfCasts",
+      "Casts": [
+        "1424452385"
+      ],
+      "TriggerHasEffects": [
+        "Shield",
+        "Trap",
+        "Blade"
+      ],
+      "Flag": "pierced",
+      "Line": "CombatMessages_00000493",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "pierced"
+        }
+      ]
+    },
+    {
+      "Name": "pierce your defenses",
+      "When": "SelfCasts",
+      "Casts": [
+        "1424452385"
+      ],
+      "TriggerHasEffects": [
+        "Shield",
+        "Trap"
+      ],
+      "Line": "CombatMessages_00000492",
+      "Actions": [
+        {
+          "Spell": 1911022320,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "pierced"
+        }
+      ]
+    },
+    {
+      "Name": "below half",
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "Times": 1,
+      "Actions": [
+        {
+          "SetFlag": "below half"
+        }
+      ]
+    },
+    {
+      "Name": "power of myth",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "below half",
+      "Times": 1,
+      "Line": "CombatMessages_00000494",
+      "Actions": [
+        {
+          "Spell": 196237657,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "back you into a trap",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "below half",
+      "Line": "CombatMessages_00000495",
+      "Actions": [
+        {
+          "Spell": 400226031,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.703866Z",
+  "ModifiedAt": "2026-12-08T01:44:00.703866Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

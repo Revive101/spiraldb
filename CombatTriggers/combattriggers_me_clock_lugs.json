@@ -1,0 +1,114 @@
+{
+  "Name": "ME_Clock_Lugs",
+  "Description": "Lugs: Frenzy, Balanceblade, Scald and Incindiate over four rounds; Cleanse Charm for a dispel; swaps traps for a Feint.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1770536658,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "tidy up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000873",
+      "Actions": [
+        {
+          "Spell": 677363191,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "2121739343"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000879",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 1",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003283",
+      "Actions": [
+        {
+          "Spell": 1287937268,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 2",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003284",
+      "Actions": [
+        {
+          "Spell": 719477982,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 3",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000869",
+      "Actions": [
+        {
+          "Spell": 113815492,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 4",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00000870",
+      "Actions": [
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.641493Z",
+  "ModifiedAt": "2026-12-10T21:51:33.641493Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

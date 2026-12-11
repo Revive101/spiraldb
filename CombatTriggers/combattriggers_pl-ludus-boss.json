@@ -1,0 +1,119 @@
+{
+  "Name": "PL-Ludus-Boss",
+  "Description": "Ludus the Beastmaster: Mana Burn on a late wizard; an Attack Sea Lion every fourth round; Swap Ward when Feinted; cleanses his sea lions' jinxes and curses; Berserk when they are attacked or fall.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "my beasts",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00000820",
+      "Actions": [
+        {
+          "Spell": 2063106963,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "let's trade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000674",
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "leash these beasts",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnMobs": [
+        1369834
+      ],
+      "Line": "CombatMessages_00000823",
+      "Actions": [
+        {
+          "Spell": 968601166,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "shake off your charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "ExceptCasts": [
+        "Dispel"
+      ],
+      "OnMobs": [
+        1369834
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000824",
+      "Actions": [
+        {
+          "Spell": 449625782,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "no one hurts my beasts",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "AOE"
+      ],
+      "OnMobs": [
+        1369834
+      ],
+      "Line": "CombatMessages_00000821",
+      "Actions": [
+        {
+          "Spell": 1618526352,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "avenge my beast",
+      "When": "AllyDefeated",
+      "Allies": [
+        1369834
+      ],
+      "Line": "CombatMessages_00000822",
+      "Actions": [
+        {
+          "Spell": 377388109,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.717314Z",
+  "ModifiedAt": "2026-12-10T06:54:08.717314Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

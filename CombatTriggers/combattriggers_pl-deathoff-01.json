@@ -1,0 +1,35 @@
+{
+  "Name": "PL-DeathOff-01",
+  "Description": "Deathblades on itself every fifth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "deathblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 2136741217,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second deathblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 1432098147,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.711263Z",
+  "ModifiedAt": "2026-12-10T06:54:08.711263Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

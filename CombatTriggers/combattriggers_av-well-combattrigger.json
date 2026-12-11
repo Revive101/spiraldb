@@ -1,0 +1,36 @@
+{
+  "Name": "AV-Well-CombatTrigger",
+  "Description": "Ridenhoer Delish: Katzenstein's Monster on round 1; Link at whoever a wizard heals.",
+  "Cheats": [
+    {
+      "Name": "monster",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1327412743,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "link",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 1473990396,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.497640Z",
+  "ModifiedAt": "2026-12-08T16:45:19.497640Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

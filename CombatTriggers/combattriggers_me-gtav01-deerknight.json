@@ -1,0 +1,52 @@
+{
+  "Name": "ME-GTAV01-DeerKnight",
+  "Description": "Sir Lyonel: Darkwind on round 1; three Chuckling Clouds at its end; a cloud sacrificed for a Stormblade on round 3.",
+  "Cheats": [
+    {
+      "Name": "darkwind",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000642",
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "clouds",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000641",
+      "Actions": [
+        {
+          "Spawn": 1654427,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "charge my blade",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004288",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.639304Z",
+  "ModifiedAt": "2026-12-10T21:51:33.639304Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

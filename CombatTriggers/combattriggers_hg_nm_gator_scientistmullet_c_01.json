@@ -1,0 +1,74 @@
+{
+  "Name": "HG_NM_Gator_ScientistMullet_C_01",
+  "Description": "Mulleted Dr. Neaux: healed to full if defeated before his trim; at half health Choke, then Heartbeat each round until full again.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002661",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not trimmed",
+      "When": "Defeated",
+      "NotFlag": "trimmed",
+      "Line": "CombatMessages_00002662",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trim",
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "NotFlag": "trimmed",
+      "Line": "CombatMessages_00002664",
+      "Actions": [
+        {
+          "Spell": 74757411,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "trimmed"
+        }
+      ]
+    },
+    {
+      "Name": "heartbeat",
+      "When": "RoundStart",
+      "Flag": "trimmed",
+      "Line": "CombatMessages_00002663",
+      "Actions": [
+        {
+          "Spell": 615731793,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "do-over",
+      "When": "RoundStart",
+      "HealthAbove": 0.999,
+      "Flag": "trimmed",
+      "Line": "CombatMessages_00002665",
+      "Actions": [
+        {
+          "ClearFlag": "trimmed"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.294668Z",
+  "ModifiedAt": "2026-12-10T21:47:42.294668Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

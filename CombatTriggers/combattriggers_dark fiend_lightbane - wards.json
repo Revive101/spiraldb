@@ -1,0 +1,141 @@
+{
+  "Name": "Dark Fiend_Lightbane - Wards",
+  "Description": "General Lightbane's Wards phase (Dark Fiend): Mighty Sentinel and his Shadowblade, then the shadow strike; his turns on the phase's spells; a response cast at Shield and the minion's sacrifice at Trap.",
+  "Cheats": [
+    {
+      "Name": "beware (tier 1)",
+      "ForMobs": [
+        1621267
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002903",
+      "Actions": [
+        {
+          "Spawn": 1621279
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002903",
+      "Actions": [
+        {
+          "Spawn": 1621280
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 3)",
+      "ForMobs": [
+        1621269
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002903",
+      "Actions": [
+        {
+          "Spawn": 1621281
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow strike",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1804823207,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1415872877,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 651693143,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "his turn",
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "RandomOfSide",
+          "Instead": true
+        },
+        {
+          "Spell": 1272468108,
+          "Target": "RandomOfSide",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "your magic feeds the shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002905",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 524645757,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.336969Z",
+  "ModifiedAt": "2026-12-08T21:08:39.072893Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

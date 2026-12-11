@@ -1,0 +1,23 @@
+{
+  "Name": "ConstantDamage",
+  "Description": "Belloq: Ra at the start of a round after one in which he took no damage.",
+  "Cheats": [
+    {
+      "Name": "came here to hurt me",
+      "When": "RoundStart",
+      "From": 2,
+      "UndamagedLastRound": true,
+      "Line": "WizardBossFights_00000113",
+      "Actions": [
+        {
+          "Spell": 389025122,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.504348Z",
+  "ModifiedAt": "2026-12-08T16:16:20.504348Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

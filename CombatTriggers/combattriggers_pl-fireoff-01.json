@@ -1,0 +1,35 @@
+{
+  "Name": "PL-FireOff-01",
+  "Description": "Fireblades on itself every fifth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "fireblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second fireblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 850164170,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.712413Z",
+  "ModifiedAt": "2026-12-10T06:54:08.712413Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

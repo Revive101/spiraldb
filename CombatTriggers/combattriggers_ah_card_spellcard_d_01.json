@@ -1,0 +1,58 @@
+{
+  "Name": "AH_Card_SpellCard_D_01",
+  "Description": "Monster Card: a monster on round 1 and whenever it has none; Pops' Knuckles while one stands.",
+  "Cheats": [
+    {
+      "Name": "hunt the monsters",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004724",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1612056181,
+          "Target": "Self"
+        },
+        {
+          "Spell": 107612012,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "again",
+      "When": "RoundEnd",
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00004724",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1612056181,
+          "Target": "Self"
+        },
+        {
+          "Spell": 107612012,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eat their hate",
+      "When": "RoundEnd",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00004625",
+      "Actions": [
+        {
+          "Spell": 1951568898,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.678450Z",
+  "ModifiedAt": "2026-12-11T15:35:16.841010Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

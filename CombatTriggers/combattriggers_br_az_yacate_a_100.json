@@ -1,0 +1,207 @@
+{
+  "Name": "BR_AZ_Yacate_A_100",
+  "Description": "Yacate Farwalker: Stone Colossus at the weakest wizard for curses on him or on all; Glacial Fortress (and a blade, for a dispel) on the other boss a curse reaches; the shared revenge and return.",
+  "Cheats": [
+    {
+      "Name": "old day die",
+      "When": "EnemyDefeated",
+      "BySelf": true,
+      "Line": "CombatMessages_00003299",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "together we return",
+      "When": "Defeated",
+      "SideFallenAtLeast": 2,
+      "Line": "CombatMessages_00003330",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no curse can snare (him)",
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "ExceptCasts": [
+        "Dispel",
+        "Accuracy"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 1945907984,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no curse can snare (all)",
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "ExceptCasts": [
+        "Dispel",
+        "Accuracy"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 1945907984,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dispel on Huac (challenge)",
+      "ForMobs": [
+        1592145
+      ],
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnMobs": [
+        1592141
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 2137063126,
+          "Target": "ReachedAlly"
+        },
+        {
+          "Spell": 142846312,
+          "Target": "Self",
+          "Caster": 1592141
+        }
+      ]
+    },
+    {
+      "Name": "dispel on Huac (standard)",
+      "ForMobs": [
+        1663265
+      ],
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnMobs": [
+        1663263
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 2137063126,
+          "Target": "ReachedAlly"
+        },
+        {
+          "Spell": 142846312,
+          "Target": "Self",
+          "Caster": 1663263
+        }
+      ]
+    },
+    {
+      "Name": "dispel on Skurkis (challenge)",
+      "ForMobs": [
+        1592145
+      ],
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnMobs": [
+        1592143
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 2137063126,
+          "Target": "ReachedAlly"
+        },
+        {
+          "Spell": 279314598,
+          "Target": "Self",
+          "Caster": 1592143
+        }
+      ]
+    },
+    {
+      "Name": "dispel on Skurkis (standard)",
+      "ForMobs": [
+        1663265
+      ],
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnMobs": [
+        1663264
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 2137063126,
+          "Target": "ReachedAlly"
+        },
+        {
+          "Spell": 279314598,
+          "Target": "Self",
+          "Caster": 1663264
+        }
+      ]
+    },
+    {
+      "Name": "glacial fortress",
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "ExceptCasts": [
+        "Accuracy"
+      ],
+      "OnMobs": [
+        1592141,
+        1663263,
+        1592143,
+        1663264
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003302",
+      "Actions": [
+        {
+          "Spell": 2137063126,
+          "Target": "ReachedAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.162477Z",
+  "ModifiedAt": "2026-12-08T17:05:30.162477Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

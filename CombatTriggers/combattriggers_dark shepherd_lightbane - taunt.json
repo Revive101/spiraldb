@@ -1,0 +1,141 @@
+{
+  "Name": "Dark Shepherd_Lightbane - Taunt",
+  "Description": "General Lightbane's Taunt phase (Dark Shepherd): Mocking Sentinel and his Shadowblade, then the shadow strike; his turns on the phase's spells; a response cast at Taunt and the minion's sacrifice at Pacify.",
+  "Cheats": [
+    {
+      "Name": "beware (tier 1)",
+      "ForMobs": [
+        1621267
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002899",
+      "Actions": [
+        {
+          "Spawn": 1621282
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002899",
+      "Actions": [
+        {
+          "Spawn": 1621283
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 3)",
+      "ForMobs": [
+        1621269
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002899",
+      "Actions": [
+        {
+          "Spawn": 1621284
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow strike",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1804823207,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1415872877,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 235734848,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "his turn",
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 90594324,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "Spell": 673929269,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "your magic feeds the shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Taunt"
+      ],
+      "Line": "CombatMessages_00002905",
+      "Actions": [
+        {
+          "Spell": 90594324,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Pacify"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 524645757,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.343465Z",
+  "ModifiedAt": "2026-12-08T18:34:58.343465Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

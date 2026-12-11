@@ -1,0 +1,61 @@
+{
+  "Name": "EM_Krok_Cabalist_A_01",
+  "Description": "Killer Krok: Sacrifice for a curse or trap on him, and after his Dark Fiend.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001121",
+      "Actions": [
+        {
+          "Spell": 1902313520,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "curse or trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001123",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dark fiend",
+      "When": "SelfCasts",
+      "Casts": [
+        "858133588"
+      ],
+      "Line": "CombatMessages_00001124",
+      "Actions": []
+    },
+    {
+      "Name": "after dark fiend",
+      "When": "SelfCasts",
+      "Casts": [
+        "858133588"
+      ],
+      "Line": "CombatMessages_00001122",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.817752Z",
+  "ModifiedAt": "2026-12-10T21:33:36.817752Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

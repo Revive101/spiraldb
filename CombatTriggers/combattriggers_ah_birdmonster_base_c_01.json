@@ -1,0 +1,135 @@
+{
+  "Name": "AH_BirdMonster_Base_C_01",
+  "Description": "Rara Avis: dilutes blades and traps; a +1% aura or global over the wizards'; hit by anything but the gambits it hands out, it heals to full and gives each wizard a gambit of their school, until a single-target hit carries Avian Immateria.",
+  "Cheats": [
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004657",
+      "Actions": [
+        {
+          "Spell": 369456377,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00004657",
+      "Actions": [
+        {
+          "Spell": 657414722,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": false,
+      "Line": "CombatMessages_00004657",
+      "Actions": [
+        {
+          "Spell": 1249171976,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "harmful aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004657",
+      "Actions": [
+        {
+          "Spell": 527572198,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "global",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004657",
+      "Actions": [
+        {
+          "Spell": 859342883,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "majestical song",
+      "When": "Damaged",
+      "Casts": [
+        "1915630621",
+        "1413799489",
+        "92323045",
+        "1915532367",
+        "1914364995",
+        "1175954293",
+        "2058253142"
+      ],
+      "Line": "CombatMessages_00004659",
+      "Actions": []
+    },
+    {
+      "Name": "avian immateria",
+      "When": "Damaged",
+      "Casts": [
+        "1087969156"
+      ],
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "SetFlag": "immateria"
+        }
+      ]
+    },
+    {
+      "Name": "quarter-note rhythm",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "1915630621",
+        "1413799489",
+        "92323045",
+        "1915532367",
+        "1914364995",
+        "1175954293",
+        "2058253142"
+      ],
+      "NotFlag": "immateria",
+      "Line": "CombatMessages_00004658",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 417145282,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.677792Z",
+  "ModifiedAt": "2026-12-11T15:35:16.840263Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

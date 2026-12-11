@@ -1,0 +1,42 @@
+{
+  "Name": "DM_Werebear_Base_A_03",
+  "Description": "The Were-Bear Brute: the Mysterious Werewolf's four-round cycle.",
+  "Cheats": [
+    {
+      "Name": "pigsie",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Caster": 1705265,
+      "Line": "CombatMessages_00003883",
+      "Actions": [
+        {
+          "Spell": 680193765,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bladestorm",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Caster": 1705265,
+      "Line": "CombatMessages_00003881",
+      "Actions": [
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.413921Z",
+  "ModifiedAt": "2026-12-10T21:41:37.413921Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

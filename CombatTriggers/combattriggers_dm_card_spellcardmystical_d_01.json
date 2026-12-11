@@ -1,0 +1,28 @@
+{
+  "Name": "DM_Card_SpellCardMystical_D_01",
+  "Description": "Reversed Chariot Card: on round 1, its curse and the card that answers it for every wizard.",
+  "Cheats": [
+    {
+      "Name": "your truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003984",
+      "Actions": [
+        {
+          "Spell": 10858922,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 510144078,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.392303Z",
+  "ModifiedAt": "2026-12-10T21:41:37.392303Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

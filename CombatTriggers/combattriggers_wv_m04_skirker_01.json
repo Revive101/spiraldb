@@ -1,0 +1,100 @@
+{
+  "Name": "WV_M04_Skirker_01",
+  "Description": "Professor Fuzzlewort: a shield each round until a ward gambit on him; revives until then, giving Minotaur or Basilisk.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003607",
+      "Actions": [
+        {
+          "Spell": 2042371563,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731316201,
+          "Target": "Self"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1157455945,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1775573695,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        99
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003608",
+      "Actions": [
+        {
+          "Spell": 1571065196,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003608",
+      "Actions": [
+        {
+          "Spell": 1571065196,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Gambit"
+      ],
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 243908144,
+          "Target": "EachAlly"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.528526Z",
+  "ModifiedAt": "2026-12-10T21:50:00.528526Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

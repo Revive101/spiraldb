@@ -1,0 +1,324 @@
+{
+  "Name": "SKB_AQ_Medusa_A_30",
+  "Description": "Lady Stonegaze (Tier 1): turns to stone whoever casts at her; hands out Blindfolded Hits every other round, the only safe way to hurt her; heals in full otherwise.",
+  "Cheats": [
+    {
+      "Name": "mind your gaze",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002334",
+      "Actions": []
+    },
+    {
+      "Name": "blindfolds",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1847351993,
+          "Target": "EachEnemy",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: balance",
+      "When": "EnemyCasts",
+      "Casts": [
+        "902763408"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1117331505,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 143266120,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 55044184,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 812681953,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: death",
+      "When": "EnemyCasts",
+      "Casts": [
+        "707423693"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 584770069,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 428231416,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 934792634,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 626741223,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1730630192,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: fire",
+      "When": "EnemyCasts",
+      "Casts": [
+        "425612109"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 710777931,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1731758191,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 2008990525,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 920655036,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: ice",
+      "When": "EnemyCasts",
+      "Casts": [
+        "878604103"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1808156402,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1115373458,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1235740660,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1292786376,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: life",
+      "When": "EnemyCasts",
+      "Casts": [
+        "324997965"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1046326443,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1766672395,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1671018271,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 2050675806,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: myth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "903924915"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1012773183,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1277561174,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1168949616,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1926798522,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: storm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1298959815"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1289374817,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1446277893,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 567065327,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1858927079,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "another statue",
+      "Group": "statue",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "902763408",
+        "707423693",
+        "425612109",
+        "878604103",
+        "324997965",
+        "903924915",
+        "1298959815"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002335",
+      "Actions": [
+        {
+          "Spell": 148668007,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "another statue (global)",
+      "Group": "statue",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002335",
+      "Actions": [
+        {
+          "Spell": 148668007,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blessing",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "902763408",
+        "707423693",
+        "425612109",
+        "878604103",
+        "324997965",
+        "903924915",
+        "1298959815"
+      ],
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blessing (defeated)",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "902763408",
+        "707423693",
+        "425612109",
+        "878604103",
+        "324997965",
+        "903924915",
+        "1298959815"
+      ],
+      "Actions": [
+        {
+          "Spell": 530168744,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:53:26.238586Z",
+  "ModifiedAt": "2026-12-08T21:08:38.905448Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

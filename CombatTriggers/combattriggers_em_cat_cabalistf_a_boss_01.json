@@ -1,0 +1,54 @@
+{
+  "Name": "EM_Cat_CabalistF_A_Boss_01",
+  "Description": "Qhatlady: Supernova for an aura; steals a charm and a ward after her attack.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001149",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001151",
+      "Actions": [
+        {
+          "Spell": 1493403952,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "sparkly",
+      "When": "SelfCasts",
+      "Casts": [
+        "8054322"
+      ],
+      "Line": "CombatMessages_00001150",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        },
+        {
+          "Spell": 991342922,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.810317Z",
+  "ModifiedAt": "2026-12-10T21:33:36.810317Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,24 @@
+{
+  "Name": "MR_Ghost_Old_ABCDE",
+  "Description": "Feckless Soul: Steal Pips at a late wizard.",
+  "Cheats": [
+    {
+      "Name": "steal pips",
+      "ForMobs": [
+        1466267
+      ],
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000960",
+      "Actions": [
+        {
+          "Spell": 1431822665,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.221131Z",
+  "ModifiedAt": "2026-12-08T19:28:04.221131Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,80 @@
+{
+  "Name": "AV-Pendragon-CombatTrigger",
+  "Description": "Pendragon: Entangle on every wizard and a 200-round Fire Dragon with his turn (again on round 5 if dispelled); hurts himself when attacked; Ominous Scarecrow at single-target spells of 6 pips or more.",
+  "Cheats": [
+    {
+      "Name": "entangle",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1974772770,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fire dragon",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1623427979,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "fire dragon again",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "EnemiesLackEffects": [
+        "1623427979"
+      ],
+      "Actions": [
+        {
+          "Spell": 1623427979,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "ice wand",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1969497846,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ominous scarecrow",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 6,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 436548989,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.496602Z",
+  "ModifiedAt": "2026-12-08T16:45:19.496602Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

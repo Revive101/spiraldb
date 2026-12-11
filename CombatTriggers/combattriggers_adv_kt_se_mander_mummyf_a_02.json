@@ -1,0 +1,46 @@
+{
+  "Name": "Adv_KT_SE_Mander_MummyF_A_02",
+  "Description": "Mother Sunn: Scald every second round, Power Nova every fourth; Ra at the end of a round in which she took no damage.",
+  "Cheats": [
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00003436",
+      "Actions": [
+        {
+          "Spell": 11164145,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power nova",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00003437",
+      "Actions": [
+        {
+          "Spell": 1384882735,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "you can die",
+      "When": "RoundEnd",
+      "UndamagedThisRound": true,
+      "Line": "CombatMessages_00003508",
+      "Actions": [
+        {
+          "Spell": 1421606520,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.095407Z",
+  "ModifiedAt": "2026-12-10T20:41:50.095407Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

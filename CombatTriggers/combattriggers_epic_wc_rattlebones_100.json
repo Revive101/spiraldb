@@ -1,0 +1,54 @@
+{
+  "Name": "Epic_WC_Rattlebones_100",
+  "Description": "Rattlebones (rank 14): Mana Burn on a late wizard, Doom and Gloom on a heal, swaps traps when Feinted.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dampen the heals",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000675",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "why don't we trade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "90582419",
+        "92933523",
+        "358518163"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000674",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.412687Z",
+  "ModifiedAt": "2026-12-07T23:43:34.796925Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

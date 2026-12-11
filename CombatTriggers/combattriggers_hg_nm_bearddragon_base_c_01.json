@@ -1,0 +1,184 @@
+{
+  "Name": "HG_NM_BeardDragon_Base_C_01",
+  "Description": "Bearded Dragon: revives its side (with Ra or Power Nova) if defeated before them; a sun, star and moon cycle in round 2.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002728",
+      "Actions": [
+        {
+          "Spell": 1022053292,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "moon and stars",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002738",
+      "Actions": []
+    },
+    {
+      "Name": "full strength",
+      "Group": "fall",
+      "When": "Defeated",
+      "AlliesAtLeast": 2,
+      "Line": "CombatMessages_00002735",
+      "Actions": [
+        {
+          "Spell": 1195668091,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1022053292,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "two remain",
+      "Group": "fall",
+      "When": "Defeated",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002736",
+      "Actions": [
+        {
+          "Spell": 1488069996,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1022053292,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "sun rises",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002729",
+      "Actions": [
+        {
+          "Spell": 415158269,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "stars twinkle",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002731",
+      "Actions": [
+        {
+          "Spell": 1143007400,
+          "Target": "RandomOfSide",
+          "Caster": 1593338
+        }
+      ]
+    },
+    {
+      "Name": "moon glows",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002733",
+      "Actions": [
+        {
+          "Spell": 1732244119,
+          "Target": "RandomOfSide",
+          "Caster": 1593339
+        }
+      ]
+    },
+    {
+      "Name": "radiant sun",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002730",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1261981915,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1529598853,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 496482937,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "star light",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002732",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 550546918,
+          "Target": "Self",
+          "Caster": 1593338
+        },
+        {
+          "Spell": 1864306325,
+          "Target": "Self",
+          "Caster": 1593338
+        },
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy",
+          "Caster": 1593338
+        }
+      ]
+    },
+    {
+      "Name": "moonlight",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002734",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self",
+          "Caster": 1593339
+        },
+        {
+          "Spell": 197363180,
+          "Target": "RandomOfSide",
+          "Caster": 1593339
+        },
+        {
+          "Spell": 133227446,
+          "Target": "RandomEnemy",
+          "Caster": 1593339
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.294000Z",
+  "ModifiedAt": "2026-12-10T21:47:42.294000Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

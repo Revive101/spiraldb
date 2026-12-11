@@ -1,0 +1,25 @@
+{
+  "Name": "Adv_AQ-Undead-LostMaiden",
+  "Description": "Lost Maiden (challenge): Ra on all wizards at the end of a round when one carries a helpful charm or aura.",
+  "Cheats": [
+    {
+      "Name": "raise arms",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "Blade",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003795",
+      "Actions": [
+        {
+          "Spell": 2030512262,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.019629Z",
+  "ModifiedAt": "2026-12-08T21:34:15.368811Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,89 @@
+{
+  "Name": "DM_FrostLord_Base_A_02",
+  "Description": "Ms. Carver: from round 2, a line and, after her next turn, Frost Beetle or The Hierophant.",
+  "Cheats": [
+    {
+      "Name": "frost beetle",
+      "When": "SelfCasts",
+      "Flag": "beetle",
+      "Actions": [
+        {
+          "Spell": 1796792343,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "beetle"
+        }
+      ]
+    },
+    {
+      "Name": "the hierophant",
+      "When": "SelfCasts",
+      "Flag": "hierophant",
+      "Actions": [
+        {
+          "Spell": 997070638,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "hierophant"
+        }
+      ]
+    },
+    {
+      "Name": "never let go",
+      "Group": "line",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004283",
+      "Actions": [
+        {
+          "SetFlag": "beetle next"
+        }
+      ]
+    },
+    {
+      "Name": "not enough",
+      "Group": "line",
+      "When": "RoundStart",
+      "From": 2,
+      "Line": "CombatMessages_00004282",
+      "Actions": [
+        {
+          "SetFlag": "hierophant next"
+        }
+      ]
+    },
+    {
+      "Name": "beetle due",
+      "When": "RoundEnd",
+      "Flag": "beetle next",
+      "Actions": [
+        {
+          "ClearFlag": "beetle next"
+        },
+        {
+          "SetFlag": "beetle"
+        }
+      ]
+    },
+    {
+      "Name": "hierophant due",
+      "When": "RoundEnd",
+      "Flag": "hierophant next",
+      "Actions": [
+        {
+          "ClearFlag": "hierophant next"
+        },
+        {
+          "SetFlag": "hierophant"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.396418Z",
+  "ModifiedAt": "2026-12-11T05:23:56.632607Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

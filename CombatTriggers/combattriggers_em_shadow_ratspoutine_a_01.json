@@ -1,0 +1,117 @@
+{
+  "Name": "EM_Shadow_Ratspoutine_A_01",
+  "Description": "The Rat: takes The Scorpion's shadow pip on round 1; traps and Dimension Shift on a late wizard and on a second Feint; punishes his brother's spells.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1171853464,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1783168513,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fool me once",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "NotFlag": "feinted",
+      "Line": "CombatMessages_00000849",
+      "Actions": [
+        {
+          "SetFlag": "feinted"
+        }
+      ]
+    },
+    {
+      "Name": "fool me twice",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Flag": "feinted",
+      "Line": "CombatMessages_00000850",
+      "Actions": [
+        {
+          "Spell": 1783168513,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "thank you, brother",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001290",
+      "Actions": [
+        {
+          "Spell": 1999903973,
+          "Target": "Ally",
+          "Ally": 1462169
+        }
+      ]
+    },
+    {
+      "Name": "out of my way",
+      "When": "AllyCasts",
+      "Casts": [
+        "1422945617",
+        "698455115"
+      ],
+      "Allies": [
+        1462169
+      ],
+      "Line": "CombatMessages_00001293",
+      "Actions": [
+        {
+          "Spell": 449513169,
+          "Target": "Ally",
+          "Ally": 1462169
+        }
+      ]
+    },
+    {
+      "Name": "had enough",
+      "When": "AllyCasts",
+      "Casts": [
+        "1138035958"
+      ],
+      "Allies": [
+        1462169
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001294",
+      "Actions": [
+        {
+          "Spell": 2040437643,
+          "Target": "Ally",
+          "Ally": 1462169
+        },
+        {
+          "Spell": 1906062967,
+          "Target": "Ally",
+          "Ally": 1462169
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.826624Z",
+  "ModifiedAt": "2026-12-11T00:26:54.202996Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

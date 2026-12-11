@@ -1,0 +1,90 @@
+{
+  "Name": "AH_DeerKnightCharger_LancerBoss_D_01",
+  "Description": "Reinhard: Guardian Spirit and All Shields on round 1; Donate Power and Black Mantle each round's end, the mantles renewed after every wizard's move; Amplify for a global.",
+  "Cheats": [
+    {
+      "Name": "shell saint",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004682",
+      "Actions": [
+        {
+          "Spell": 1864892561,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1581722348,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "surrender",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00004737",
+      "Actions": [
+        {
+          "Spell": 1777717397,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1379491543,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "mantled"
+        }
+      ]
+    },
+    {
+      "Name": "swordplay",
+      "When": "EnemyCasts",
+      "Flag": "mantled",
+      "Line": "CombatMessages_00004738",
+      "Actions": [
+        {
+          "Spell": 1379491543,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1379491543"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "swordplay: fizzle",
+      "When": "EnemyFizzles",
+      "Flag": "mantled",
+      "Line": "CombatMessages_00004738",
+      "Actions": [
+        {
+          "Spell": 1379491543,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1379491543"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "right environment",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004740",
+      "Actions": [
+        {
+          "Spell": 1102757519,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.679644Z",
+  "ModifiedAt": "2026-12-10T21:45:23.679644Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

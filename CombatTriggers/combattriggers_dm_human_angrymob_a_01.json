@@ -1,0 +1,384 @@
+{
+  "Name": "DM_Human_AngryMob_A_01",
+  "Description": "Quincy Morris: a Werebear for six rounds with a 1,000 damage cap, recast with a full heal and Orthrus if replaced; sooner human for each trap on him; Amplify when he turns back.",
+  "Cheats": [
+    {
+      "Name": "polymorph",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003976",
+      "Actions": [
+        {
+          "Spell": 1640389253,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "form"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "ClearFlag": "sooner 1"
+        },
+        {
+          "ClearFlag": "sooner 2"
+        },
+        {
+          "ClearFlag": "sooner 3"
+        },
+        {
+          "ClearFlag": "sooner 4"
+        },
+        {
+          "ClearFlag": "sooner 5"
+        }
+      ]
+    },
+    {
+      "Name": "polymorph again",
+      "When": "RoundStart",
+      "From": 5,
+      "FromFlag": "human",
+      "Line": "CombatMessages_00003976",
+      "Actions": [
+        {
+          "Spell": 1640389253,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "form"
+        },
+        {
+          "ClearFlag": "human"
+        },
+        {
+          "ClearFlag": "sooner 1"
+        },
+        {
+          "ClearFlag": "sooner 2"
+        },
+        {
+          "ClearFlag": "sooner 3"
+        },
+        {
+          "ClearFlag": "sooner 4"
+        },
+        {
+          "ClearFlag": "sooner 5"
+        }
+      ]
+    },
+    {
+      "Name": "sooner 1",
+      "Group": "sooner",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flag": "form",
+      "NotFlag": "sooner 1",
+      "Line": "CombatMessages_00003978",
+      "Actions": [
+        {
+          "SetFlag": "sooner 1"
+        }
+      ]
+    },
+    {
+      "Name": "sooner 2",
+      "Group": "sooner",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flags": [
+        "form",
+        "sooner 1"
+      ],
+      "NotFlag": "sooner 2",
+      "Line": "CombatMessages_00003978",
+      "Actions": [
+        {
+          "SetFlag": "sooner 2"
+        }
+      ]
+    },
+    {
+      "Name": "sooner 3",
+      "Group": "sooner",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flags": [
+        "form",
+        "sooner 2"
+      ],
+      "NotFlag": "sooner 3",
+      "Line": "CombatMessages_00003978",
+      "Actions": [
+        {
+          "SetFlag": "sooner 3"
+        }
+      ]
+    },
+    {
+      "Name": "sooner 4",
+      "Group": "sooner",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flags": [
+        "form",
+        "sooner 3"
+      ],
+      "NotFlag": "sooner 4",
+      "Line": "CombatMessages_00003978",
+      "Actions": [
+        {
+          "SetFlag": "sooner 4"
+        }
+      ]
+    },
+    {
+      "Name": "sooner 5",
+      "Group": "sooner",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Flags": [
+        "form",
+        "sooner 4"
+      ],
+      "NotFlag": "sooner 5",
+      "Line": "CombatMessages_00003978",
+      "Actions": [
+        {
+          "SetFlag": "sooner 5"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 5",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 0,
+      "FromFlag": "form",
+      "Flag": "sooner 5",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 4",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "form",
+      "Flag": "sooner 4",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 3",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "form",
+      "Flag": "sooner 3",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 2",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "form",
+      "Flag": "sooner 2",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 1",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 4,
+      "FromFlag": "form",
+      "Flag": "sooner 1",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "turn back 0",
+      "Group": "back",
+      "When": "RoundEnd",
+      "From": 5,
+      "FromFlag": "form",
+      "Actions": [
+        {
+          "Spell": 1965093060,
+          "Target": "Self"
+        },
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "capped"
+        },
+        {
+          "ClearFlag": "form"
+        },
+        {
+          "SetFlag": "human"
+        }
+      ]
+    },
+    {
+      "Name": "no buffs",
+      "When": "RoundStart",
+      "Flag": "form",
+      "NotFlag": "capped",
+      "Line": "CombatMessages_00003977",
+      "Actions": [
+        {
+          "Spell": 1328147815,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "capped"
+        }
+      ]
+    },
+    {
+      "Name": "we endure",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "1328147815"
+      ],
+      "HadEffects": [
+        "1328147815"
+      ],
+      "Flag": "form",
+      "Line": "CombatMessages_00003935",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1328147815,
+          "Target": "Self"
+        },
+        {
+          "Spell": 938759226,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.398752Z",
+  "ModifiedAt": "2026-12-11T05:23:56.636285Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,101 @@
+{
+  "Name": "DM_Werebear_Base_D_01",
+  "Description": "Lucky Bear: every round, one of sixteen spells: an attack on a wizard, Gnomes! on a bear, a help for a bear, or the Jackpot on every wizard.",
+  "Cheats": [
+    {
+      "Name": "jackpot",
+      "Group": "lucky",
+      "When": "RoundStart",
+      "Chance": 0.062,
+      "Actions": [
+        {
+          "Spell": 431106980,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "unlucky you",
+      "Group": "lucky",
+      "When": "RoundStart",
+      "Chance": 0.667,
+      "Line": "CombatMessages_00003999",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1676766625,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1957165264,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2106466410,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1767442726,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 718276462,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1792950125,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 323588608,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1408643162,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1216397273,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1569212953,
+          "Target": "RandomOfSide"
+        }
+      ]
+    },
+    {
+      "Name": "lucky us",
+      "Group": "lucky",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00004000",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 927252016,
+          "Target": "RandomOfSide"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "RandomOfSide"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "RandomOfSide"
+        },
+        {
+          "Spell": 84793363,
+          "Target": "RandomOfSide"
+        },
+        {
+          "Spell": 248210062,
+          "Target": "RandomOfSide"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.414919Z",
+  "ModifiedAt": "2026-12-11T05:23:56.656736Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,143 @@
+{
+  "Name": "NV_Unicorn_Guard_A_01",
+  "Description": "Captain Argento: a -75% shield of the school of the first attack on him.",
+  "Cheats": [
+    {
+      "Name": "shields up: Fire",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 90228803,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Ice",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 718776109,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Storm",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 1423304906,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Myth",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 1562736721,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Life",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 1557613712,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Death",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 1235267033,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    },
+    {
+      "Name": "shields up: Balance",
+      "Group": "shields",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "NotFlag": "shielded",
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 1712281478,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shielded"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.164054Z",
+  "ModifiedAt": "2026-12-11T16:02:12.263713Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

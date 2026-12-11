@@ -1,0 +1,198 @@
+{
+  "Name": "G14-DM-Tatyana_Boss",
+  "Description": "Spirit of Darkmoor: Scald for a blade or damage global; Assail and two Myth Traps for a trap on her; revives a fallen gargoyle; myth, life and fire cycles.",
+  "Cheats": [
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000535",
+      "Actions": [
+        {
+          "Spell": 2042562696,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000533",
+      "Actions": [
+        {
+          "Spell": 607260623,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 220824375,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 220824375,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "minion falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1336028
+      ],
+      "Line": "CombatMessages_00000534",
+      "Actions": [
+        {
+          "Spell": 392236125,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 1",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Line": "CombatMessages_00000536",
+      "Actions": [
+        {
+          "Spell": 1705519350,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 1: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00000539",
+      "Actions": [
+        {
+          "Spell": 1671476,
+          "Target": "Self"
+        },
+        {
+          "Spell": 956929563,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1759583392,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1201165292,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 2",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "Line": "CombatMessages_00000537",
+      "Actions": [
+        {
+          "Spell": 359997797,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 2: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00000540",
+      "Actions": [
+        {
+          "Spell": 2050867,
+          "Target": "Self"
+        },
+        {
+          "Spell": 957307932,
+          "Target": "Self"
+        },
+        {
+          "Spell": 317604833,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2110162909,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 3",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "Line": "CombatMessages_00000538",
+      "Actions": [
+        {
+          "Spell": 90724358,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 3: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        15
+      ],
+      "Line": "CombatMessages_00000541",
+      "Actions": [
+        {
+          "Spell": 2038585,
+          "Target": "Self"
+        },
+        {
+          "Spell": 957287442,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1552306018,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2112039114,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.277294Z",
+  "ModifiedAt": "2026-12-10T21:50:00.277294Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

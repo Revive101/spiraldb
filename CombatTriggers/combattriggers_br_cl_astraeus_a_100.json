@@ -1,0 +1,113 @@
+{
+  "Name": "BR_CL_Astraeus_A_100",
+  "Description": "Astraeus: a Reinforce aura on his side and a Bulwark aura on the wizards each round, 10% stronger each round up to 50%; a no-damage Supernova on everyone when he falls.",
+  "Cheats": [
+    {
+      "Name": "the stars fall silent",
+      "When": "Defeated",
+      "Line": "CombatMessages_00003318",
+      "Actions": [
+        {
+          "Spell": 51401116,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 970688856,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fate in the stars (10%)",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003316",
+      "Actions": [
+        {
+          "Spell": 19986937,
+          "Target": "Self"
+        },
+        {
+          "Spell": 101311641,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fate in the stars (20%)",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003316",
+      "Actions": [
+        {
+          "Spell": 19988473,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2046172008,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fate in the stars (30%)",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003316",
+      "Actions": [
+        {
+          "Spell": 19987961,
+          "Target": "Self"
+        },
+        {
+          "Spell": 101311640,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fate in the stars (40%)",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00003316",
+      "Actions": [
+        {
+          "Spell": 19985401,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2046172005,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fate in the stars (50%)",
+      "When": "RoundStart",
+      "From": 5,
+      "Line": "CombatMessages_00003316",
+      "Actions": [
+        {
+          "Spell": 19984889,
+          "Target": "Self"
+        },
+        {
+          "Spell": 101311643,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.496003Z",
+  "ModifiedAt": "2026-12-08T05:42:17.529767Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

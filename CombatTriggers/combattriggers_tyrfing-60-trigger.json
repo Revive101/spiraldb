@@ -1,0 +1,97 @@
+{
+  "Name": "Tyrfing-60-Trigger",
+  "Description": "Tyrfing: his Grendels' shield, blade and heal for him in turn; an answer as each falls.",
+  "Cheats": [
+    {
+      "Name": "shield",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 909851316,
+          "Target": "Creature",
+          "Caster": 742769,
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1507786257,
+          "Target": "Creature",
+          "Caster": 742759,
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "regenerate",
+      "Period": 3,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 100622991,
+          "Target": "Creature",
+          "Caster": 742774,
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "ransacker falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        742769
+      ],
+      "Actions": [
+        {
+          "Spell": 1309582850,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cracknail falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        742759
+      ],
+      "Actions": [
+        {
+          "Spell": 1846453762,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scavenger falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        742774
+      ],
+      "Actions": [
+        {
+          "Spell": 1261981915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.304296Z",
+  "ModifiedAt": "2026-12-10T21:47:42.304296Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,37 @@
+{
+  "Name": "AH_Koala_JudgeF_D_02",
+  "Description": "Zand the Bandit: Blessing on round 1 and every third; a 1% Fortify.",
+  "Cheats": [
+    {
+      "Name": "eternal movement",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "CombatMessages_00004716",
+      "Actions": [
+        {
+          "Spell": 440993297,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the future",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004717",
+      "Actions": [
+        {
+          "Spell": 2109323996,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.689520Z",
+  "ModifiedAt": "2026-12-10T21:45:23.689520Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

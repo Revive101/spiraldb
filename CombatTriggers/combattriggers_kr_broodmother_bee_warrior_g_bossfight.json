@@ -1,0 +1,21 @@
+{
+  "Name": "KR_BroodMother_Bee_Warrior_G_BossFight",
+  "Description": "Royal Guard: a Yellow Jacket Drone at the end of each round while a circle is open.",
+  "Cheats": [
+    {
+      "Name": "guard your queen",
+      "When": "RoundEnd",
+      "TeamFull": false,
+      "Line": "WizardBossFights_00000193",
+      "Actions": [
+        {
+          "Spawn": 1223240
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.960450Z",
+  "ModifiedAt": "2026-12-08T18:07:39.960450Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

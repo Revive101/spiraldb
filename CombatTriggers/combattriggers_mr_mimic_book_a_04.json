@@ -1,0 +1,38 @@
+{
+  "Name": "MR_Mimic_Book_A_04",
+  "Description": "Book of Bias: Cleanse Ward for a trap; Mana Burn on every wizard if it falls before the Codex.",
+  "Cheats": [
+    {
+      "Name": "blasphemy",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00000982",
+      "Actions": [
+        {
+          "Spell": 1212992072,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "falls first",
+      "When": "Defeated",
+      "WithAllies": [
+        1402230
+      ],
+      "Line": "CombatMessages_00000983",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.156214Z",
+  "ModifiedAt": "2026-12-10T21:29:50.156214Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

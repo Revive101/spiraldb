@@ -1,0 +1,106 @@
+{
+  "Name": "Adv_DM_Mutant_Robe_A_01",
+  "Description": "The Gray Man: Guardian Spirit on round 1; power pips for the blades on a wizard at each round's end; a Bladestorm at each round's start while hurt, stronger as his health falls.",
+  "Cheats": [
+    {
+      "Name": "undying",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003928",
+      "Actions": [
+        {
+          "Spell": 630100933,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "your power",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003929",
+      "Actions": [
+        {
+          "Spell": 20959416,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "Blade"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "pain: 0.2",
+      "Group": "pain",
+      "When": "RoundStart",
+      "HealthBelow": 0.2,
+      "Line": "CombatMessages_00003927",
+      "Actions": [
+        {
+          "Spell": 1387645309,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pain: 0.4",
+      "Group": "pain",
+      "When": "RoundStart",
+      "HealthBelow": 0.4,
+      "Line": "CombatMessages_00003927",
+      "Actions": [
+        {
+          "Spell": 1527056219,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pain: 0.6",
+      "Group": "pain",
+      "When": "RoundStart",
+      "HealthBelow": 0.6,
+      "Line": "CombatMessages_00003927",
+      "Actions": [
+        {
+          "Spell": 1527056217,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pain: 0.8",
+      "Group": "pain",
+      "When": "RoundStart",
+      "HealthBelow": 0.8,
+      "Line": "CombatMessages_00003927",
+      "Actions": [
+        {
+          "Spell": 1527056215,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pain: 1.0",
+      "Group": "pain",
+      "When": "RoundStart",
+      "HealthBelow": 1.0,
+      "Line": "CombatMessages_00003927",
+      "Actions": [
+        {
+          "Spell": 1568997937,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.390619Z",
+  "ModifiedAt": "2026-12-11T05:23:56.624320Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

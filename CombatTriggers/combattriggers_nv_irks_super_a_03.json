@@ -1,0 +1,22 @@
+{
+  "Name": "NV_Irks_Super_A_03",
+  "Description": "Tantrum: Equalize at random.",
+  "Cheats": [
+    {
+      "Name": "equalize",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002442",
+      "Actions": [
+        {
+          "Spell": 476084250,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.161248Z",
+  "ModifiedAt": "2026-12-10T21:36:14.161248Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

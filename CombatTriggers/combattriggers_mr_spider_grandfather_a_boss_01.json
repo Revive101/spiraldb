@@ -1,0 +1,189 @@
+{
+  "Name": "MR_Spider_Grandfather_A_Boss_01",
+  "Description": "Grandfather Spider: a Spiderling on round 1; swaps traps for a Feint; Dimension Shift every third round and, on a cycle by the wizards' number, on every wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000932",
+      "Actions": [
+        {
+          "Spell": 1746041147,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "spiderling",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000935",
+      "Actions": [
+        {
+          "Spell": 649234228,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spiderling falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1405991
+      ],
+      "Actions": [
+        {
+          "SetFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "spiderling again",
+      "When": "RoundStart",
+      "From": 3,
+      "FromFlag": "fallen",
+      "WizardsAtLeast": 2,
+      "TeamFull": false,
+      "Line": "CombatMessages_00000935",
+      "Actions": [
+        {
+          "Spell": 649234228,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000934",
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "bad juju",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1697434154"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001008",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spin the wheel",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00001007",
+      "Actions": [
+        {
+          "Spell": 1983639969,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dimension shift: 1",
+      "When": "RoundStart",
+      "Every": 8,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00000933",
+      "Actions": [
+        {
+          "Spell": 2050071618,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dimension shift: 2",
+      "When": "RoundStart",
+      "Every": 7,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00000933",
+      "Actions": [
+        {
+          "Spell": 2050071618,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dimension shift: 3",
+      "When": "RoundStart",
+      "Every": 6,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00000933",
+      "Actions": [
+        {
+          "Spell": 2050071618,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dimension shift: 4",
+      "When": "RoundStart",
+      "Every": 5,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00000933",
+      "Actions": [
+        {
+          "Spell": 2050071618,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ending this",
+      "When": "SelfCasts",
+      "Casts": [
+        "79310132"
+      ],
+      "Line": "CombatMessages_00000936",
+      "Actions": []
+    },
+    {
+      "Name": "surprised",
+      "When": "SelfCasts",
+      "Casts": [
+        "502962899"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000937",
+      "Actions": [
+        {
+          "Spell": 2033316751,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.162593Z",
+  "ModifiedAt": "2026-12-10T22:01:15.829131Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

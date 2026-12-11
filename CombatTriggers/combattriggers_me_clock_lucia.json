@@ -1,0 +1,111 @@
+{
+  "Name": "ME_Clock_Lucia",
+  "Description": "Lucia: a Clockworker each round for each wizard past the first; steals charms and wards every fifth round; a cuckoo cycle at each round's end.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "clockworker",
+      "When": "RoundStart",
+      "WizardsAtLeast": 2,
+      "TeamFull": false,
+      "Line": "CombatMessages_00000875",
+      "Actions": [
+        {
+          "Spell": 1823806993,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my show",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00000877",
+      "Actions": [
+        {
+          "Spell": 1406532128,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 531030646,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cuckoo 1",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003282",
+      "Actions": [
+        {
+          "Spell": 1691744213,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cuckoo 2",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003282",
+      "Actions": [
+        {
+          "Spell": 927591397,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cuckoo 3",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003282",
+      "Actions": [
+        {
+          "Spell": 1426379451,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cuckoo 4",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00000876",
+      "Actions": [
+        {
+          "Spell": 105526132,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.640731Z",
+  "ModifiedAt": "2026-12-10T21:51:33.640731Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

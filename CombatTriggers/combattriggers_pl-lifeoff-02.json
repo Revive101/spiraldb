@@ -1,0 +1,35 @@
+{
+  "Name": "PL-LifeOff-02",
+  "Description": "Lifeblades on itself every fifth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "lifeblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 603728324,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second lifeblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 850143684,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.716701Z",
+  "ModifiedAt": "2026-12-10T06:54:08.716701Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

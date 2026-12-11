@@ -1,0 +1,109 @@
+{
+  "Name": "LM_Moth_Sorcerer_A_01",
+  "Description": "Moth-Amon: untargetable behind his Projections; Mandar the Barbarian for the first wizard; Enfeeble on every wizard for a blade; targetable two rounds after they fall.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001903",
+      "Actions": [
+        {
+          "Spell": 1254744584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "projections",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001904",
+      "Actions": [
+        {
+          "Spell": 239974349,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00001992",
+      "Actions": [
+        {
+          "Spell": 539569992,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "mandar",
+      "When": "EnemyCasts",
+      "Rounds": [
+        1
+      ],
+      "TriggerPositions": [
+        0
+      ],
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 945633453,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "mandar: pass",
+      "When": "EnemyPasses",
+      "Rounds": [
+        1
+      ],
+      "TriggerPositions": [
+        0
+      ],
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 945633453,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "alone",
+      "When": "AlliesDefeated",
+      "Line": "CombatMessages_00001905",
+      "Actions": [
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "targetable",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "alone",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.284419Z",
+  "ModifiedAt": "2026-12-11T00:32:35.948994Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

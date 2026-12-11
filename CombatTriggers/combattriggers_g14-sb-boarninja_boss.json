@@ -1,0 +1,20 @@
+{
+  "Name": "G14-SB-BoarNinja_Boss",
+  "Description": "Master Tonkatsu: Hamakala's Laser Beam on every wizard at each round's end.",
+  "Cheats": [
+    {
+      "Name": "laser beam",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "Spell": 655075087,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.453829Z",
+  "ModifiedAt": "2026-12-10T21:51:33.453829Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

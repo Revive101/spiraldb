@@ -1,0 +1,549 @@
+{
+  "Name": "KT_SE_Jackal_Anubis_A_01",
+  "Description": "Anubis: an aura that weakens as the weakest wizard's health falls; Hunger of Anubis cards for his attackers; he can be defeated only once a wizard has fallen below 20%.",
+  "Cheats": [
+    {
+      "Name": "offer your soul",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EnemyHealthBelow": 1.0,
+      "Line": "CombatMessages_00003336",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_015.ogg",
+      "Actions": [
+        {
+          "Spell": 1365236308,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "clench tight your fist",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003340",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_019.ogg",
+      "Actions": []
+    },
+    {
+      "Name": "hunger of anubis",
+      "When": "Damaged",
+      "From": 3,
+      "Line": "CombatMessages_00003344",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_022.ogg",
+      "Actions": [
+        {
+          "Spell": 1024186541,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "death demands tribute",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003343",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_021.ogg",
+      "Actions": [
+        {
+          "Spell": 74057798,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "not yet",
+      "When": "Defeated",
+      "NotFlag": "true spirit",
+      "Actions": [
+        {
+          "Spell": 1086363375,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "band 10",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.1,
+      "NotFlag": "band 10",
+      "Actions": [
+        {
+          "Spell": 1801811801,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 10"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 20",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.2,
+      "EnemyHealthAbove": 0.1,
+      "NotFlag": "band 20",
+      "Line": "CombatMessages_00003339",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1109148127,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 20"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 50",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.5,
+      "EnemyHealthAbove": 0.2,
+      "NotFlag": "band 50",
+      "Line": "CombatMessages_00003341",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_020.ogg",
+      "Actions": [
+        {
+          "Spell": 1107313119,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 70",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.7,
+      "EnemyHealthAbove": 0.5,
+      "NotFlag": "band 70",
+      "Line": "CombatMessages_00003342",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_023.ogg",
+      "Actions": [
+        {
+          "Spell": 1107837407,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 100",
+      "When": "RoundStart",
+      "EnemyHealthAbove": 0.7,
+      "NotFlag": "band 100",
+      "Line": "CombatMessages_00003337",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_016.ogg",
+      "Actions": [
+        {
+          "Spell": 1658917599,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 100"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        }
+      ]
+    },
+    {
+      "Name": "band 10",
+      "When": "EnemyCasts",
+      "EnemyHealthBelow": 0.1,
+      "NotFlag": "band 10",
+      "Actions": [
+        {
+          "Spell": 1801811801,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 10"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 20",
+      "When": "EnemyCasts",
+      "EnemyHealthBelow": 0.2,
+      "EnemyHealthAbove": 0.1,
+      "NotFlag": "band 20",
+      "Line": "CombatMessages_00003339",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1109148127,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 20"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 50",
+      "When": "EnemyCasts",
+      "EnemyHealthBelow": 0.5,
+      "EnemyHealthAbove": 0.2,
+      "NotFlag": "band 50",
+      "Line": "CombatMessages_00003341",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_020.ogg",
+      "Actions": [
+        {
+          "Spell": 1107313119,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 70",
+      "When": "EnemyCasts",
+      "EnemyHealthBelow": 0.7,
+      "EnemyHealthAbove": 0.5,
+      "NotFlag": "band 70",
+      "Line": "CombatMessages_00003342",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_023.ogg",
+      "Actions": [
+        {
+          "Spell": 1107837407,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 100",
+      "When": "EnemyCasts",
+      "EnemyHealthAbove": 0.7,
+      "NotFlag": "band 100",
+      "Line": "CombatMessages_00003337",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_016.ogg",
+      "Actions": [
+        {
+          "Spell": 1658917599,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 100"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        }
+      ]
+    },
+    {
+      "Name": "band 10",
+      "When": "SelfCasts",
+      "EnemyHealthBelow": 0.1,
+      "NotFlag": "band 10",
+      "Actions": [
+        {
+          "Spell": 1801811801,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 10"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 20",
+      "When": "SelfCasts",
+      "EnemyHealthBelow": 0.2,
+      "EnemyHealthAbove": 0.1,
+      "NotFlag": "band 20",
+      "Line": "CombatMessages_00003339",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1109148127,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 20"
+        },
+        {
+          "SetFlag": "true spirit"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 50",
+      "When": "SelfCasts",
+      "EnemyHealthBelow": 0.5,
+      "EnemyHealthAbove": 0.2,
+      "NotFlag": "band 50",
+      "Line": "CombatMessages_00003341",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_020.ogg",
+      "Actions": [
+        {
+          "Spell": 1107313119,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 70",
+      "When": "SelfCasts",
+      "EnemyHealthBelow": 0.7,
+      "EnemyHealthAbove": 0.5,
+      "NotFlag": "band 70",
+      "Line": "CombatMessages_00003342",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_023.ogg",
+      "Actions": [
+        {
+          "Spell": 1107837407,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 70"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 100"
+        }
+      ]
+    },
+    {
+      "Name": "band 100",
+      "When": "SelfCasts",
+      "EnemyHealthAbove": 0.7,
+      "NotFlag": "band 100",
+      "Line": "CombatMessages_00003337",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubis_KT-MARK_016.ogg",
+      "Actions": [
+        {
+          "Spell": 1658917599,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "band 100"
+        },
+        {
+          "ClearFlag": "band 10"
+        },
+        {
+          "ClearFlag": "band 20"
+        },
+        {
+          "ClearFlag": "band 50"
+        },
+        {
+          "ClearFlag": "band 70"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.111900Z",
+  "ModifiedAt": "2026-12-10T20:41:50.111900Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

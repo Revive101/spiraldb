@@ -1,0 +1,117 @@
+{
+  "Name": "AZ-Caiman-CombatTrigger",
+  "Description": "Cipactli: marks every wizard at the start of each three-round dance (a Hex with the Ward Dance, a Balanceblade with the Charm Dance); a ward or charm of the dance clears it; the still-marked take Katzenstein's Monster on the third round.",
+  "Cheats": [
+    {
+      "Name": "ward dance",
+      "Period": 6,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "WizardBossFights_00000175",
+      "Actions": [
+        {
+          "Spell": 92296,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1740698461,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "charm dance",
+      "Period": 6,
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "WizardBossFights_00000175",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1740698461,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "kept the steps (ward)",
+      "Period": 6,
+      "When": "EnemyCasts",
+      "Rounds": [
+        3,
+        4
+      ],
+      "Casts": [
+        "Ward",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura"
+      ],
+      "TriggerHasEffects": [
+        "1740698461"
+      ],
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "kept the steps (charm)",
+      "Period": 6,
+      "When": "EnemyCasts",
+      "Rounds": [
+        6,
+        1
+      ],
+      "Casts": [
+        "Charm",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura"
+      ],
+      "TriggerHasEffects": [
+        "1740698461"
+      ],
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "must perish",
+      "Period": 6,
+      "When": "RoundStart",
+      "Rounds": [
+        5,
+        2
+      ],
+      "Line": "WizardBossFights_00000176",
+      "Actions": [
+        {
+          "Spell": 873706687,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1740698461"
+          ]
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.157461Z",
+  "ModifiedAt": "2026-12-08T17:05:30.157461Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

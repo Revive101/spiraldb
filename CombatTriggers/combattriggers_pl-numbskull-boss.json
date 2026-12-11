@@ -1,0 +1,101 @@
+{
+  "Name": "PL-Numbskull-Boss",
+  "Description": "Numbskull Chieftain: two warnings for charms, then Chivalrous Centaur on the third charm's caster; Spirit Trap on a late wizard; Legend and Dream Shield when jinxed; his pet's Guiding Light when anyone heals.",
+  "Cheats": [
+    {
+      "Name": "first warning",
+      "Group": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "NotFlag": "warned once",
+      "Line": "CombatMessages_00000787",
+      "Actions": [
+        {
+          "SetFlag": "warned once"
+        }
+      ]
+    },
+    {
+      "Name": "second warning",
+      "Group": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "Flag": "warned once",
+      "NotFlag": "warned twice",
+      "Line": "CombatMessages_00000788",
+      "Actions": [
+        {
+          "SetFlag": "warned twice"
+        }
+      ]
+    },
+    {
+      "Name": "i warned you",
+      "Group": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "Flag": "warned twice",
+      "Line": "CombatMessages_00000789",
+      "Actions": [
+        {
+          "Spell": 146345865,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1376756333,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "do your worst",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000790",
+      "Actions": [
+        {
+          "Spell": 337707760,
+          "Target": "Self"
+        },
+        {
+          "Spell": 406227672,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heals? i can play that game too",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000791",
+      "Actions": [
+        {
+          "Spell": 1034298003,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.718462Z",
+  "ModifiedAt": "2026-12-10T06:54:08.718462Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

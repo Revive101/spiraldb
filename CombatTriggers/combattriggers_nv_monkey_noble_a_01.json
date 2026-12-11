@@ -1,0 +1,49 @@
+{
+  "Name": "NV_Monkey_Noble_A_01",
+  "Description": "Don Manzana: healed to full by any attack over three pips (a damage over time removed); small attacks allowed.",
+  "Cheats": [
+    {
+      "Name": "too big",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "CastsPipsAtLeast": 4,
+      "Line": "CombatMessages_00002444",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "too big: dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "CastsPipsAtLeast": 4,
+      "OnSelf": true,
+      "Line": "CombatMessages_00002444",
+      "Actions": [
+        {
+          "Spell": 749630876,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "allowed",
+      "When": "Damaged",
+      "CastsPipsBelow": 4,
+      "Times": 1,
+      "Line": "CombatMessages_00002445",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.161654Z",
+  "ModifiedAt": "2026-12-10T21:36:14.161654Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

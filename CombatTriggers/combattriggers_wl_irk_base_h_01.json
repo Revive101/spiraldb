@@ -1,0 +1,143 @@
+{
+  "Name": "WL_Irk_Base_H_01",
+  "Description": "Despair: Doom and Gloom, recast if replaced; Deathblade after its spells; Virulent Plague on itself when hit; answers self-damage, auras, charms, wards and Feints.",
+  "Cheats": [
+    {
+      "Name": "doom and gloom",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 561549695,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 561549695,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "deathblade",
+      "When": "SelfCasts",
+      "Actions": [
+        {
+          "Spell": 556969572,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hit",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 1599984203,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "self damage",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnCaster": true,
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": false,
+      "Actions": [
+        {
+          "Spell": 1768326543,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "aura on it",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1768326543,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 22564810,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Actions": [
+        {
+          "Spell": 370212829,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "203556948",
+        "453158534"
+      ],
+      "Actions": [
+        {
+          "Spell": 1221439341,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.627897Z",
+  "ModifiedAt": "2026-12-11T01:53:33.275450Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

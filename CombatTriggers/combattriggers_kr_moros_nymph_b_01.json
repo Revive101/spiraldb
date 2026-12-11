@@ -1,0 +1,122 @@
+{
+  "Name": "KR_Moros_Nymph_B_01",
+  "Description": "Tree Root: three rounds after a root falls, a surviving root brings in an elite of its school.",
+  "Cheats": [
+    {
+      "Name": "Death root falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1283323,
+        1206355
+      ],
+      "Actions": [
+        {
+          "SetFlag": "team:regrow Death"
+        }
+      ]
+    },
+    {
+      "Name": "Death elite",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "team:regrow Death",
+      "Line": "WizardBossFights_00000216",
+      "Actions": [
+        {
+          "Spawn": 1206351
+        },
+        {
+          "ClearFlag": "team:regrow Death"
+        }
+      ]
+    },
+    {
+      "Name": "Myth root falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1299020,
+        1206356
+      ],
+      "Actions": [
+        {
+          "SetFlag": "team:regrow Myth"
+        }
+      ]
+    },
+    {
+      "Name": "Myth elite",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "team:regrow Myth",
+      "Line": "WizardBossFights_00000216",
+      "Actions": [
+        {
+          "Spawn": 1206352
+        },
+        {
+          "ClearFlag": "team:regrow Myth"
+        }
+      ]
+    },
+    {
+      "Name": "Life root falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1299021,
+        1206357
+      ],
+      "Actions": [
+        {
+          "SetFlag": "team:regrow Life"
+        }
+      ]
+    },
+    {
+      "Name": "Life elite",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "team:regrow Life",
+      "Line": "WizardBossFights_00000216",
+      "Actions": [
+        {
+          "Spawn": 1206353
+        },
+        {
+          "ClearFlag": "team:regrow Life"
+        }
+      ]
+    },
+    {
+      "Name": "Balance root falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1299022,
+        1206358
+      ],
+      "Actions": [
+        {
+          "SetFlag": "team:regrow Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Balance elite",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "team:regrow Balance",
+      "Line": "WizardBossFights_00000216",
+      "Actions": [
+        {
+          "Spawn": 1206354
+        },
+        {
+          "ClearFlag": "team:regrow Balance"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.967299Z",
+  "ModifiedAt": "2026-12-08T18:07:39.967299Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

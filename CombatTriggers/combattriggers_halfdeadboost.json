@@ -1,0 +1,124 @@
+{
+  "Name": "HalfDeadBoost",
+  "Description": "Marcio: Doom and Gloom on round 1 and at globals; removes traps put on him; hurts himself when attacked under a third of his health.",
+  "Cheats": [
+    {
+      "Name": "doom and gloom",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 314648545,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "doom and gloom again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 314648545,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse the trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "desperation (1 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "HealthBelow": 0.34,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "WizardBossFights_00000044",
+      "Actions": [
+        {
+          "Spell": 1969503990,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "desperation (2 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "HealthBelow": 0.34,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "WizardBossFights_00000044",
+      "Actions": [
+        {
+          "Spell": 1969497846,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "desperation (3 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "HealthBelow": 0.34,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "WizardBossFights_00000044",
+      "Actions": [
+        {
+          "Spell": 1969499894,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "desperation (4 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "HealthBelow": 0.34,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "WizardBossFights_00000044",
+      "Actions": [
+        {
+          "Spell": 1969493750,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.499682Z",
+  "ModifiedAt": "2026-12-08T05:27:24.499682Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

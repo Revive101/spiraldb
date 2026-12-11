@@ -1,0 +1,47 @@
+{
+  "Name": "EscelatingFriendDeath",
+  "Description": "Shaka Zebu: Satyr at the start of each round while hurt and his minions stand; alone, Meteor Strike every 2 rounds.",
+  "Cheats": [
+    {
+      "Name": "nature spirit",
+      "When": "RoundStart",
+      "HealthBelow": 1.0,
+      "AlliesAtLeast": 1,
+      "Line": "WizardBossFights_00000134",
+      "Actions": [
+        {
+          "Spell": 84793363,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "where did everyone go",
+      "When": "AlliesDefeated",
+      "Line": "WizardBossFights_00000096",
+      "Actions": [
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "shaka zebu's might",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 2,
+      "FromFlag": "alone",
+      "Line": "WizardBossFights_00000135",
+      "Actions": [
+        {
+          "Spell": 1354049435,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.504755Z",
+  "ModifiedAt": "2026-12-08T16:16:20.504755Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,70 @@
+{
+  "Name": "Adv_WL_Ship_PL_A_01",
+  "Description": "Polarian Naval Fleet: a charm stripped off every wizard for a blade; a heal over time taken off them; restored until all nine marks.",
+  "Cheats": [
+    {
+      "Name": "ice freezes storm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002773",
+      "Actions": [
+        {
+          "Spell": 1063191407,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death ends life",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002775",
+      "Actions": [
+        {
+          "Spell": 102667431,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "all marks",
+      "Group": "fall",
+      "When": "Defeated",
+      "EnemyHasAtLeast": {
+        "1141112667": 1,
+        "1005257059": 1,
+        "442791098": 1,
+        "92644648": 1,
+        "1951374792": 1,
+        "92969776": 1,
+        "1201337502": 1,
+        "1201394846": 1,
+        "951815112": 1
+      },
+      "Actions": [
+        {
+          "SetFlag": "all marks"
+        }
+      ]
+    },
+    {
+      "Name": "restored",
+      "Group": "fall",
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T01:50:19.094336Z",
+  "ModifiedAt": "2026-12-11T01:50:19.094336Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

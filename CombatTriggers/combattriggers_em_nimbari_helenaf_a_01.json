@@ -1,0 +1,76 @@
+{
+  "Name": "EM_Nimbari_HelenaF_A_01",
+  "Description": "Helena: nine spells on round 1, \"For RAVEN!\".",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001262",
+      "Actions": [
+        {
+          "Spell": 109352373,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1911351883,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "for raven",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001263",
+      "Actions": [
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1188527642,
+          "Target": "Self"
+        },
+        {
+          "Spell": 284506771,
+          "Target": "Self"
+        },
+        {
+          "Spell": 855105462,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1736563462,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1226984598,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1063329014,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2007634104,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.820863Z",
+  "ModifiedAt": "2026-12-10T21:33:36.820863Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

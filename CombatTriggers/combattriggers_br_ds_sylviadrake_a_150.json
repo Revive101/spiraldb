@@ -1,0 +1,144 @@
+{
+  "Name": "BR_DS_SylviaDrake_A_150",
+  "Description": "Sylvia Drake: once, a Dark Pact for Malistaire; Sacrifice to heal (or revive) him when he is hit or falls; the DoTs put on her cleared (standard: by Malistaire; challenge: her Triage).",
+  "Cheats": [
+    {
+      "Name": "can't hold on",
+      "When": "RoundStart",
+      "From": 3,
+      "Chance": 0.25,
+      "Times": 1,
+      "Line": "CombatMessages_00002150",
+      "Actions": [
+        {
+          "Spell": 715352404,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "suffered enough",
+      "When": "AllyDamaged",
+      "OnMobs": [
+        1654465,
+        1557329,
+        1557328,
+        1557327
+      ],
+      "Line": "CombatMessages_00002148",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "suffered enough (revive 1654465)",
+      "When": "AllyDefeated",
+      "Allies": [
+        1654465
+      ],
+      "Line": "CombatMessages_00002148",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1654465
+        }
+      ]
+    },
+    {
+      "Name": "suffered enough (revive 1557329)",
+      "When": "AllyDefeated",
+      "Allies": [
+        1557329
+      ],
+      "Line": "CombatMessages_00002148",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1557329
+        }
+      ]
+    },
+    {
+      "Name": "suffered enough (revive 1557328)",
+      "When": "AllyDefeated",
+      "Allies": [
+        1557328
+      ],
+      "Line": "CombatMessages_00002148",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1557328
+        }
+      ]
+    },
+    {
+      "Name": "suffered enough (revive 1557327)",
+      "When": "AllyDefeated",
+      "Allies": [
+        1557327
+      ],
+      "Line": "CombatMessages_00002148",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1557327
+        }
+      ]
+    },
+    {
+      "Name": "bear to see my love",
+      "ForMobs": [
+        1654466
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Caster": 1654465,
+      "Line": "CombatMessages_00002149",
+      "Actions": [
+        {
+          "Spell": 180813743,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bear to see my love (challenge)",
+      "ForMobs": [
+        1557332,
+        1557331,
+        1557330
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002149",
+      "Actions": [
+        {
+          "Spell": 252308377,
+          "Target": "Self"
+        },
+        {
+          "Spell": 252308377,
+          "Target": "RandomAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:23:56.805273Z",
+  "ModifiedAt": "2026-12-08T05:01:16.233501Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

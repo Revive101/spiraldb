@@ -1,0 +1,104 @@
+{
+  "Name": "EM_Elephant_Belloq_B_01",
+  "Description": "Dream Belloq: a Belloq Image on round 1; a Ra on himself (by the wizards' number) for each image that falls.",
+  "Cheats": [
+    {
+      "Name": "one is not enough",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001249",
+      "Actions": [
+        {
+          "Spell": 432474376,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000921",
+      "Actions": [
+        {
+          "Spell": 1893394787,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 432474376,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "another",
+      "When": "RoundStart",
+      "Every": 8,
+      "TeamFull": false,
+      "Actions": [
+        {
+          "Spell": 432474376,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "oh no: 1",
+      "When": "AllyDefeated",
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001250",
+      "Actions": [
+        {
+          "Spell": 1539234411,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "oh no: 2",
+      "When": "AllyDefeated",
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001250",
+      "Actions": [
+        {
+          "Spell": 388306588,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "oh no: 3",
+      "When": "AllyDefeated",
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001250",
+      "Actions": [
+        {
+          "Spell": 1893394787,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "oh no: 4",
+      "When": "AllyDefeated",
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001250",
+      "Actions": [
+        {
+          "Spell": 1893394787,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.812508Z",
+  "ModifiedAt": "2026-12-10T22:17:24.586100Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

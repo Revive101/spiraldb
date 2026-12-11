@@ -1,0 +1,77 @@
+{
+  "Name": "MR_WolfGryphon_Warrior_A_Boss_01",
+  "Description": "Vigilant Adapa: Power Play (no shadow pips) on round 1, recast for any global.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000994",
+      "Actions": [
+        {
+          "Spell": 1688778738,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "light subverts shadow",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001536",
+      "Actions": [
+        {
+          "Spell": 281519096,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "light persists",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "Spells_00001560",
+      "Actions": [
+        {
+          "Spell": 281519096,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "take your shadow",
+      "When": "RoundStart",
+      "EnemyShadowPipsAtLeast": 1,
+      "Line": "Spells_00001538",
+      "Actions": [
+        {
+          "Spell": 2144612034,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "turn it to light",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 1,
+      "Line": "Spells_00001561",
+      "Actions": [
+        {
+          "Spell": 732886413,
+          "Target": "Self"
+        },
+        {
+          "ShadowPips": -1
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.163540Z",
+  "ModifiedAt": "2026-12-10T22:01:15.830697Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

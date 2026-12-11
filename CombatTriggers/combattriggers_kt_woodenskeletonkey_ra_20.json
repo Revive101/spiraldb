@@ -1,0 +1,74 @@
+{
+  "Name": "KT_WoodenSkeletonKey_Ra_20",
+  "Description": "Ra (Wooden Key): Balance of Power on round 1, recast when replaced; now and then his turn goes to a mass Precision or Black Mantle; Amplify and Fortify for everyone by turns at the end of every fourth round.",
+  "Cheats": [
+    {
+      "Name": "accelerate this contest",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000854",
+      "Actions": [
+        {
+          "Spell": 84457148,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my rules",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00000855",
+      "Actions": [
+        {
+          "Spell": 84457148,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "a fickle thing",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000857",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 934137256,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1994789294,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "balance things out",
+      "When": "RoundEnd",
+      "Every": 4,
+      "Line": "CombatMessages_00000856",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 385923945,
+          "Target": "Self"
+        },
+        {
+          "Spell": 386708272,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:02:39.754761Z",
+  "ModifiedAt": "2026-12-08T01:07:55.314387Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

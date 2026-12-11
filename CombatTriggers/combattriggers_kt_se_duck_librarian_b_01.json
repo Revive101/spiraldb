@@ -1,0 +1,72 @@
+{
+  "Name": "KT_SE_Duck_Librarian_B_01",
+  "Description": "Old Quack: Enfeeble for a universal, multi-school or other school's blade; on every wizard for a blade on all of them.",
+  "Cheats": [
+    {
+      "Name": "not the real you: all",
+      "Group": "quack",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003395",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "not the real you: universal",
+      "Group": "quack",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "Line": "CombatMessages_00003395",
+      "Actions": [
+        {
+          "Spell": 428513539,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "not the real you: several blades",
+      "Group": "quack",
+      "When": "EnemyCasts",
+      "CastsCount": {
+        "Blade": 3
+      },
+      "Line": "CombatMessages_00003395",
+      "Actions": [
+        {
+          "Spell": 428513539,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "not the real you: another school",
+      "Group": "quack",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "CastsOwnSchool": false,
+      "Line": "CombatMessages_00003395",
+      "Actions": [
+        {
+          "Spell": 428513539,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.108767Z",
+  "ModifiedAt": "2026-12-11T16:02:12.153073Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

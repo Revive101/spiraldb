@@ -1,0 +1,23 @@
+{
+  "Name": "PL-StormDef-01",
+  "Description": "Iron Paw: every second round, Tower Shield on itself or an ally under half health.",
+  "Cheats": [
+    {
+      "Name": "shield the wounded",
+      "When": "RoundStart",
+      "Every": 2,
+      "AllyHealthBelow": 0.5,
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "WeakestAlly",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.722681Z",
+  "ModifiedAt": "2026-12-10T06:54:08.722681Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

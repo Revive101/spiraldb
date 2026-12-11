@@ -1,0 +1,190 @@
+{
+  "Name": "Epic_WC_FairyQueen_100",
+  "Description": "Fairy Queen (rank 14): summons two fairies, and two more four rounds after one falls; may Enfeeble whoever gets a charm or casts a global; swaps traps when Feinted; avenges Rattlebones.",
+  "Cheats": [
+    {
+      "Name": "protect your queen",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001415",
+      "Pick": 2,
+      "Actions": [
+        {
+          "Spawn": 1360185
+        },
+        {
+          "Spawn": 1360184
+        },
+        {
+          "Spawn": 1360186
+        },
+        {
+          "Spawn": 1360187
+        },
+        {
+          "Spawn": 1360188
+        },
+        {
+          "Spawn": 1360189
+        },
+        {
+          "Spawn": 1360190
+        }
+      ]
+    },
+    {
+      "Name": "a fairy fell",
+      "When": "AllyDefeated",
+      "Allies": [
+        1360185,
+        1360184,
+        1360186,
+        1360187,
+        1360188,
+        1360189,
+        1360190
+      ],
+      "Actions": [
+        {
+          "SetFlag": "fairy fell"
+        }
+      ]
+    },
+    {
+      "Name": "protect your queen: one more",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "fairy fell",
+      "WithoutAllies": [
+        1340311
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spawn": 1360185
+        },
+        {
+          "Spawn": 1360184
+        },
+        {
+          "Spawn": 1360186
+        },
+        {
+          "Spawn": 1360187
+        },
+        {
+          "Spawn": 1360188
+        },
+        {
+          "Spawn": 1360189
+        },
+        {
+          "Spawn": 1360190
+        }
+      ]
+    },
+    {
+      "Name": "protect your queen again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "fairy fell",
+      "Line": "Spells_00001415",
+      "Pick": 2,
+      "Actions": [
+        {
+          "Spawn": 1360185
+        },
+        {
+          "Spawn": 1360184
+        },
+        {
+          "Spawn": 1360186
+        },
+        {
+          "Spawn": 1360187
+        },
+        {
+          "Spawn": 1360188
+        },
+        {
+          "Spawn": 1360189
+        },
+        {
+          "Spawn": 1360190
+        },
+        {
+          "ClearFlag": "fairy fell"
+        }
+      ]
+    },
+    {
+      "Name": "never as charming",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Global"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000677",
+      "Actions": [
+        {
+          "Spell": 584503694,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "why don't we trade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "90582419",
+        "92933523",
+        "358518163"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000674",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "rattlebones will be avenged",
+      "When": "EnemyJoins",
+      "From": 3,
+      "WithoutAllies": [
+        1340311
+      ],
+      "Line": "CombatMessages_00000683",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "we fight as a team",
+      "When": "RoundStart",
+      "Every": 3,
+      "AllyHealthBelow": 0.5,
+      "Line": "CombatMessages_00000684",
+      "Actions": [
+        {
+          "Spell": 844126652,
+          "Target": "Ally",
+          "Ally": 1340311
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:05:34.412259Z",
+  "ModifiedAt": "2026-12-07T23:43:34.795237Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

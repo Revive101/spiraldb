@@ -1,0 +1,35 @@
+{
+  "Name": "Sudri",
+  "Description": "Sudri: when tagged, strikes at spells aimed at another brother, while Nordri stands.",
+  "Cheats": [
+    {
+      "Name": "wrong brother",
+      "When": "EnemyCasts",
+      "OnSelf": false,
+      "OnMobs": [
+        346699,
+        346696,
+        346697,
+        346698
+      ],
+      "SingleTarget": true,
+      "WithAllies": [
+        346699
+      ],
+      "HasEffects": [
+        "343900124"
+      ],
+      "Line": "WizardBossFights_00000079",
+      "Actions": [
+        {
+          "Spell": 1266562322,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.197809Z",
+  "ModifiedAt": "2026-12-08T04:48:42.197809Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

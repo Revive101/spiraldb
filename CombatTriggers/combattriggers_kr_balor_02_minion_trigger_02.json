@@ -1,0 +1,26 @@
+{
+  "Name": "KR_Balor_02_Minion_Trigger_02",
+  "Description": "Ashen Man Eater: a Stormblade on Balor at the end of every second and fourth round.",
+  "Cheats": [
+    {
+      "Name": "stormblade",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        2,
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 1476895539,
+          "Target": "Ally",
+          "Ally": 1283325
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.959053Z",
+  "ModifiedAt": "2026-12-08T18:07:39.959053Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

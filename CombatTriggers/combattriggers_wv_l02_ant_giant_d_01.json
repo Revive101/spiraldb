@@ -1,0 +1,162 @@
+{
+  "Name": "WV_L02_Ant_Giant_D_01",
+  "Description": "Termonarch: Keeper of the Flame and myth traps each round until Centaur (given after it revives) or a jinx-clearing spell; revives until then.",
+  "Cheats": [
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847597,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847581,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 3",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847565,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847549,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847533,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 6",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003470",
+      "Actions": [
+        {
+          "Spell": 1632847517,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        99
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003471",
+      "Actions": [
+        {
+          "Spell": 2040521382,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003471",
+      "Actions": [
+        {
+          "Spell": 2040521382,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "113852118"
+      ],
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 26014286,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.527318Z",
+  "ModifiedAt": "2026-12-10T21:50:00.527318Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

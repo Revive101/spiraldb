@@ -1,0 +1,120 @@
+{
+  "Name": "SKB_MS_PigMinion_A_100_V2",
+  "Description": "Bladeless Ronin (tiers 1 to 3): by circle, Unbalance, Elemental Defuse or Spirit Defuse on a wizard who hits their side with that school.",
+  "Cheats": [
+    {
+      "Name": "stay centered",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Positions": [
+        0
+      ],
+      "Line": "CombatMessages_00000638",
+      "Actions": [
+        {
+          "Spell": 115459838,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "stay centered (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Positions": [
+        0
+      ],
+      "Line": "CombatMessages_00000638",
+      "Actions": [
+        {
+          "Spell": 115459838,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "guard the elements",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire",
+        "Ice",
+        "Storm"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 630853674,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "guard the elements (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Fire",
+        "Ice",
+        "Storm"
+      ],
+      "Positions": [
+        1
+      ],
+      "Line": "CombatMessages_00000639",
+      "Actions": [
+        {
+          "Spell": 630853674,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "spirits guard us",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life",
+        "Death",
+        "Myth"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 731600361,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "spirits guard us (an ally hit)",
+      "When": "AllyDamaged",
+      "HitSchools": [
+        "Life",
+        "Death",
+        "Myth"
+      ],
+      "Positions": [
+        2
+      ],
+      "Line": "CombatMessages_00000640",
+      "Actions": [
+        {
+          "Spell": 731600361,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.239219Z",
+  "ModifiedAt": "2026-12-11T16:02:12.252118Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,39 @@
+{
+  "Name": "Adv_AQ-Siren-Teles",
+  "Description": "Teles (challenge): Brimstone Revenant on whoever traps her; Helephant on whoever gets a shield.",
+  "Cheats": [
+    {
+      "Name": "fire burns myth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002769",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cannot shelter",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003793",
+      "Actions": [
+        {
+          "Spell": 719065368,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.018112Z",
+  "ModifiedAt": "2026-12-08T19:28:04.018112Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

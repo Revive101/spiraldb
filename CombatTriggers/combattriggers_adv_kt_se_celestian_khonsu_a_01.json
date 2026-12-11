@@ -1,0 +1,580 @@
+{
+  "Name": "Adv_KT_SE_Celestian_Khonsu_A_01",
+  "Description": "Khonsu (advanced): cute forms for the wizards; hit by their strong cards once per wizard, he frees them and turns into Hunhau, Malus, a Personal Daemon or The Devourer.",
+  "Cheats": [
+    {
+      "Name": "pips taken",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003407",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_016.ogg",
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 0",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 664857391,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 759722905,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 786685283,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 664857391,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 759722905,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 786685283,
+          "Target": "EnemyAt",
+          "Position": 1
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 2",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 664857391,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 759722905,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 786685283,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 3",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 664857391,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 759722905,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 786685283,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "freed: hit 1",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "WizardsAtMost": 1,
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 400037182,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "freed: hit 2",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "WizardsAtMost": 2,
+      "Flags": [
+        "h1"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 400037182,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "freed: hit 3",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "WizardsAtMost": 3,
+      "Flags": [
+        "h2"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 400037182,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "freed: hit 4",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "Flags": [
+        "h3"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 400037182,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 1",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "NotFlags": [
+        "done",
+        "h1"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 664857391,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 759722905,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 786685283,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h1"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 2",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "Flags": [
+        "h1"
+      ],
+      "NotFlags": [
+        "done",
+        "h2"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 664857391,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 759722905,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 786685283,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h2"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 3",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "Flags": [
+        "h2"
+      ],
+      "NotFlags": [
+        "done",
+        "h3"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 420544395,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 664857391,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1032769769,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1201960899,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1019079671,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 759722905,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 786685283,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h3"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: pips",
+      "When": "Damaged",
+      "Casts": [
+        "1658364639",
+        "1591224746",
+        "1228157695",
+        "1322825911",
+        "1255711647",
+        "1791656425",
+        "903031611"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 568155935,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "form: Hunhau",
+      "Group": "form",
+      "When": "Damaged",
+      "Flag": "done",
+      "NotFlag": "transformed",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003413",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_022.ogg",
+      "Actions": [
+        {
+          "Spell": 110699891,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "transformed"
+        }
+      ]
+    },
+    {
+      "Name": "form: Malus",
+      "Group": "form",
+      "When": "Damaged",
+      "Flag": "done",
+      "NotFlag": "transformed",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00003416",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_025.ogg",
+      "Actions": [
+        {
+          "Spell": 1393264586,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "transformed"
+        }
+      ]
+    },
+    {
+      "Name": "form: Personal Daemon",
+      "Group": "form",
+      "When": "Damaged",
+      "Flag": "done",
+      "NotFlag": "transformed",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003414",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_023.ogg",
+      "Actions": [
+        {
+          "Spell": 334316740,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "transformed"
+        }
+      ]
+    },
+    {
+      "Name": "form: The Devourer",
+      "Group": "form",
+      "When": "Damaged",
+      "Flag": "done",
+      "NotFlag": "transformed",
+      "Line": "CombatMessages_00003415",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_024.ogg",
+      "Actions": [
+        {
+          "Spell": 997408746,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "transformed"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.094504Z",
+  "ModifiedAt": "2026-12-10T20:41:50.094504Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

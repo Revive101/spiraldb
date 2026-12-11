@@ -1,0 +1,485 @@
+{
+  "Name": "GR_PL_Daemon_Personal_A_01",
+  "Description": "Personal Daemon: three cloaked traps of one school on rounds 2-4, then a strike of that school at the end of round 5.",
+  "Cheats": [
+    {
+      "Name": "ice: curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00002772",
+      "Actions": [
+        {
+          "Spell": 1252552837,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ice: charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002773",
+      "Actions": [
+        {
+          "Spell": 1252552901,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap fire",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.143,
+      "Actions": [
+        {
+          "Spell": 1708075774,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "fire"
+        }
+      ]
+    },
+    {
+      "Name": "trap ice",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.167,
+      "Actions": [
+        {
+          "Spell": 535119228,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "ice"
+        }
+      ]
+    },
+    {
+      "Name": "trap storm",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.2,
+      "Actions": [
+        {
+          "Spell": 366818725,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "storm"
+        }
+      ]
+    },
+    {
+      "Name": "trap myth",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 615459373,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "myth"
+        }
+      ]
+    },
+    {
+      "Name": "trap life",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.333,
+      "Actions": [
+        {
+          "Spell": 1687104244,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "life"
+        }
+      ]
+    },
+    {
+      "Name": "trap death",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1396522946,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "trap balance",
+      "Group": "trap",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 578428866,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "balance"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 fire",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "fire",
+      "Actions": [
+        {
+          "Spell": 1707682558,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 ice",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "ice",
+      "Actions": [
+        {
+          "Spell": 535131516,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 storm",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "storm",
+      "Actions": [
+        {
+          "Spell": 354235813,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 myth",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "myth",
+      "Actions": [
+        {
+          "Spell": 615066157,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 life",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "life",
+      "Actions": [
+        {
+          "Spell": 1686711028,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 death",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "death",
+      "Actions": [
+        {
+          "Spell": 1409105858,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 2 balance",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Flag": "balance",
+      "Actions": [
+        {
+          "Spell": 578428867,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 fire",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "fire",
+      "Actions": [
+        {
+          "Spell": 1707813630,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 ice",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "ice",
+      "Actions": [
+        {
+          "Spell": 535127420,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 storm",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "storm",
+      "Actions": [
+        {
+          "Spell": 358430117,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 myth",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "myth",
+      "Actions": [
+        {
+          "Spell": 615197229,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 life",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "life",
+      "Actions": [
+        {
+          "Spell": 1686842100,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 death",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "death",
+      "Actions": [
+        {
+          "Spell": 1404911554,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap 3 balance",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Flag": "balance",
+      "Actions": [
+        {
+          "Spell": 578428868,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "execute fire",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "fire",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 1640582985,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "fire"
+        }
+      ]
+    },
+    {
+      "Name": "execute ice",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "ice",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 1950899557,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "ice"
+        }
+      ]
+    },
+    {
+      "Name": "execute storm",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "storm",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 725961211,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "storm"
+        }
+      ]
+    },
+    {
+      "Name": "execute myth",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "myth",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 1474406736,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "myth"
+        }
+      ]
+    },
+    {
+      "Name": "execute life",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "life",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 91915861,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "life"
+        }
+      ]
+    },
+    {
+      "Name": "execute death",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "death",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 2030986978,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "execute balance",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Flag": "balance",
+      "Line": "CombatMessages_00003264",
+      "Actions": [
+        {
+          "Spell": 1466566319,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "balance"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.677637Z",
+  "ModifiedAt": "2026-12-10T21:48:46.677637Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

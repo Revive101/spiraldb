@@ -1,0 +1,65 @@
+{
+  "Name": "HG_RPG_Lich_Boss_A_01",
+  "Description": "King Avernus: Gut Punch of Paralysis every second round's end: a critical success, a success, a failure or a critical failure.",
+  "Cheats": [
+    {
+      "Name": "critical success",
+      "Group": "gut punch",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003558",
+      "Actions": [
+        {
+          "Spell": 462313666,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "success",
+      "Group": "gut punch",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Chance": 0.333,
+      "Line": "CombatMessages_00003557",
+      "Actions": [
+        {
+          "Spell": 1685169981,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fails",
+      "Group": "gut punch",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003556",
+      "Actions": [
+        {
+          "Spell": 462313667,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "critical fail",
+      "Group": "gut punch",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00003555",
+      "Actions": [
+        {
+          "Spell": 1685169980,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.295909Z",
+  "ModifiedAt": "2026-12-10T21:47:42.295909Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

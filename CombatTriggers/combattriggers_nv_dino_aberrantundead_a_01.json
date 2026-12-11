@@ -1,0 +1,96 @@
+{
+  "Name": "NV_Dino_AberrantUndead_A_01",
+  "Description": "Dasein Duelist: Hammer of Thor for a trap on him; two extra lives (50%, then 25%), each with an attack and a forced pass.",
+  "Cheats": [
+    {
+      "Name": "hammer time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002411",
+      "Actions": [
+        {
+          "Spell": 1513759780,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "extra lives",
+      "When": "Defeated",
+      "NotFlag": "life 1",
+      "Line": "CombatMessages_00002412",
+      "Actions": [
+        {
+          "Spell": 838600055,
+          "Target": "Self"
+        },
+        {
+          "Spell": 729953007,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "life 1"
+        }
+      ]
+    },
+    {
+      "Name": "game over",
+      "When": "Defeated",
+      "Flag": "life 1",
+      "NotFlag": "life 2",
+      "Line": "CombatMessages_00002413",
+      "Actions": [
+        {
+          "Spell": 1891597766,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1038559747,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "life 2"
+        }
+      ]
+    },
+    {
+      "Name": "end force pass",
+      "When": "RoundEnd",
+      "Flag": "life 1",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "end force pass 2",
+      "When": "RoundEnd",
+      "Flag": "life 2",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.157540Z",
+  "ModifiedAt": "2026-12-10T21:36:14.157540Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

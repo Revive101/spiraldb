@@ -1,0 +1,108 @@
+{
+  "Name": "PL-GoldSkeletonKey-OmenStribog-110",
+  "Description": "Omen Stribog: an enchanted Mana Burn on a late wizard; a Feint on his side removed (Mass Feint: its caster's own trap); 20% of health off a wizard who casts a shadow creature; once he is the last, an aura of +10% damage, stronger each time it is put back.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "not so easily fooled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000865",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "not so easily fooled (mass feint)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000865",
+      "Actions": [
+        {
+          "Spell": 399299614,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "darkened by shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "858133588",
+        "958516245",
+        "581480515",
+        "283926879",
+        "290224875",
+        "482527375",
+        "798379354"
+      ],
+      "Line": "CombatMessages_00000866",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "last one standing",
+      "When": "RoundStart",
+      "AlliesAtMost": 0,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1149410832,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149404688,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149406736,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149416976,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149419024,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.714121Z",
+  "ModifiedAt": "2026-12-10T06:54:08.714121Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

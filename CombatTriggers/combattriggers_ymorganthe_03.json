@@ -1,0 +1,24 @@
+{
+  "Name": "YMorganthe_03",
+  "Description": "Spider Adept: a 0-pip Time of Legend in round 2.",
+  "Cheats": [
+    {
+      "Name": "no defense",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "WizardBossFights_00000228",
+      "Actions": [
+        {
+          "Spell": 196237657,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.970863Z",
+  "ModifiedAt": "2026-12-08T18:07:39.970863Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

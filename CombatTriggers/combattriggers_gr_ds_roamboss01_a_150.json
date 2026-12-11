@@ -1,0 +1,36 @@
+{
+  "Name": "GR_DS_RoamBoss01_A_150",
+  "Description": "Millispeeder: three school dispels on every wizard on round 1 and every third round.",
+  "Cheats": [
+    {
+      "Name": "useless",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002272",
+      "Actions": [
+        {
+          "Spell": 1988931132,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no escape",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002273",
+      "Actions": [
+        {
+          "Spell": 1988931132,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.674661Z",
+  "ModifiedAt": "2026-12-10T21:48:46.674661Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

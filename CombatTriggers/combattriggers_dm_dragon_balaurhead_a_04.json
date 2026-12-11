@@ -1,0 +1,99 @@
+{
+  "Name": "DM_Dragon_BalaurHead_A_04",
+  "Description": "Balaur (Ice/Storm): Mana Burn and Balefrost when it wakes; Empower at each round's end while awake.",
+  "Cheats": [
+    {
+      "Name": "release",
+      "When": "RoundStart",
+      "Flag": "team:forced",
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "team:forced"
+        }
+      ]
+    },
+    {
+      "Name": "feint removed",
+      "When": "RoundStart",
+      "HasEffects": [
+        "90582150",
+        "203556948"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00004093",
+      "Actions": [
+        {
+          "Spell": 1629439762,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "winter",
+      "When": "AllyDefeated",
+      "Allies": [
+        1705045,
+        1705294
+      ],
+      "Line": "CombatMessages_00004097",
+      "Actions": [
+        {
+          "Spell": 1171313261,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 297040356,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "awake"
+        }
+      ]
+    },
+    {
+      "Name": "towering",
+      "When": "RoundEnd",
+      "Flag": "awake",
+      "Line": "CombatMessages_00004104",
+      "Actions": [
+        {
+          "Spell": 2017696128,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "emperor",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "awake",
+      "Line": "CombatMessages_00004099",
+      "Actions": [
+        {
+          "Spell": 593456030,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.395953Z",
+  "ModifiedAt": "2026-12-11T02:05:33.263815Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,49 @@
+{
+  "Name": "PL-Ivan-Boss",
+  "Description": "Ivan: summons three Pit Fiends on round 1; a Fireblade on himself every fourth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "pit fiends",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1625429424,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "fireblade",
+      "When": "RoundStart",
+      "Every": 4,
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second fireblade",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 5,
+      "Actions": [
+        {
+          "Spell": 850164170,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.715103Z",
+  "ModifiedAt": "2026-12-10T06:54:08.715103Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

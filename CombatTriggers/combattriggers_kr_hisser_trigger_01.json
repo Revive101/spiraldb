@@ -1,0 +1,36 @@
+{
+  "Name": "KR_Hisser_Trigger_01",
+  "Description": "Hisser: a Tempest by his pips at the end of a round he took no damage in; Shift at a wizard who casts a DoT.",
+  "Cheats": [
+    {
+      "Name": "came here to hurt me",
+      "When": "RoundEnd",
+      "UndamagedThisRound": true,
+      "Line": "WizardBossFights_00000113",
+      "Actions": [
+        {
+          "Spell": 1250470070,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "oh no you don't",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "WizardBossFights_00000209",
+      "Actions": [
+        {
+          "Spell": 90320179,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.962795Z",
+  "ModifiedAt": "2026-12-08T18:07:39.962795Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

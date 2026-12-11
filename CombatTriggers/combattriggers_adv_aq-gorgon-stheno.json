@@ -1,0 +1,42 @@
+{
+  "Name": "Adv_AQ-Gorgon-Stheno",
+  "Description": "Stheno (challenge): Ice Elemental on whoever gets a helpful charm or aura; a Tower Shield when a harmful aura reaches her.",
+  "Cheats": [
+    {
+      "Name": "winter withstands",
+      "Group": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003804",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "winter always wins",
+      "Group": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003803",
+      "Actions": [
+        {
+          "Spell": 998808372,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.014895Z",
+  "ModifiedAt": "2026-12-08T19:28:04.014895Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

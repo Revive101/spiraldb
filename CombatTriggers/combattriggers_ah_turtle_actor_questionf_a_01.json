@@ -1,0 +1,30 @@
+{
+  "Name": "AH_Turtle_Actor_QuestionF_A_01",
+  "Description": "Mock Something: banishes the first wizard and restores them.",
+  "Cheats": [
+    {
+      "Name": "extinct",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004544",
+      "Actions": [
+        {
+          "Spell": 343003124,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 557816223,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.695946Z",
+  "ModifiedAt": "2026-12-10T21:45:23.695946Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

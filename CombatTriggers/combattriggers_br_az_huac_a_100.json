@@ -1,0 +1,48 @@
+{
+  "Name": "BR_AZ_Huac_A_100",
+  "Description": "Huac Cries Blood: Helephant at the weakest wizard when a wizard shields; a 100% Meteor Strike after felling a wizard; back to full health if felled with another boss.",
+  "Cheats": [
+    {
+      "Name": "old day die",
+      "When": "EnemyDefeated",
+      "BySelf": true,
+      "Line": "CombatMessages_00003299",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "together we return",
+      "When": "Defeated",
+      "SideFallenAtLeast": 2,
+      "Line": "CombatMessages_00003330",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no defense",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003300",
+      "Actions": [
+        {
+          "Spell": 488303499,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.160839Z",
+  "ModifiedAt": "2026-12-08T17:05:30.160839Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

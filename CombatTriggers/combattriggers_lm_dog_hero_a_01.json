@@ -1,0 +1,55 @@
+{
+  "Name": "LM_Dog_Hero_A_01",
+  "Description": "Dog Tracy: Insane Bolt (1,500) on a late wizard; at times Healing Current or Mega Soothe on an ally.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001881",
+      "Actions": [
+        {
+          "Spell": 1378434197,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "day job",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001884",
+      "Actions": [
+        {
+          "Spell": 1820530603,
+          "Target": "WeakestAlly"
+        }
+      ]
+    },
+    {
+      "Name": "witness protection",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001885",
+      "Actions": [
+        {
+          "Spell": 1508184097,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "prime suspect",
+      "When": "SelfCasts",
+      "Casts": [
+        "1558964900"
+      ],
+      "Line": "CombatMessages_00001883",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.277441Z",
+  "ModifiedAt": "2026-12-10T21:35:06.277441Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

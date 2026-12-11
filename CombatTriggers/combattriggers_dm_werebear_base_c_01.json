@@ -1,0 +1,63 @@
+{
+  "Name": "DM_Werebear_Base_C_01",
+  "Description": "Happy Bear: Legion Shield for a ward, jinx, prism or stun block, Bladestorm for a charm, Pigsie for a heal.",
+  "Cheats": [
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Ward",
+        "Prism",
+        "Stun Block"
+      ],
+      "Line": "CombatMessages_00003997",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003997",
+      "Actions": [
+        {
+          "Spell": 1527056215,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00003997",
+      "Actions": [
+        {
+          "Spell": 2013330078,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "scare-stare",
+      "When": "SelfCasts",
+      "Casts": [
+        "2064575290"
+      ],
+      "Line": "CombatMessages_00003998",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.414565Z",
+  "ModifiedAt": "2026-12-11T05:23:56.656154Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

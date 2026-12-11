@@ -1,0 +1,120 @@
+{
+  "Name": "NV_Chicken_Miner_A_01",
+  "Description": "Quake Charmer: Earthquake every third round; each of his spells followed by another.",
+  "Cheats": [
+    {
+      "Name": "earthquake",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00002417",
+      "Actions": [
+        {
+          "Spell": 425481960,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1800861129",
+      "When": "SelfCasts",
+      "Casts": [
+        "1800861129"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 1415711490,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1272123051",
+      "When": "SelfCasts",
+      "Casts": [
+        "1272123051"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 729953007,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1811690256",
+      "When": "SelfCasts",
+      "Casts": [
+        "1811690256"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 488303115,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1862621819",
+      "When": "SelfCasts",
+      "Casts": [
+        "1862621819"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 921541606,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 2028234611",
+      "When": "SelfCasts",
+      "Casts": [
+        "2028234611"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 1401700123,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1201165292",
+      "When": "SelfCasts",
+      "Casts": [
+        "1201165292"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 2112039114,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 586403255",
+      "When": "SelfCasts",
+      "Casts": [
+        "586403255"
+      ],
+      "Line": "CombatMessages_00002415",
+      "Actions": [
+        {
+          "Spell": 442662703,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.156941Z",
+  "ModifiedAt": "2026-12-10T21:36:14.156941Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

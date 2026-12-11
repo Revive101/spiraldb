@@ -1,0 +1,67 @@
+{
+  "Name": "AQ-Squid-Boss-A",
+  "Description": "Sand Squid Tentacle A: small tentacles defeated come back two rounds later (one in a fallen large tentacle's place); Aftershock when a wizard heals.",
+  "Cheats": [
+    {
+      "Name": "tentacle down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1205013,
+        1205014
+      ],
+      "Actions": [
+        {
+          "SetFlag": "tentacle down"
+        }
+      ]
+    },
+    {
+      "Name": "my tendrils are endless: in the fallen one's place",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "tentacle down",
+      "WithoutAllies": [
+        844076
+      ],
+      "AlliesAtLeast": 1,
+      "Actions": [
+        {
+          "Spawn": 1205014
+        }
+      ]
+    },
+    {
+      "Name": "my tendrils are endless",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "tentacle down",
+      "AlliesAtLeast": 1,
+      "Line": "WizardBossFights_00000187",
+      "Actions": [
+        {
+          "Spawn": 1205013
+        },
+        {
+          "ClearFlag": "tentacle down"
+        }
+      ]
+    },
+    {
+      "Name": "aftershock",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 759235403,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.086712Z",
+  "ModifiedAt": "2026-12-08T00:37:15.861439Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

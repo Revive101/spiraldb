@@ -1,0 +1,35 @@
+{
+  "Name": "Austri",
+  "Description": "Austri: when tagged, strikes at spells aimed at another brother, while Nordri stands.",
+  "Cheats": [
+    {
+      "Name": "wrong brother",
+      "When": "EnemyCasts",
+      "OnSelf": false,
+      "OnMobs": [
+        346699,
+        346696,
+        346697,
+        346698
+      ],
+      "SingleTarget": true,
+      "WithAllies": [
+        346699
+      ],
+      "HasEffects": [
+        "343900124"
+      ],
+      "Line": "WizardBossFights_00000079",
+      "Actions": [
+        {
+          "Spell": 72464277,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.194474Z",
+  "ModifiedAt": "2026-12-08T04:48:42.194474Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

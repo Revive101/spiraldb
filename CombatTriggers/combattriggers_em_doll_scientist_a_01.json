@@ -1,0 +1,160 @@
+{
+  "Name": "EM_Doll_Scientist_A_01",
+  "Description": "Doctor Demented: a Fortify by the number of wizards, renewed when one joins; Frenzy and Supernova once her Fears are gone.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001276",
+      "Actions": [
+        {
+          "Spell": 435741089,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fears protect: 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001277",
+      "Actions": [
+        {
+          "Spell": 1058845488,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fears protect: 2",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001277",
+      "Actions": [
+        {
+          "Spell": 1059369776,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fears protect: 3",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001277",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fears protect: 4",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001277",
+      "Actions": [
+        {
+          "Spell": 1040233263,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fear remains: 1",
+      "When": "EnemyJoins",
+      "From": 2,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001278",
+      "Actions": [
+        {
+          "Spell": 1058845488,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fear remains: 2",
+      "When": "EnemyJoins",
+      "From": 2,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001278",
+      "Actions": [
+        {
+          "Spell": 1059369776,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fear remains: 3",
+      "When": "EnemyJoins",
+      "From": 2,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001278",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fear remains: 4",
+      "When": "EnemyJoins",
+      "From": 2,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001278",
+      "Actions": [
+        {
+          "Spell": 1040233263,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "overcome",
+      "When": "RoundStart",
+      "From": 2,
+      "AlliesAtMost": 0,
+      "Times": 1,
+      "Line": "CombatMessages_00001280",
+      "Actions": [
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1493403952,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.811138Z",
+  "ModifiedAt": "2026-12-10T21:33:36.811138Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

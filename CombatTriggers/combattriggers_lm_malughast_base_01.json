@@ -1,0 +1,66 @@
+{
+  "Name": "LM_Malughast_Base_01",
+  "Description": "The Malughast: three Malughast's Feints to every wizard; a double Cleanse Ward for a Feint; his Feint makes him sacrifice his thralls.",
+  "Cheats": [
+    {
+      "Name": "roar",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001988",
+      "Actions": [
+        {
+          "Spell": 196895132,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001988",
+      "Actions": [
+        {
+          "Spell": 506789355,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "Line": "CombatMessages_00001989",
+      "Actions": [
+        {
+          "Spell": 1018758999,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "malughast's feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1597323565"
+      ],
+      "Line": "CombatMessages_00001990",
+      "Actions": [
+        {
+          "Spell": 1781924367,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.282013Z",
+  "ModifiedAt": "2026-12-10T21:35:06.282013Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

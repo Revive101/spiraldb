@@ -1,0 +1,105 @@
+{
+  "Name": "DM_Human_LabAssistant_A_02",
+  "Description": "Stokes: a random minion at the start of every odd round while his side has room.",
+  "Cheats": [
+    {
+      "Name": "minion 1007046033",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Chance": 0.167,
+      "Line": "CombatMessages_00003949",
+      "Actions": [
+        {
+          "Spell": 1007046033,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minion 1986691505",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Chance": 0.2,
+      "Line": "CombatMessages_00003950",
+      "Actions": [
+        {
+          "Spell": 1986691505,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minion 2019998332",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003952",
+      "Actions": [
+        {
+          "Spell": 2019998332,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minion 443223290",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Chance": 0.333,
+      "Line": "CombatMessages_00003951",
+      "Actions": [
+        {
+          "Spell": 443223290,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minion 94923159",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003948",
+      "Actions": [
+        {
+          "Spell": 94923159,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minion 462544299",
+      "Group": "summon",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "TeamFull": false,
+      "Line": "CombatMessages_00003947",
+      "Actions": [
+        {
+          "Spell": 462544299,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.399833Z",
+  "ModifiedAt": "2026-12-10T21:41:37.399833Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

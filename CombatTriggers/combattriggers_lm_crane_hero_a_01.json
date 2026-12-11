@@ -1,0 +1,240 @@
+{
+  "Name": "LM_Crane_Hero_A_01",
+  "Description": "Solomon Crane: weakening auras on the wizards and stronger Fortifies on himself on a long cycle; converts shields and traps to half universal ones; Detonate for a shield and a damage over time.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001845",
+      "Actions": [
+        {
+          "Spell": 1697434154,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "curses: round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001846",
+      "Actions": [
+        {
+          "Spell": 939262098,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curses: round 12",
+      "When": "RoundStart",
+      "Rounds": [
+        12
+      ],
+      "Line": "CombatMessages_00001846",
+      "Actions": [
+        {
+          "Spell": 939263634,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curses: round 23",
+      "When": "RoundStart",
+      "Rounds": [
+        23
+      ],
+      "Line": "CombatMessages_00001846",
+      "Actions": [
+        {
+          "Spell": 939263122,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curses: round 34",
+      "When": "RoundStart",
+      "Rounds": [
+        34
+      ],
+      "Line": "CombatMessages_00001846",
+      "Actions": [
+        {
+          "Spell": 939264658,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curses: round 45",
+      "When": "RoundStart",
+      "Rounds": [
+        45
+      ],
+      "Line": "CombatMessages_00001846",
+      "Actions": [
+        {
+          "Spell": 939264146,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "resolve: round 6",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00001847",
+      "Actions": [
+        {
+          "Spell": 2057435761,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "resolve: round 18",
+      "When": "RoundEnd",
+      "Rounds": [
+        18
+      ],
+      "Line": "CombatMessages_00001847",
+      "Actions": [
+        {
+          "Spell": 2057429617,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "resolve: round 30",
+      "When": "RoundEnd",
+      "Rounds": [
+        30
+      ],
+      "Line": "CombatMessages_00001847",
+      "Actions": [
+        {
+          "Spell": 2057431665,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "resolve: round 42",
+      "When": "RoundEnd",
+      "Rounds": [
+        42
+      ],
+      "Line": "CombatMessages_00001847",
+      "Actions": [
+        {
+          "Spell": 2057425521,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "resolve: round 54",
+      "When": "RoundEnd",
+      "Rounds": [
+        54
+      ],
+      "Line": "CombatMessages_00001847",
+      "Actions": [
+        {
+          "Spell": 2057427569,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001849",
+      "Actions": [
+        {
+          "Spell": 1856150099,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "shields",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001849",
+      "Actions": [
+        {
+          "Spell": 116485419,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001848",
+      "Actions": [
+        {
+          "Spell": 690901232,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001848",
+      "Actions": [
+        {
+          "Spell": 1082029246,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "end is nigh",
+      "When": "RoundStart",
+      "EnemyHasAtLeast": {
+        "Shield": 1,
+        "DoT": 1
+      },
+      "Line": "CombatMessages_00001850",
+      "Actions": [
+        {
+          "Spell": 2033788231,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "DoT"
+          ]
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.275102Z",
+  "ModifiedAt": "2026-12-11T01:21:22.513944Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

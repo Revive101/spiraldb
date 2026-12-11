@@ -1,0 +1,116 @@
+{
+  "Name": "WL_Dog_NavyCaptain_A_01",
+  "Description": "Mr. Montgomery: Tempest at every round's end; Stormblades and Darkwind building over five rounds; Sacrifice at the end of round 5.",
+  "Cheats": [
+    {
+      "Name": "tempest",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00003022",
+      "Actions": [
+        {
+          "Spell": 1569112959,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rounds 3-4",
+      "When": "RoundStart",
+      "Rounds": [
+        3,
+        4
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 391430711,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00003021",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 391430711,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1569112959,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sacrifice",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00003023",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.624962Z",
+  "ModifiedAt": "2026-12-10T21:37:35.624962Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

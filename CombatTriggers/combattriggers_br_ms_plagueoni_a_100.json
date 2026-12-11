@@ -1,0 +1,115 @@
+{
+  "Name": "BR_MS_PlagueOni_A_100",
+  "Description": "Plague Oni: Plague on round 3, Oni's Shadow at blades, Righting the Scales at traps (challenge: Oni's Shadow), Tribunal Oni at two blades and a twice-cursed wizard.",
+  "Cheats": [
+    {
+      "Name": "pox upon your house",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002178",
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "most to lose",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002180",
+      "Actions": [
+        {
+          "Spell": 732120191,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "tables turn",
+      "ForMobs": [
+        1654463
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002177",
+      "Actions": [
+        {
+          "Spell": 732056831,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "greed",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "Blade": 2
+      },
+      "EnemyHasAtLeast": {
+        "Weakness": 2
+      },
+      "Line": "CombatMessages_00002179",
+      "Actions": [
+        {
+          "Spell": 1630445932,
+          "Target": "MostBlades",
+          "Effect": "Weakness"
+        }
+      ]
+    },
+    {
+      "Name": "doom is imminent",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Weakness"
+      ],
+      "HasEffects": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002167",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 133227446,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "tables turn (challenge)",
+      "ForMobs": [
+        1557350,
+        1557349,
+        1557348
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002177",
+      "Actions": [
+        {
+          "Spell": 1207810042,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.237046Z",
+  "ModifiedAt": "2026-12-08T05:01:16.260634Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

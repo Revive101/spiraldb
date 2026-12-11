@@ -1,0 +1,156 @@
+{
+  "Name": "KT_SE_Llama_Drama_A_03",
+  "Description": "The Bard: a Spirit Armor whenever someone takes damage from round 3; Gnomes! every third round; Goat Monk every fifth.",
+  "Cheats": [
+    {
+      "Name": "gnomes",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003445",
+      "Actions": [
+        {
+          "Spell": 1569212953,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "goat monk",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00003443",
+      "Actions": [
+        {
+          "Spell": 1708440412,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ides: he is hurt",
+      "When": "Damaged",
+      "From": 3,
+      "Line": "CombatMessages_00003444",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1261603373,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484062,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2071077573,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1046597698,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ides: an ally is hurt",
+      "When": "AllyDamaged",
+      "From": 3,
+      "Line": "CombatMessages_00003444",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1261603373,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484062,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2071077573,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1046597698,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ides: his attack",
+      "When": "SelfCasts",
+      "From": 3,
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00003444",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1261603373,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484062,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2071077573,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1046597698,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ides: an ally's attack",
+      "When": "AllyCasts",
+      "From": 3,
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00003444",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1261603373,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484062,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2071077573,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1046597698,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.115122Z",
+  "ModifiedAt": "2026-12-10T20:41:50.115122Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,116 @@
+{
+  "Name": "CC_Human_DSCrusader_B_01",
+  "Description": "Squire Greggor: Quicken, recast if lost; Chromatic Blast every fourth round; Rebirth at times when Sir Greggor is hurt; Berserk after he falls.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001423",
+      "Actions": [
+        {
+          "Spell": 1879159782,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "race forward",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001424",
+      "Actions": [
+        {
+          "Spell": 244362882,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "zeal",
+      "When": "EnemyCasts",
+      "WithAllies": [
+        1489267
+      ],
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001425",
+      "Actions": [
+        {
+          "Spell": 244362882,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the future",
+      "When": "RoundStart",
+      "Every": 4,
+      "WithAllies": [
+        1489267
+      ],
+      "Line": "CombatMessages_00001428",
+      "Actions": [
+        {
+          "Spell": 1333881380,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1333881380,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the future: alone",
+      "When": "RoundStart",
+      "Every": 4,
+      "WithoutAllies": [
+        1489267
+      ],
+      "Line": "CombatMessages_00001428",
+      "Actions": [
+        {
+          "Spell": 1333881380,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "old man",
+      "When": "AllyDamaged",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001434",
+      "Actions": [
+        {
+          "Spell": 1879159782,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "you will pay",
+      "When": "AllyDefeated",
+      "Allies": [
+        1489267
+      ],
+      "Line": "CombatMessages_00001430",
+      "Actions": [
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.284394Z",
+  "ModifiedAt": "2026-12-10T21:47:42.284394Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

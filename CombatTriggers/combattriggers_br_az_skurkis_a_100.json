@@ -1,0 +1,65 @@
+{
+  "Name": "BR_AZ_Skurkis_A_100",
+  "Description": "Skurkis Screaming Moon: Skeletal Pirate at the weakest wizard when a wizard casts a HoT, Wraith when one heals (standard); the shared revenge and return.",
+  "Cheats": [
+    {
+      "Name": "old day die",
+      "When": "EnemyDefeated",
+      "BySelf": true,
+      "Line": "CombatMessages_00003299",
+      "Actions": [
+        {
+          "Spell": 625314324,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "together we return",
+      "When": "Defeated",
+      "SideFallenAtLeast": 2,
+      "Line": "CombatMessages_00003330",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "succumb to decay",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00003305",
+      "Actions": [
+        {
+          "Spell": 643518359,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death comes",
+      "ForMobs": [
+        1663264
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00003304",
+      "Actions": [
+        {
+          "Spell": 1545838667,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.161396Z",
+  "ModifiedAt": "2026-12-08T17:05:30.161396Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

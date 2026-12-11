@@ -1,0 +1,314 @@
+{
+  "Name": "EM_GoldSkeletonKey_Corporal_Tennisyn",
+  "Description": "Corporal Tenni'syn: Donate Power each round's end (one less than the wizards); his attack and seven Wild Bolts every fourth round; Lord of the Squall at seven shadow pips; answers to dispels and Feints, and a storm of spells for a damage over time after a Feint.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001228",
+      "Actions": [
+        {
+          "Spell": 1286778288,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wild bolt",
+      "When": "SelfCasts",
+      "Casts": [
+        "1286778288"
+      ],
+      "Line": "CombatMessages_00001189",
+      "Actions": [
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "donate power: 2",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Actions": [
+        {
+          "Spell": 1001011877,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "donate power: 3",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Actions": [
+        {
+          "Spell": 598358693,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "donate power: 4",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Actions": [
+        {
+          "Spell": 732576421,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "jaws of death",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 7,
+      "Line": "CombatMessages_00001206",
+      "Actions": [
+        {
+          "Spell": 412824894,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "finish this",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00001190",
+      "Actions": [
+        {
+          "Spell": 1286778288,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "dispel 1",
+      "Group": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "NotFlag": "dispel 1",
+      "Line": "CombatMessages_00001191",
+      "Actions": [
+        {
+          "Spell": 1128690575,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "dispel 1"
+        }
+      ]
+    },
+    {
+      "Name": "dispel 2",
+      "Group": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Flag": "dispel 1",
+      "NotFlag": "dispel 2",
+      "Line": "CombatMessages_00001192",
+      "Actions": [
+        {
+          "Spell": 1128690575,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "dispel 2"
+        }
+      ]
+    },
+    {
+      "Name": "dispel 3",
+      "Group": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Flag": "dispel 2",
+      "NotFlag": "dispel 3",
+      "Line": "CombatMessages_00001193",
+      "Actions": [
+        {
+          "Spell": 1128690575,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "dispel 3"
+        }
+      ]
+    },
+    {
+      "Name": "dispel 4",
+      "Group": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Flag": "dispel 3",
+      "NotFlag": "dispel 4",
+      "Line": "CombatMessages_00001194",
+      "Actions": [
+        {
+          "Spell": 1128690575,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2033316751,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "dispel 4"
+        }
+      ]
+    },
+    {
+      "Name": "dispel 5",
+      "Group": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Flag": "dispel 4",
+      "Line": "CombatMessages_00001205",
+      "Actions": [
+        {
+          "Spell": 1128690575,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1286778288,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint: first",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001191",
+      "Actions": [
+        {
+          "SetFlag": "feinted"
+        }
+      ]
+    },
+    {
+      "Name": "feint: more",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001192",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "made me stronger",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Flag": "feinted",
+      "Line": "CombatMessages_00001194",
+      "Actions": [
+        {
+          "Spell": 1829994132,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1338514146,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2020416889,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 90320179,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 905483495,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint forgotten",
+      "When": "RoundEnd",
+      "Flag": "feinted",
+      "Actions": [
+        {
+          "ClearFlag": "feinted"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.814225Z",
+  "ModifiedAt": "2026-12-11T00:26:54.187376Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

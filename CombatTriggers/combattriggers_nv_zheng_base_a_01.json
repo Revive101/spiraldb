@@ -1,0 +1,36 @@
+{
+  "Name": "NV_Zheng_Base_A_01",
+  "Description": "Zheng: four Crippling Fears to every wizard on round 1, one more every third round.",
+  "Cheats": [
+    {
+      "Name": "fear",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002408",
+      "Actions": [
+        {
+          "Spell": 142163964,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "more fear",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002409",
+      "Actions": [
+        {
+          "Spell": 1137357974,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.165779Z",
+  "ModifiedAt": "2026-12-10T21:36:14.165779Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

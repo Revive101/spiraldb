@@ -1,0 +1,45 @@
+{
+  "Name": "AH_Dwarf_Professor_A_02",
+  "Description": "Ignus Ferric: Incindiate on a wizard carrying three damage over time; a shield melted into a fire damage over time.",
+  "Cheats": [
+    {
+      "Name": "overheating",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "DoT": 3
+      },
+      "Line": "CombatMessages_00004596",
+      "Actions": [
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "DoT"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "shields melt",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004597",
+      "Actions": [
+        {
+          "Spell": 592928724,
+          "Target": "Recipient"
+        },
+        {
+          "Spell": 486221531,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.680447Z",
+  "ModifiedAt": "2026-12-11T06:19:39.522107Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

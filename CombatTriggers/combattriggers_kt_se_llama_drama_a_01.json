@@ -1,0 +1,44 @@
+{
+  "Name": "KT_SE_Llama_Drama_A_01",
+  "Description": "The Bard: a -65% Tower Shield on himself whenever his side takes damage; Bladestorm for his side every third round.",
+  "Cheats": [
+    {
+      "Name": "bladestorm",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003441",
+      "Actions": [
+        {
+          "Spell": 1637522462,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tower shield",
+      "When": "Damaged",
+      "Line": "CombatMessages_00003442",
+      "Actions": [
+        {
+          "Spell": 432466788,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tower shield: an ally",
+      "When": "AllyDamaged",
+      "Line": "CombatMessages_00003442",
+      "Actions": [
+        {
+          "Spell": 432466788,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.113896Z",
+  "ModifiedAt": "2026-12-10T20:41:50.113896Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

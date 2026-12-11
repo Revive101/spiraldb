@@ -1,0 +1,170 @@
+{
+  "Name": "SKB_AV_Spectre_A_50_V2",
+  "Description": "Lambent Fire (tier 2): a Firespear after each attack; steals universal blades (and, at random, Fire ones); Brimstone Revenant at other blades; Immolate at universal traps; brings his Skirker Busters back each round; with all three standing, their three-round cycle of gifts and a curse.",
+  "Cheats": [
+    {
+      "Name": "fire pierces all",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00000602",
+      "Actions": [
+        {
+          "Spell": 257030551,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "your edge is mine",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000598",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "your edge is mine (all)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000598",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "world shall burn",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000601",
+      "Actions": [
+        {
+          "Spell": 2031697996,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "spirits of the past",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "ExceptCasts": [
+        "Blade:All",
+        "Blade:Fire"
+      ],
+      "Line": "CombatMessages_00000600",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "the fire hungers",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:Fire"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000599",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "come to the light",
+      "When": "RoundEnd",
+      "TeamFull": false,
+      "Line": "CombatMessages_00000603",
+      "Actions": [
+        {
+          "Spawn": 1549368,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "my strength",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "AlliesAtLeast": 3,
+      "Line": "CombatMessages_00000631",
+      "Actions": [
+        {
+          "Spell": 539268620,
+          "Target": "Ally",
+          "Ally": 1549365,
+          "Caster": 1549368
+        }
+      ]
+    },
+    {
+      "Name": "my health",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "AlliesAtLeast": 3,
+      "Line": "CombatMessages_00000632",
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1549365,
+          "Caster": 1549368
+        }
+      ]
+    },
+    {
+      "Name": "curse you",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "AlliesAtLeast": 3,
+      "Line": "CombatMessages_00000633",
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "RandomEnemy",
+          "Caster": 1549368
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.505974Z",
+  "ModifiedAt": "2026-12-08T16:45:19.505974Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,240 @@
+{
+  "Name": "KT_SE_Duck_Moon_A_01",
+  "Description": "Loon Knight: Khonsu's Avatars for his Luna-Ticks, Shatterhorn every third round, and, with none left, the ducks' forms himself.",
+  "Cheats": [
+    {
+      "Name": "avatars",
+      "ForMobs": [
+        1674096
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00003396",
+      "Actions": [
+        {
+          "Spell": 289858318,
+          "Target": "EachAlly",
+          "Ally": 1673253
+        }
+      ]
+    },
+    {
+      "Name": "avatars: three",
+      "ForMobs": [
+        1674096
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "Line": "CombatMessages_00003396",
+      "Actions": [
+        {
+          "Spell": 289858318,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        },
+        {
+          "Spell": 1500144683,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        },
+        {
+          "Spell": 992889094,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "avatars (advanced)",
+      "ForMobs": [
+        1674101
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00003396",
+      "Actions": [
+        {
+          "Spell": 472210791,
+          "Target": "EachAlly",
+          "Ally": 1673253
+        }
+      ]
+    },
+    {
+      "Name": "avatars: three (advanced)",
+      "ForMobs": [
+        1674101
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "Line": "CombatMessages_00003396",
+      "Actions": [
+        {
+          "Spell": 472210791,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        },
+        {
+          "Spell": 1421149290,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        },
+        {
+          "Spell": 175213620,
+          "Target": "RandomAlly",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "beak of vengeance",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003399",
+      "Actions": [
+        {
+          "Spell": 963320365,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the moon phases",
+      "ForMobs": [
+        1674096
+      ],
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1673253
+      ],
+      "NotFlag": "phased",
+      "Line": "CombatMessages_00003397",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 289858318,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1500144683,
+          "Target": "Self"
+        },
+        {
+          "Spell": 992889094,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phased"
+        }
+      ]
+    },
+    {
+      "Name": "the moon phases (advanced)",
+      "ForMobs": [
+        1674101
+      ],
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1673253
+      ],
+      "NotFlag": "phased",
+      "Line": "CombatMessages_00003397",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 472210791,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1421149290,
+          "Target": "Self"
+        },
+        {
+          "Spell": 175213620,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "phased"
+        }
+      ]
+    },
+    {
+      "Name": "quack",
+      "ForMobs": [
+        1674096
+      ],
+      "When": "RoundStart",
+      "Every": 3,
+      "FromFlag": "phased",
+      "Line": "CombatMessages_00003398",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 289858318,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1500144683,
+          "Target": "Self"
+        },
+        {
+          "Spell": 992889094,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "quack (advanced)",
+      "ForMobs": [
+        1674101
+      ],
+      "When": "RoundStart",
+      "Every": 3,
+      "FromFlag": "phased",
+      "Line": "CombatMessages_00003398",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 472210791,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1421149290,
+          "Target": "Self"
+        },
+        {
+          "Spell": 175213620,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.109890Z",
+  "ModifiedAt": "2026-12-10T20:41:50.109890Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

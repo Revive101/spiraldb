@@ -1,0 +1,19 @@
+{
+  "Name": "MR_Mimic_Book_A_02",
+  "Description": "Primer of Preconception: no cheats known.",
+  "Cheats": [
+    {
+      "Name": "notion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000986",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.155537Z",
+  "ModifiedAt": "2026-12-10T21:29:50.155537Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

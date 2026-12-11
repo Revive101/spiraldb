@@ -1,0 +1,199 @@
+{
+  "Name": "KT_SE_Deity_Ra_A_01",
+  "Description": "Ra: match his day (three cloaked charms on him: three blades on the wizard; three cloaked traps on the wizards: three traps on him) before damaging him.",
+  "Cheats": [
+    {
+      "Name": "hint",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003332",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_007.ogg",
+      "Actions": []
+    },
+    {
+      "Name": "day: charms",
+      "Group": "day",
+      "When": "RoundEnd",
+      "NotFlags": [
+        "day",
+        "complete"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003333",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_008.ogg",
+      "Actions": [
+        {
+          "Spell": 668106155,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "day"
+        },
+        {
+          "SetFlag": "charms"
+        }
+      ]
+    },
+    {
+      "Name": "day: wards",
+      "Group": "day",
+      "When": "RoundEnd",
+      "NotFlags": [
+        "day",
+        "complete"
+      ],
+      "Line": "CombatMessages_00003333",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_008.ogg",
+      "Actions": [
+        {
+          "Spell": 567442859,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "day"
+        },
+        {
+          "SetFlag": "wards"
+        }
+      ]
+    },
+    {
+      "Name": "complete: charms",
+      "Group": "hit",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "TriggerHadExactly": {
+        "Blade": 3
+      },
+      "Flags": [
+        "day",
+        "charms"
+      ],
+      "NotFlag": "complete",
+      "Line": "CombatMessages_00003335",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_010.ogg",
+      "Actions": [
+        {
+          "Spell": 734489678,
+          "Target": "Self"
+        },
+        {
+          "Spell": 35289353,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 494469230,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "complete"
+        }
+      ]
+    },
+    {
+      "Name": "complete: wards",
+      "Group": "hit",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "HadExactly": {
+        "Trap": 3
+      },
+      "Flags": [
+        "day",
+        "wards"
+      ],
+      "NotFlag": "complete",
+      "Line": "CombatMessages_00003335",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_010.ogg",
+      "Actions": [
+        {
+          "Spell": 734489678,
+          "Target": "Self"
+        },
+        {
+          "Spell": 35289353,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 494469230,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "complete"
+        }
+      ]
+    },
+    {
+      "Name": "unmatched",
+      "Group": "hit",
+      "When": "Damaged",
+      "Flag": "day",
+      "NotFlag": "complete",
+      "Line": "CombatMessages_00003334",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ra_KT-MARK_009.ogg",
+      "Actions": [
+        {
+          "Spell": 189675055,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 734489678,
+          "Target": "Self"
+        },
+        {
+          "Spell": 35289353,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "day"
+        },
+        {
+          "ClearFlag": "charms"
+        },
+        {
+          "ClearFlag": "wards"
+        }
+      ]
+    },
+    {
+      "Name": "skipped the story",
+      "When": "Defeated",
+      "Flag": "day",
+      "NotFlag": "complete",
+      "Line": "CombatMessages_00003352",
+      "Actions": [
+        {
+          "Spell": 1894026344,
+          "Target": "Self"
+        },
+        {
+          "Spell": 734489678,
+          "Target": "Self"
+        },
+        {
+          "Spell": 35289353,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "day"
+        },
+        {
+          "ClearFlag": "charms"
+        },
+        {
+          "ClearFlag": "wards"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.107170Z",
+  "ModifiedAt": "2026-12-10T20:41:50.107170Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

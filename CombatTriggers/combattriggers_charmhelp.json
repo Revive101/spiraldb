@@ -1,0 +1,54 @@
+{
+  "Name": "CharmHelp",
+  "Description": "Kormak Shadowclaw: a Tower Shield at the start and again after every attack on him; drops his wards when a wizard charms a teammate.",
+  "Cheats": [
+    {
+      "Name": "help each other",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000091",
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replenish the shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "now's your chance",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000092",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.194860Z",
+  "ModifiedAt": "2026-12-08T04:48:42.194860Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

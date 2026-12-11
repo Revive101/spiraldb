@@ -1,0 +1,141 @@
+{
+  "Name": "G14-DM-ArmoredVonShane_Boss",
+  "Description": "Shane von Shane: answers charms, curses, Feints and heals; a storm cycle at each round's end; Healing Current after each hit.",
+  "Cheats": [
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000573",
+      "Actions": [
+        {
+          "Spell": 1338514146,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000543",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000566",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000568",
+      "Actions": [
+        {
+          "Spell": 1564216338,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "storm 1",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000575",
+      "Actions": [
+        {
+          "Spell": 560043093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm 2",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000576",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm 3",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000577",
+      "Actions": [
+        {
+          "Spell": 1951458198,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm 4",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00000578",
+      "Actions": [
+        {
+          "Spell": 916503286,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hit",
+      "When": "Damaged",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00000574",
+      "Actions": [
+        {
+          "Spell": 1442276777,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.272439Z",
+  "ModifiedAt": "2026-12-10T21:50:00.272439Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

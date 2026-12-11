@@ -1,0 +1,270 @@
+{
+  "Name": "DM_Werewolf_Base_A_08",
+  "Description": "Beast With A Million Eyes: an aura after each Shift attack; defeated by the wrong schools for it, he revives and retaliates; an AoE at the end of a round he took no damage.",
+  "Cheats": [
+    {
+      "Name": "eyes: 1000501217",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "1539509074"
+      ],
+      "Line": "CombatMessages_00004204",
+      "Actions": [
+        {
+          "Spell": 1000501217,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eyes: 1036631401",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "1378865731"
+      ],
+      "Line": "CombatMessages_00004199",
+      "Actions": [
+        {
+          "Spell": 1036631401,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eyes: 1000012417",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "310408071"
+      ],
+      "Line": "CombatMessages_00004201",
+      "Actions": [
+        {
+          "Spell": 1000012417,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eyes: 1466356455",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "1248338602"
+      ],
+      "Line": "CombatMessages_00004200",
+      "Actions": [
+        {
+          "Spell": 1466356455,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eyes: 281681134",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "1795936072"
+      ],
+      "Line": "CombatMessages_00004203",
+      "Actions": [
+        {
+          "Spell": 281681134,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "eyes: 250316317",
+      "When": "SelfCasts",
+      "From": 2,
+      "Casts": [
+        "1947739674"
+      ],
+      "Line": "CombatMessages_00004202",
+      "Actions": [
+        {
+          "Spell": 250316317,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 1000501217",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Fire",
+        "Myth"
+      ],
+      "HadEffects": [
+        "1000501217"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1695700605,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 1036631401",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Life",
+        "Storm"
+      ],
+      "HadEffects": [
+        "1036631401"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 141079815,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 1000012417",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Death",
+        "Ice"
+      ],
+      "HadEffects": [
+        "1000012417"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 990349312,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 1466356455",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Death",
+        "Storm"
+      ],
+      "HadEffects": [
+        "1466356455"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 474579317,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 281681134",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Fire",
+        "Life"
+      ],
+      "HadEffects": [
+        "281681134"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 119326103,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: 250316317",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "Ice",
+        "Myth"
+      ],
+      "HadEffects": [
+        "250316317"
+      ],
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 250531677,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "laughing",
+      "When": "RoundEnd",
+      "From": 2,
+      "UndamagedThisRound": true,
+      "Line": "CombatMessages_00001894",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 126627734,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1781467837,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 729953007,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1272123051,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1569112959,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 411579320,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1104648001,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.418380Z",
+  "ModifiedAt": "2026-12-11T05:23:56.660346Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

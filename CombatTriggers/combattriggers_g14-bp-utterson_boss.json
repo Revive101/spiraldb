@@ -1,0 +1,61 @@
+{
+  "Name": "G14-BP-Utterson_Boss",
+  "Description": "Mister Utterson: answers Mister Poole's Fuel with Legion Shield, his Fire Trap with an Ice Trap and his Natural Attack with his own, on the same wizard.",
+  "Cheats": [
+    {
+      "Name": "burn it to the ground",
+      "When": "AllyCasts",
+      "Casts": [
+        "Fuel"
+      ],
+      "Allies": [
+        1336072
+      ],
+      "Line": "CombatMessages_00000496",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow your lead",
+      "When": "AllyCasts",
+      "Casts": [
+        "Fire Trap"
+      ],
+      "Allies": [
+        1336072
+      ],
+      "Line": "CombatMessages_00000487",
+      "Actions": [
+        {
+          "Spell": 415162663,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hard words indeed",
+      "When": "AllyCasts",
+      "Casts": [
+        "1863602320"
+      ],
+      "Allies": [
+        1336072
+      ],
+      "Line": "CombatMessages_00000497",
+      "Actions": [
+        {
+          "Spell": 2061723222,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.704337Z",
+  "ModifiedAt": "2026-12-08T01:44:00.704337Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

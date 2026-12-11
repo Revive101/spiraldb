@@ -1,0 +1,28 @@
+{
+  "Name": "DM_Card_SpellCardMystical_C_01",
+  "Description": "The Hermit Card: on round 1, its curse and the card that answers it for every wizard.",
+  "Cheats": [
+    {
+      "Name": "your truth",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003984",
+      "Actions": [
+        {
+          "Spell": 533069803,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 258198696,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.392028Z",
+  "ModifiedAt": "2026-12-10T21:41:37.392028Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

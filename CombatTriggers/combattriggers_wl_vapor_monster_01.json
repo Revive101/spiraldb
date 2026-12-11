@@ -1,0 +1,124 @@
+{
+  "Name": "WL_Vapor_Monster_01",
+  "Description": "Jake the Smoke Monster: punishes a second blade, global or trap in a round; Mass Supernova for an aura; Shift Malistaire every second round; an Insane Bolt on every wizard for a curse; another Jake while none is out.",
+  "Cheats": [
+    {
+      "Name": "mystery",
+      "Group": "themes",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global",
+        "Trap"
+      ],
+      "WizardsAtLeast": 2,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00002967",
+      "Actions": []
+    },
+    {
+      "Name": "themes: blade",
+      "Group": "themes",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "WizardsAtLeast": 2,
+      "Line": "CombatMessages_00002968",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "themes: trap",
+      "Group": "themes",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "WizardsAtLeast": 2,
+      "Line": "CombatMessages_00002968",
+      "Actions": [
+        {
+          "Spell": 274322118,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "xibalba",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00002963",
+      "Actions": [
+        {
+          "Spell": 793827852,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "originality",
+      "Group": "minion",
+      "When": "RoundStart",
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00002983",
+      "Actions": [
+        {
+          "Spell": 237397600,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "everything old",
+      "Group": "minion",
+      "When": "RoundStart",
+      "TeamFull": false,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002966",
+      "Actions": [
+        {
+          "Spell": 649234228,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "malistaire",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00002964",
+      "Actions": [
+        {
+          "Spell": 2116386598,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "electromagnetism",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00002969",
+      "Actions": [
+        {
+          "Spell": 862524758,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.633441Z",
+  "ModifiedAt": "2026-12-11T01:53:41.804131Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

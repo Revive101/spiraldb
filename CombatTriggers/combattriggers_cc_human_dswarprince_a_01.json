@@ -1,0 +1,309 @@
+{
+  "Name": "CC_Human_DSWarPrince_A_01",
+  "Description": "Prince Viggor: minions on rounds 1 and 3; a Cleanse Ward for a Feint; buffs at times; his minions answer charms, jinxes, wards and curses.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001388",
+      "Actions": [
+        {
+          "Spell": 65780020,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 698961015,
+          "Target": "Self"
+        },
+        {
+          "Spell": 617354786,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "summon",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001389",
+      "Actions": [
+        {
+          "Spell": 951009140,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "another",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001395",
+      "Actions": [
+        {
+          "Spell": 951009140,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001390",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass tower shield",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.167,
+      "Line": "CombatMessages_00001391",
+      "Actions": [
+        {
+          "Spell": 2090465101,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass weakness",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.2,
+      "Line": "CombatMessages_00001393",
+      "Actions": [
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bladestorm",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001392",
+      "Actions": [
+        {
+          "Spell": 65780020,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass feint",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.333,
+      "Line": "CombatMessages_00001394",
+      "Actions": [
+        {
+          "Spell": 617354786,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "none",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "quiet"
+        }
+      ]
+    },
+    {
+      "Name": "none 2",
+      "Group": "buff",
+      "When": "RoundStart",
+      "From": 2,
+      "Actions": [
+        {
+          "SetFlag": "quiet"
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489853",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 343915998,
+          "Target": "Self",
+          "Caster": 1489853
+        },
+        {
+          "Spell": 1538644858,
+          "Target": "Self",
+          "Caster": 1489853
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489854",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 343915998,
+          "Target": "Self",
+          "Caster": 1489854
+        },
+        {
+          "Spell": 1538644858,
+          "Target": "Self",
+          "Caster": 1489854
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489855",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Trigger",
+          "Caster": 1489855
+        },
+        {
+          "Spell": 842771753,
+          "Target": "Trigger",
+          "Caster": 1489855
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489856",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Trigger",
+          "Caster": 1489856
+        },
+        {
+          "Spell": 842771753,
+          "Target": "Trigger",
+          "Caster": 1489856
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489857",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Actions": [
+        {
+          "Spell": 1882292867,
+          "Target": "Self",
+          "Caster": 1489857
+        },
+        {
+          "Spell": 1557607393,
+          "Target": "Self",
+          "Caster": 1489857
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489858",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Actions": [
+        {
+          "Spell": 1882292867,
+          "Target": "Self",
+          "Caster": 1489858
+        },
+        {
+          "Spell": 1557607393,
+          "Target": "Self",
+          "Caster": 1489858
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489859",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Actions": [
+        {
+          "Spell": 343915998,
+          "Target": "Trigger",
+          "Caster": 1489859
+        },
+        {
+          "Spell": 1911351883,
+          "Target": "Trigger",
+          "Caster": 1489859
+        }
+      ]
+    },
+    {
+      "Name": "minion 1489860",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Actions": [
+        {
+          "Spell": 343915998,
+          "Target": "Trigger",
+          "Caster": 1489860
+        },
+        {
+          "Spell": 1911351883,
+          "Target": "Trigger",
+          "Caster": 1489860
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.286290Z",
+  "ModifiedAt": "2026-12-10T21:47:42.286290Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

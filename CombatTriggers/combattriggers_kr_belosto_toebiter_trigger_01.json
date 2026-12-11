@@ -1,0 +1,45 @@
+{
+  "Name": "KR_Belosto_Toebiter_Trigger_01",
+  "Description": "Belosto ToeBiter: his Natural Attack at a wizard who casts a positive charm, global or manipulation; an Ice Scarecrow when anyone falls.",
+  "Cheats": [
+    {
+      "Name": "natural attack",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global",
+        "Manipulation"
+      ],
+      "Actions": [
+        {
+          "Spell": 848156681,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ice scarecrow",
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "Spell": 1199756839,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ice scarecrow (an enemy)",
+      "When": "EnemyDefeated",
+      "Actions": [
+        {
+          "Spell": 1199756839,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.959824Z",
+  "ModifiedAt": "2026-12-08T18:07:39.959824Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,51 @@
+{
+  "Name": "AH_Turtle_FanaticF_D_03",
+  "Description": "Hurtle the Turtle: a Card Limit and every hanging effect pushed on a wizard after each move; Damage All each round's end.",
+  "Cheats": [
+    {
+      "Name": "card throw",
+      "When": "EnemyCasts",
+      "Line": "CombatMessages_00004707",
+      "Actions": [
+        {
+          "Spell": 58658408,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1391709873,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "card throw: pass",
+      "When": "EnemyPasses",
+      "Line": "CombatMessages_00004707",
+      "Actions": [
+        {
+          "Spell": 58658408,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1391709873,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hurtle time",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00004708",
+      "Actions": [
+        {
+          "Spell": 1794182115,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.698522Z",
+  "ModifiedAt": "2026-12-10T21:45:23.698522Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

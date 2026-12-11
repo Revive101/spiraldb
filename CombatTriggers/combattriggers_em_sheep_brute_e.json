@@ -1,0 +1,98 @@
+{
+  "Name": "EM_Sheep_Brute_E",
+  "Description": "Baane: Freeze on a late wizard and a stronger Berserk each time.",
+  "Cheats": [
+    {
+      "Name": "late: freeze",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001107",
+      "Actions": [
+        {
+          "Spell": 1887199642,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "late: berserk",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1149410832,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149404688,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149406736,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149416976,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149419024,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149412880,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149414928,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149425168,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1149427216,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "turn order",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00001109",
+      "Actions": [
+        {
+          "Spell": 1983639969,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "well played",
+      "When": "Damaged",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001110",
+      "Actions": []
+    },
+    {
+      "Name": "dark nova",
+      "When": "SelfCasts",
+      "Casts": [
+        "958516245"
+      ],
+      "Line": "CombatMessages_00001112",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.827643Z",
+  "ModifiedAt": "2026-12-10T22:17:24.603908Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

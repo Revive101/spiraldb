@@ -1,0 +1,92 @@
+{
+  "Name": "Adv_AQ-Immortal-Hades",
+  "Description": "Hades the Unseen (challenge): a +70% Death aura on a wizard every round; Tower Shield on helpful charms and auras; a Natural Attack on harmful auras; Deathblade on heals; a protected Deathblade when anyone falls.",
+  "Cheats": [
+    {
+      "Name": "sands of your time",
+      "When": "RoundStart",
+      "Line": "WizardBossFights_00000189",
+      "Actions": [
+        {
+          "Spell": 2124644172,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death is eternal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003806",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "death is vengeful",
+      "When": "EnemyCasts",
+      "Casts": [
+        "AuraNegative",
+        "Berserk",
+        "Galvanic Field"
+      ],
+      "Line": "CombatMessages_00003807",
+      "Actions": [
+        {
+          "Spell": 866776185,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "death is patient",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00003805",
+      "Actions": [
+        {
+          "Spell": 923862142,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat",
+      "When": "EnemyDefeated",
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 279314598,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat: an immortal",
+      "When": "AllyDefeated",
+      "Allies": [
+        1692652,
+        1692653
+      ],
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 279314598,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.865500Z",
+  "ModifiedAt": "2026-12-08T00:37:15.865500Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,78 @@
+{
+  "Name": "MR_Ophidian_Thug_B_Boss_01",
+  "Description": "Loother Ray: his Fangs on round 1; Cleanse Ward for a Feint; Mass Infection for a heal.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001023",
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "come out and play",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001540",
+      "Actions": [
+        {
+          "Spell": 1171669903,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001022",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000891",
+      "Actions": [
+        {
+          "Spell": 1211824803,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "street knowledge",
+      "When": "RoundStart",
+      "AlliesAtLeast": 1,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001024",
+      "Actions": [
+        {
+          "Spell": 1688973080,
+          "Target": "RandomAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.160103Z",
+  "ModifiedAt": "2026-12-10T22:16:34.787297Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

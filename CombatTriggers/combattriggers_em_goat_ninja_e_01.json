@@ -1,0 +1,34 @@
+{
+  "Name": "EM_Goat_Ninja_E_01",
+  "Description": "Capricorn: Ion Wind every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001380",
+      "Actions": [
+        {
+          "Spell": 1708440412,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "bleat",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00001381",
+      "Actions": [
+        {
+          "Spell": 2116100290,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.813210Z",
+  "ModifiedAt": "2026-12-10T21:33:36.813210Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

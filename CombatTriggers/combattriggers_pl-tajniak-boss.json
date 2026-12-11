@@ -1,0 +1,25 @@
+{
+  "Name": "PL-Tajniak-Boss",
+  "Description": "Tajniak: a Feint on him is swapped back onto its caster (Mass Feint is not).",
+  "Cheats": [
+    {
+      "Name": "swap ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000840",
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.723535Z",
+  "ModifiedAt": "2026-12-10T06:54:08.723535Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

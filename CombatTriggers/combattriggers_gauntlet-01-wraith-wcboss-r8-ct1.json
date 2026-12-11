@@ -1,0 +1,102 @@
+{
+  "Name": "Gauntlet-01-Wraith-WCBoss-R8-CT1",
+  "Description": "Orrick Nightglider: three phases by health (Heck Hound and Meteor Strike; Stompers, Tower Shields and Meteor Strike; Earthquake).",
+  "Cheats": [
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000014",
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heck hound",
+      "When": "RoundStart",
+      "Every": 3,
+      "HealthAbove": 0.66,
+      "Actions": [
+        {
+          "Spell": 1221211050,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "meteor",
+      "When": "RoundStart",
+      "Every": 4,
+      "HealthAbove": 0.66,
+      "Actions": [
+        {
+          "Spell": 1632058557,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "stompers",
+      "When": "HealthBelow",
+      "HealthBelow": 0.66,
+      "Actions": [
+        {
+          "Spawn": 191270,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "tower shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "HealthBelow": 0.66,
+      "HealthAbove": 0.33,
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "meteor 2",
+      "When": "RoundStart",
+      "Every": 3,
+      "HealthBelow": 0.66,
+      "HealthAbove": 0.33,
+      "Actions": [
+        {
+          "Spell": 1632058557,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "earthquake",
+      "When": "RoundStart",
+      "Every": 3,
+      "HealthBelow": 0.33,
+      "Actions": [
+        {
+          "Spell": 1045748355,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.461520Z",
+  "ModifiedAt": "2026-12-10T21:51:33.461520Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

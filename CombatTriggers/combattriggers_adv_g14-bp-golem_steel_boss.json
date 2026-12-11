@@ -1,0 +1,99 @@
+{
+  "Name": "Adv_G14-BP-Golem_Steel_Boss",
+  "Description": "Noxious Gas Golem (challenge): two Gas Elementals whenever none stand; a delayed fire blast on any ward cast; Mass Fire Trap, Meteor Strike and Fire Dragons on rounds 2 to 6.",
+  "Cheats": [
+    {
+      "Name": "gas release",
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1735043
+      ],
+      "Line": "CombatMessages_00000507",
+      "Actions": [
+        {
+          "Spawn": 1735043
+        },
+        {
+          "Spawn": 1735043
+        }
+      ]
+    },
+    {
+      "Name": "chemical reaction",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "Line": "CombatMessages_00004506",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fumes",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004507",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "defensive screen",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000498",
+      "Actions": [
+        {
+          "Spell": 905478955,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "offense",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000510",
+      "Actions": [
+        {
+          "Spell": 420557232,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "full assault",
+      "When": "RoundEnd",
+      "Rounds": [
+        4,
+        5,
+        6
+      ],
+      "Line": "CombatMessages_00000508",
+      "Actions": [
+        {
+          "Spell": 425640154,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.685526Z",
+  "ModifiedAt": "2026-12-08T01:44:00.685526Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

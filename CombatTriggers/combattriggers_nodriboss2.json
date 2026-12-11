@@ -1,0 +1,270 @@
+{
+  "Name": "NodriBoss2",
+  "Description": "Nordri: Tower Shields; tags a brother every three rounds, and the tagged one strikes at spells aimed at another; alone, drops his wards and casts Meteor Strike every three rounds.",
+  "Cheats": [
+    {
+      "Name": "first tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replace the shield",
+      "When": "Damaged",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tag nordri",
+      "Group": "tag",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "AlliesAtLeast": 1,
+      "Chance": 0.25,
+      "Line": "WizardBossFights_00000080",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 2007994870,
+          "Target": "EachAlly",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 343900124,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tag austri",
+      "Group": "tag",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "WithAllies": [
+        346696
+      ],
+      "AlliesAtLeast": 1,
+      "Chance": 0.333,
+      "Line": "WizardBossFights_00000081",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 2007994870,
+          "Target": "EachAlly",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 343900124,
+          "Target": "Ally",
+          "Ally": 346696
+        }
+      ]
+    },
+    {
+      "Name": "tag vestri",
+      "Group": "tag",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "WithAllies": [
+        346697
+      ],
+      "AlliesAtLeast": 1,
+      "Chance": 0.5,
+      "Line": "WizardBossFights_00000084",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 2007994870,
+          "Target": "EachAlly",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 343900124,
+          "Target": "Ally",
+          "Ally": 346697
+        }
+      ]
+    },
+    {
+      "Name": "tag sudri",
+      "Group": "tag",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "WithAllies": [
+        346698
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "WizardBossFights_00000083",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 2007994870,
+          "Target": "EachAlly",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 343900124,
+          "Target": "Ally",
+          "Ally": 346698
+        }
+      ]
+    },
+    {
+      "Name": "tag nordri (the rest)",
+      "Group": "tag",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "AlliesAtLeast": 1,
+      "Line": "WizardBossFights_00000080",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 2007994870,
+          "Target": "EachAlly",
+          "TargetHas": [
+            "343900124"
+          ]
+        },
+        {
+          "Spell": 343900124,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wrong brother",
+      "When": "EnemyCasts",
+      "OnSelf": false,
+      "OnMobs": [
+        346699,
+        346696,
+        346697,
+        346698
+      ],
+      "SingleTarget": true,
+      "HasEffects": [
+        "343900124"
+      ],
+      "Line": "WizardBossFights_00000079",
+      "Actions": [
+        {
+          "Spell": 1545838667,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "where did my brothers go",
+      "When": "RoundStart",
+      "WithoutAllies": [
+        346696,
+        346697,
+        346698
+      ],
+      "Times": 1,
+      "Line": "WizardBossFights_00000089",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brothers down",
+      "When": "AlliesDefeated",
+      "Actions": [
+        {
+          "SetFlag": "brothers down"
+        }
+      ]
+    },
+    {
+      "Name": "you hurt my brothers",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 4,
+      "FromFlag": "brothers down",
+      "Line": "WizardBossFights_00000090",
+      "Actions": [
+        {
+          "Spell": 497227428,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.197392Z",
+  "ModifiedAt": "2026-12-08T18:48:03.113535Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

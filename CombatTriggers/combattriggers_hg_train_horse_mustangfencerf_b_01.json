@@ -1,0 +1,25 @@
+{
+  "Name": "HG_TRAIN_Horse_MustangFencerF_B_01",
+  "Description": "Ms. Felicity: Disarm on a blade a wizard gives another.",
+  "Cheats": [
+    {
+      "Name": "blades off",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "Line": "CombatMessages_00001779",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.297029Z",
+  "ModifiedAt": "2026-12-10T21:47:42.297029Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

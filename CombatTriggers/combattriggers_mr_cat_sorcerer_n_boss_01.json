@@ -1,0 +1,45 @@
+{
+  "Name": "MR_Cat_Sorcerer_N_Boss_01",
+  "Description": "Druj: Age of Reckoning on round 1; at times a Deathblade and a sure Ghoul.",
+  "Cheats": [
+    {
+      "Name": "deathblade",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 1432098147,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ghoul",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 1041517095,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "age of reckoning",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 750478271,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.149625Z",
+  "ModifiedAt": "2026-12-10T22:16:34.761637Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

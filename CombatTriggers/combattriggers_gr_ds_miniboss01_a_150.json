@@ -1,0 +1,48 @@
+{
+  "Name": "GR_DS_MiniBoss01_A_150",
+  "Description": "Big Cat Burglar: Power Current each round; Wall of Blades for a blade, Backfire for a trap.",
+  "Cheats": [
+    {
+      "Name": "power current",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "Spell": 23303614,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002366",
+      "Actions": [
+        {
+          "Spell": 2128674518,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "jinxes",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002397",
+      "Actions": [
+        {
+          "Spell": 656317330,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.672754Z",
+  "ModifiedAt": "2026-12-10T21:48:46.672754Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

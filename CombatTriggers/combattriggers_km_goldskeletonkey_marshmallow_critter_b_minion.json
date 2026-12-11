@@ -1,0 +1,40 @@
+{
+  "Name": "KM_GoldSkeletonKey_Marshmallow_Critter_B_Minion",
+  "Description": "Marshfellows: the bomb passed to a wizard; the Stay-Puffed Marshfellow revives his side when it fells one.",
+  "Cheats": [
+    {
+      "Name": "potato to you",
+      "When": "RoundStart",
+      "HasEffects": [
+        "528989753"
+      ],
+      "Line": "CombatMessages_00001772",
+      "Actions": [
+        {
+          "Spell": 1863855073,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "go boom",
+      "When": "Defeated",
+      "HadEffects": [
+        "528989753"
+      ],
+      "Line": "CombatMessages_00001773",
+      "Actions": [
+        {
+          "Spell": 1131057749,
+          "Target": "Self",
+          "Caster": 1523070
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T00:29:44.106727Z",
+  "ModifiedAt": "2026-12-11T00:29:52.629009Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

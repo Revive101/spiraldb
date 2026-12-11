@@ -1,0 +1,116 @@
+{
+  "Name": "DM_HeadlessHorseman_Base_A_01",
+  "Description": "Headless Horseman: Deadzone; his AoE at the end of round 1 and every fifth after, his Natural Attack and Mass Infection at the others'; cleanses for Feints and dispels.",
+  "Cheats": [
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "530263518"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 2057931463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 1814943598,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "deadzone",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003877",
+      "Actions": [
+        {
+          "Spell": 1515496444,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "horseman",
+      "Group": "end",
+      "When": "RoundEnd",
+      "Every": 5,
+      "From": 1,
+      "Line": "CombatMessages_00003880",
+      "Actions": [
+        {
+          "Spell": 1682344451,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "natural attack",
+      "Group": "end",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00003876",
+      "Actions": [
+        {
+          "Spell": 681082500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 496512683,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up",
+      "When": "SelfCasts",
+      "Casts": [
+        "Monster Mash",
+        "Wraith"
+      ],
+      "Line": "CombatMessages_00003475",
+      "Actions": [
+        {
+          "Spell": 1682344451,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "mortality",
+      "When": "RoundStart",
+      "EnemyHasAtLeast": {
+        "Weakness": 6
+      },
+      "Line": "CombatMessages_00003878",
+      "Actions": [
+        {
+          "Spell": 1591233994,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "Weakness"
+          ]
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.398197Z",
+  "ModifiedAt": "2026-12-10T21:41:37.398197Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

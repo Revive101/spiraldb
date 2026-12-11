@@ -1,0 +1,80 @@
+{
+  "Name": "KR_Shadow_of_the_Land_Trigger_01",
+  "Description": "Shadow of the Land: every fifth round a Power Nova that doubles with each Laughing Calaca; sometimes raises a new one when one falls.",
+  "Cheats": [
+    {
+      "Name": "power nova (0 minions)",
+      "When": "RoundStart",
+      "Every": 5,
+      "AlliesAtLeast": 0,
+      "AlliesAtMost": 0,
+      "Line": "WizardBossFights_00000196",
+      "Actions": [
+        {
+          "Spell": 905510049,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power nova (1 minions)",
+      "When": "RoundStart",
+      "Every": 5,
+      "AlliesAtLeast": 1,
+      "AlliesAtMost": 1,
+      "Line": "WizardBossFights_00000197",
+      "Actions": [
+        {
+          "Spell": 880344225,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power nova (2 minions)",
+      "When": "RoundStart",
+      "Every": 5,
+      "AlliesAtLeast": 2,
+      "AlliesAtMost": 2,
+      "Line": "WizardBossFights_00000198",
+      "Actions": [
+        {
+          "Spell": 888732833,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power nova (3 minions)",
+      "When": "RoundStart",
+      "Every": 5,
+      "AlliesAtLeast": 3,
+      "AlliesAtMost": 3,
+      "Line": "WizardBossFights_00000199",
+      "Actions": [
+        {
+          "Spell": 930675873,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "rise from the dead",
+      "When": "AllyDefeated",
+      "Allies": [
+        1223255
+      ],
+      "Chance": 0.5,
+      "Line": "WizardBossFights_00000210",
+      "Actions": [
+        {
+          "Spawn": 1223255
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.969505Z",
+  "ModifiedAt": "2026-12-08T18:07:39.969505Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

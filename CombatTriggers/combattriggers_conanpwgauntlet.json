@@ -1,0 +1,115 @@
+{
+  "Name": "ConanPWGauntlet",
+  "Description": "Ervin the Barbarian: a Tower Shield he keeps up and traps he cleanses while his thieves stand; Skeletal Dragon on a fizzle; Leviathan every second round once they fall.",
+  "Cheats": [
+    {
+      "Name": "opening shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield again",
+      "When": "Damaged",
+      "AlliesAtLeast": 1,
+      "LacksEffects": [
+        "Shield"
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "AlliesAtLeast": 1,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fizzle punished",
+      "When": "EnemyFizzles",
+      "Line": "WizardBossFights_00000115",
+      "Actions": [
+        {
+          "Spell": 1814329639,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "thieves lost",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Actions": [
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "leviathan",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "FromFlag": "alone",
+      "Line": "WizardBossFights_00000116",
+      "Actions": [
+        {
+          "Spell": 1307543796,
+          "Target": "Threat"
+        }
+      ]
+    },
+    {
+      "Name": "alone from the start",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "AlliesAtMost": 0,
+      "Line": "WizardBossFights_00000116",
+      "Actions": [
+        {
+          "SetFlag": "alone early"
+        }
+      ]
+    },
+    {
+      "Name": "leviathan, alone from the start",
+      "When": "RoundStart",
+      "Every": 2,
+      "FromFlag": "alone early",
+      "Line": "WizardBossFights_00000116",
+      "Actions": [
+        {
+          "Spell": 1307543796,
+          "Target": "Threat"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T21:48:02.934204Z",
+  "ModifiedAt": "2026-12-07T22:23:43.506271Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

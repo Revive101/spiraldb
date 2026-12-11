@@ -1,0 +1,77 @@
+{
+  "Name": "Minion-Balance-LocustSwarm",
+  "Description": "SWARM!: five of its spells, then it leaves.",
+  "Cheats": [
+    {
+      "Name": "swarm",
+      "When": "RoundStart",
+      "ListRounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1908495784,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1906398632,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 237913750,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 36587158,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 67470998,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 134579862,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 2078971304,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 2072679848,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "leave",
+      "When": "RoundEnd",
+      "ListRounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 2022486178,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.613989Z",
+  "ModifiedAt": "2026-12-10T21:51:33.613989Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

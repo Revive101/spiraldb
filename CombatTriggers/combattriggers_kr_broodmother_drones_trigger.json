@@ -1,0 +1,38 @@
+{
+  "Name": "KR_BroodMother_Drones_Trigger",
+  "Description": "Yellow Jacket Drone: sacrificed to the Broodmother whenever it attacks.",
+  "Cheats": [
+    {
+      "Name": "sacrificed",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1925002239,
+          "Target": "Ally",
+          "Ally": 1223028
+        }
+      ]
+    },
+    {
+      "Name": "sacrificed (fizzled)",
+      "When": "SelfFizzles",
+      "Casts": [
+        "Damage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1925002239,
+          "Target": "Ally",
+          "Ally": 1223028
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.960719Z",
+  "ModifiedAt": "2026-12-11T16:02:12.085418Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

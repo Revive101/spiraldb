@@ -1,0 +1,187 @@
+{
+  "Name": "BR_KT_Krokopatra_A_50",
+  "Description": "Krokopatra (rematch): a Moon Insane Bolt at late wizards and after each hit, with Healing Current; Stormzilla at DoTs on her; Enfeeble at blades; Cleanse Ward at traps on her.",
+  "Cheats": [
+    {
+      "Name": "tardiness (standard)",
+      "ForMobs": [
+        1654458
+      ],
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00002160",
+      "Actions": [
+        {
+          "Spell": 1951966191,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you dare strike your queen (standard)",
+      "ForMobs": [
+        1654458
+      ],
+      "When": "Damaged",
+      "Line": "CombatMessages_00002168",
+      "Actions": [
+        {
+          "Spell": 1442276777,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "insane bolt (standard)",
+      "ForMobs": [
+        1654458
+      ],
+      "When": "Damaged",
+      "Actions": [
+        {
+          "Spell": 1951966191,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "tardiness (challenge)",
+      "ForMobs": [
+        1557338,
+        1557337,
+        1557336
+      ],
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00002160",
+      "Actions": [
+        {
+          "Spell": 862524758,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you dare strike your queen (challenge)",
+      "ForMobs": [
+        1557338,
+        1557337,
+        1557336
+      ],
+      "When": "Damaged",
+      "Line": "CombatMessages_00002168",
+      "Actions": [
+        {
+          "Spell": 1442276777,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "insane bolt (challenge)",
+      "ForMobs": [
+        1557338,
+        1557337,
+        1557336
+      ],
+      "When": "Damaged",
+      "Actions": [
+        {
+          "Spell": 862524758,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "paltry magic",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002165",
+      "Actions": [
+        {
+          "Spell": 137300808,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you can't charm me (standard)",
+      "ForMobs": [
+        1654458
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002172",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "you can't charm me (challenge)",
+      "ForMobs": [
+        1557338,
+        1557337,
+        1557336
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00002172",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 539569992,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 564869300,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "clumsy traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002173",
+      "Actions": [
+        {
+          "Spell": 97858233,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not be triumphed over",
+      "ForMobs": [
+        1654458
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dissipate"
+      ],
+      "Line": "CombatMessages_00002175",
+      "Actions": [
+        {
+          "Spell": 1951966191,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.185202Z",
+  "ModifiedAt": "2026-12-08T21:08:39.105730Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,220 @@
+{
+  "Name": "Epic_MB_Meowiarty",
+  "Description": "Meowiarty: a five-round bomb on a wizard, then +10% lock traps on his side; Mass Triage and a new bomb when all locks are removed (Insane Bolt if by an area spell); a reset when they last five rounds; Insane Bolt on whoever is given a Triage.",
+  "Cheats": [
+    {
+      "Name": "start this party",
+      "ForMobs": [
+        1340324
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000720",
+      "Actions": [
+        {
+          "Spell": 207460423,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "bomb"
+        }
+      ]
+    },
+    {
+      "Name": "start this party (lower level)",
+      "ForMobs": [
+        1340297
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000720",
+      "Actions": [
+        {
+          "Spell": 239931463,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "bomb"
+        }
+      ]
+    },
+    {
+      "Name": "the locks",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "bomb",
+      "Actions": [
+        {
+          "Spell": 521873456,
+          "Target": "Self"
+        },
+        {
+          "Spell": 513484848,
+          "Target": "EachAlly"
+        },
+        {
+          "SetFlag": "locked"
+        },
+        {
+          "ClearFlag": "bomb"
+        }
+      ]
+    },
+    {
+      "Name": "can't win for losing",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Scald"
+      ],
+      "MultiTarget": true,
+      "SideLacksEffects": [
+        "521873456",
+        "513484848",
+        "505096240",
+        "496707632"
+      ],
+      "Flag": "locked",
+      "Line": "CombatMessages_00000721",
+      "Actions": [
+        {
+          "Spell": 249313864,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "foiled my ingenious plan",
+      "ForMobs": [
+        1340324
+      ],
+      "When": "EnemyCasts",
+      "SideLacksEffects": [
+        "521873456",
+        "513484848",
+        "505096240",
+        "496707632"
+      ],
+      "Flag": "locked",
+      "Line": "CombatMessages_00000722",
+      "Actions": [
+        {
+          "Spell": 382441647,
+          "Target": "Self"
+        },
+        {
+          "Spell": 207460423,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "locked"
+        },
+        {
+          "SetFlag": "bomb"
+        }
+      ]
+    },
+    {
+      "Name": "foiled my ingenious plan (lower level)",
+      "ForMobs": [
+        1340297
+      ],
+      "When": "EnemyCasts",
+      "SideLacksEffects": [
+        "521873456",
+        "513484848",
+        "505096240",
+        "496707632"
+      ],
+      "Flag": "locked",
+      "Line": "CombatMessages_00000722",
+      "Actions": [
+        {
+          "Spell": 382441647,
+          "Target": "Self"
+        },
+        {
+          "Spell": 239931463,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "locked"
+        },
+        {
+          "SetFlag": "bomb"
+        }
+      ]
+    },
+    {
+      "Name": "too late",
+      "When": "RoundStart",
+      "From": 5,
+      "FromFlag": "locked",
+      "SideHasEffects": [
+        "521873456",
+        "513484848",
+        "505096240",
+        "496707632"
+      ],
+      "Line": "CombatMessages_00000644",
+      "Actions": [
+        {
+          "Spell": 968601166,
+          "Target": "Self"
+        },
+        {
+          "Spell": 521873456,
+          "Target": "Self"
+        },
+        {
+          "Spell": 513484848,
+          "Target": "EachAlly"
+        },
+        {
+          "SetFlag": "locked"
+        }
+      ]
+    },
+    {
+      "Name": "tisk tisk",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Triage",
+        "Mass Triage"
+      ],
+      "Line": "CombatMessages_00000595",
+      "Actions": [
+        {
+          "Spell": 249313864,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse negative charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "OnAllies": true,
+      "WithoutAllies": [
+        1336744,
+        1336745
+      ],
+      "Actions": [
+        {
+          "Spell": 211185565,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.699925Z",
+  "ModifiedAt": "2026-12-08T01:58:42.412563Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

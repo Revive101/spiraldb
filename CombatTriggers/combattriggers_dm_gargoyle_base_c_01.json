@@ -1,0 +1,66 @@
+{
+  "Name": "DM_Gargoyle_Base_C_01",
+  "Description": "Mr. Stone: a statue (+300% resist) for a round at the ends of rounds 1 and 4 and every fifth after; turns a wizard to stone if not attacked meanwhile.",
+  "Cheats": [
+    {
+      "Name": "as stone",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003902",
+      "Actions": [
+        {
+          "Spell": 895832698,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "as stone again",
+      "When": "RoundEnd",
+      "Every": 5,
+      "From": 4,
+      "Line": "CombatMessages_00003902",
+      "Actions": [
+        {
+          "Spell": 895832698,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "growl",
+      "When": "Damaged",
+      "HasEffects": [
+        "Polymorph"
+      ],
+      "Line": "CombatMessages_00003903",
+      "Actions": [
+        {
+          "Spell": 775973598,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "stones you shall become",
+      "When": "RoundEnd",
+      "HasEffects": [
+        "Polymorph"
+      ],
+      "UndamagedThisRound": true,
+      "Line": "CombatMessages_00003904",
+      "Actions": [
+        {
+          "Spell": 1570481562,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.385658Z",
+  "ModifiedAt": "2026-12-10T21:51:33.385658Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

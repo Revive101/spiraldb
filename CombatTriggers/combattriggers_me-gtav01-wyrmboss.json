@@ -1,0 +1,22 @@
+{
+  "Name": "ME-GTAV01-WyrmBoss",
+  "Description": "Brulee Sucre: Meteor Strike.",
+  "Cheats": [
+    {
+      "Name": "crisp",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003293",
+      "Actions": [
+        {
+          "Spell": 729953007,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.640018Z",
+  "ModifiedAt": "2026-12-10T21:51:33.640018Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

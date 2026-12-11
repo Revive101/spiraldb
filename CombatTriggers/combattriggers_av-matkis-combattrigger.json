@@ -1,0 +1,75 @@
+{
+  "Name": "AV-Matkis-CombatTrigger",
+  "Description": "Matkis Axethief: Reshuffle on the wizards with his turn on round 1 and at random after any spell; removes traps put on him; an enhanced Link at a wizard who fizzles.",
+  "Cheats": [
+    {
+      "Name": "reshuffle",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1029625753,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "remove the trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 313625412,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "too comfortable",
+      "When": "EnemyCasts",
+      "Chance": 0.2,
+      "Line": "WizardBossFights_00000158",
+      "Actions": [
+        {
+          "Spell": 1029625753,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "too comfortable (an ally's spell)",
+      "When": "AllyCasts",
+      "Chance": 0.2,
+      "Line": "WizardBossFights_00000158",
+      "Actions": [
+        {
+          "Spell": 1029625753,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "miss leaves you open",
+      "When": "EnemyFizzles",
+      "Line": "WizardBossFights_00000115",
+      "Actions": [
+        {
+          "Spell": 946535843,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.495690Z",
+  "ModifiedAt": "2026-12-08T16:45:19.495690Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

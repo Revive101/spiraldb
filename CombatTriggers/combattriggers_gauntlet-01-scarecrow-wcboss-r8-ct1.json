@@ -1,0 +1,34 @@
+{
+  "Name": "Gauntlet-01-Scarecrow-WCBoss-R8-CT1",
+  "Description": "Angrus Hollowsoul: Weakness on round 2; an Exploding Ember every fourth round.",
+  "Cheats": [
+    {
+      "Name": "weakness",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ember",
+      "When": "RoundEnd",
+      "Every": 4,
+      "TeamFull": false,
+      "Actions": [
+        {
+          "Spawn": 191268
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.460903Z",
+  "ModifiedAt": "2026-12-10T21:51:33.460903Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

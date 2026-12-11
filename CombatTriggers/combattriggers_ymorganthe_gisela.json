@@ -1,0 +1,22 @@
+{
+  "Name": "YMorganthe_Gisela",
+  "Description": "Spriggan Gisela: a 0-pip Meteor Strike every fifth round.",
+  "Cheats": [
+    {
+      "Name": "a weakness",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "WizardBossFights_00000226",
+      "Actions": [
+        {
+          "Spell": 636064442,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.971125Z",
+  "ModifiedAt": "2026-12-08T18:07:39.971125Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

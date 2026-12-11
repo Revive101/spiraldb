@@ -1,0 +1,50 @@
+{
+  "Name": "DM_Gargoyle_Guard_A_02",
+  "Description": "Goliath: Starfall (50% of max health) on every wizard on round 1 and on a late one; Starfall for an aura.",
+  "Cheats": [
+    {
+      "Name": "demimortal",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003919",
+      "Actions": [
+        {
+          "Spell": 1479487257,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00003919",
+      "Actions": [
+        {
+          "Spell": 1479487257,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003920",
+      "Actions": [
+        {
+          "Spell": 465995437,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.397588Z",
+  "ModifiedAt": "2026-12-10T21:41:37.397588Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

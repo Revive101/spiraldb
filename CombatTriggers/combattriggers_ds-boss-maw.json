@@ -1,0 +1,50 @@
+{
+  "Name": "DS-Boss-MAW",
+  "Description": "Neberyx: Insane Bolt at a wizard who joins after round 2; sometimes Earthquake at blades and globals; a line with his Natural Attack.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000676",
+      "Sound": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/MakeAWish/Neberyx_GRV_04.ogg",
+      "Actions": [
+        {
+          "Spell": 1378434197,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "enough of this",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000884",
+      "Sound": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/MakeAWish/Neberyx_GRV_05.ogg",
+      "Actions": [
+        {
+          "Spell": 1910200279,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "how do you like this",
+      "When": "SelfCasts",
+      "Casts": [
+        "463924854"
+      ],
+      "Line": "CombatMessages_00000885",
+      "Sound": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/MakeAWish/Neberyx_GRV_06.ogg",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:23:56.805745Z",
+  "ModifiedAt": "2026-12-08T03:30:12.810297Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,102 @@
+{
+  "Name": "EM_Brain_Master_A_Boss_01_Easy",
+  "Description": "Medulla: three Clear Minds to every wizard at the end of round 1, which free her crew; freed, Pork blinds her side, Beans heals the wizards and Sparck fires the Essence Cannon at her side every fifth round.",
+  "Cheats": [
+    {
+      "Name": "break free",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 149035854,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "pork",
+      "When": "AllyDefeated",
+      "Allies": [
+        1391469
+      ],
+      "Line": "CombatMessages_00001174",
+      "Actions": [
+        {
+          "SetFlag": "pork freed"
+        }
+      ]
+    },
+    {
+      "Name": "sparck",
+      "When": "AllyDefeated",
+      "Allies": [
+        1391468
+      ],
+      "Line": "CombatMessages_00001176",
+      "Actions": [
+        {
+          "SetFlag": "sparck freed"
+        }
+      ]
+    },
+    {
+      "Name": "beans",
+      "When": "AllyDefeated",
+      "Allies": [
+        1391467
+      ],
+      "Line": "CombatMessages_00001178",
+      "Actions": [
+        {
+          "SetFlag": "beans freed"
+        }
+      ]
+    },
+    {
+      "Name": "work together",
+      "When": "RoundStart",
+      "Flag": "pork freed",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001183",
+      "Actions": [
+        {
+          "Spell": 1792217836,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fixed up in a jiffy",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.5,
+      "Flag": "beans freed",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001184",
+      "Actions": [
+        {
+          "Spell": 365129230,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "essence cannon",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Flag": "sparck freed",
+      "Line": "CombatMessages_00001182",
+      "Actions": [
+        {
+          "Spell": 973333263,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.809496Z",
+  "ModifiedAt": "2026-12-11T00:26:54.182082Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

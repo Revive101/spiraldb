@@ -1,0 +1,115 @@
+{
+  "Name": "WL_Irk_Base_I_01",
+  "Description": "Desperation: Katabatic Wind, recast if replaced; Frozen Armor for a Feint; heals, a shield and a resuscitation as its health falls.",
+  "Cheats": [
+    {
+      "Name": "katabatic wind",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 1113430490,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 1113430490,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 782566888,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "below 80",
+      "When": "HealthBelow",
+      "HealthBelow": 0.8,
+      "Actions": [
+        {
+          "Spell": 885016852,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "below 50",
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1731855964,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731424937,
+          "Target": "Self"
+        },
+        {
+          "Spell": 406790657,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1732025431,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731876438,
+          "Target": "Self"
+        },
+        {
+          "Spell": 409737272,
+          "Target": "Self"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "below 25",
+      "When": "HealthBelow",
+      "HealthBelow": 0.25,
+      "Actions": [
+        {
+          "Spell": 1789762744,
+          "Target": "Threat"
+        },
+        {
+          "Spell": 1039857888,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.628510Z",
+  "ModifiedAt": "2026-12-10T21:37:35.628510Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

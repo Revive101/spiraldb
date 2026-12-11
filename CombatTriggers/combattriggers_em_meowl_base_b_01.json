@@ -1,0 +1,78 @@
+{
+  "Name": "EM_Meowl_Base_B_01",
+  "Description": "Neumian Lion: Tower Shields and Fortify on round 1, Fortify again if removed; Chimera on round 9 and every tenth after.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001255",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 858080044,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "growl",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001256",
+      "Actions": [
+        {
+          "Spell": 670671451,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058059056,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fortify again",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001256",
+      "Actions": [
+        {
+          "Spell": 1058059056,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "chimera",
+      "When": "RoundStart",
+      "Every": 10,
+      "From": 9,
+      "Line": "CombatMessages_00001257",
+      "Actions": [
+        {
+          "Spell": 409578610,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.818232Z",
+  "ModifiedAt": "2026-12-10T21:33:36.818232Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

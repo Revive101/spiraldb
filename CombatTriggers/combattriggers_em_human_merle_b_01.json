@@ -1,0 +1,785 @@
+{
+  "Name": "EM_Human_Merle_B_01",
+  "Description": "The Headmaster: four lessons in Student forms (attendance, homework, lecture, pop quiz), punishing wrong answers, passes and cheating cards; his shields guarded; homework again at times.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001233",
+      "Actions": [
+        {
+          "Spell": 470751974,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "roll call",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001238",
+      "Actions": [
+        {
+          "Spell": 583645588,
+          "Target": "Self"
+        },
+        {
+          "Spell": 156518785,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "pass: attendance",
+      "When": "EnemyPasses",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 1",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2103535025"
+      ],
+      "WizardsAtLeast": 2,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 2",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2105107889"
+      ],
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 2",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2105107889"
+      ],
+      "WizardsAtLeast": 3,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 3",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2104583601"
+      ],
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 3",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2104583601"
+      ],
+      "WizardsAtLeast": 4,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong attendance: 4",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2101962161"
+      ],
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001239",
+      "Actions": [
+        {
+          "Spell": 1301689000,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fake attendance",
+      "When": "EnemyCasts",
+      "Casts": [
+        "337995192"
+      ],
+      "OnCaster": false,
+      "Line": "CombatMessages_00001236",
+      "Actions": [
+        {
+          "Spell": 774630451,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "homework",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001234",
+      "Actions": [
+        {
+          "Spell": 493352029,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gold star",
+      "When": "EnemyCasts",
+      "Rounds": [
+        2
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001235",
+      "Actions": []
+    },
+    {
+      "Name": "no homework",
+      "When": "EnemyCasts",
+      "Rounds": [
+        2
+      ],
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 472275686,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no homework: pass",
+      "When": "EnemyPasses",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 472275686,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "copy",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1234840753"
+      ],
+      "OnCaster": false,
+      "Line": "CombatMessages_00001236",
+      "Actions": [
+        {
+          "Spell": 121470718,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "lecture",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001241",
+      "Actions": [
+        {
+          "Spell": 529290799,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wake up",
+      "When": "EnemyPasses",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001242",
+      "Actions": [
+        {
+          "Spell": 1393651084,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "doze off",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1571800504"
+      ],
+      "OnCaster": true,
+      "Line": "CombatMessages_00001243",
+      "Actions": [
+        {
+          "Spell": 1220557512,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1393651084,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pop quiz",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001244",
+      "Actions": [
+        {
+          "Spell": 459984764,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "name the opposing school",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001303",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1466828077,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1014701155,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 525167823,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1391330914,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1382941957,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 80561492,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 1",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "1412694586"
+      ],
+      "TriggerHasEffects": [
+        "1466828077"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 2",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "736791218"
+      ],
+      "TriggerHasEffects": [
+        "1014701155"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 3",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "1038780294"
+      ],
+      "TriggerHasEffects": [
+        "525167823"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 4",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "2050661218"
+      ],
+      "TriggerHasEffects": [
+        "1391330914"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 5",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "339361046"
+      ],
+      "TriggerHasEffects": [
+        "1382941957"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "correct: 6",
+      "When": "EnemyCasts",
+      "Rounds": [
+        4
+      ],
+      "Casts": [
+        "1072335378"
+      ],
+      "TriggerHasEffects": [
+        "80561492"
+      ],
+      "Line": "CombatMessages_00001245",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cheat",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1235168433"
+      ],
+      "OnCaster": false,
+      "Line": "CombatMessages_00001302",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "how you did",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001246",
+      "Actions": [
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1466828077"
+          ]
+        },
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1014701155"
+          ]
+        },
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "525167823"
+          ]
+        },
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1391330914"
+          ]
+        },
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1382941957"
+          ]
+        },
+        {
+          "Spell": 816445936,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "80561492"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "class dismissed",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 775973598,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Fire",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "1496565571"
+      ],
+      "HadEffects": [
+        "1496565571"
+      ],
+      "Actions": [
+        {
+          "Spell": 1496565571,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Ice",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "583638140"
+      ],
+      "HadEffects": [
+        "583638140"
+      ],
+      "Actions": [
+        {
+          "Spell": 583638140,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Storm",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "653852217"
+      ],
+      "HadEffects": [
+        "653852217"
+      ],
+      "Actions": [
+        {
+          "Spell": 653852217,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Myth",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "1496669514"
+      ],
+      "HadEffects": [
+        "1496669514"
+      ],
+      "Actions": [
+        {
+          "Spell": 1496669514,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Life",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "1496553289"
+      ],
+      "HadEffects": [
+        "1496553289"
+      ],
+      "Actions": [
+        {
+          "Spell": 1496553289,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Death",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "648791056"
+      ],
+      "HadEffects": [
+        "648791056"
+      ],
+      "Actions": [
+        {
+          "Spell": 648791056,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield back: Balance",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "220022053",
+        "421348741",
+        "452740027",
+        "454903825",
+        "893136943",
+        "1043215249",
+        "1530697307"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "1042049892"
+      ],
+      "HadEffects": [
+        "1042049892"
+      ],
+      "Actions": [
+        {
+          "Spell": 1042049892,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shatter",
+      "When": "EnemyCasts",
+      "Casts": [
+        "258673959"
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 583645588,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "991342922"
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 1036430384,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "double steal ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1524625512"
+      ],
+      "Line": "CombatMessages_00001300",
+      "Actions": [
+        {
+          "Spell": 1322822120,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "empower",
+      "When": "EnemyCasts",
+      "Casts": [
+        "257345937",
+        "257072529",
+        "2035316044",
+        "1131383476",
+        "1124395764"
+      ],
+      "Actions": [
+        {
+          "Spell": 648791056,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "homework again",
+      "When": "RoundStart",
+      "From": 6,
+      "Chance": 0.2,
+      "Line": "CombatMessages_00001234",
+      "Actions": [
+        {
+          "Spell": 493352029,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.816701Z",
+  "ModifiedAt": "2026-12-11T00:26:54.191433Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

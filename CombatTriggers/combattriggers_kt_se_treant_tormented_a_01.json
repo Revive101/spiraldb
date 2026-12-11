@@ -1,0 +1,178 @@
+{
+  "Name": "KT_SE_Treant_Tormented_A_01",
+  "Description": "Taking Tree: swaps the effect with the receiver of a helpful charm, ward or heal over time, or the caster of a harmful one.",
+  "Cheats": [
+    {
+      "Name": "take: helpful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1084423507,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "take: helpful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 31631281,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "take: heal over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1495073754,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "take: harmful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1084423507,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "take: harmful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 31631281,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "take: damage over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1495073754,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "virtue dies",
+      "Group": "virtue",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003482",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1981034762,
+          "Target": "Self"
+        },
+        {
+          "Spell": 166448887,
+          "Target": "Self"
+        },
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "virtue dies: took",
+      "Group": "virtue",
+      "When": "RoundEnd",
+      "Flag": "took",
+      "Line": "CombatMessages_00003482",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1981034762,
+          "Target": "Self"
+        },
+        {
+          "Spell": 166448887,
+          "Target": "Self"
+        },
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        },
+        {
+          "Spell": 400484060,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "took"
+        }
+      ]
+    },
+    {
+      "Name": "took: cleared",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "ClearFlag": "took"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.117489Z",
+  "ModifiedAt": "2026-12-10T20:41:50.117489Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

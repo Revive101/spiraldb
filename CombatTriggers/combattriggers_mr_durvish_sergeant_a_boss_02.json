@@ -1,0 +1,61 @@
+{
+  "Name": "MR_Durvish_Sergeant_A_Boss_02",
+  "Description": "Vizier Rafaj: Weakness at every round's end; Hex for a trap; Balanceblade for a blade or global.",
+  "Cheats": [
+    {
+      "Name": "feel the rot",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00000964",
+      "Actions": [
+        {
+          "Spell": 1911351883,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00000965",
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000965",
+      "Actions": [
+        {
+          "Spell": 1538644858,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.153118Z",
+  "ModifiedAt": "2026-12-10T21:29:50.153118Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

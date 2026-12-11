@@ -1,0 +1,23 @@
+{
+  "Name": "WL_KoalaRider_BaseF_B_01",
+  "Description": "Furryosa: Quicken on round 1 and every third round.",
+  "Cheats": [
+    {
+      "Name": "quicken",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "CombatMessages_00002828",
+      "Actions": [
+        {
+          "Spell": 244362882,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.629970Z",
+  "ModifiedAt": "2026-12-10T21:37:35.629970Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

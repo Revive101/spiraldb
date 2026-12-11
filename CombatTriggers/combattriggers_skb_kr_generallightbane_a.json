@@ -1,0 +1,67 @@
+{
+  "Name": "SKB_KR_GeneralLightbane_A",
+  "Description": "General Lightbane: a Dark Fiend, Dark Nova or Dark Shepherd phase at random, again each time the last one's creature leaves.",
+  "Cheats": [
+    {
+      "Name": "scour the light",
+      "When": "RoundStart",
+      "ShadowCreature": false,
+      "Line": "CombatMessages_00002891",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 9079824,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 184401454,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 184461238,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1295227048,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 909594807,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1505819787,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1753949210,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1941856369,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 45192301,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 860212478,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1542558035,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1378718748,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.344234Z",
+  "ModifiedAt": "2026-12-08T18:34:58.344234Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

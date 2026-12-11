@@ -1,0 +1,37 @@
+{
+  "Name": "WL_Kangaroo_Drover_E_03",
+  "Description": "Mann: a Fireblade for each blade or global a wizard casts; Pigsie at times.",
+  "Cheats": [
+    {
+      "Name": "mentalism",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00002980",
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "illusion",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002979",
+      "Actions": [
+        {
+          "Spell": 1900505840,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.629678Z",
+  "ModifiedAt": "2026-12-10T21:37:35.629678Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

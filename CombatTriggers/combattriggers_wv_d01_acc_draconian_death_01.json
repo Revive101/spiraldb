@@ -1,0 +1,19 @@
+{
+  "Name": "WV_D01_Acc_Draconian_Death_01",
+  "Description": "Nethellnax: his line.",
+  "Cheats": [
+    {
+      "Name": "final blow",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003529",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.523651Z",
+  "ModifiedAt": "2026-12-10T21:50:00.523651Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

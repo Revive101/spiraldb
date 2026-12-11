@@ -1,0 +1,113 @@
+{
+  "Name": "Adv_AQ-Squid-Tentacle-Lg-B",
+  "Description": "Sand Squid Tentacle (challenge): a Myth Trap on whoever shields; a shield on the tentacle a wizard curses; small tentacles back the round after they fall.",
+  "Cheats": [
+    {
+      "Name": "here, take this too: shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "WithoutAllies": [
+        1692636
+      ],
+      "Line": "CombatMessages_00003796",
+      "Actions": [
+        {
+          "Spell": 1783684354,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "here, take this too: curse",
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "SingleTarget": true,
+      "WithoutAllies": [
+        1692636
+      ],
+      "Line": "CombatMessages_00003796",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "here, take this too: plague",
+      "Group": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "OnAllies": true,
+      "WithoutAllies": [
+        1692636
+      ],
+      "Line": "CombatMessages_00003796",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tentacle down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1692638,
+        1692639
+      ],
+      "Actions": [
+        {
+          "SetFlag": "tentacle down"
+        }
+      ]
+    },
+    {
+      "Name": "my tendrils are endless",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "tentacle down",
+      "NotFlag": "warned",
+      "Line": "WizardBossFights_00000187",
+      "Actions": [
+        {
+          "SetFlag": "warned"
+        }
+      ]
+    },
+    {
+      "Name": "tentacles return",
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "tentacle down",
+      "WithoutAllies": [
+        1692636
+      ],
+      "Actions": [
+        {
+          "Spawn": 1692638
+        },
+        {
+          "ClearFlag": "tentacle down"
+        },
+        {
+          "ClearFlag": "warned"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.867772Z",
+  "ModifiedAt": "2026-12-08T00:37:15.867772Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

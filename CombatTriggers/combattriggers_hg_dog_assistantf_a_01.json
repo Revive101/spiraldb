@@ -1,0 +1,60 @@
+{
+  "Name": "HG_Dog_AssistantF_A_01",
+  "Description": "Imogen Nightgrove: Arcane Deduction on a wizard and a Brace on round 1 and every third round.",
+  "Cheats": [
+    {
+      "Name": "deduction",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "CombatMessages_00003077",
+      "Actions": [
+        {
+          "Spell": 299949802,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "brace",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 79889168,
+          "Target": "Self"
+        },
+        {
+          "Spell": 663416167,
+          "Target": "Self"
+        },
+        {
+          "Spell": 769579586,
+          "Target": "Self"
+        },
+        {
+          "Spell": 993876590,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2067589358,
+          "Target": "Self"
+        },
+        {
+          "Spell": 305523507,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1247354939,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.291122Z",
+  "ModifiedAt": "2026-12-10T21:47:42.291122Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

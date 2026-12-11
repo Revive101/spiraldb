@@ -1,0 +1,90 @@
+{
+  "Name": "BR_MS_JadeOni_A_150",
+  "Description": "Jade Oni: Spirit Armor on round 5, Oni's Naturalism when trapped, Camp Bandit at DoTs (standard only), Primal Oni at four blades.",
+  "Cheats": [
+    {
+      "Name": "jade ancestors",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00002169",
+      "Actions": [
+        {
+          "Spell": 2071077573,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "tricks become treasure",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002162",
+      "Actions": [
+        {
+          "Spell": 303995696,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "sharing is caring",
+      "ForMobs": [
+        1654461
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002164",
+      "Actions": [
+        {
+          "Spell": 513485501,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you were warned",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "Blade": 4
+      },
+      "Line": "CombatMessages_00002166",
+      "Actions": [
+        {
+          "Spell": 1915532367,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "doom is imminent",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "Blade": 3
+      },
+      "HasFewerThan": {
+        "Blade": 4
+      },
+      "Line": "CombatMessages_00002167",
+      "Actions": [
+        {
+          "Spell": 1151060478,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.236195Z",
+  "ModifiedAt": "2026-12-08T05:01:16.259840Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

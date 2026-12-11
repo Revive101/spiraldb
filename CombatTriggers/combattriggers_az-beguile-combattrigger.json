@@ -1,0 +1,104 @@
+{
+  "Name": "AZ-Beguile-CombatTrigger",
+  "Description": "Ponce de Gibbon: marks a wizard each five-round cycle; unless the marked wizard hits him by the third round, he beguiles them on the fourth and sacrifices them on the fifth.",
+  "Cheats": [
+    {
+      "Name": "clear the marks",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1048337766,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "846597796"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "cloud the mind",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "WizardBossFights_00000174",
+      "Actions": [
+        {
+          "Spell": 846597796,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "strong willed",
+      "Period": 5,
+      "When": "EnemyCasts",
+      "Rounds": [
+        2,
+        3
+      ],
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "LacksEffects": [
+        "DoT"
+      ],
+      "TriggerHasEffects": [
+        "846597796"
+      ],
+      "Line": "WizardBossFights_00000177",
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "join us",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "WizardBossFights_00000173",
+      "Actions": [
+        {
+          "Spell": 877333160,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "846597796"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "against us",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "WizardBossFights_00000172",
+      "Actions": [
+        {
+          "Spell": 723550086,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "846597796"
+          ]
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.156846Z",
+  "ModifiedAt": "2026-12-08T17:05:30.156846Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

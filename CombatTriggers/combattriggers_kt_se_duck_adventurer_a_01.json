@@ -1,0 +1,27 @@
+{
+  "Name": "KT_SE_Duck_Adventurer_A_01",
+  "Description": "Drake Lockley: Storm Punch on the receiver of a blade, trap, aura or global a wizard casts (on its caster when it reached several).",
+  "Cheats": [
+    {
+      "Name": "old one, two punch",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Aura",
+        "Global"
+      ],
+      "Line": "CombatMessages_00003385",
+      "Actions": [
+        {
+          "Spell": 1046181048,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.107615Z",
+  "ModifiedAt": "2026-12-10T20:41:50.107615Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

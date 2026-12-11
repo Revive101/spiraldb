@@ -1,0 +1,34 @@
+{
+  "Name": "DM_Scholomari_WitchF_B_02",
+  "Description": "Sister Sanderson: Gravestorm on the marked wizard at the end of every even round, and a -100% Fortify on herself then if at full health.",
+  "Cheats": [
+    {
+      "Name": "absumo mortalis",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00003942",
+      "Actions": [
+        {
+          "Spell": 534471169,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "full health",
+      "When": "RoundEnd",
+      "Every": 2,
+      "HealthAbove": 0.999,
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.408185Z",
+  "ModifiedAt": "2026-12-11T02:05:03.088906Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

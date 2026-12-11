@@ -1,0 +1,107 @@
+{
+  "Name": "CC_Lamprey_Boss_A_01",
+  "Description": "Satharilith: Cleanse Ward on his side for a Feint; his attack and an Aspect for each guard that falls.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001419",
+      "Actions": [
+        {
+          "Spell": 1052298331,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "intercept",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 751334567,
+          "Target": "EachAlly",
+          "Ally": 1489961
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "Line": "CombatMessages_00001420",
+      "Actions": [
+        {
+          "Spell": 1924801312,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guard falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1489961,
+        1489297,
+        1489960
+      ],
+      "Line": "CombatMessages_00001421",
+      "Actions": [
+        {
+          "Spell": 1532424070,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aspect",
+      "When": "AllyDefeated",
+      "Allies": [
+        1489961,
+        1489297,
+        1489960
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 758874438,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1753292614,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1697322161,
+          "Target": "Self"
+        },
+        {
+          "Spell": 537892678,
+          "Target": "Self"
+        },
+        {
+          "Spell": 765171014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1017152847,
+          "Target": "Self"
+        },
+        {
+          "Spell": 372659517,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.287014Z",
+  "ModifiedAt": "2026-12-10T21:47:42.287014Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

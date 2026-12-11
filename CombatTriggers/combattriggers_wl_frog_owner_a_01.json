@@ -1,0 +1,90 @@
+{
+  "Name": "WL_Frog_Owner_A_01",
+  "Description": "Mr Cane: a 6,000 absorbing aura on each hostage; a hostage that takes damage leaves; revives his side if he falls first; Poison every third round.",
+  "Cheats": [
+    {
+      "Name": "mind the hostages",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002992",
+      "Actions": [
+        {
+          "Spell": 552554663,
+          "Target": "EachAlly",
+          "Ally": 1626360
+        },
+        {
+          "Spell": 552554663,
+          "Target": "EachAlly",
+          "Ally": 1626361
+        }
+      ]
+    },
+    {
+      "Name": "supernova",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1493403952"
+      ],
+      "OnMobs": [
+        1626360,
+        1626361
+      ],
+      "Line": "CombatMessages_00002992",
+      "Actions": [
+        {
+          "Spell": 552554663,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "WithAllies": [
+        1626360,
+        1626361
+      ],
+      "Actions": [
+        {
+          "Spell": 1022053292,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hostage hit",
+      "When": "AllyDamaged",
+      "OnMobs": [
+        1626360,
+        1626361
+      ],
+      "Line": "CombatMessages_00002994",
+      "Actions": [
+        {
+          "Spell": 2127696416,
+          "Target": "ReachedAlly",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "corruption",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002993",
+      "Actions": [
+        {
+          "Spell": 1730630192,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.625510Z",
+  "ModifiedAt": "2026-12-11T01:37:35.727023Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

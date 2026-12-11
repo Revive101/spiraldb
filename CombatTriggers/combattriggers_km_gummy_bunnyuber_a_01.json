@@ -1,0 +1,251 @@
+{
+  "Name": "KM_Gummy_BunnyUber_A_01",
+  "Description": "The Bundozer: a Mass Supernova with each Natural Attack, worse each time; a warning every third round, and the attack unless it is damaged the round after.",
+  "Cheats": [
+    {
+      "Name": "it eats those",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00001603",
+      "Actions": [
+        {
+          "Spell": 1185700500,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "gurgling",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00001600",
+      "Actions": []
+    },
+    {
+      "Name": "yes, do that",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 4,
+      "Flag": "hit after warning",
+      "Line": "CombatMessages_00001601",
+      "Actions": []
+    },
+    {
+      "Name": "hit after warning",
+      "Period": 3,
+      "When": "Damaged",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "hit after warning"
+        }
+      ]
+    },
+    {
+      "Name": "own attack: 33%",
+      "Group": "own attack",
+      "When": "SelfCasts",
+      "Casts": [
+        "1102272390"
+      ],
+      "NotFlags": [
+        "s1",
+        "s2"
+      ],
+      "Actions": [
+        {
+          "Spell": 1650354187,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s1"
+        }
+      ]
+    },
+    {
+      "Name": "own attack: 66%",
+      "Group": "own attack",
+      "When": "SelfCasts",
+      "Casts": [
+        "1102272390"
+      ],
+      "Flag": "s1",
+      "NotFlag": "s2",
+      "Actions": [
+        {
+          "Spell": 1996384267,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s2"
+        }
+      ]
+    },
+    {
+      "Name": "own attack: 99%",
+      "Group": "own attack",
+      "When": "SelfCasts",
+      "Casts": [
+        "1102272390"
+      ],
+      "Flag": "s2",
+      "Actions": [
+        {
+          "Spell": 1260283915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "late: 33%",
+      "Group": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "NotFlags": [
+        "s1",
+        "s2"
+      ],
+      "Line": "CombatMessages_00001599",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1650354187,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s1"
+        }
+      ]
+    },
+    {
+      "Name": "late: 66%",
+      "Group": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Flag": "s1",
+      "NotFlag": "s2",
+      "Line": "CombatMessages_00001599",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1996384267,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s2"
+        }
+      ]
+    },
+    {
+      "Name": "late: 99%",
+      "Group": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Flag": "s2",
+      "Line": "CombatMessages_00001599",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1260283915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "missed: 33%",
+      "Group": "missed",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 4,
+      "UndamagedThisRound": true,
+      "NotFlags": [
+        "s1",
+        "s2"
+      ],
+      "Line": "CombatMessages_00001602",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "WeakestEnemy"
+        },
+        {
+          "Spell": 1650354187,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s1"
+        }
+      ]
+    },
+    {
+      "Name": "missed: 66%",
+      "Group": "missed",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 4,
+      "UndamagedThisRound": true,
+      "Flag": "s1",
+      "NotFlag": "s2",
+      "Line": "CombatMessages_00001602",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "WeakestEnemy"
+        },
+        {
+          "Spell": 1996384267,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "s2"
+        }
+      ]
+    },
+    {
+      "Name": "missed: 99%",
+      "Group": "missed",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 4,
+      "UndamagedThisRound": true,
+      "Flag": "s2",
+      "Line": "CombatMessages_00001602",
+      "Actions": [
+        {
+          "Spell": 1102272390,
+          "Target": "WeakestEnemy"
+        },
+        {
+          "Spell": 1260283915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "warning over",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "ClearFlag": "hit after warning"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.206079Z",
+  "ModifiedAt": "2026-12-10T21:27:11.206079Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

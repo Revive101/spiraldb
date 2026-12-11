@@ -1,0 +1,90 @@
+{
+  "Name": "NV_Unicorn_Guard_C_04",
+  "Description": "The Mad Chronomonger: a three-round clock (start, Feint on every wizard, Mockenspiel), reset by any direct damage.",
+  "Cheats": [
+    {
+      "Name": "reset",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "DoT"
+      ],
+      "TimesPerRound": 1,
+      "Line": "Spells_00003908",
+      "Actions": [
+        {
+          "SetFlag": "reset"
+        }
+      ]
+    },
+    {
+      "Name": "restart",
+      "Group": "clock",
+      "When": "RoundStart",
+      "Flag": "reset",
+      "Line": "CombatMessages_00002438",
+      "Actions": [
+        {
+          "ClearFlag": "tick"
+        },
+        {
+          "ClearFlag": "reset"
+        },
+        {
+          "SetFlag": "start"
+        }
+      ]
+    },
+    {
+      "Name": "start the clock",
+      "Group": "clock",
+      "When": "RoundStart",
+      "NotFlag": "start",
+      "Line": "CombatMessages_00002438",
+      "Actions": [
+        {
+          "ClearFlag": "tick"
+        },
+        {
+          "SetFlag": "start"
+        }
+      ]
+    },
+    {
+      "Name": "tick tock",
+      "Group": "clock",
+      "When": "RoundStart",
+      "Flag": "start",
+      "NotFlag": "tick",
+      "Line": "CombatMessages_00002439",
+      "Actions": [
+        {
+          "Spell": 824565646,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "tick"
+        }
+      ]
+    },
+    {
+      "Name": "clock punches",
+      "Group": "clock",
+      "When": "RoundStart",
+      "Flag": "tick",
+      "Line": "CombatMessages_00002440",
+      "Actions": [
+        {
+          "Spell": 105526132,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "start"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.164563Z",
+  "ModifiedAt": "2026-12-10T21:36:14.164563Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

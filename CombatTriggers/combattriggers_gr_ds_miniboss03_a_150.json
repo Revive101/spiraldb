@@ -1,0 +1,24 @@
+{
+  "Name": "GR_DS_MiniBoss03_A_150",
+  "Description": "Phlegmtasm: a blade on a wizard brings a 6-pip Blizzard that takes three blades.",
+  "Cheats": [
+    {
+      "Name": "blizzard",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 126600020,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T22:56:15.306273Z",
+  "ModifiedAt": "2026-12-07T22:56:15.306273Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

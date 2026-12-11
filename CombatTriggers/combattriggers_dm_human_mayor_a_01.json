@@ -1,0 +1,58 @@
+{
+  "Name": "DM_Human_Mayor_A_01",
+  "Description": "Mayor McCreary: his villagers and Brace on round 1; Frenzy when they fall, and villagers again three rounds later.",
+  "Cheats": [
+    {
+      "Name": "my people",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004169",
+      "Actions": [
+        {
+          "Spell": 1852878459,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "enabler",
+      "When": "AlliesDefeated",
+      "Line": "CombatMessages_00004168",
+      "Actions": [
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "again",
+      "When": "RoundStart",
+      "From": 3,
+      "FromFlag": "alone",
+      "Line": "CombatMessages_00004169",
+      "Actions": [
+        {
+          "Spell": 1852878459,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "alone"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.400281Z",
+  "ModifiedAt": "2026-12-10T21:41:37.400281Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

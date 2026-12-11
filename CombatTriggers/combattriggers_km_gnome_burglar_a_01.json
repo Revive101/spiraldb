@@ -1,0 +1,70 @@
+{
+  "Name": "KM_Gnome_Burglar_A_01",
+  "Description": "Jamburglar: Impede, seven power pips and Blinding Light on round 1; Impede again when it is gone; Power Nova (15%, 10% to himself) at every round's end from round 2.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001558",
+      "Actions": [
+        {
+          "Spell": 1350355735,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "sneaky",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001560",
+      "Actions": [
+        {
+          "Spell": 161904631,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1988412501,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 82987470,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gum's away",
+      "When": "EnemyCasts",
+      "TriggerLacksEffects": [
+        "161904631"
+      ],
+      "Line": "CombatMessages_00001561",
+      "Actions": [
+        {
+          "Spell": 161904631,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "jamburgled",
+      "When": "RoundEnd",
+      "From": 2,
+      "Line": "CombatMessages_00001559",
+      "Actions": [
+        {
+          "Spell": 1098899285,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.202676Z",
+  "ModifiedAt": "2026-12-10T21:27:11.202676Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

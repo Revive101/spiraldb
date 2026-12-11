@@ -1,0 +1,22 @@
+{
+  "Name": "EM_Ant_Giant_C_01",
+  "Description": "Necro Ant: Mana Burn on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.805450Z",
+  "ModifiedAt": "2026-12-10T21:33:36.805450Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

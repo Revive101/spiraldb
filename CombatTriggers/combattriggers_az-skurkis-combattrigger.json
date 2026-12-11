@@ -1,0 +1,54 @@
+{
+  "Name": "AZ-Skurkis-CombatTrigger",
+  "Description": "Skurkis Screaming Moon: summons a Shambling Zombie, which feeds her with Sacrifice every 2 rounds; another when it falls.",
+  "Cheats": [
+    {
+      "Name": "never alone",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000169",
+      "Actions": [
+        {
+          "Spawn": 724238
+        }
+      ]
+    },
+    {
+      "Name": "feed me",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 3,
+      "WithAllies": [
+        724238
+      ],
+      "Line": "WizardBossFights_00000168",
+      "Actions": [
+        {
+          "Spell": 693401467,
+          "Target": "Ally",
+          "Ally": 684534,
+          "Caster": 724238
+        }
+      ]
+    },
+    {
+      "Name": "new friends",
+      "When": "AllyDefeated",
+      "Allies": [
+        724238
+      ],
+      "Line": "WizardBossFights_00000170",
+      "Actions": [
+        {
+          "Spawn": 724238
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.158741Z",
+  "ModifiedAt": "2026-12-08T17:05:30.158741Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

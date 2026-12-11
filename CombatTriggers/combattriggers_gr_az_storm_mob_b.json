@@ -1,0 +1,51 @@
+{
+  "Name": "GR_AZ_Storm_Mob_B",
+  "Description": "Crying Sky Revenant: Mass Chromatic Weakness on round 1; answers heals and damage over time.",
+  "Cheats": [
+    {
+      "Name": "chromatic",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1766001104,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002779",
+      "Actions": [
+        {
+          "Spell": 1100333471,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00002778",
+      "Actions": [
+        {
+          "Spell": 1100267935,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.668468Z",
+  "ModifiedAt": "2026-12-10T21:48:46.668468Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

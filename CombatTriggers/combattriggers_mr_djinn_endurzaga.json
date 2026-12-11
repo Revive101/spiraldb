@@ -1,0 +1,50 @@
+{
+  "Name": "MR_Djinn_Endurzaga",
+  "Description": "Endurzaga: Pierce on a ward's recipient; Shift for an attack while he carries a damage over time; Draw Power at random.",
+  "Cheats": [
+    {
+      "Name": "draw power",
+      "When": "RoundEnd",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000941",
+      "Actions": [
+        {
+          "Spell": 1828184196,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "destroy that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000939",
+      "Actions": [
+        {
+          "Spell": 1911022320,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "shift that back",
+      "When": "Damaged",
+      "HadEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000940",
+      "Actions": [
+        {
+          "Spell": 90320179,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.151069Z",
+  "ModifiedAt": "2026-12-10T22:16:34.763358Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

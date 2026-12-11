@@ -1,0 +1,38 @@
+{
+  "Name": "GR_DS_DeathMob_B_150",
+  "Description": "Grimtusk Bandit: counters charms and heals over time.",
+  "Cheats": [
+    {
+      "Name": "charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002366",
+      "Actions": [
+        {
+          "Spell": 651370901,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002370",
+      "Actions": [
+        {
+          "Spell": 1765666044,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.669440Z",
+  "ModifiedAt": "2026-12-10T21:48:46.669440Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

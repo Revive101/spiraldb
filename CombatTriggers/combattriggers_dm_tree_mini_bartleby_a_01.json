@@ -1,0 +1,379 @@
+{
+  "Name": "DM_Tree_Mini_Bartleby_A_01",
+  "Description": "Bartleby Quietus: answers every charm, jinx, ward, damage over time and curse; strikes with a Scion spell when a wizard carries its gambit; removes auras and globals.",
+  "Cheats": [
+    {
+      "Name": "future",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003943",
+      "Actions": []
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Actions": [
+        {
+          "Spell": 365076303,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "global",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 531204454,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: 00002774",
+      "Group": "Blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002774",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1767763196,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 651370901,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: 00002773",
+      "Group": "Blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002773",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 293311286,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1252552901,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap: 00002769",
+      "Group": "Trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002769",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1062429372,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1160516817,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap: 00002776",
+      "Group": "Trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002776",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 894509756,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1328372945,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shield: 00002768",
+      "Group": "Shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002768",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1062232764,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1160518865,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shield: 00002770",
+      "Group": "Shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002770",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 334363972,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1771211567,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dot: 00002778",
+      "Group": "DoT",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002778",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 236653810,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1100267935,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dot: 00002777",
+      "Group": "DoT",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00002777",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1328370897,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 894575292,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "weakness: 00002771",
+      "Group": "Weakness",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002771",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 334429508,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1771209519,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "weakness: 00002772",
+      "Group": "Weakness",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00002772",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1252552837,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 293309238,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "scion of balance",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "DoT": 2,
+        "Weakness": 2
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 1307771594,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of fire",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "DoT": 3
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 354751004,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of ice",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Shield": 4
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 1711172204,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of storm",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Blade": 4
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 92323045,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of myth",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Trap": 4
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 966495716,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of life",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "HoT": 3
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 522474012,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "scion of death",
+      "Group": "scion",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Weakness": 4
+      },
+      "Line": "CombatMessages_00003944",
+      "Actions": [
+        {
+          "Spell": 1657167087,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "all-seeing",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003945",
+      "Actions": []
+    },
+    {
+      "Name": "miranda's dream",
+      "When": "RoundEnd",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00003946",
+      "Actions": [
+        {
+          "Spell": 242964114,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.411667Z",
+  "ModifiedAt": "2026-12-10T21:41:37.411667Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

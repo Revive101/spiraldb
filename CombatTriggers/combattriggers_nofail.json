@@ -1,0 +1,78 @@
+{
+  "Name": "NoFail",
+  "Description": "Frostbranch: two Smoke Screens on every wizard each five rounds; a Mark of Courage on a wizard who hits him alone; Efreet at the unmarked and Earthquake on the fifth.",
+  "Cheats": [
+    {
+      "Name": "little time",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000076",
+      "Actions": [
+        {
+          "Spell": 305778176,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 305778176,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "mark of courage",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "WizardBossFights_00000077",
+      "Actions": [
+        {
+          "Spell": 142916392,
+          "Target": "EachEnemy",
+          "TargetLacks": [
+            "1353940952"
+          ]
+        },
+        {
+          "Spell": 230708968,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "a true warrior",
+      "Period": 5,
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "TriggerLacksEffects": [
+        "1353940952"
+      ],
+      "Line": "WizardBossFights_00000078",
+      "Actions": [
+        {
+          "Spell": 1353940952,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.196698Z",
+  "ModifiedAt": "2026-12-08T04:48:42.196698Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,315 @@
+{
+  "Name": "AH_Kraken_Hero_B_01",
+  "Description": "Sub-Aquaticer: Guardian Spirit and a random challenge on round 1; a met challenge gives the wizards a Bladestorm and takes his revive away; another challenge four rounds later.",
+  "Cheats": [
+    {
+      "Name": "challenge",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004572",
+      "Actions": [
+        {
+          "Spell": 1864892561,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cunning",
+      "Group": "challenge",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00004576",
+      "Actions": [
+        {
+          "Spell": 79819088,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cunning"
+        }
+      ]
+    },
+    {
+      "Name": "wisdom",
+      "Group": "challenge",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.333,
+      "Line": "CombatMessages_00004575",
+      "Actions": [
+        {
+          "Spell": 2071657532,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "wisdom"
+        }
+      ]
+    },
+    {
+      "Name": "compassion",
+      "Group": "challenge",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004574",
+      "Actions": [
+        {
+          "Spell": 884568235,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "compassion"
+        }
+      ]
+    },
+    {
+      "Name": "strength",
+      "Group": "challenge",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004573",
+      "Actions": [
+        {
+          "Spell": 1137176625,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "strength"
+        }
+      ]
+    },
+    {
+      "Name": "cunning",
+      "Group": "challenge again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "met",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00004576",
+      "Actions": [
+        {
+          "Spell": 79819088,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "cunning"
+        }
+      ]
+    },
+    {
+      "Name": "wisdom",
+      "Group": "challenge again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "met",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00004575",
+      "Actions": [
+        {
+          "Spell": 2071657532,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "wisdom"
+        }
+      ]
+    },
+    {
+      "Name": "compassion",
+      "Group": "challenge again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "met",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004574",
+      "Actions": [
+        {
+          "Spell": 884568235,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "compassion"
+        }
+      ]
+    },
+    {
+      "Name": "strength",
+      "Group": "challenge again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "met",
+      "Line": "CombatMessages_00004573",
+      "Actions": [
+        {
+          "Spell": 1137176625,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "strength"
+        }
+      ]
+    },
+    {
+      "Name": "challenge again",
+      "When": "RoundStart",
+      "From": 4,
+      "FromFlag": "met",
+      "Line": "CombatMessages_00004572",
+      "Actions": [
+        {
+          "Spell": 1864892561,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "met"
+        }
+      ]
+    },
+    {
+      "Name": "cunning met",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Blade"
+      ],
+      "Flag": "cunning",
+      "Line": "CombatMessages_00004578",
+      "Actions": [
+        {
+          "ClearFlag": "cunning"
+        },
+        {
+          "Spell": 1527056219,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 68947442,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "met"
+        }
+      ]
+    },
+    {
+      "Name": "wisdom failed",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shatter"
+      ],
+      "Flag": "wisdom",
+      "Line": "CombatMessages_00004577",
+      "Actions": [
+        {
+          "ClearFlag": "wisdom"
+        },
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2091855343,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "met"
+        }
+      ]
+    },
+    {
+      "Name": "wisdom met",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "2071657532"
+      ],
+      "Flag": "wisdom",
+      "Line": "CombatMessages_00004578",
+      "Actions": [
+        {
+          "ClearFlag": "wisdom"
+        },
+        {
+          "Spell": 1527056219,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 68947442,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "met"
+        }
+      ]
+    },
+    {
+      "Name": "compassion met",
+      "When": "EnemyCasts",
+      "EnemiesLackEffects": [
+        "884568235"
+      ],
+      "Flag": "compassion",
+      "Line": "CombatMessages_00004578",
+      "Actions": [
+        {
+          "ClearFlag": "compassion"
+        },
+        {
+          "Spell": 1527056219,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 68947442,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "met"
+        }
+      ]
+    },
+    {
+      "Name": "strength met",
+      "When": "Damaged",
+      "LacksEffects": [
+        "1137176625"
+      ],
+      "Flag": "strength",
+      "Line": "CombatMessages_00004578",
+      "Actions": [
+        {
+          "ClearFlag": "strength"
+        },
+        {
+          "Spell": 1527056219,
+          "Target": "Self",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 68947442,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "met"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.690364Z",
+  "ModifiedAt": "2026-12-11T06:19:39.533754Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

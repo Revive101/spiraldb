@@ -1,0 +1,384 @@
+{
+  "Name": "AH_Octopus_Alien_A_06",
+  "Description": "Mimic Octopus: on round 2, and the round after turning back, Freddy Faun (more shields for three rounds, then Helpful Bat), Random Krok (more blades for four rounds, stealing blades, then Ashes to Ashes) or Ishmael (Loremaster, and Balanceblades for charms and auras).",
+  "Cheats": [
+    {
+      "Name": "Freddy Faun",
+      "Group": "form",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.3333333333333333,
+      "Line": "CombatMessages_00004558",
+      "Actions": [
+        {
+          "Spell": 562741002,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "faun"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 433148286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Random Krok",
+      "Group": "form",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 1553373101,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "krok"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Ishmael",
+      "Group": "form",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004557",
+      "Actions": [
+        {
+          "Spell": 1971750508,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "ishmael"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 1190774392,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Freddy Faun again",
+      "Group": "form",
+      "When": "RoundStart",
+      "Flag": "again",
+      "Chance": 0.3333333333333333,
+      "Line": "CombatMessages_00004558",
+      "Actions": [
+        {
+          "Spell": 562741002,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "faun"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 433148286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Random Krok again",
+      "Group": "form",
+      "When": "RoundStart",
+      "Flag": "again",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 1553373101,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "krok"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Ishmael again",
+      "Group": "form",
+      "When": "RoundStart",
+      "Flag": "again",
+      "Line": "CombatMessages_00004557",
+      "Actions": [
+        {
+          "Spell": 1971750508,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "ishmael"
+        },
+        {
+          "ClearFlag": "again"
+        },
+        {
+          "Spell": 1190774392,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "faun 2",
+      "When": "RoundStart",
+      "Every": 99,
+      "From": 1,
+      "FromFlag": "faun",
+      "Line": "CombatMessages_00004558",
+      "Actions": [
+        {
+          "Spell": 531838429,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "faun 3",
+      "When": "RoundStart",
+      "Every": 99,
+      "From": 2,
+      "FromFlag": "faun",
+      "Line": "CombatMessages_00004558",
+      "Actions": [
+        {
+          "Spell": 1078601117,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "happy thoughts",
+      "When": "RoundEnd",
+      "Every": 99,
+      "From": 2,
+      "FromFlag": "faun",
+      "Line": "CombatMessages_00004561",
+      "Actions": [
+        {
+          "Spell": 690650196,
+          "Target": "Self"
+        },
+        {
+          "Spell": 775973598,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "faun"
+        },
+        {
+          "SetFlag": "again"
+        }
+      ]
+    },
+    {
+      "Name": "krok 2",
+      "When": "RoundStart",
+      "Every": 99,
+      "From": 1,
+      "FromFlag": "krok",
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 2077299237,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "krok 3",
+      "When": "RoundStart",
+      "Every": 99,
+      "From": 2,
+      "FromFlag": "krok",
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 2077778325,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "krok 4",
+      "When": "RoundStart",
+      "Every": 99,
+      "From": 3,
+      "FromFlag": "krok",
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 2077778325,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "can you survive",
+      "When": "RoundEnd",
+      "Every": 99,
+      "From": 3,
+      "FromFlag": "krok",
+      "Line": "CombatMessages_00004563",
+      "Actions": [
+        {
+          "Spell": 419962462,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 775973598,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "krok"
+        },
+        {
+          "SetFlag": "again"
+        }
+      ]
+    },
+    {
+      "Name": "krok: steal charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flag": "krok",
+      "Line": "CombatMessages_00004562",
+      "Actions": [
+        {
+          "Spell": 1058847994,
+          "Target": "Recipient",
+          "TargetHas": [
+            "Blade"
+          ]
+        },
+        {
+          "Spell": 1058847994,
+          "Target": "Recipient",
+          "TargetHas": [
+            "Blade"
+          ]
+        },
+        {
+          "Spell": 1058847994,
+          "Target": "Recipient",
+          "TargetHas": [
+            "Blade"
+          ]
+        },
+        {
+          "Spell": 1058847994,
+          "Target": "Recipient",
+          "TargetHas": [
+            "Blade"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ishmael: more",
+      "Group": "ishmael",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "Flags": [
+        "ishmael",
+        "thanked"
+      ],
+      "Line": "CombatMessages_00004556",
+      "Actions": [
+        {
+          "Spell": 1612636960,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ishmael: can do that",
+      "Group": "ishmael",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "Flag": "ishmael",
+      "Line": "CombatMessages_00004556",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "thanked"
+        }
+      ]
+    },
+    {
+      "Name": "ishmael: round over",
+      "When": "RoundEnd",
+      "Flag": "thanked",
+      "Actions": [
+        {
+          "ClearFlag": "thanked"
+        }
+      ]
+    },
+    {
+      "Name": "ishmael: back",
+      "When": "RoundEnd",
+      "Every": 99,
+      "From": 2,
+      "FromFlag": "ishmael",
+      "Actions": [
+        {
+          "Spell": 775973598,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "ishmael"
+        },
+        {
+          "SetFlag": "again"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.691665Z",
+  "ModifiedAt": "2026-12-11T15:35:16.857345Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

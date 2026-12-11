@@ -1,0 +1,107 @@
+{
+  "Name": "Adv_KT_SE_Treant_Tormented_A_01",
+  "Description": "Taking Tree: swaps all helpful and harmful effects of that type with the receiver of a helpful charm, ward or heal over time, or the caster of a harmful one.",
+  "Cheats": [
+    {
+      "Name": "wandering weed",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1950115025,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "take: helpful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1056808573,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "take: helpful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 2047892649,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "take: heal over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1622933659,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "take: harmful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1056808573,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "take: harmful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 2047892649,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "take: damage over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00003481",
+      "Actions": [
+        {
+          "Spell": 1622933659,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.096049Z",
+  "ModifiedAt": "2026-12-10T20:41:50.096049Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,27 @@
+{
+  "Name": "AH_Where_Why_When",
+  "Description": "Why You Left (1759145): a Tower Shield on round 1.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "ForMobs": [
+        1759145
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 909851304,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.702017Z",
+  "ModifiedAt": "2026-12-10T21:45:23.702017Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

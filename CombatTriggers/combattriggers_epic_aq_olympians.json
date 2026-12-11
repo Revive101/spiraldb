@@ -1,0 +1,568 @@
+{
+  "Name": "Epic_AQ_Olympians",
+  "Description": "The Exalted Immortals: each god's own reactions, the gods' revenge once Zeus falls, and the pairs' combined attacks in a 14-round cycle.",
+  "Cheats": [
+    {
+      "Name": "zeus: silence an immortal",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000708",
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "zeus: an immortal boon",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "EnemyCasts",
+      "OnAllies": true,
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000689",
+      "Actions": [
+        {
+          "Spell": 2033316751,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "zeus: an immortal fell",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "SetFlag": "immortal fell"
+        }
+      ]
+    },
+    {
+      "Name": "zeus: fallen immortals must be avenged",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "RoundStart",
+      "Every": 2,
+      "FromFlag": "immortal fell",
+      "Line": "CombatMessages_00000704",
+      "Actions": [
+        {
+          "Spell": 1850709106,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "zeus: punishment shall be swift",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "EnemyCasts",
+      "SingleTarget": true,
+      "Chance": 0.33,
+      "Line": "CombatMessages_00000690",
+      "Actions": [
+        {
+          "Spell": 1766357892,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "zeus: wrath of sky and earth",
+      "ForMobs": [
+        1336710
+      ],
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00000703",
+      "Actions": [
+        {
+          "Spell": 1850700914,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "apollo: you try to smite an immortal",
+      "ForMobs": [
+        1336711
+      ],
+      "When": "AllyDefeated",
+      "Line": "CombatMessages_00000694",
+      "Actions": [
+        {
+          "Spell": 1369830409,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "apollo: the light shines",
+      "ForMobs": [
+        1336711
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal",
+        "HoT"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000688",
+      "Actions": [
+        {
+          "Spell": 1613204900,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ares: underhanded tactics",
+      "ForMobs": [
+        1336726
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnAllies": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000693",
+      "Actions": [
+        {
+          "Spell": 1204024579,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ares: such prowess",
+      "ForMobs": [
+        1336726
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00000685",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ares: zeus fell",
+      "ForMobs": [
+        1336726
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1336710
+      ],
+      "Actions": [
+        {
+          "SetFlag": "zeus fell"
+        }
+      ]
+    },
+    {
+      "Name": "ares: for zeus",
+      "ForMobs": [
+        1336726
+      ],
+      "When": "RoundStart",
+      "Flag": "zeus fell",
+      "Line": "CombatMessages_00000706",
+      "Actions": [
+        {
+          "Spell": 1328731250,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "poseidon: a true weapon",
+      "ForMobs": [
+        1336724
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000691",
+      "Actions": [
+        {
+          "Spell": 1555121755,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "poseidon: puddles without stars",
+      "ForMobs": [
+        1336724
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura",
+        "Shadow",
+        "Shadow_Creature",
+        "Shadow_Self"
+      ],
+      "Line": "CombatMessages_00000686",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "poseidon: zeus fell",
+      "ForMobs": [
+        1336724
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1336710
+      ],
+      "Actions": [
+        {
+          "SetFlag": "zeus fell"
+        }
+      ]
+    },
+    {
+      "Name": "poseidon: the sea mourns",
+      "ForMobs": [
+        1336724
+      ],
+      "When": "RoundStart",
+      "Every": 3,
+      "FromFlag": "zeus fell",
+      "Line": "CombatMessages_00000705",
+      "Actions": [
+        {
+          "Spell": 1797518332,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hades: the selfish belong in tartarus",
+      "ForMobs": [
+        1336725
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal",
+        "HoT"
+      ],
+      "OnCaster": true,
+      "Line": "CombatMessages_00000692",
+      "Actions": [
+        {
+          "Spell": 1671408036,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hades: your donation (a wizard fell)",
+      "ForMobs": [
+        1336725
+      ],
+      "When": "EnemyDefeated",
+      "Line": "CombatMessages_00000687",
+      "Actions": [
+        {
+          "Spell": 496177725,
+          "Target": "Mover"
+        }
+      ]
+    },
+    {
+      "Name": "hades: your donation (a boss fell)",
+      "ForMobs": [
+        1336725
+      ],
+      "When": "AllyDefeated",
+      "Line": "CombatMessages_00000687",
+      "Actions": [
+        {
+          "Spell": 496177725,
+          "Target": "Mover"
+        }
+      ]
+    },
+    {
+      "Name": "hades: zeus fell",
+      "ForMobs": [
+        1336725
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1336710
+      ],
+      "Actions": [
+        {
+          "SetFlag": "zeus fell"
+        }
+      ]
+    },
+    {
+      "Name": "hades: regards from tartarus",
+      "ForMobs": [
+        1336725
+      ],
+      "When": "RoundStart",
+      "Every": 2,
+      "FromFlag": "zeus fell",
+      "Line": "CombatMessages_00000707",
+      "Actions": [
+        {
+          "Spell": 867300473,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "pair: zeus and ares",
+      "ForMobs": [
+        1336710
+      ],
+      "Period": 14,
+      "Rounds": [
+        10
+      ],
+      "WithAllies": [
+        1336726
+      ],
+      "Line": "CombatMessages_00000699",
+      "Actions": [
+        {
+          "Spell": 1850709106,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1328731250,
+          "Target": "RandomEnemy",
+          "Caster": 1336726
+        }
+      ]
+    },
+    {
+      "Name": "pair: zeus and hades",
+      "ForMobs": [
+        1336710
+      ],
+      "Period": 14,
+      "Every": 5,
+      "WithAllies": [
+        1336725
+      ],
+      "Line": "CombatMessages_00000701",
+      "Actions": [
+        {
+          "Spell": 1850709106,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 69050058,
+          "Target": "RandomEnemy",
+          "Caster": 1336725
+        }
+      ]
+    },
+    {
+      "Name": "pair: zeus and poseidon",
+      "ForMobs": [
+        1336710
+      ],
+      "Period": 14,
+      "Every": 5,
+      "WithAllies": [
+        1336724
+      ],
+      "Line": "CombatMessages_00000697",
+      "Actions": [
+        {
+          "Spell": 1850709106,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1797518332,
+          "Target": "RandomEnemy",
+          "Caster": 1336724,
+          "Chance": 0.5
+        }
+      ]
+    },
+    {
+      "Name": "pair: poseidon and hades, the tenth round",
+      "ForMobs": [
+        1336724
+      ],
+      "Period": 14,
+      "Group": "poseidon and hades",
+      "Rounds": [
+        10
+      ],
+      "WithAllies": [
+        1336725
+      ],
+      "Line": "CombatMessages_00000695",
+      "Actions": [
+        {
+          "Spell": 1711996373,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 69050058,
+          "Target": "RandomEnemy",
+          "Caster": 1336725
+        }
+      ]
+    },
+    {
+      "Name": "pair: poseidon and hades, the fifth round",
+      "ForMobs": [
+        1336724
+      ],
+      "Period": 14,
+      "Group": "poseidon and hades",
+      "Every": 5,
+      "WithAllies": [
+        1336725
+      ],
+      "Line": "CombatMessages_00000696",
+      "Actions": [
+        {
+          "Spell": 1711996373,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 49384636,
+          "Target": "RandomEnemy",
+          "Caster": 1336725
+        }
+      ]
+    },
+    {
+      "Name": "pair: poseidon and hades, the first round",
+      "ForMobs": [
+        1336724
+      ],
+      "Period": 14,
+      "Group": "poseidon and hades",
+      "Rounds": [
+        1
+      ],
+      "WithAllies": [
+        1336725
+      ],
+      "Actions": [
+        {
+          "Spell": 867300473,
+          "Target": "RandomEnemy",
+          "Caster": 1336725
+        },
+        {
+          "Spell": 1711996373,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "pair: poseidon and apollo",
+      "ForMobs": [
+        1336724
+      ],
+      "Period": 14,
+      "Every": 5,
+      "WithAllies": [
+        1336711
+      ],
+      "Line": "CombatMessages_00000698",
+      "Actions": [
+        {
+          "Spell": 1711996373,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1840158339,
+          "Target": "RandomEnemy",
+          "Caster": 1336711
+        }
+      ]
+    },
+    {
+      "Name": "pair: hades and ares",
+      "ForMobs": [
+        1336725
+      ],
+      "Period": 14,
+      "Rounds": [
+        1
+      ],
+      "WithAllies": [
+        1336726
+      ],
+      "Line": "CombatMessages_00000700",
+      "Actions": [
+        {
+          "Spell": 867300473,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1328731250,
+          "Target": "RandomEnemy",
+          "Caster": 1336726
+        }
+      ]
+    },
+    {
+      "Name": "pair: ares and apollo",
+      "ForMobs": [
+        1336726
+      ],
+      "Period": 14,
+      "Rounds": [
+        1
+      ],
+      "WithAllies": [
+        1336711
+      ],
+      "Line": "CombatMessages_00000702",
+      "Actions": [
+        {
+          "Spell": 1840158339,
+          "Target": "RandomEnemy",
+          "Caster": 1336711
+        },
+        {
+          "Spell": 1328731250,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:57:11.295078Z",
+  "ModifiedAt": "2026-12-08T00:57:11.295078Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

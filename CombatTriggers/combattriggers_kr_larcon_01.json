@@ -1,0 +1,74 @@
+{
+  "Name": "KR_Larcon_01",
+  "Description": "Archmagus Lorcan: two Elder Magi at the end of round 1 and whenever he casts his Shadow Sentinel, every third round once he has a shadow pip.",
+  "Cheats": [
+    {
+      "Name": "serve your archmagus",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000219",
+      "Actions": [
+        {
+          "Spawn": 1206502,
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "shadow sentinel",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 1,
+      "NotFlag": "sentinel",
+      "Actions": [
+        {
+          "Spell": 1784676940,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -1
+        },
+        {
+          "SetFlag": "sentinel"
+        }
+      ]
+    },
+    {
+      "Name": "shadow sentinel again",
+      "When": "RoundStart",
+      "Every": 3,
+      "FromFlag": "sentinel",
+      "ShadowPipsAtLeast": 1,
+      "Actions": [
+        {
+          "Spell": 1784676940,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -1
+        }
+      ]
+    },
+    {
+      "Name": "serve your archmagus (sentinel)",
+      "When": "SelfCasts",
+      "Casts": [
+        "1784676940"
+      ],
+      "Line": "WizardBossFights_00000219",
+      "Actions": [
+        {
+          "Spawn": 1206502,
+          "Count": 2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.964069Z",
+  "ModifiedAt": "2026-12-08T18:34:58.325282Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

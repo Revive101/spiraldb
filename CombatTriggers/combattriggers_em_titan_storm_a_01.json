@@ -1,0 +1,352 @@
+{
+  "Name": "EM_Titan_Storm_A_01",
+  "Description": "Titan's Trident: Equalize, recast if replaced; restored to full twice as its damage taken mounts, then the chain breaks.",
+  "Cheats": [
+    {
+      "Name": "equalize",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1517924936,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 1517924936,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "threshold 1",
+      "When": "Damaged",
+      "DamageTaken": 20000,
+      "NotFlag": "t1",
+      "Line": "CombatMessages_00001285",
+      "Actions": [
+        {
+          "Spell": 1025728518,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "t1"
+        }
+      ]
+    },
+    {
+      "Name": "threshold 1: chain",
+      "When": "Damaged",
+      "Flag": "t1",
+      "Times": 1,
+      "Line": "CombatMessages_00001288",
+      "Actions": []
+    },
+    {
+      "Name": "threshold 2",
+      "When": "Damaged",
+      "DamageTaken": 40000,
+      "Flag": "t1",
+      "NotFlag": "t2",
+      "Line": "CombatMessages_00001286",
+      "Actions": [
+        {
+          "Spell": 1025728902,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "t2"
+        }
+      ]
+    },
+    {
+      "Name": "threshold 2: the bat",
+      "When": "Damaged",
+      "Flag": "t2",
+      "Times": 1,
+      "Line": "CombatMessages_00001287",
+      "Actions": []
+    },
+    {
+      "Name": "chain broken",
+      "When": "Damaged",
+      "DamageTaken": 60000,
+      "Flag": "t2",
+      "Actions": [
+        {
+          "Spell": 249939620,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 573843146,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trident slam",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 734489678,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "laser eyes",
+      "Group": "eyes",
+      "When": "RoundEnd",
+      "Flag": "laughed",
+      "Actions": [
+        {
+          "Spell": 1791409161,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "laughed"
+        }
+      ]
+    },
+    {
+      "Name": "laugh",
+      "Group": "eyes",
+      "When": "RoundEnd",
+      "NotFlag": "laughed",
+      "Chance": 0.2,
+      "Actions": [
+        {
+          "Spell": 41991177,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "laughed"
+        }
+      ]
+    },
+    {
+      "Name": "trident pickup",
+      "When": "RoundEnd",
+      "ShadowPipsAtLeast": 5,
+      "NotFlag": "picked up",
+      "Actions": [
+        {
+          "Spell": 397938227,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "picked up"
+        }
+      ]
+    },
+    {
+      "Name": "trident swipe",
+      "When": "RoundEnd",
+      "Every": 3,
+      "FromFlag": "picked up",
+      "Actions": [
+        {
+          "Spell": 2101929586,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "picked up"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 1",
+      "When": "Damaged",
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "DamageTaken": 20000,
+      "Flag": "t1",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 2",
+      "When": "Damaged",
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "DamageTaken": 20000,
+      "Flag": "t1",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 3",
+      "When": "Damaged",
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "DamageTaken": 20000,
+      "Flag": "t1",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 4",
+      "When": "Damaged",
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "DamageTaken": 20000,
+      "Flag": "t1",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 1",
+      "When": "Damaged",
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "DamageTaken": 40000,
+      "Flag": "t2",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 2",
+      "When": "Damaged",
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "DamageTaken": 40000,
+      "Flag": "t2",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 3",
+      "When": "Damaged",
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "DamageTaken": 40000,
+      "Flag": "t2",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "refractions: 4",
+      "When": "Damaged",
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "DamageTaken": 40000,
+      "Flag": "t2",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        },
+        {
+          "Spell": 899260576,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.829233Z",
+  "ModifiedAt": "2026-12-11T00:26:54.206965Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

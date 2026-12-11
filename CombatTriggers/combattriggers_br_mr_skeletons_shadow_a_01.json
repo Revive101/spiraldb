@@ -1,0 +1,126 @@
+{
+  "Name": "BR_MR_Skeletons_Shadow_A_01",
+  "Description": "Shadowbones: tags a wizard; only the tagged wizard may hit him (once, single target); anyone else's spell, or an all-enemies spell, restores him and feeds Grandfather Spider.",
+  "Cheats": [
+    {
+      "Name": "tag",
+      "When": "RoundStart",
+      "NotFlag": "tagged",
+      "Line": "CombatMessages_00003618",
+      "Actions": [
+        {
+          "Spell": 1793544176,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "tagged"
+        }
+      ]
+    },
+    {
+      "Name": "too fast",
+      "Group": "hit",
+      "When": "Damaged",
+      "SingleTarget": true,
+      "TriggerHasEffects": [
+        "1793544176"
+      ],
+      "Line": "CombatMessages_00003623",
+      "Actions": [
+        {
+          "Spell": 1404436450,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "tagged"
+        }
+      ]
+    },
+    {
+      "Name": "not playing",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003621",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1437437716,
+          "Target": "Ally",
+          "Ally": 1668860
+        }
+      ]
+    },
+    {
+      "Name": "not it",
+      "Group": "hit",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "TriggerLacksEffects": [
+        "1793544176"
+      ],
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "too slow",
+      "When": "RoundEnd",
+      "Every": 1,
+      "FromFlag": "tagged",
+      "Line": "CombatMessages_00003597",
+      "Actions": [
+        {
+          "Spell": 1566956425,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "1793544176"
+          ]
+        },
+        {
+          "Spell": 1404436450,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "1793544176"
+          ]
+        },
+        {
+          "ClearFlag": "tagged"
+        }
+      ]
+    },
+    {
+      "Name": "not going to play",
+      "When": "Defeated",
+      "TriggerLacksEffects": [
+        "1793544176"
+      ],
+      "Line": "CombatMessages_00003649",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 968795108,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1437437716,
+          "Target": "Ally",
+          "Ally": 1668860
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.617381Z",
+  "ModifiedAt": "2026-12-10T22:16:34.757043Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

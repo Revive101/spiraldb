@@ -1,0 +1,185 @@
+{
+  "Name": "PL-Rasputin-Boss-110",
+  "Description": "The Rat: Tempered Fuel and Dimension Shift on a late wizard; one Feint warned, the next shifted back; a Titan Experiment summoned for each trap, blade or heal; the Titan's punches and lasers through round 30.",
+  "Cheats": [
+    {
+      "Name": "tardy",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1171853464,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1783168513,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fool me once",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "NotFlag": "feinted",
+      "Line": "CombatMessages_00000849",
+      "Actions": [
+        {
+          "SetFlag": "feinted"
+        }
+      ]
+    },
+    {
+      "Name": "fool me twice",
+      "Group": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Flag": "feinted",
+      "Line": "CombatMessages_00000850",
+      "Actions": [
+        {
+          "Spell": 1783168513,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "titan experiment 07",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00000810",
+      "Actions": [
+        {
+          "Spell": 486527304,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "titan experiment 291",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00000845",
+      "Actions": [
+        {
+          "Spell": 1057055312,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "titan experiment 34",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00000762",
+      "Actions": [
+        {
+          "Spell": 1022227250,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "borealis is hard to pierce",
+      "When": "AllyCasts",
+      "Casts": [
+        "374270363"
+      ],
+      "Line": "CombatMessages_00000844",
+      "Actions": []
+    },
+    {
+      "Name": "doom and gloom",
+      "When": "AllyCasts",
+      "Casts": [
+        "1830687585"
+      ],
+      "Line": "CombatMessages_00000809",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "titan first punch",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000812",
+      "Actions": [
+        {
+          "Spell": 1715832178,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "titan punch",
+      "When": "RoundStart",
+      "Rounds": [
+        10,
+        20
+      ],
+      "Actions": [
+        {
+          "Spell": 1950848629,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "titan laser",
+      "When": "RoundStart",
+      "Rounds": [
+        5,
+        15,
+        25
+      ],
+      "Line": "CombatMessages_00000811",
+      "Actions": [
+        {
+          "Spell": 1949256660,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "titan super punch",
+      "When": "RoundStart",
+      "Rounds": [
+        30
+      ],
+      "Line": "CombatMessages_00000813",
+      "Actions": [
+        {
+          "Spell": 90187567,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.720468Z",
+  "ModifiedAt": "2026-12-10T06:54:08.720468Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

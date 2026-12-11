@@ -1,0 +1,62 @@
+{
+  "Name": "WL_Koala_Drover_B_01",
+  "Description": "Krokodile Hunter: a show at the end of round 1 (blade, Feint, Berserk, Tempest, then Supernova on himself); Spinysaur often.",
+  "Cheats": [
+    {
+      "Name": "the show",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002929",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        },
+        {
+          "Spell": 617354786,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1018507804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1713223288,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "showed you",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002927",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "jaws of the krok",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002926",
+      "Actions": [
+        {
+          "Spell": 304115876,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.630733Z",
+  "ModifiedAt": "2026-12-10T21:37:35.630733Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,76 @@
+{
+  "Name": "DM_Shadow_Trickster_A_01",
+  "Description": "Shadow Trickster: removes each charm, ward or all-enemies trap a wizard casts, and heals 10% at the round's end.",
+  "Cheats": [
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003936",
+      "Actions": [
+        {
+          "Spell": 22564810,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003936",
+      "Actions": [
+        {
+          "Spell": 1000713067,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003936",
+      "Actions": [
+        {
+          "Spell": 1744091377,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "RoundEnd",
+      "Flag": "heal",
+      "Actions": [
+        {
+          "Spell": 784367636,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "heal"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.409179Z",
+  "ModifiedAt": "2026-12-10T21:41:37.409179Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

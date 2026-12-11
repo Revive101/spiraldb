@@ -1,0 +1,22 @@
+{
+  "Name": "MR_Djinn_Common_C_02",
+  "Description": "Kur: a Myth Trap on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 871089391,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.150710Z",
+  "ModifiedAt": "2026-12-10T21:29:50.150710Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

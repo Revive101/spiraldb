@@ -1,0 +1,109 @@
+{
+  "Name": "PL-Rasputin-Minion-Life-110",
+  "Description": "Titan Experiment 34 (The Rat's answer to a heal): Sanctuary, then Regenerate, then Rebirth for its side, or Spinysaur if all are at full health, as it sacrifices itself.",
+  "Cheats": [
+    {
+      "Name": "stage 1",
+      "When": "RoundStart",
+      "Forms": [
+        0
+      ],
+      "Actions": [
+        {
+          "Spell": 607331721,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (medium)",
+      "When": "RoundEnd",
+      "Forms": [
+        0
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 319010154,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 2",
+      "When": "RoundStart",
+      "Forms": [
+        1369737
+      ],
+      "Actions": [
+        {
+          "Spell": 1353046413,
+          "Target": "WeakestAlly",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (large)",
+      "When": "RoundEnd",
+      "Forms": [
+        1369737
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 1720976964,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 3 (rebirth)",
+      "Group": "stage 3",
+      "When": "RoundStart",
+      "AllyHealthBelow": 1.0,
+      "Forms": [
+        1369738
+      ],
+      "Actions": [
+        {
+          "Spell": 1830687585,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "stage 3 (spinysaur)",
+      "Group": "stage 3",
+      "When": "RoundStart",
+      "Forms": [
+        1369738
+      ],
+      "Actions": [
+        {
+          "Spell": 2006378737,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.721679Z",
+  "ModifiedAt": "2026-12-10T06:54:08.721679Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,93 @@
+{
+  "Name": "KT_SE_WolfGryphon_Shadow_A_01",
+  "Description": "Luminous Prophet: Acrimony (heals hurt the wizards) on round 1; Anubis on round 1 and every sixth; Acrimony and Scarecrow on a late wizard; a heal on the wizards for each charm; Regenerate for himself as each Forgotten Soul falls.",
+  "Cheats": [
+    {
+      "Name": "acrimony",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003523",
+      "Actions": [
+        {
+          "Spell": 1302705735,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "anubis",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003521",
+      "Actions": [
+        {
+          "Spell": 1203917592,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "anubis again",
+      "When": "RoundStart",
+      "Every": 6,
+      "Line": "CombatMessages_00003521",
+      "Actions": [
+        {
+          "Spell": 1203917592,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00003519",
+      "Actions": [
+        {
+          "Spell": 1302705735,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 968795044,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blessing",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "Line": "CombatMessages_00003507",
+      "Actions": [
+        {
+          "Spell": 1960367451,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "a soul falls",
+      "When": "AllyDefeated",
+      "Allies": [
+        1668241
+      ],
+      "Line": "CombatMessages_00003506",
+      "Actions": [
+        {
+          "Spell": 1981034762,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.119024Z",
+  "ModifiedAt": "2026-12-10T20:41:50.119024Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

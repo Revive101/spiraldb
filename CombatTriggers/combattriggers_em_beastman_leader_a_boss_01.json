@@ -1,0 +1,150 @@
+{
+  "Name": "EM_Beastman_Leader_A_Boss_01",
+  "Description": "Caleban: Beastman Guards at each round's end while he has fewer than there are wizards; Frenzy when one falls; pips or health from them every second round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001116",
+      "Actions": [
+        {
+          "Spell": 1906610029,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "guards: 4",
+      "Group": "guards",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 4,
+      "AlliesAtMost": 3,
+      "Line": "CombatMessages_00001113",
+      "Actions": [
+        {
+          "Spell": 870843948,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guards: 3",
+      "Group": "guards",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 3,
+      "AlliesAtMost": 2,
+      "Line": "CombatMessages_00001113",
+      "Actions": [
+        {
+          "Spell": 870843948,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guards: 2",
+      "Group": "guards",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 2,
+      "AlliesAtMost": 1,
+      "Line": "CombatMessages_00001113",
+      "Actions": [
+        {
+          "Spell": 870843948,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guards: 1",
+      "Group": "guards",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 1,
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00001113",
+      "Actions": [
+        {
+          "Spell": 870843948,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001114",
+      "Actions": [
+        {
+          "Spell": 584566847,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "guard falls",
+      "When": "AllyDefeated",
+      "Line": "CombatMessages_00001115",
+      "Actions": [
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wizard falls",
+      "When": "EnemyDefeated",
+      "Line": "CombatMessages_00001115",
+      "Actions": [
+        {
+          "Spell": 1215947162,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "from his guards",
+      "When": "RoundStart",
+      "Every": 2,
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001117",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 79034230,
+          "Target": "EachAlly"
+        },
+        {
+          "Spell": 1012714860,
+          "Target": "EachAlly"
+        }
+      ]
+    },
+    {
+      "Name": "full",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "HealthAbove": 0.999,
+      "AlliesAtLeast": 1,
+      "Actions": [
+        {
+          "Spell": 1333881380,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.806191Z",
+  "ModifiedAt": "2026-12-10T22:17:24.579300Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

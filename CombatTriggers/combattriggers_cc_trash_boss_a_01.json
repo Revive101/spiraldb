@@ -1,0 +1,145 @@
+{
+  "Name": "CC_Trash_Boss_A_01",
+  "Description": "King Detritus: Trash on round 1 and every third round after one has fallen; a Trash drained at every fifth round's end, growing a phase each time (to ten).",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001349",
+      "Actions": [
+        {
+          "Spell": 1326280152,
+          "Target": "Self"
+        },
+        {
+          "Spell": 479718674,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "trash",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001408",
+      "Actions": [
+        {
+          "Spell": 1326280152,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001413",
+      "Actions": [
+        {
+          "Spell": 1758531707,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fallen",
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "SetFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "more trash",
+      "When": "RoundStart",
+      "Every": 3,
+      "Flag": "fallen",
+      "Line": "CombatMessages_00001409",
+      "Actions": [
+        {
+          "Spell": 1326280152,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "drain",
+      "When": "RoundEnd",
+      "Every": 5,
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00001410",
+      "Actions": [
+        {
+          "Spell": 479718674,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "grow",
+      "When": "RoundEnd",
+      "Every": 5,
+      "AlliesAtLeast": 1,
+      "Times": 10,
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 2079975708,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079926556,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079942940,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079893788,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079910172,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079861020,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079877404,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2080090396,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2080106780,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2079959836,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.287723Z",
+  "ModifiedAt": "2026-12-10T21:47:42.287723Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

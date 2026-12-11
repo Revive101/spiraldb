@@ -1,0 +1,124 @@
+{
+  "Name": "AH_Khrulhu_SoldierF_A_05",
+  "Description": "Secret Warrior Kapden: Balefrost, recast for a global; an attack on a charm's receiver; Poison for a negative aura on him; an attack for an aura; the wizards out when Grimsen falls.",
+  "Cheats": [
+    {
+      "Name": "triton beast",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004621",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "balefrost again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004621",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shatter your blades",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004623",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 911740941,
+          "Target": "Recipient"
+        },
+        {
+          "Spell": 161759662,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "turnabout",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004627",
+      "Actions": [
+        {
+          "Spell": 1860223582,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "monsters",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": false,
+      "Line": "CombatMessages_00004626",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1831689583,
+          "Target": "Recipient"
+        },
+        {
+          "Spell": 1235742707,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "grimsen",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1759202
+      ],
+      "Actions": [
+        {
+          "SetFlag": "grimsen"
+        }
+      ]
+    },
+    {
+      "Name": "uxia",
+      "When": "RoundEnd",
+      "WithoutEnemies": [
+        1759202
+      ],
+      "Flag": "grimsen",
+      "Times": 1,
+      "Line": "CombatMessages_00004628",
+      "Actions": [
+        {
+          "Spell": 1121574253,
+          "Target": "Self",
+          "ByTrigger": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.688548Z",
+  "ModifiedAt": "2026-12-11T06:19:39.531134Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

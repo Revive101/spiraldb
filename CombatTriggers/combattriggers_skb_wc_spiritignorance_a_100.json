@@ -1,0 +1,141 @@
+{
+  "Name": "SKB_WC_SpiritIgnorance_A_100",
+  "Description": "Spirit of Ignorance (Tier 3): a -300% Brace for the duel; school shields once it is taken, renewed when hit or stolen; Disarm at blades; Cleanse Ward at traps; a 100,000 Shadow deferred strike every fifth round, again at Triage with Detonate.",
+  "Cheats": [
+    {
+      "Name": "invincible",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002342",
+      "Actions": [
+        {
+          "Spell": 1160330824,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "yikes",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00002343",
+      "Actions": [
+        {
+          "SetFlag": "schools"
+        }
+      ]
+    },
+    {
+      "Name": "i know your schools",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "schools",
+      "Times": 1,
+      "Line": "CombatMessages_00002344",
+      "Actions": [
+        {
+          "Spell": 92966274,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "schools again",
+      "When": "Damaged",
+      "Flag": "schools",
+      "Actions": [
+        {
+          "Spell": 92966274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no you don't",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Steal Ward"
+      ],
+      "OnSelf": true,
+      "Flag": "schools",
+      "Line": "CombatMessages_00002345",
+      "Actions": [
+        {
+          "Spell": 92966274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "can't charm your way out",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002339",
+      "Actions": [
+        {
+          "Spell": 1185700500,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "your traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002341",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "two rounds till you go down",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00002353",
+      "Actions": [
+        {
+          "Spell": 84894327,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "let's try that again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Triage"
+      ],
+      "Line": "CombatMessages_00002354",
+      "Actions": [
+        {
+          "Spell": 84894327,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 30480473,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.222813Z",
+  "ModifiedAt": "2026-12-08T19:28:04.222813Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

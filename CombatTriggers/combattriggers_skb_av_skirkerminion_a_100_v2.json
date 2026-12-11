@@ -1,0 +1,23 @@
+{
+  "Name": "SKB_AV_SkirkerMinion_A_100_V2",
+  "Description": "Skirker Buster: burns itself out after its 2,050 Fire attack. (Its death cycle is on Lambent Fire's list.)",
+  "Cheats": [
+    {
+      "Name": "burn out",
+      "When": "SelfCasts",
+      "Casts": [
+        "1754855184"
+      ],
+      "Actions": [
+        {
+          "Spell": 1776954640,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.502500Z",
+  "ModifiedAt": "2026-12-08T16:45:19.502500Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

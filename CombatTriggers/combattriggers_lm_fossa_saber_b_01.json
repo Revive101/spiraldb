@@ -1,0 +1,100 @@
+{
+  "Name": "LM_Fossa_Saber_B_01",
+  "Description": "White Tiger: Sabertooth on a late wizard; Empower for a curse on it or a big cast; a warning roar, then an all-wizards Insane Bolt at the next round's end, put off whenever it is hit.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1829426808,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "snarl: curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 664615927,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "snarl: grim irredeemer",
+      "When": "SelfCasts",
+      "Casts": [
+        "1742566857"
+      ],
+      "Actions": [
+        {
+          "Spell": 664615927,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "snarl: lord of the wilds",
+      "When": "AllyCasts",
+      "Casts": [
+        "322459858"
+      ],
+      "Allies": [
+        1530874
+      ],
+      "Actions": [
+        {
+          "Spell": 664615927,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "warning roar",
+      "When": "RoundStart",
+      "NotFlag": "warned",
+      "Actions": [
+        {
+          "SetFlag": "warned"
+        }
+      ]
+    },
+    {
+      "Name": "roar",
+      "When": "RoundEnd",
+      "From": 1,
+      "FromFlag": "warned",
+      "Actions": [
+        {
+          "Spell": 862524758,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "warned"
+        }
+      ]
+    },
+    {
+      "Name": "whimper",
+      "When": "Damaged",
+      "Flag": "warned",
+      "TimesPerRound": 1,
+      "Actions": [
+        {
+          "ClearFlag": "warned"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.279669Z",
+  "ModifiedAt": "2026-12-11T01:21:22.518385Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

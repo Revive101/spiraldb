@@ -1,0 +1,163 @@
+{
+  "Name": "WV_I03_WolfWarrior_WhiteTeal_01",
+  "Description": "Thrym Winterhowl: Catch of the Day and storm blades each round, stronger each time, until Ice Wyvern (given on round 4) is cast; revives until then.",
+  "Cheats": [
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286413,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286349,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 3",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286285,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286221,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286157,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 6",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003457",
+      "Actions": [
+        {
+          "Spell": 467286093,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003458",
+      "Actions": [
+        {
+          "Spell": 1689298746,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003458",
+      "Actions": [
+        {
+          "Spell": 1689298746,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "911742989"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003459",
+      "Actions": [
+        {
+          "Spell": 1589664945,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.525947Z",
+  "ModifiedAt": "2026-12-10T21:50:00.525947Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

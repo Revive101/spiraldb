@@ -1,0 +1,99 @@
+{
+  "Name": "DM_Dragon_BalaurHead_A_03",
+  "Description": "Balaur (Death/Fire): when it wakes, every helpful charm and ward off the wizards and Deadzone.",
+  "Cheats": [
+    {
+      "Name": "release",
+      "When": "RoundStart",
+      "Flag": "team:forced",
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "team:forced"
+        }
+      ]
+    },
+    {
+      "Name": "feint removed",
+      "When": "RoundStart",
+      "HasEffects": [
+        "90582150",
+        "203556948"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "autumn",
+      "When": "AllyDefeated",
+      "Allies": [
+        1705044,
+        1705293
+      ],
+      "Line": "CombatMessages_00004096",
+      "Actions": [
+        {
+          "Spell": 35289353,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2051695572,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "awake"
+        }
+      ]
+    },
+    {
+      "Name": "emperor",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "awake",
+      "Line": "CombatMessages_00004099",
+      "Actions": [
+        {
+          "Spell": 1062839526,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "next head",
+      "When": "Defeated",
+      "Line": "CombatMessages_00004100",
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705046
+        },
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705295
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:forced"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.395379Z",
+  "ModifiedAt": "2026-12-11T02:05:33.263154Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

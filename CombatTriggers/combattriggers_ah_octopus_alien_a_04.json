@@ -1,0 +1,35 @@
+{
+  "Name": "AH_Octopus_Alien_A_04",
+  "Description": "Raging Skullusk: Mass Weakness every third round from 2; Hex every third.",
+  "Cheats": [
+    {
+      "Name": "grrr",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 2,
+      "Line": "CombatMessages_00004548",
+      "Actions": [
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gask",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00004549",
+      "Actions": [
+        {
+          "Spell": 271107804,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.691062Z",
+  "ModifiedAt": "2026-12-10T21:45:23.691062Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,25 @@
+{
+  "Name": "Adv_AQ-Shark-Akheilos",
+  "Description": "Akheilos the Contriver (challenge): his Natural Attack on whoever curses him.",
+  "Cheats": [
+    {
+      "Name": "weakness is wasted",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003792",
+      "Actions": [
+        {
+          "Spell": 706401705,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.017791Z",
+  "ModifiedAt": "2026-12-08T19:28:04.017791Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

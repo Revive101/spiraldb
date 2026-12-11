@@ -1,0 +1,70 @@
+{
+  "Name": "WL_Koala_LeaderF_A_01",
+  "Description": "Morp: Shadow Sentinel on round 1; Stun for her first two hits; the third ends the fight.",
+  "Cheats": [
+    {
+      "Name": "shall not pass",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002970",
+      "Actions": [
+        {
+          "Spell": 339705174,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hit 1",
+      "Group": "hit",
+      "When": "Damaged",
+      "NotFlag": "hit 1",
+      "Line": "CombatMessages_00002971",
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "hit 1"
+        }
+      ]
+    },
+    {
+      "Name": "hit 2",
+      "Group": "hit",
+      "When": "Damaged",
+      "Flag": "hit 1",
+      "NotFlag": "hit 2",
+      "Line": "CombatMessages_00002972",
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "hit 2"
+        }
+      ]
+    },
+    {
+      "Name": "hit 3",
+      "Group": "hit",
+      "When": "Damaged",
+      "Flag": "hit 2",
+      "Line": "CombatMessages_00002973",
+      "Actions": [
+        {
+          "Spell": 2127696416,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.632060Z",
+  "ModifiedAt": "2026-12-10T21:37:35.632060Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

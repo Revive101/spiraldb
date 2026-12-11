@@ -1,0 +1,356 @@
+{
+  "Name": "AH_StormTitanAvatar_C_05",
+  "Description": "Tri-Bunal Judge: Objection! Argumentative! (Enfeeble on every wizard for a charm) and Badgering! (an answer to a second spell of a kind in a round), when sustained.",
+  "Cheats": [
+    {
+      "Name": "argumentative: sustained",
+      "Group": "argumentative",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "argumentative sustained"
+        }
+      ]
+    },
+    {
+      "Name": "argumentative: overruled",
+      "Group": "argumentative",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "argumentative overruled"
+        }
+      ]
+    },
+    {
+      "Name": "argumentative",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flag": "argumentative sustained",
+      "Line": "CombatMessages_00004564",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "argumentative: overruled line",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flag": "argumentative overruled",
+      "Times": 1,
+      "Line": "CombatMessages_00004566",
+      "Actions": []
+    },
+    {
+      "Name": "badgering: sustained",
+      "Group": "badgering",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "badgering sustained"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: overruled",
+      "Group": "badgering",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "badgering overruled"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Flags": [
+        "badgering sustained",
+        "did jinx"
+      ],
+      "Line": "CombatMessages_00004567",
+      "Actions": [
+        {
+          "Spell": 1216393490,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: jinx overruled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Flags": [
+        "badgering overruled",
+        "did jinx"
+      ],
+      "NotFlag": "badgering said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "badgering said"
+        }
+      ]
+    },
+    {
+      "Name": "did jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "NotFlag": "did jinx",
+      "Actions": [
+        {
+          "SetFlag": "did jinx"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Flags": [
+        "badgering sustained",
+        "did ward"
+      ],
+      "Line": "CombatMessages_00004567",
+      "Actions": [
+        {
+          "Spell": 876766972,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: ward overruled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Flags": [
+        "badgering overruled",
+        "did ward"
+      ],
+      "NotFlag": "badgering said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "badgering said"
+        }
+      ]
+    },
+    {
+      "Name": "did ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "NotFlag": "did ward",
+      "Actions": [
+        {
+          "SetFlag": "did ward"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Flags": [
+        "badgering sustained",
+        "did curse"
+      ],
+      "Line": "CombatMessages_00004567",
+      "Actions": [
+        {
+          "Spell": 1921661338,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: curse overruled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Flags": [
+        "badgering overruled",
+        "did curse"
+      ],
+      "NotFlag": "badgering said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "badgering said"
+        }
+      ]
+    },
+    {
+      "Name": "did curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "NotFlag": "did curse",
+      "Actions": [
+        {
+          "SetFlag": "did curse"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flags": [
+        "badgering sustained",
+        "did charm"
+      ],
+      "Line": "CombatMessages_00004567",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: charm overruled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flags": [
+        "badgering overruled",
+        "did charm"
+      ],
+      "NotFlag": "badgering said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "badgering said"
+        }
+      ]
+    },
+    {
+      "Name": "did charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "NotFlag": "did charm",
+      "Actions": [
+        {
+          "SetFlag": "did charm"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: damage",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Flags": [
+        "badgering sustained",
+        "did damage"
+      ],
+      "Line": "CombatMessages_00004567",
+      "Actions": [
+        {
+          "Spell": 440637963,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "badgering: damage overruled",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Flags": [
+        "badgering overruled",
+        "did damage"
+      ],
+      "NotFlag": "badgering said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "badgering said"
+        }
+      ]
+    },
+    {
+      "Name": "did damage",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "NotFlag": "did damage",
+      "Actions": [
+        {
+          "SetFlag": "did damage"
+        }
+      ]
+    },
+    {
+      "Name": "new round",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "ClearFlag": "did jinx"
+        },
+        {
+          "ClearFlag": "did ward"
+        },
+        {
+          "ClearFlag": "did curse"
+        },
+        {
+          "ClearFlag": "did charm"
+        },
+        {
+          "ClearFlag": "did damage"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.694935Z",
+  "ModifiedAt": "2026-12-11T06:19:39.541393Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

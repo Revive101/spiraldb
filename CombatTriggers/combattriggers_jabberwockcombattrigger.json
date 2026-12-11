@@ -1,0 +1,37 @@
+{
+  "Name": "JabberwockCombatTrigger",
+  "Description": "Jabberwock: every third round a 1,500 Meteor Strike and a +200% trap on himself; three rounds later he cleanses his traps.",
+  "Cheats": [
+    {
+      "Name": "meteor strike",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 902458157,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 966358310,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.502214Z",
+  "ModifiedAt": "2026-12-08T16:45:19.502214Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

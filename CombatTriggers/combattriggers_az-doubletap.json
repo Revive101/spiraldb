@@ -1,0 +1,68 @@
+{
+  "Name": "AZ-DoubleTap",
+  "Description": "Guaman Skyfall: a wand hit marks the wizard; the marked wizard's next attack clears the mark; an attack from an unmarked wizard draws a 2,030 Leviathan.",
+  "Cheats": [
+    {
+      "Name": "soften me up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsBelow": 1,
+      "OnSelf": true,
+      "TriggerLacksEffects": [
+        "1118793144"
+      ],
+      "Line": "WizardBossFights_00000178",
+      "Actions": [
+        {
+          "Spell": 1118793144,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "marked attack",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 1,
+      "OnSelf": true,
+      "SingleTarget": true,
+      "TriggerHasEffects": [
+        "1118793144"
+      ],
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wand might help",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 1,
+      "OnSelf": true,
+      "SingleTarget": true,
+      "TriggerLacksEffects": [
+        "1118793144"
+      ],
+      "Line": "WizardBossFights_00000179",
+      "Actions": [
+        {
+          "Spell": 1307543796,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.158306Z",
+  "ModifiedAt": "2026-12-08T17:05:30.158306Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

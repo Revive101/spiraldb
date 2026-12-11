@@ -1,0 +1,50 @@
+{
+  "Name": "DM_Khrulhu_Instructor_A_03",
+  "Description": "Preceptor of Decadence: Centaur for a jinx, Spinysaur for a damage over time; half health back to its side the first time it falls.",
+  "Cheats": [
+    {
+      "Name": "overindulge",
+      "When": "Defeated",
+      "Times": 1,
+      "Line": "CombatMessages_00004196",
+      "Actions": [
+        {
+          "Spell": 613149795,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "excess",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00004198",
+      "Actions": [
+        {
+          "Spell": 1992900310,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "little bites",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00004197",
+      "Actions": [
+        {
+          "Spell": 730823656,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.401859Z",
+  "ModifiedAt": "2026-12-11T02:04:17.445210Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

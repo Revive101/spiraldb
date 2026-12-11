@@ -1,0 +1,77 @@
+{
+  "Name": "Adv_G14-BP-Dr_Jackall",
+  "Description": "Doctor Jackall (challenge): Balefrost on round 1; becomes Mister Hound every fourth round's end; a Tower Shield on blades; Legion Shield when hit; Meteor Strike when a Scratcher is hit.",
+  "Cheats": [
+    {
+      "Name": "the power of ice",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000473",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "see my true face",
+      "When": "RoundEnd",
+      "Every": 4,
+      "Line": "CombatMessages_00000480",
+      "Actions": [
+        {
+          "Spell": 1023579664,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no blade can fell me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 433148286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defend myself",
+      "When": "Damaged",
+      "Line": "CombatMessages_00000472",
+      "Actions": [
+        {
+          "Spell": 1572253145,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my rage boils over",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        1735034
+      ],
+      "Line": "CombatMessages_00000475",
+      "Actions": [
+        {
+          "Spell": 420557232,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.684982Z",
+  "ModifiedAt": "2026-12-08T01:44:00.684982Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,90 @@
+{
+  "Name": "WL_Dingo_Armor_A_01",
+  "Description": "Armored Ned Collie: Brace (-300%) on round 1; Infallible (+300% pierce) for a wizard who attacks; steals charms, wards and heals over time.",
+  "Cheats": [
+    {
+      "Name": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002943",
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "infallible",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00002944",
+      "Actions": [
+        {
+          "Spell": 630588467,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no infallible",
+      "When": "RoundEnd",
+      "From": 2,
+      "EnemiesLackEffects": [
+        "630588467"
+      ],
+      "Line": "CombatMessages_00002988",
+      "Actions": []
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002945",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002945",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002945",
+      "Actions": [
+        {
+          "Spell": 937397841,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:37:35.623713Z",
+  "ModifiedAt": "2026-12-10T21:37:35.623713Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

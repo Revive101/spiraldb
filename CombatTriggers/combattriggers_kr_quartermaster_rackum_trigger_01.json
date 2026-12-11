@@ -1,0 +1,40 @@
+{
+  "Name": "KR_Quartermaster_Rackum_Trigger_01",
+  "Description": "Quartermaster Rackum: his Corrupted Rhino regenerates when hit, and below half health sacrifices itself to heal him.",
+  "Cheats": [
+    {
+      "Name": "sacrifice",
+      "When": "AllyDamaged",
+      "OnMobs": [
+        1223068
+      ],
+      "AllyHealthBelow": 0.5,
+      "Actions": [
+        {
+          "Spell": 927448295,
+          "Target": "Ally",
+          "Ally": 1223110,
+          "Caster": 1223068
+        }
+      ]
+    },
+    {
+      "Name": "regenerate",
+      "When": "AllyDamaged",
+      "OnMobs": [
+        1223068
+      ],
+      "Actions": [
+        {
+          "Spell": 248210062,
+          "Target": "Self",
+          "Caster": 1223068
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.968363Z",
+  "ModifiedAt": "2026-12-08T18:07:39.968363Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

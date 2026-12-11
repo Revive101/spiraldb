@@ -1,0 +1,151 @@
+{
+  "Name": "KM_Fairy_AlchemistF_C_01",
+  "Description": "Heidi: a Fire Elemental on round 1 and every third round when none is out; a stronger Berserk each time one falls.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001575",
+      "Actions": [
+        {
+          "Spell": 2563718,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1810489711,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "avatar of the inferno",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "WithoutAllies": [
+        1515500
+      ],
+      "Line": "CombatMessages_00001577",
+      "Actions": [
+        {
+          "Spell": 1694538556,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "flames dance",
+      "When": "EnemyCasts",
+      "TriggerHasEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00001576",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "berserk 1",
+      "Group": "berserk",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515500
+      ],
+      "NotFlag": "d1",
+      "Line": "CombatMessages_00001578",
+      "Actions": [
+        {
+          "Spell": 1149404688,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "d1"
+        }
+      ]
+    },
+    {
+      "Name": "berserk 2",
+      "Group": "berserk",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515500
+      ],
+      "Flag": "d1",
+      "NotFlag": "d2",
+      "Line": "CombatMessages_00001579",
+      "Actions": [
+        {
+          "Spell": 1149416976,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "d2"
+        }
+      ]
+    },
+    {
+      "Name": "berserk 3",
+      "Group": "berserk",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515500
+      ],
+      "Flag": "d2",
+      "NotFlag": "d3",
+      "Line": "CombatMessages_00001580",
+      "Actions": [
+        {
+          "Spell": 1149412880,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "d3"
+        }
+      ]
+    },
+    {
+      "Name": "berserk 4",
+      "Group": "berserk",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515500
+      ],
+      "Flag": "d3",
+      "NotFlag": "d4",
+      "Line": "CombatMessages_00001580",
+      "Actions": [
+        {
+          "Spell": 1149425168,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "d4"
+        }
+      ]
+    },
+    {
+      "Name": "berserk 5",
+      "Group": "berserk",
+      "When": "AllyDefeated",
+      "Allies": [
+        1515500
+      ],
+      "Flag": "d4",
+      "Line": "CombatMessages_00001580",
+      "Actions": [
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.201663Z",
+  "ModifiedAt": "2026-12-10T21:27:11.201663Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

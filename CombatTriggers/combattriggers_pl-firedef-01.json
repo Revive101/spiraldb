@@ -1,0 +1,37 @@
+{
+  "Name": "PL-FireDef-01",
+  "Description": "Numbskull Ogre: every second round, Tower Shield on itself or an ally under half health; every sixth, Smoke Screen on the wizards.",
+  "Cheats": [
+    {
+      "Name": "shield the wounded",
+      "Group": "turn",
+      "When": "RoundStart",
+      "Every": 2,
+      "AllyHealthBelow": 0.5,
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "WeakestAlly",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "smoke screen",
+      "Group": "turn",
+      "When": "RoundStart",
+      "Every": 6,
+      "Actions": [
+        {
+          "Spell": 496482937,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T22:56:15.305004Z",
+  "ModifiedAt": "2026-12-07T22:56:15.305004Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

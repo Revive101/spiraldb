@@ -1,0 +1,49 @@
+{
+  "Name": "ZF_StoneSkeletonKey_WitchDoctor",
+  "Description": "Witch Doctor: a -75% critical global at the start and in place of any global a wizard casts; Steal Pip at late wizards.",
+  "Cheats": [
+    {
+      "Name": "under control",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000248",
+      "Actions": [
+        {
+          "Spell": 1427421499,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "none of that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "WizardBossFights_00000249",
+      "Actions": [
+        {
+          "Spell": 1427421499,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "un-punctual",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00001026",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.508358Z",
+  "ModifiedAt": "2026-12-08T16:16:20.508358Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

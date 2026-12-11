@@ -1,0 +1,39 @@
+{
+  "Name": "MR_Mimic_Book_A_03",
+  "Description": "Codex of Contempt: Mana Burn on every wizard when another book falls before it; on round 2 and every third round after, a wizard made to Distract it.",
+  "Cheats": [
+    {
+      "Name": "utter contempt",
+      "When": "AllyDefeated",
+      "Allies": [
+        1402232,
+        1402231
+      ],
+      "Line": "CombatMessages_00000983",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "focused contempt",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 2,
+      "Line": "CombatMessages_00000984",
+      "Actions": [
+        {
+          "Spell": 54142419,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.155881Z",
+  "ModifiedAt": "2026-12-11T16:02:12.229878Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

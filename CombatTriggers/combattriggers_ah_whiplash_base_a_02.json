@@ -1,0 +1,78 @@
+{
+  "Name": "AH_Whiplash_Base_A_02",
+  "Description": "Deep Abomination: Black Mantle on every wizard every second round's end; a +200% Hex on itself for the first spell after; Flamelash Squid unless damaged that round; Steal Pip for a pip spell.",
+  "Cheats": [
+    {
+      "Name": "ink spray",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00004543",
+      "Actions": [
+        {
+          "Spell": 1496897310,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "inked"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "Period": 2,
+      "When": "EnemyCasts",
+      "Rounds": [
+        2
+      ],
+      "From": 2,
+      "Flag": "inked",
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 228534657,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "inked"
+        }
+      ]
+    },
+    {
+      "Name": "cackle",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 2,
+      "UndamagedThisRound": true,
+      "Line": "CombatMessages_00004554",
+      "Actions": [
+        {
+          "Spell": 1539582279,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gurgle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "257345937",
+        "275860385",
+        "1484841148",
+        "Empower",
+        "Donate Power"
+      ],
+      "Line": "CombatMessages_00004622",
+      "Actions": [
+        {
+          "Spell": 1289242500,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.702489Z",
+  "ModifiedAt": "2026-12-10T21:45:23.702489Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

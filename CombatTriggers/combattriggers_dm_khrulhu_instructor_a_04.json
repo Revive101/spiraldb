@@ -1,0 +1,38 @@
+{
+  "Name": "DM_Khrulhu_Instructor_A_04",
+  "Description": "Preceptor of Deviousness: Minotaur on a ward's recipient; Incindiate after a wizard carrying a damage over time acts.",
+  "Cheats": [
+    {
+      "Name": "subvert",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004192",
+      "Actions": [
+        {
+          "Spell": 651723869,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "unawares",
+      "When": "EnemyCasts",
+      "TriggerHasEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00004194",
+      "Actions": [
+        {
+          "Spell": 1986646109,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.402226Z",
+  "ModifiedAt": "2026-12-10T21:41:37.402226Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

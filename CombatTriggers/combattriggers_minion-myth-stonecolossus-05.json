@@ -1,0 +1,52 @@
+{
+  "Name": "Minion-Myth-StoneColossus-05",
+  "Description": "Nimrod: five of his spells, then he leaves.",
+  "Cheats": [
+    {
+      "Name": "spells",
+      "When": "RoundStart",
+      "ListRounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1698265092,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 1067010286,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 82261620,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "leave",
+      "When": "RoundEnd",
+      "ListRounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 2022486178,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.615522Z",
+  "ModifiedAt": "2026-12-10T21:51:33.615522Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

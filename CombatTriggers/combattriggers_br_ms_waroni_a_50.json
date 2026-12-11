@@ -1,0 +1,84 @@
+{
+  "Name": "BR_MS_WarOni_A_50",
+  "Description": "War Oni: Oni's Forge on shields (standard only), Pigsie when hit by an all-enemies spell (a full heal if it fells him), Sprite with a HoT, Infernal Oni at two HoTs.",
+  "Cheats": [
+    {
+      "Name": "heat of the forge",
+      "ForMobs": [
+        1654464
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002174",
+      "Actions": [
+        {
+          "Spell": 102669200,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "war rages on",
+      "When": "Damaged",
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002176",
+      "Actions": [
+        {
+          "Spell": 2072050334,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "war rages on (defeated)",
+      "When": "Defeated",
+      "MultiTarget": true,
+      "Line": "CombatMessages_00002176",
+      "Actions": [
+        {
+          "Spell": 1864892561,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "survival of the fittest",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "HoT": 2
+      },
+      "Line": "CombatMessages_00002171",
+      "Actions": [
+        {
+          "Spell": 1915630623,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sprite warning",
+      "Group": "gambit",
+      "When": "RoundStart",
+      "HasAtLeast": {
+        "HoT": 1
+      },
+      "HasFewerThan": {
+        "HoT": 2
+      },
+      "Line": "CombatMessages_00002176",
+      "Actions": [
+        {
+          "Spell": 1889156557,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:00:57.237752Z",
+  "ModifiedAt": "2026-12-08T05:01:16.261345Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

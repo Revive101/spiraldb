@@ -1,0 +1,35 @@
+{
+  "Name": "PL-IceOff-01",
+  "Description": "Tundarian Enforcer: stacks Iceblades on itself, every fifth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "iceblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 2032132496,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second iceblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 2039832976,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T22:56:15.305730Z",
+  "ModifiedAt": "2026-12-07T22:56:15.305730Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

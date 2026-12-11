@@ -1,0 +1,22 @@
+{
+  "Name": "AH_Khrulhu_Monster_B_06",
+  "Description": "Gnorric Shambler: at times a free Bladestorm on the wizards.",
+  "Cheats": [
+    {
+      "Name": "bladestorm",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 1349138939,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.687232Z",
+  "ModifiedAt": "2026-12-10T21:45:23.687232Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

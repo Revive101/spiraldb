@@ -1,0 +1,78 @@
+{
+  "Name": "G14-BP-Poole_Boss",
+  "Description": "Mister Poole: answers Mister Utterson's Iceblade with a Fireblade, his Ice Trap with a Fire Trap, his Legion Shield with Fuel and his Natural Attack with his own.",
+  "Cheats": [
+    {
+      "Name": "match you, sir",
+      "When": "AllyCasts",
+      "Casts": [
+        "Iceblade"
+      ],
+      "Allies": [
+        1336071
+      ],
+      "Line": "CombatMessages_00000486",
+      "Actions": [
+        {
+          "Spell": 910290622,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow your lead",
+      "When": "AllyCasts",
+      "Casts": [
+        "Ice Trap"
+      ],
+      "Allies": [
+        1336071
+      ],
+      "Line": "CombatMessages_00000487",
+      "Actions": [
+        {
+          "Spell": 400321766,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "armor up",
+      "When": "AllyCasts",
+      "Casts": [
+        "Legion Shield"
+      ],
+      "Allies": [
+        1336071
+      ],
+      "Line": "CombatMessages_00000488",
+      "Actions": [
+        {
+          "Spell": 2563718,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hard words",
+      "When": "AllyCasts",
+      "Casts": [
+        "1393840272"
+      ],
+      "Allies": [
+        1336071
+      ],
+      "Line": "CombatMessages_00000489",
+      "Actions": [
+        {
+          "Spell": 1189307990,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.703152Z",
+  "ModifiedAt": "2026-12-08T01:44:00.703152Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

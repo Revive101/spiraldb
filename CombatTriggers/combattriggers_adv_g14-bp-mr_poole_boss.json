@@ -1,0 +1,107 @@
+{
+  "Name": "Adv_G14-BP-Mr_Poole_Boss",
+  "Description": "Mister Poole (challenge): a delayed fire blast on any ward cast; Firespear for Utterson's Iceblade, Fire Trap for his Ice Trap, Fuel for his Legion Shield, his Natural Attack for Utterson's.",
+  "Cheats": [
+    {
+      "Name": "attack and follow through",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "Line": "CombatMessages_00004491",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "circumvent that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004490",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "match you, sir",
+      "When": "AllyCasts",
+      "Casts": [
+        "Iceblade"
+      ],
+      "Allies": [
+        1735037
+      ],
+      "Line": "CombatMessages_00000486",
+      "Actions": [
+        {
+          "Spell": 257030551,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow your lead",
+      "When": "AllyCasts",
+      "Casts": [
+        "Ice Trap"
+      ],
+      "Allies": [
+        1735037
+      ],
+      "Line": "CombatMessages_00000487",
+      "Actions": [
+        {
+          "Spell": 400321766,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "armor up",
+      "When": "AllyCasts",
+      "Casts": [
+        "Legion Shield"
+      ],
+      "Allies": [
+        1735037
+      ],
+      "Line": "CombatMessages_00000488",
+      "Actions": [
+        {
+          "Spell": 2563718,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "hard words",
+      "When": "AllyCasts",
+      "Casts": [
+        "1393840272"
+      ],
+      "Allies": [
+        1735037
+      ],
+      "Line": "CombatMessages_00000489",
+      "Actions": [
+        {
+          "Spell": 1189307990,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.686568Z",
+  "ModifiedAt": "2026-12-08T01:44:00.686568Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

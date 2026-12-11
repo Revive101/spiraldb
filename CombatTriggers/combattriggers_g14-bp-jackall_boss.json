@@ -1,0 +1,140 @@
+{
+  "Name": "G14-BP-Jackall_Boss",
+  "Description": "Doctor Jackall: Balefrost on round 1; a Legion Shield when hit; Steal Ward after his attack; becomes Mister Hound every fourth round's end, who answers hits with Fireblade and his Natural Attack and steals a charm after his attack; Balefrost again from round 8; Lava Giant once his Scratchers fall.",
+  "Cheats": [
+    {
+      "Name": "the power of ice",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000473",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defend myself",
+      "When": "Damaged",
+      "Forms": [
+        0
+      ],
+      "Line": "CombatMessages_00000472",
+      "Actions": [
+        {
+          "Spell": 1572253145,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "i'll take that",
+      "When": "SelfCasts",
+      "Casts": [
+        "2036622799"
+      ],
+      "Forms": [
+        0
+      ],
+      "Line": "CombatMessages_00000476",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "see my true face",
+      "When": "RoundEnd",
+      "Every": 4,
+      "Line": "CombatMessages_00000480",
+      "Actions": [
+        {
+          "Spell": 1023579664,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my rage boils over",
+      "When": "AlliesDefeated",
+      "Line": "CombatMessages_00000475",
+      "Actions": [
+        {
+          "Spell": 1929262457,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "you dare strike me",
+      "When": "Damaged",
+      "Forms": [
+        1336124
+      ],
+      "Line": "CombatMessages_00000477",
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Self"
+        },
+        {
+          "Spell": 505545860,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "i'll take that, thank you",
+      "When": "SelfCasts",
+      "Casts": [
+        "505545860"
+      ],
+      "Forms": [
+        1336124
+      ],
+      "Line": "CombatMessages_00000479",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "the weakness returns",
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00000481",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the weakness returns again",
+      "When": "RoundEnd",
+      "Every": 4,
+      "From": 12,
+      "Line": "CombatMessages_00000481",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:16:00.826005Z",
+  "ModifiedAt": "2026-12-08T18:48:03.189156Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

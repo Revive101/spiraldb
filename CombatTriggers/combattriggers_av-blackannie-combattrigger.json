@@ -1,0 +1,55 @@
+{
+  "Name": "AV-BlackAnnie-CombatTrigger",
+  "Description": "Black Annie: Darkwind with her turn on round 1 and again in place of any other global; Vampire and Stun at a wizard who aims a spell of 3 pips or less at her.",
+  "Cheats": [
+    {
+      "Name": "darkwind",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 822764395,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "darkwind again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 822764395,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "came here to hurt me",
+      "When": "EnemyCasts",
+      "CastsPipsBelow": 4,
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000113",
+      "Actions": [
+        {
+          "Spell": 524731385,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:45:19.495142Z",
+  "ModifiedAt": "2026-12-08T16:45:19.495142Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

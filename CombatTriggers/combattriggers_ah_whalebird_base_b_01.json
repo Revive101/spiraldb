@@ -1,0 +1,36 @@
+{
+  "Name": "AH_WhaleBird_Base_B_01",
+  "Description": "Killer Whalebird: Tempest every second round's end; a free Gravestorm every second round from 3.",
+  "Cheats": [
+    {
+      "Name": "echolocation",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00004552",
+      "Actions": [
+        {
+          "Spell": 1732129616,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sadistic trill",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 3,
+      "Line": "CombatMessages_00004553",
+      "Actions": [
+        {
+          "Spell": 534536705,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.700795Z",
+  "ModifiedAt": "2026-12-10T21:45:23.700795Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

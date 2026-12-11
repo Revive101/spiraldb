@@ -1,0 +1,92 @@
+{
+  "Name": "PL-Rasputin-Minion-Storm-110",
+  "Description": "Titan Experiment 291 (The Rat's answer to a blade): Windstorm, then Wild Bolt, then Insane Bolt on every wizard as it sacrifices itself.",
+  "Cheats": [
+    {
+      "Name": "stage 1",
+      "When": "RoundStart",
+      "Forms": [
+        0
+      ],
+      "Actions": [
+        {
+          "Spell": 2011171660,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (medium)",
+      "When": "RoundEnd",
+      "Forms": [
+        0
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 208092769,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 2",
+      "When": "RoundStart",
+      "Forms": [
+        1369741
+      ],
+      "Actions": [
+        {
+          "Spell": 1630528836,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (large)",
+      "When": "RoundEnd",
+      "Forms": [
+        1369741
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 644817437,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 3",
+      "When": "RoundStart",
+      "Forms": [
+        1369742
+      ],
+      "Actions": [
+        {
+          "Spell": 374270363,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.722194Z",
+  "ModifiedAt": "2026-12-10T06:54:08.722194Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

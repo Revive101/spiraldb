@@ -1,0 +1,70 @@
+{
+  "Name": "NV_Dog_Rintintin_A_01",
+  "Description": "Rententen: healed to full when damaged, except in the rounds he opens up for his Snowball Barrage; Legendary Spy cards once his birds are gone.",
+  "Cheats": [
+    {
+      "Name": "take your shot",
+      "When": "RoundStart",
+      "NotFlag": "open",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002463",
+      "Actions": [
+        {
+          "Spell": 50607636,
+          "Target": "Self"
+        },
+        {
+          "Spell": 787592334,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "open"
+        }
+      ]
+    },
+    {
+      "Name": "bad timing",
+      "When": "Damaged",
+      "NotFlag": "open",
+      "Line": "CombatMessages_00002464",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "missed your chance",
+      "When": "RoundEnd",
+      "Flag": "open",
+      "Line": "CombatMessages_00002465",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "open"
+        }
+      ]
+    },
+    {
+      "Name": "legendary spy",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00002466",
+      "Actions": [
+        {
+          "Spell": 1718875293,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.159452Z",
+  "ModifiedAt": "2026-12-10T21:36:14.159452Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

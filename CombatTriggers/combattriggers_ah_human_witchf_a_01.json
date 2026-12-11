@@ -1,0 +1,38 @@
+{
+  "Name": "AH_Human_WitchF_A_01",
+  "Description": "Baba Yaga: a +100% trap of the school on every foe for a global from her side; Delusion for a curse on her side.",
+  "Cheats": [
+    {
+      "Name": "storytellers",
+      "When": "AllyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004603",
+      "Actions": [
+        {
+          "Spell": 485125428,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "weakness",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00004602",
+      "Actions": [
+        {
+          "Spell": 334429508,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.681628Z",
+  "ModifiedAt": "2026-12-11T06:19:39.523449Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,245 @@
+{
+  "Name": "BR_WC_LordNightshade_A_50",
+  "Description": "Lord Nightshade (rematch): a 100,000 Moon strike at late wizards; an Equalize every other round that raises the damage cap, Doom and Gloom in round 10, the Equalize again when the global is changed; a 100,000 Moon Deer Knight at every round end.",
+  "Cheats": [
+    {
+      "Name": "tardiness (standard)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00002140",
+      "Actions": [
+        {
+          "Spell": 1836348380,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "tardiness (challenge)",
+      "ForMobs": [
+        1557341,
+        1557340,
+        1557339
+      ],
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00002140",
+      "Actions": [
+        {
+          "Spell": 374848519,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "equalize 250",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002142",
+      "Actions": [
+        {
+          "Spell": 1340111898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize 500",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002143",
+      "Actions": [
+        {
+          "Spell": 476085274,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize 1,000",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00002144",
+      "Actions": [
+        {
+          "Spell": 509638682,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize 2,000",
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00002145",
+      "Actions": [
+        {
+          "Spell": 534804506,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "your doom is now",
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00002146",
+      "Actions": [
+        {
+          "Spell": 448970904,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (250)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 1340111898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (500)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyCasts",
+      "Rounds": [
+        3,
+        4
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 476085274,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (1,000)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyCasts",
+      "Rounds": [
+        5,
+        6
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 509638682,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (2,000)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyCasts",
+      "Rounds": [
+        7,
+        8,
+        9
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 534804506,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (doom)",
+      "ForMobs": [
+        1654457
+      ],
+      "When": "EnemyCasts",
+      "From": 10,
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 448970904,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hasten your doom (challenge)",
+      "ForMobs": [
+        1557341,
+        1557340,
+        1557339
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00002147",
+      "Actions": [
+        {
+          "Spell": 1340111898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "kneel",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00002141",
+      "Actions": [
+        {
+          "Spell": 374848519,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.217475Z",
+  "ModifiedAt": "2026-12-08T19:28:04.217475Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

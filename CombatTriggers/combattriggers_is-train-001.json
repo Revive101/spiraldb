@@ -1,0 +1,59 @@
+{
+  "Name": "IS-Train-001",
+  "Description": "Locomaton: answers the Conductor's Whistle by its pips.",
+  "Cheats": [
+    {
+      "Name": "whistle: 7",
+      "Group": "whistle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "937956364"
+      ],
+      "PipsAtLeast": 7,
+      "Actions": [
+        {
+          "Spell": 2062835293,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "whistle: 6",
+      "Group": "whistle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "937956364"
+      ],
+      "PipsAtLeast": 6,
+      "Actions": [
+        {
+          "Spell": 203556948,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "whistle",
+      "Group": "whistle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "937956364"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1484841148,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.660184Z",
+  "ModifiedAt": "2026-12-10T21:51:33.660184Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

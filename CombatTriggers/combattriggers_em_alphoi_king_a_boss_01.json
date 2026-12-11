@@ -1,0 +1,320 @@
+{
+  "Name": "EM_Alphoi_King_A_Boss_01",
+  "Description": "Khan: a Fury on round 1, more while he has fewer than there are wizards; a Wraith every fifth round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001118",
+      "Actions": [
+        {
+          "Spell": 1431822665,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 2066837458,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "first fury",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2066837458,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "Spell": 1214224462,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "more furies: 4",
+      "Group": "more furies",
+      "When": "RoundStart",
+      "From": 2,
+      "WizardsAtLeast": 4,
+      "AlliesAtMost": 3,
+      "Line": "CombatMessages_00001120",
+      "Actions": [
+        {
+          "Spell": 2066837458,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "more furies: 3",
+      "Group": "more furies",
+      "When": "RoundStart",
+      "From": 2,
+      "WizardsAtLeast": 3,
+      "AlliesAtMost": 2,
+      "Line": "CombatMessages_00001120",
+      "Actions": [
+        {
+          "Spell": 2066837458,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "more furies: 2",
+      "Group": "more furies",
+      "When": "RoundStart",
+      "From": 2,
+      "WizardsAtLeast": 2,
+      "AlliesAtMost": 1,
+      "Line": "CombatMessages_00001120",
+      "Actions": [
+        {
+          "Spell": 2066837458,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "more furies: 1",
+      "Group": "more furies",
+      "When": "RoundStart",
+      "From": 2,
+      "WizardsAtLeast": 1,
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00001120",
+      "Actions": [
+        {
+          "Spell": 2066837458,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430675",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430675,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430674",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430674,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430678",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430678,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430676",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430676,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430679",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430679,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap: 1430677",
+      "Group": "steal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Caster": 1430677,
+      "Line": "CombatMessages_00001119",
+      "Actions": [
+        {
+          "Spell": 1066058499,
+          "Target": "Creature"
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430675",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430675,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2130073873,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430674",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430674,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 686400180,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430678",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430678,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2007580049,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430676",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430676,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1066817988,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430679",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430679,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2142656795,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    },
+    {
+      "Name": "tartarus: 1430677",
+      "Group": "tartarus",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Caster": 1430677,
+      "Line": "CombatMessages_00001093",
+      "Actions": [
+        {
+          "Spell": 1546788804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 826882038,
+          "Target": "RandomEnemy",
+          "Caster": 1391581
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.805112Z",
+  "ModifiedAt": "2026-12-10T22:17:24.578051Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

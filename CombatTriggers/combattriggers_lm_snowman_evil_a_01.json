@@ -1,0 +1,24 @@
+{
+  "Name": "LM_Snowman_Evil_A_01",
+  "Description": "Awful Snowman: Mega Taunt.",
+  "Cheats": [
+    {
+      "Name": "insulting you",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001970",
+      "Actions": [
+        {
+          "Spell": 400397999,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.286991Z",
+  "ModifiedAt": "2026-12-10T21:35:06.286991Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,97 @@
+{
+  "Name": "GR_AZ_Balance_Mob_A",
+  "Description": "Coatl: removes a wizard's effects of a kind once they carry four blades, shields, traps or curses, or two damage or heals over time.",
+  "Cheats": [
+    {
+      "Name": "blades",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Blade": 4
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shields",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Shield": 4
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 876766972,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "traps",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "Trap": 4
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 26014286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "curses",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "Weakness": 4
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 1392661104,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dots",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "DoT": 2
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 866678457,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hots",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "HoT": 2
+      },
+      "Line": "CombatMessages_00002845",
+      "Actions": [
+        {
+          "Spell": 485815590,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.664648Z",
+  "ModifiedAt": "2026-12-10T21:48:46.664648Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

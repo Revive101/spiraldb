@@ -1,0 +1,130 @@
+{
+  "Name": "KT_SE_Duck_Librarian_A_01",
+  "Description": "Quentin Quail: answers each charm or ward a wizard casts with its opposite.",
+  "Cheats": [
+    {
+      "Name": "helpful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 1117009517,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "helpful charms on all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 2077872090,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "harmful charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "harmful charms on all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 65780020,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "helpful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 92296,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "helpful wards on all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 271107804,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "harmful ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 335830892,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "harmful wards on all",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00003394",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.108299Z",
+  "ModifiedAt": "2026-12-10T20:41:50.108299Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

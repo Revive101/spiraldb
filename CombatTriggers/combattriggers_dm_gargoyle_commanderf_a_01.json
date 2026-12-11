@@ -1,0 +1,141 @@
+{
+  "Name": "DM_Gargoyle_CommanderF_A_01",
+  "Description": "Commander Ahk'To: a defense in turn for each blade, trap or global (Spirit Armor, Mass Tower Shield, Bulwark, Dampen Magic, Shadow Sentinel); Spirit Armor at the end of round 2.",
+  "Cheats": [
+    {
+      "Name": "buff 1",
+      "Group": "buff",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "NotFlag": "b1",
+      "Line": "CombatMessages_00003922",
+      "Actions": [
+        {
+          "Spell": 742860516,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b1"
+        }
+      ]
+    },
+    {
+      "Name": "buff 2",
+      "Group": "buff",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "Flag": "b1",
+      "NotFlag": "b2",
+      "Line": "CombatMessages_00003923",
+      "Actions": [
+        {
+          "Spell": 354381464,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b2"
+        }
+      ]
+    },
+    {
+      "Name": "buff 3",
+      "Group": "buff",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "Flag": "b2",
+      "NotFlag": "b3",
+      "Line": "CombatMessages_00003924",
+      "Actions": [
+        {
+          "Spell": 2003785394,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b3"
+        }
+      ]
+    },
+    {
+      "Name": "buff 4",
+      "Group": "buff",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "Flag": "b3",
+      "NotFlag": "b4",
+      "Line": "CombatMessages_00003925",
+      "Actions": [
+        {
+          "Spell": 930512745,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b4"
+        }
+      ]
+    },
+    {
+      "Name": "buff 5",
+      "Group": "buff",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "Flag": "b4",
+      "Line": "CombatMessages_00003926",
+      "Actions": [
+        {
+          "Spell": 339705174,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "b1"
+        },
+        {
+          "ClearFlag": "b2"
+        },
+        {
+          "ClearFlag": "b3"
+        },
+        {
+          "ClearFlag": "b4"
+        }
+      ]
+    },
+    {
+      "Name": "spirit armor",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003921",
+      "Actions": [
+        {
+          "Spell": 928664468,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.397127Z",
+  "ModifiedAt": "2026-12-10T21:41:37.397127Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

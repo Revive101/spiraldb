@@ -1,0 +1,227 @@
+{
+  "Name": "EM_Meowl_Base_C_02",
+  "Description": "Sphinx: a riddle at the end of every second round, answered by a blade, an attack, a trap, a curse or a heal; any other spell is punished.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001270",
+      "Actions": [
+        {
+          "Spell": 2021255101,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "riddle: blade",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001271",
+      "Actions": [
+        {
+          "SetFlag": "blade"
+        },
+        {
+          "ClearFlag": "damage"
+        },
+        {
+          "ClearFlag": "trap"
+        },
+        {
+          "ClearFlag": "curse"
+        },
+        {
+          "ClearFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "riddle: damage",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001272",
+      "Actions": [
+        {
+          "SetFlag": "damage"
+        },
+        {
+          "ClearFlag": "blade"
+        },
+        {
+          "ClearFlag": "trap"
+        },
+        {
+          "ClearFlag": "curse"
+        },
+        {
+          "ClearFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "riddle: trap",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00001273",
+      "Actions": [
+        {
+          "SetFlag": "trap"
+        },
+        {
+          "ClearFlag": "blade"
+        },
+        {
+          "ClearFlag": "damage"
+        },
+        {
+          "ClearFlag": "curse"
+        },
+        {
+          "ClearFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "riddle: curse",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00001274",
+      "Actions": [
+        {
+          "SetFlag": "curse"
+        },
+        {
+          "ClearFlag": "blade"
+        },
+        {
+          "ClearFlag": "damage"
+        },
+        {
+          "ClearFlag": "trap"
+        },
+        {
+          "ClearFlag": "heal"
+        }
+      ]
+    },
+    {
+      "Name": "riddle: heal",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00001275",
+      "Actions": [
+        {
+          "SetFlag": "heal"
+        },
+        {
+          "ClearFlag": "blade"
+        },
+        {
+          "ClearFlag": "damage"
+        },
+        {
+          "ClearFlag": "trap"
+        },
+        {
+          "ClearFlag": "curse"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: blade",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Blade"
+      ],
+      "Flag": "blade",
+      "Line": "CombatMessages_00001378",
+      "Actions": [
+        {
+          "Spell": 1849149819,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: damage",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Damage"
+      ],
+      "Flag": "damage",
+      "Line": "CombatMessages_00001378",
+      "Actions": [
+        {
+          "Spell": 1985333658,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: trap",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Trap"
+      ],
+      "Flag": "trap",
+      "Line": "CombatMessages_00001378",
+      "Actions": [
+        {
+          "Spell": 2080475294,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: curse",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Weakness"
+      ],
+      "Flag": "curse",
+      "Line": "CombatMessages_00001378",
+      "Actions": [
+        {
+          "Spell": 1204556169,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: heal",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Heal"
+      ],
+      "Flag": "heal",
+      "Line": "CombatMessages_00001378",
+      "Actions": [
+        {
+          "Spell": 530133976,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.819129Z",
+  "ModifiedAt": "2026-12-10T21:33:36.819129Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

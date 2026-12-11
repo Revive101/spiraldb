@@ -1,0 +1,38 @@
+{
+  "Name": "GR_PL_Brain_Master_B_01",
+  "Description": "Oblongata: the Ice side's answers to curses and charms.",
+  "Cheats": [
+    {
+      "Name": "ice: curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00002772",
+      "Actions": [
+        {
+          "Spell": 1252552837,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ice: charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002773",
+      "Actions": [
+        {
+          "Spell": 1252552901,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.675582Z",
+  "ModifiedAt": "2026-12-10T21:48:46.675582Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

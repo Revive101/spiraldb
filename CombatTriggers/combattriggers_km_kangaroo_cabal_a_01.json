@@ -1,0 +1,265 @@
+{
+  "Name": "KM_Kangaroo_Cabal_A_01",
+  "Description": "Judge Veg: a vegetable polymorph at the end of round 1 (with its badge tag), and more on a cycle set by the number of wizards.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001586",
+      "Actions": [
+        {
+          "Spell": 1417110840,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "no place in my court",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "453158534",
+        "Feint"
+      ],
+      "Line": "CombatMessages_00001587",
+      "Actions": [
+        {
+          "Spell": 1213761009,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "first: Baby Carrot",
+      "Group": "first",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001588",
+      "Actions": [
+        {
+          "Spell": 985575500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 459220065,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "first: Dead Beet",
+      "Group": "first",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.333,
+      "Line": "CombatMessages_00001588",
+      "Actions": [
+        {
+          "Spell": 896809233,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1902126904,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "first: Disparagus",
+      "Group": "first",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001588",
+      "Actions": [
+        {
+          "Spell": 724908954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1509016360,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "first: Snow Peas",
+      "Group": "first",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001588",
+      "Actions": [
+        {
+          "Spell": 1194631926,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 818478273,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle: 1 wizards",
+      "When": "RoundEnd",
+      "Every": 9,
+      "From": 10,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001588",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 985575500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 896809233,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 724908954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1194631926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle: 2 wizards",
+      "When": "RoundEnd",
+      "Every": 7,
+      "From": 7,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001589",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 985575500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 896809233,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 724908954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1194631926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle: 3 wizards",
+      "When": "RoundEnd",
+      "Every": 5,
+      "From": 5,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001590",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 985575500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 896809233,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 724908954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1194631926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle: 4 wizards",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 3,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001591",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 985575500,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 896809233,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 724908954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1194631926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "delphic lamassu",
+      "When": "SelfCasts",
+      "Casts": [
+        "1378151128"
+      ],
+      "Line": "CombatMessages_00001592",
+      "Actions": []
+    },
+    {
+      "Name": "wings of night",
+      "When": "SelfCasts",
+      "Casts": [
+        "2095276133"
+      ],
+      "Line": "CombatMessages_00001594",
+      "Actions": []
+    },
+    {
+      "Name": "hungry caterpillar",
+      "When": "SelfCasts",
+      "Casts": [
+        "1793130233"
+      ],
+      "Line": "CombatMessages_00001593",
+      "Actions": []
+    },
+    {
+      "Name": "grim grrnadier",
+      "When": "SelfCasts",
+      "Casts": [
+        "1417110840"
+      ],
+      "Line": "CombatMessages_00001595",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:27:11.207583Z",
+  "ModifiedAt": "2026-12-10T21:27:11.207583Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

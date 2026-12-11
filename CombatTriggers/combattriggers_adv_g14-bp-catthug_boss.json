@@ -1,0 +1,26 @@
+{
+  "Name": "Adv_G14-BP-CatThug_Boss",
+  "Description": "Billy's Butcher (challenge): Jinn's Reversal on whoever puts a harmful ward on it.",
+  "Cheats": [
+    {
+      "Name": "right of it",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004451",
+      "Actions": [
+        {
+          "Spell": 111057808,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.683537Z",
+  "ModifiedAt": "2026-12-08T01:44:00.683537Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

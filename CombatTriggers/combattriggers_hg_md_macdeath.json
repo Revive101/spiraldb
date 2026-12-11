@@ -1,0 +1,145 @@
+{
+  "Name": "HG_MD_MacDeath",
+  "Description": "MacDeath: Fortify on round 1, weaker with each hit; an understudy on round 2; Shift for a damage over time on him; Doom and Gloom for a global or heal.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001196",
+      "Actions": [
+        {
+          "Spell": 842771753,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 858080044,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1808580584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "understudies",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001197",
+      "Actions": [
+        {
+          "Spell": 1044937683,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "a thousand times",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001200",
+      "Actions": [
+        {
+          "Spell": 843033756,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "brief candle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global",
+        "Heal"
+      ],
+      "Line": "CombatMessages_00001202",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "band of beguileds",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001201",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "to be",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001198",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "et tu",
+      "When": "Damaged",
+      "Times": 9,
+      "Line": "CombatMessages_00001199",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1059107632,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1059369776,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058583344,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058845488,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058059056,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1058321200,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1057534768,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1057796912,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1057010480,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.292977Z",
+  "ModifiedAt": "2026-12-10T21:47:42.292977Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

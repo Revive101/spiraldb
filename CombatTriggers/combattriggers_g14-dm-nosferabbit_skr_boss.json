@@ -1,0 +1,81 @@
+{
+  "Name": "G14-DM-Nosferabbit_SKR_Boss",
+  "Description": "Bunferatu: Doom and Gloom, recast if replaced; Infection for an attack; Dark Tribute and blades every second round; Call of Khrulhu every third.",
+  "Cheats": [
+    {
+      "Name": "doom and gloom",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000562",
+      "Actions": [
+        {
+          "Spell": 1833900557,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00000562",
+      "Actions": [
+        {
+          "Spell": 1833900557,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "plague you",
+      "When": "Damaged",
+      "Line": "CombatMessages_00000565",
+      "Actions": [
+        {
+          "Spell": 334242429,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "death sharpens",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00000563",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2136741217,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1538644858,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "swallow",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00000564",
+      "Actions": [
+        {
+          "Spell": 1348958414,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.276444Z",
+  "ModifiedAt": "2026-12-10T21:50:00.276444Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,180 @@
+{
+  "Name": "CC_Dog_Warlord_B_01",
+  "Description": "The Shedder: three Hired Hoofs on round 1; Shadowstrike on himself when damaged; Super Shedder at 1 health; each hoof answers one kind of spell.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001349",
+      "Actions": [
+        {
+          "Spell": 295354660,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1863780109,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "stun",
+      "When": "SelfCasts",
+      "Casts": [
+        "295354660"
+      ],
+      "Actions": [
+        {
+          "Spell": 1863780109,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "hoofs",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 743015829,
+          "Target": "Self"
+        },
+        {
+          "Spell": 743015829,
+          "Target": "Self"
+        },
+        {
+          "Spell": 743015829,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadowstrike",
+      "When": "Damaged",
+      "Actions": [
+        {
+          "Spell": 1360765746,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "super shedder",
+      "When": "HealthBelow",
+      "HealthBelow": 0.01,
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 1231010919,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494119",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 134806928,
+          "Target": "Trigger",
+          "Caster": 1494119
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494120",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Actions": [
+        {
+          "Spell": 1702365771,
+          "Target": "Trigger",
+          "Caster": 1494120
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494121",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "Trigger",
+          "Caster": 1494121
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494122",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "Spell": 2070775755,
+          "Target": "Trigger",
+          "Caster": 1494122
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494124",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 153048997,
+          "Target": "Trigger",
+          "Caster": 1494124
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494123",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 618858298,
+          "Target": "Trigger",
+          "Caster": 1494123
+        }
+      ]
+    },
+    {
+      "Name": "hoof 1494125",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Actions": [
+        {
+          "Spell": 1139866856,
+          "Target": "Trigger",
+          "Caster": 1494125
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.282886Z",
+  "ModifiedAt": "2026-12-10T21:47:42.282886Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

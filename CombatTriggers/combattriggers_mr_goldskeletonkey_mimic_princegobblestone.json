@@ -1,0 +1,59 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic_PrinceGobblestone",
+  "Description": "Prince Gobblestone: shields on his first round, Wings of Night on his second, Blinding Freeze on his third.",
+  "Cheats": [
+    {
+      "Name": "shields",
+      "When": "RoundStart",
+      "ListRounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1627971852,
+          "Target": "Self"
+        },
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        },
+        {
+          "Spell": 74485346,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wings of night",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 2095276133,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "blinding freeze",
+      "When": "RoundStart",
+      "ListRounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 1705705081,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T22:01:15.818605Z",
+  "ModifiedAt": "2026-12-10T22:01:15.818605Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

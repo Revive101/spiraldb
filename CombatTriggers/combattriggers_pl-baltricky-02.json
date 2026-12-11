@@ -1,0 +1,51 @@
+{
+  "Name": "PL-BalTricky-02",
+  "Description": "Assistant Warden Porfiry: an aura a wizard casts is answered the next round with Supernova on a wizard with an aura, if he has the pips.",
+  "Cheats": [
+    {
+      "Name": "an aura seen",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "aura seen"
+        }
+      ]
+    },
+    {
+      "Name": "supernova",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Aura"
+      ],
+      "PipsAtLeast": 2,
+      "Flag": "aura seen",
+      "Actions": [
+        {
+          "Spell": 1493403952,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "Aura"
+          ],
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "the aura answered (or not)",
+      "When": "RoundStart",
+      "Flag": "aura seen",
+      "Actions": [
+        {
+          "ClearFlag": "aura seen"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.710933Z",
+  "ModifiedAt": "2026-12-10T06:54:08.710933Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

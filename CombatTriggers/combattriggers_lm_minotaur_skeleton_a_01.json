@@ -1,0 +1,121 @@
+{
+  "Name": "LM_Minotaur_Skeleton_A_01",
+  "Description": "Skeletaur: Stun or Confusion after his attacks; a totem for each lemur that falls; rises again while his side stands; Beguile on rounds 4 and 5 of each five.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001931",
+      "Actions": [
+        {
+          "Spell": 277749774,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1863780109,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "might",
+      "When": "SelfCasts",
+      "Casts": [
+        "277749774"
+      ],
+      "Line": "CombatMessages_00002020",
+      "Actions": [
+        {
+          "Spell": 1863780109,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "obey",
+      "When": "SelfCasts",
+      "Casts": [
+        "277750158"
+      ],
+      "Line": "CombatMessages_00002021",
+      "Actions": [
+        {
+          "Spell": 1916550793,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "last to fall",
+      "When": "Defeated",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002024",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "totem",
+      "When": "AllyDefeated",
+      "Allies": [
+        1530898,
+        1535295,
+        1535296
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2047286043,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1221955125,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1193582007,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "such an obvious feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002023",
+      "Actions": [
+        {
+          "Spell": 690901232,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "your king",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        4,
+        5
+      ],
+      "Line": "CombatMessages_00002022",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.283701Z",
+  "ModifiedAt": "2026-12-10T21:35:06.283701Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,38 @@
+{
+  "Name": "AH_Koala_Zander_01",
+  "Description": "Zander: Tranquility (traps off his side) for a trap on it; his Frenzy on an aura's recipient.",
+  "Cheats": [
+    {
+      "Name": "around traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00004604",
+      "Actions": [
+        {
+          "Spell": 894509756,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "a bit better",
+      "When": "AllyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00004605",
+      "Actions": [
+        {
+          "Spell": 1864590016,
+          "Target": "ReachedAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.689854Z",
+  "ModifiedAt": "2026-12-10T21:45:23.689854Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

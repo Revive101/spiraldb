@@ -1,0 +1,124 @@
+{
+  "Name": "DM_Dragon_BalaurHead_A_02",
+  "Description": "Balaur (Life/Myth): Circle of Thorns when it wakes; a stronger Tower Shield each round while awake, to -100%.",
+  "Cheats": [
+    {
+      "Name": "release",
+      "When": "RoundStart",
+      "Flag": "team:forced",
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "team:forced"
+        }
+      ]
+    },
+    {
+      "Name": "feint removed",
+      "When": "RoundStart",
+      "HasEffects": [
+        "90582150",
+        "203556948"
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "summer",
+      "When": "AllyDefeated",
+      "Allies": [
+        1705043,
+        1705292
+      ],
+      "Line": "CombatMessages_00004095",
+      "Actions": [
+        {
+          "Spell": 509107032,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "awake"
+        }
+      ]
+    },
+    {
+      "Name": "shields",
+      "When": "RoundEnd",
+      "Flag": "awake",
+      "Times": 5,
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 970480467,
+          "Target": "Self"
+        },
+        {
+          "Spell": 968907603,
+          "Target": "Self"
+        },
+        {
+          "Spell": 969431891,
+          "Target": "Self"
+        },
+        {
+          "Spell": 972053331,
+          "Target": "Self"
+        },
+        {
+          "Spell": 972577619,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "emperor",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Flag": "awake",
+      "Line": "CombatMessages_00004099",
+      "Actions": [
+        {
+          "Spell": 524627156,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "next head",
+      "When": "Defeated",
+      "Line": "CombatMessages_00004100",
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705045
+        },
+        {
+          "Spell": 327537132,
+          "Target": "EachAlly",
+          "Ally": 1705294
+        },
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:forced"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.394795Z",
+  "ModifiedAt": "2026-12-11T02:05:33.262439Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

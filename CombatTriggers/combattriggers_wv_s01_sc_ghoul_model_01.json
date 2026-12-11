@@ -1,0 +1,99 @@
+{
+  "Name": "WV_S01_SC_Ghoul_Model_01",
+  "Description": "Rotten Rob: Scald on round 1, Efreet at each round's end until Stormzilla (given every fourth round) or a damage-over-time clear; revives until then.",
+  "Cheats": [
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "cheat",
+      "When": "RoundEnd",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003461",
+      "Actions": [
+        {
+          "Spell": 1808589297,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003462",
+      "Actions": [
+        {
+          "Spell": 214227033,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003462",
+      "Actions": [
+        {
+          "Spell": 214227033,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "137311048"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003463",
+      "Actions": [
+        {
+          "Spell": 866678457,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.529122Z",
+  "ModifiedAt": "2026-12-10T21:50:00.529122Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

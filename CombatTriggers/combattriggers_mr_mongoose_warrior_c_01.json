@@ -1,0 +1,64 @@
+{
+  "Name": "MR_Mongoose_Warrior_C_01",
+  "Description": "Taffy: Tower Shields and Frozen Armor for a late wizard; Cleanse Ward for a trap on him (on the caster for Mass Feint).",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000978",
+      "Actions": [
+        {
+          "Spell": 2134617217,
+          "Target": "Ally",
+          "Ally": 1384776
+        },
+        {
+          "Spell": 2134617217,
+          "Target": "Ally",
+          "Ally": 1384775
+        },
+        {
+          "Spell": 692672375,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass feint",
+      "Group": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "453158534"
+      ],
+      "Line": "CombatMessages_00000979",
+      "Actions": [
+        {
+          "Spell": 916208984,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap",
+      "Group": "trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000979",
+      "Actions": [
+        {
+          "Spell": 916208984,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.158384Z",
+  "ModifiedAt": "2026-12-10T21:29:50.158384Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

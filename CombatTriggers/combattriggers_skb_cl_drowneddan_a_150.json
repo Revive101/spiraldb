@@ -1,0 +1,28 @@
+{
+  "Name": "SKB_CL_DrownedDan_A_150",
+  "Description": "Drowned Dan: invulnerable until his four-number code is spelled out in spells of those pip costs; the Sunken Sams reveal it.",
+  "Cheats": [
+    {
+      "Name": "sink the sams",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002374",
+      "Actions": [
+        {
+          "Spell": 455179500,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1385023054,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:42:17.565695Z",
+  "ModifiedAt": "2026-12-08T05:42:17.565695Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,58 @@
+{
+  "Name": "AH_Khrulhu_Instructor_A_04",
+  "Description": "Hidden Preceptor (Storm): Squall Blades on both preceptors at the end of round 1 and of every round he is damaged.",
+  "Cheats": [
+    {
+      "Name": "raise blades",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004730",
+      "Actions": [
+        {
+          "Spell": 1714974488,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1714974488,
+          "Target": "Ally",
+          "Ally": 1759203
+        }
+      ]
+    },
+    {
+      "Name": "hurt",
+      "When": "Damaged",
+      "Actions": [
+        {
+          "SetFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "raise blades again",
+      "When": "RoundEnd",
+      "Flag": "hurt",
+      "Line": "CombatMessages_00004730",
+      "Actions": [
+        {
+          "Spell": 1714974488,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1714974488,
+          "Target": "Ally",
+          "Ally": 1759203
+        },
+        {
+          "ClearFlag": "hurt"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.685386Z",
+  "ModifiedAt": "2026-12-10T21:45:23.685386Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

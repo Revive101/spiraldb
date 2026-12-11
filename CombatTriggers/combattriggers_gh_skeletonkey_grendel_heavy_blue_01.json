@@ -1,0 +1,64 @@
+{
+  "Name": "GH_SkeletonKey_Grendel_Heavy_Blue_01",
+  "Description": "Grendelynn: Shadow Sentinel on King Borr on round 1.",
+  "Cheats": [
+    {
+      "Name": "you are my shield (tier 2)",
+      "ForMobs": [
+        1523280
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001776",
+      "Actions": [
+        {
+          "Spell": 1288204461,
+          "Target": "Ally",
+          "Ally": 1523277
+        }
+      ]
+    },
+    {
+      "Name": "you are my shield (tier 3)",
+      "ForMobs": [
+        1523281
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001776",
+      "Actions": [
+        {
+          "Spell": 1288204461,
+          "Target": "Ally",
+          "Ally": 1523278
+        }
+      ]
+    },
+    {
+      "Name": "you are my shield (tier 4)",
+      "ForMobs": [
+        1523282
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001776",
+      "Actions": [
+        {
+          "Spell": 1288204461,
+          "Target": "Ally",
+          "Ally": 1523279
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.196222Z",
+  "ModifiedAt": "2026-12-08T04:48:42.196222Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

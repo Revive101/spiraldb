@@ -1,0 +1,62 @@
+{
+  "Name": "DM_Player_BranchBoss_A_03",
+  "Description": "Broken Branch Queen: Stabilize (+100% resist) on the King every sixth round, recast with a heal if removed; falls with him.",
+  "Cheats": [
+    {
+      "Name": "protects",
+      "When": "RoundStart",
+      "Every": 6,
+      "From": 1,
+      "Line": "CombatMessages_00003912",
+      "Actions": [
+        {
+          "Spell": 863744688,
+          "Target": "Ally",
+          "Ally": 1702064
+        }
+      ]
+    },
+    {
+      "Name": "not while i stand",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1039118069",
+        "Supernova"
+      ],
+      "OnMobs": [
+        1702064
+      ],
+      "Line": "CombatMessages_00003911",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Ally",
+          "Ally": 1702064
+        },
+        {
+          "Spell": 863744688,
+          "Target": "Ally",
+          "Ally": 1702064
+        }
+      ]
+    },
+    {
+      "Name": "so fall we all",
+      "When": "AllyDefeated",
+      "Allies": [
+        1702064
+      ],
+      "Line": "CombatMessages_00003913",
+      "Actions": [
+        {
+          "Spell": 1884684752,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.398326Z",
+  "ModifiedAt": "2026-12-10T21:51:33.398326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

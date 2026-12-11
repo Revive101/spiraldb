@@ -1,0 +1,52 @@
+{
+  "Name": "PA-Prism-Damage",
+  "Description": "Kallah Silverback: Minor Blessing when hit alone without a prism on him; with one, he hits himself for 500 and drops a ward.",
+  "Cheats": [
+    {
+      "Name": "barely tickles",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "LackedEffects": [
+        "Prism"
+      ],
+      "Line": "WizardBossFights_00000136",
+      "Actions": [
+        {
+          "Spell": 1086363375,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wasn't expecting that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HadEffects": [
+        "Prism"
+      ],
+      "Line": "WizardBossFights_00000142",
+      "Actions": [
+        {
+          "Spell": 1969497846,
+          "Target": "Self"
+        },
+        {
+          "Spell": 835061949,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.506594Z",
+  "ModifiedAt": "2026-12-08T16:16:20.506594Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

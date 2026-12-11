@@ -1,0 +1,39 @@
+{
+  "Name": "AH_Khrulhu_Stars_A_15",
+  "Description": "Old Nightmare: Brace (-150% damage taken, aura) on round 1; with it replaced, he sacrifices himself at the round's end.",
+  "Cheats": [
+    {
+      "Name": "haunt you",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004726",
+      "Actions": [
+        {
+          "Spell": 930701921,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "found peace",
+      "When": "RoundEnd",
+      "LacksEffects": [
+        "930701921"
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00004727",
+      "Actions": [
+        {
+          "Spell": 1421871744,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-11T15:43:30.143669Z",
+  "ModifiedAt": "2026-12-11T15:43:30.143669Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

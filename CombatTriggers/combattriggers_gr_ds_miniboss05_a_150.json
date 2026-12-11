@@ -1,0 +1,20 @@
+{
+  "Name": "GR_DS_MiniBoss05_A_150",
+  "Description": "Unfun Guy: Power Current each round.",
+  "Cheats": [
+    {
+      "Name": "power current",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "Spell": 23303614,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.674195Z",
+  "ModifiedAt": "2026-12-10T21:48:46.674195Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

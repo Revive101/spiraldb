@@ -1,0 +1,106 @@
+{
+  "Name": "EM_Mutant_Dynt_A_01",
+  "Description": "Admiral Dynt: one of eight spells on every wizard at each round's end; Wild Bolt at the end of round 5; a blade after his attacks.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001134",
+      "Actions": [
+        {
+          "Spell": 61387751,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "good heads",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00001095",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1532191801,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 858980741,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 634218202,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1628802348,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 585761504,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 247622480,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1123621328,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 322920374,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wild bolt",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00001227",
+      "Actions": [
+        {
+          "Spell": 2078052508,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadowblade",
+      "When": "SelfCasts",
+      "Casts": [
+        "1509640285"
+      ],
+      "Actions": [
+        {
+          "Spell": 735039043,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fireblade",
+      "When": "SelfCasts",
+      "Casts": [
+        "1372064067"
+      ],
+      "Actions": [
+        {
+          "Spell": 957287442,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.819787Z",
+  "ModifiedAt": "2026-12-10T21:33:36.819787Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

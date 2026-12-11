@@ -1,0 +1,33 @@
+{
+  "Name": "DM_Khrulhu_Instructor_A_01",
+  "Description": "Preceptor of Savagery: a storm spell after each attack of his.",
+  "Cheats": [
+    {
+      "Name": "unrelenting",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00004186",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2078052508,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2128945863,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1833761255,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.401053Z",
+  "ModifiedAt": "2026-12-10T21:41:37.401053Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

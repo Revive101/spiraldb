@@ -1,0 +1,25 @@
+{
+  "Name": "Adv_AQ-Centaur-Arion",
+  "Description": "Arion Spiny Stallion (challenge): a six-round Devotion when a trap is put on him.",
+  "Cheats": [
+    {
+      "Name": "cannot diminish me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003790",
+      "Actions": [
+        {
+          "Spell": 810464944,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.014520Z",
+  "ModifiedAt": "2026-12-08T19:28:04.014520Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

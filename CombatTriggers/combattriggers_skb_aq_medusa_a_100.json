@@ -1,0 +1,285 @@
+{
+  "Name": "SKB_AQ_Medusa_A_100",
+  "Description": "Lady Stonegaze (Tier 3): turns to stone whoever casts at her; hands out Blindfolded Hits every other round, the only safe way to hurt her; heals in full otherwise.",
+  "Cheats": [
+    {
+      "Name": "mind your gaze",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002334",
+      "Actions": []
+    },
+    {
+      "Name": "blindfolds",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1847351993,
+          "Target": "EachEnemy",
+          "TargetLacks": [
+            "Polymorph"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: balance",
+      "When": "EnemyCasts",
+      "Casts": [
+        "902763408"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1117332209,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1804982389,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1039918614,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 529027789,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: death",
+      "When": "EnemyCasts",
+      "Casts": [
+        "707423693"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1831149035,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1625160187,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 250531677,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 625950838,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: fire",
+      "When": "EnemyCasts",
+      "Casts": [
+        "425612109"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 803052619,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 920659132,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1401700123,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 576217214,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: ice",
+      "When": "EnemyCasts",
+      "Casts": [
+        "878604103"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1810515698,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 46697625,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 799353558,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1635493379,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: life",
+      "When": "EnemyCasts",
+      "Casts": [
+        "324997965"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1004383403,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1724530390,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 474579317,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1793130233,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: myth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "903924915"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 970830143,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1135395184,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1457899086,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 241122188,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "blindfolded hit: storm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1298959815"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 52802463,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1312060165,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 1405772650,
+          "Target": "Creature",
+          "ByTrigger": true
+        },
+        {
+          "Spell": 348289258,
+          "Target": "Creature",
+          "ByTrigger": true
+        }
+      ]
+    },
+    {
+      "Name": "another statue",
+      "Group": "statue",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "902763408",
+        "707423693",
+        "425612109",
+        "878604103",
+        "324997965",
+        "903924915",
+        "1298959815"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002335",
+      "Actions": [
+        {
+          "Spell": 148668007,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blessing",
+      "When": "Damaged",
+      "ExceptCasts": [
+        "902763408",
+        "707423693",
+        "425612109",
+        "878604103",
+        "324997965",
+        "903924915",
+        "1298959815"
+      ],
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:53:26.236276Z",
+  "ModifiedAt": "2026-12-08T21:08:38.902567Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

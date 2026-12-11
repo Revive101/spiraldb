@@ -1,0 +1,112 @@
+{
+  "Name": "PL-Ivanenko-Boss",
+  "Description": "Colonel Ivanenko: Wild Bolt on a late wizard; Tower Shield when Feinted; a heal on himself when a wizard heals; Darkwind, Balefrost and Darkwind on rounds 4, 8 and 12; his pet's attacks.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 2078052508,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you can't fool me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000793",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "we share such things",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000794",
+      "Actions": [
+        {
+          "Spell": 1008861450,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm of pain",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00000795",
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cold in the gulag",
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00000796",
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "weather this battle",
+      "When": "RoundStart",
+      "Rounds": [
+        12
+      ],
+      "Line": "CombatMessages_00000797",
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "his pet",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 16098089,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1041324655,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 219826034,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.715736Z",
+  "ModifiedAt": "2026-12-10T06:54:08.715736Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

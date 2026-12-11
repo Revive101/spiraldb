@@ -1,0 +1,38 @@
+{
+  "Name": "GR_DS_IceMob_B_150",
+  "Description": "Yeti Bandit: counters blades and weaknesses.",
+  "Cheats": [
+    {
+      "Name": "charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002366",
+      "Actions": [
+        {
+          "Spell": 293311286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "curses",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00002396",
+      "Actions": [
+        {
+          "Spell": 293309238,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.672350Z",
+  "ModifiedAt": "2026-12-10T21:48:46.672350Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

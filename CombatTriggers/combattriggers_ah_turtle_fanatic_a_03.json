@@ -1,0 +1,130 @@
+{
+  "Name": "AH_Turtle_Fanatic_A_03",
+  "Description": "First Officer Hook: four Hook for Hands to each wizard; Tick-Tock after round 1, put back by each card cast; Time's Up! (the wizards fall) after a wizard passes or loses the timer; Steal Pips every third round's end.",
+  "Cheats": [
+    {
+      "Name": "one-handed",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004525",
+      "Actions": [
+        {
+          "Spell": 579508901,
+          "Target": "EachEnemy",
+          "WizardsOnly": true
+        }
+      ]
+    },
+    {
+      "Name": "tick-tock",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004527",
+      "Actions": [
+        {
+          "Spell": 1327692315,
+          "Target": "EachEnemy",
+          "WizardsOnly": true
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1327692315,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wound up",
+      "When": "EnemyCasts",
+      "From": 2,
+      "TriggerWizard": true,
+      "Actions": [
+        {
+          "Spell": 170652673,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wound up: fizzled",
+      "When": "EnemyFizzles",
+      "From": 2,
+      "TriggerWizard": true,
+      "Actions": [
+        {
+          "Spell": 170652673,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "idle",
+      "When": "EnemyPasses",
+      "From": 2,
+      "TriggerWizard": true,
+      "Actions": [
+        {
+          "SetFlag": "idle"
+        }
+      ]
+    },
+    {
+      "Name": "time's up",
+      "When": "RoundStart",
+      "Flag": "idle",
+      "Line": "CombatMessages_00004528",
+      "Actions": [
+        {
+          "Spell": 1836348380,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "idle"
+        }
+      ]
+    },
+    {
+      "Name": "time's up: removed",
+      "When": "EnemyCasts",
+      "From": 2,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00004528",
+      "Actions": [
+        {
+          "Spell": 1836348380,
+          "Target": "EachEnemy",
+          "TargetLacks": [
+            "1327692315"
+          ],
+          "WizardsOnly": true
+        }
+      ]
+    },
+    {
+      "Name": "fairy dust",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00004526",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.698880Z",
+  "ModifiedAt": "2026-12-11T15:53:02.306705Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

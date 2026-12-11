@@ -1,0 +1,53 @@
+{
+  "Name": "WV_F04_Gorilla_Soldier_Bolu_01",
+  "Description": "King Tusk: trap spells; an Immolate card for every wizard.",
+  "Cheats": [
+    {
+      "Name": "traps",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003605",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 400226031,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 13902312,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1850931282,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 875215502,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 92296,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "immolate",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00003606",
+      "Actions": [
+        {
+          "Spell": 158304947,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.525187Z",
+  "ModifiedAt": "2026-12-10T21:50:00.525187Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

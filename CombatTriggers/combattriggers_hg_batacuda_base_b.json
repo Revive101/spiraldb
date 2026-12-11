@@ -1,0 +1,32 @@
+{
+  "Name": "HG_Batacuda_Base_B",
+  "Description": "Blue Batacuda Champion: three -200% Tower Shields on itself.",
+  "Cheats": [
+    {
+      "Name": "shields",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004318",
+      "Actions": [
+        {
+          "Spell": 1170188241,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1170188241,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1170188241,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.290658Z",
+  "ModifiedAt": "2026-12-10T21:47:42.290658Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

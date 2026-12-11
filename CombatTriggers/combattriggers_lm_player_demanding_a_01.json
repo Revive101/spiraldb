@@ -1,0 +1,104 @@
+{
+  "Name": "LM_Player_Demanding_A_01",
+  "Description": "The Writer: his pages on round 1; Absurdism at every round's end; at times confuses or sacrifices a page, or beguiles a wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001919",
+      "Actions": [
+        {
+          "Spell": 479055406,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "my works",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001980",
+      "Actions": [
+        {
+          "Spell": 852369909,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "absurdism",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00001927",
+      "Actions": [
+        {
+          "Spell": 102696336,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no sense",
+      "When": "RoundStart",
+      "AlliesAtLeast": 1,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001981",
+      "Actions": [
+        {
+          "Spell": 314249157,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "rewrite",
+      "When": "RoundStart",
+      "AlliesAtLeast": 1,
+      "NotFlag": "rewrote",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001983",
+      "Actions": [
+        {
+          "Spell": 1299451394,
+          "Target": "RandomAlly"
+        },
+        {
+          "SetFlag": "rewrote"
+        }
+      ]
+    },
+    {
+      "Name": "new page",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "rewrote",
+      "Actions": [
+        {
+          "Spell": 1123572805,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "rewrote"
+        }
+      ]
+    },
+    {
+      "Name": "fans",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001982",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:35:06.286651Z",
+  "ModifiedAt": "2026-12-10T21:35:06.286651Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,134 @@
+{
+  "Name": "MR_Cat_Sorcerer_L_Boss_01",
+  "Description": "Chronomaster Devlin: Power Play on round 1 and every tenth, the stronger one from round 5 and every tenth; both recast if replaced; Weakness and Black Mantle for a trap.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000991",
+      "Actions": [
+        {
+          "Spell": 517114192,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "time on my side",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001535",
+      "Actions": [
+        {
+          "Spell": 1533414847,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "time not on your side",
+      "Period": 10,
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "Spells_00001558",
+      "Actions": [
+        {
+          "Spell": 2062651432,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replaced: first",
+      "Period": 10,
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "Spells_00001535",
+      "Actions": [
+        {
+          "Spell": 1533414847,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "replaced: second",
+      "Period": 10,
+      "When": "EnemyCasts",
+      "Rounds": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "Casts": [
+        "Global"
+      ],
+      "Line": "Spells_00001558",
+      "Actions": [
+        {
+          "Spell": 2062651432,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "trap the cabal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000992",
+      "Actions": [
+        {
+          "Spell": 1192072777,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 574206760,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "trap the cabal: him",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000992",
+      "Actions": [
+        {
+          "Spell": 1192072777,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 574206760,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.149307Z",
+  "ModifiedAt": "2026-12-10T21:29:50.149307Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

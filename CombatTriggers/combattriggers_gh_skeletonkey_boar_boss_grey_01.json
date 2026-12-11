@@ -1,0 +1,151 @@
+{
+  "Name": "GH_SkeletonKey_Boar_Boss_Grey_01",
+  "Description": "King Borr: Medusa at late wizards, Cleanse Ward at feints, revives Grendelynn when she falls first.",
+  "Cheats": [
+    {
+      "Name": "you must wait",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00001774",
+      "Actions": [
+        {
+          "Spell": 423760449,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "i call your feint",
+      "ForMobs": [
+        1523277
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001775",
+      "Actions": [
+        {
+          "Spell": 275121201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "i call your feint (tier 3)",
+      "ForMobs": [
+        1523278
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001775",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "i call your feint (tier 4)",
+      "ForMobs": [
+        1523279
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint",
+        "Mass Feint"
+      ],
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001775",
+      "Actions": [
+        {
+          "Spell": 275121201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not until i command (tier 2)",
+      "ForMobs": [
+        1523277
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1523280
+      ],
+      "Line": "CombatMessages_00001777",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Ally",
+          "Ally": 1523280
+        },
+        {
+          "Spell": 1288204461,
+          "Target": "Ally",
+          "Ally": 1523277,
+          "Caster": 1523280
+        }
+      ]
+    },
+    {
+      "Name": "not until i command (tier 3)",
+      "ForMobs": [
+        1523278
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1523281
+      ],
+      "Line": "CombatMessages_00001777",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Ally",
+          "Ally": 1523281
+        },
+        {
+          "Spell": 1288204461,
+          "Target": "Ally",
+          "Ally": 1523278,
+          "Caster": 1523281
+        }
+      ]
+    },
+    {
+      "Name": "not until i command (tier 4)",
+      "ForMobs": [
+        1523279
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1523282
+      ],
+      "Line": "CombatMessages_00001777",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Ally",
+          "Ally": 1523282
+        }
+      ]
+    },
+    {
+      "Name": "avenge me",
+      "When": "Defeated",
+      "Line": "CombatMessages_00001778",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.195677Z",
+  "ModifiedAt": "2026-12-08T05:01:16.235487Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

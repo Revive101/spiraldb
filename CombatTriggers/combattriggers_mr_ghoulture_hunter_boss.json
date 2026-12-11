@@ -1,0 +1,50 @@
+{
+  "Name": "MR_Ghoulture_Hunter_Boss",
+  "Description": "Mother Ghulture: Ghultures summoned in the first three rounds until her side is full; then Guardian Spirit on her side.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000956",
+      "Actions": [
+        {
+          "Spell": 1688778738,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ghultures",
+      "When": "RoundStart",
+      "Rounds": [
+        1,
+        2,
+        3
+      ],
+      "TeamFull": false,
+      "Actions": [
+        {
+          "Spell": 2022372276,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "guardian spirit",
+      "When": "RoundStart",
+      "AlliesAtLeast": 3,
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 454346747,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.153495Z",
+  "ModifiedAt": "2026-12-10T21:29:50.153495Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

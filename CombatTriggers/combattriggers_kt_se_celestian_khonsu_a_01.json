@@ -1,0 +1,861 @@
+{
+  "Name": "KT_SE_Celestian_Khonsu_A_01",
+  "Description": "Khonsu: cute forms for the wizards; hit by their strong cards once per wizard, he gives Break Free and turns into Malistaire, Morganthe, Grandfather Spider or Dasein.",
+  "Cheats": [
+    {
+      "Name": "pips taken",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003407",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_016.ogg",
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 0",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 500473230,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 0, four wizards",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 500473230,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 1
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 1, four wizards",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 1
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 2",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 500473230,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 2, four wizards",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 2
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 3",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtMost": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 500473230,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "cute: circle 3, four wizards",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 176291552,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 239932067,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "EnemyAt",
+          "Position": 3
+        }
+      ]
+    },
+    {
+      "Name": "late wizard",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 176291552,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 500473230,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 239932067,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "late wizard: pips and heal",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00003407",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_016.ogg",
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "break free: hit 1",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "WizardsAtMost": 1,
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 491321646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "break free: hit 2",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "WizardsAtMost": 2,
+      "Flags": [
+        "h1"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 491321646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "break free: hit 3",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "WizardsAtMost": 3,
+      "Flags": [
+        "h2"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 491321646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "break free: hit 4",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "Flags": [
+        "h3"
+      ],
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 491321646,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "done"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 1",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "NotFlags": [
+        "done",
+        "h1"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 176291552,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 500473230,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 239932067,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h1"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 2",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "Flags": [
+        "h1"
+      ],
+      "NotFlags": [
+        "done",
+        "h2"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 176291552,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 500473230,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 239932067,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h2"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: hit 3",
+      "Group": "hit",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "Flags": [
+        "h2"
+      ],
+      "NotFlags": [
+        "done",
+        "h3"
+      ],
+      "Line": "CombatMessages_00003408",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_017.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1728494765,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1647907267,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 176291552,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 500473230,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 239932067,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1234924315,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1194707192,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "h3"
+        }
+      ]
+    },
+    {
+      "Name": "more adorable: pips",
+      "When": "Damaged",
+      "Casts": [
+        "749403086",
+        "319060325",
+        "822613402",
+        "176764576",
+        "68186264",
+        "1137053984",
+        "1860798381"
+      ],
+      "WizardsAtLeast": 2,
+      "NotFlag": "done",
+      "Actions": [
+        {
+          "Spell": 476988810,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "upgrade: Malistaire Drake",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Flag": "done",
+      "NotFlag": "upgraded",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003409",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_018.ogg",
+      "Actions": [
+        {
+          "Spell": 2060291727,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "upgraded"
+        }
+      ]
+    },
+    {
+      "Name": "upgrade: Morganthe",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Flag": "done",
+      "NotFlag": "upgraded",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00003410",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_019.ogg",
+      "Actions": [
+        {
+          "Spell": 2078036362,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "upgraded"
+        }
+      ]
+    },
+    {
+      "Name": "upgrade: Grandfather Spider",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Flag": "done",
+      "NotFlag": "upgraded",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003411",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_020.ogg",
+      "Actions": [
+        {
+          "Spell": 625559936,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "upgraded"
+        }
+      ]
+    },
+    {
+      "Name": "upgrade: Dasein",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Flag": "done",
+      "NotFlag": "upgraded",
+      "Line": "CombatMessages_00003412",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_021.ogg",
+      "Actions": [
+        {
+          "Spell": 940551784,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "upgraded"
+        }
+      ]
+    },
+    {
+      "Name": "again: Malistaire Drake",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Every": 5,
+      "FromFlag": "upgraded",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003409",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_018.ogg",
+      "Actions": [
+        {
+          "Spell": 2060291727,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "again: Morganthe",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Every": 5,
+      "FromFlag": "upgraded",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00003410",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_019.ogg",
+      "Actions": [
+        {
+          "Spell": 2078036362,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "again: Grandfather Spider",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Every": 5,
+      "FromFlag": "upgraded",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00003411",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_020.ogg",
+      "Actions": [
+        {
+          "Spell": 625559936,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "again: Dasein",
+      "Group": "upgrade",
+      "When": "RoundEnd",
+      "Every": 5,
+      "FromFlag": "upgraded",
+      "Line": "CombatMessages_00003412",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Khonsu_KT-SELE_021.ogg",
+      "Actions": [
+        {
+          "Spell": 940551784,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.105789Z",
+  "ModifiedAt": "2026-12-10T20:41:50.105789Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

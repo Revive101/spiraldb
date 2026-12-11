@@ -1,0 +1,42 @@
+{
+  "Name": "DM_Werewolf_Base_A_05",
+  "Description": "The Werewolf Tracker: the Mysterious Werewolf's four-round cycle.",
+  "Cheats": [
+    {
+      "Name": "bladestorm",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Caster": 1705211,
+      "Line": "CombatMessages_00003881",
+      "Actions": [
+        {
+          "Spell": 89076168,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Caster": 1705211,
+      "Line": "CombatMessages_00003882",
+      "Actions": [
+        {
+          "Spell": 1218520866,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:41:37.416176Z",
+  "ModifiedAt": "2026-12-10T21:41:37.416176Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

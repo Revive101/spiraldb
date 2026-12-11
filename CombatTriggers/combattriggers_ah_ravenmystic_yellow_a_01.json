@@ -1,0 +1,102 @@
+{
+  "Name": "AH_RavenMystic_Yellow_A_01",
+  "Description": "The Big Bird: his three friends on round 1; The Counter's Mass Enfeeble for a second blade; Cookie's Crush for any spell on their side; Oskar's Rebirth for each of them an AoE fells.",
+  "Cheats": [
+    {
+      "Name": "squawk",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004742",
+      "Actions": [
+        {
+          "Spell": 68025501,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "one charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "WithAllies": [
+        1793496
+      ],
+      "NotFlag": "one",
+      "Line": "CombatMessages_00004744",
+      "Actions": [
+        {
+          "SetFlag": "one"
+        }
+      ]
+    },
+    {
+      "Name": "two charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Flag": "one",
+      "Line": "CombatMessages_00004745",
+      "Actions": [
+        {
+          "Spell": 2135633836,
+          "Target": "RandomEnemy",
+          "Caster": 1793496
+        },
+        {
+          "ClearFlag": "one"
+        }
+      ]
+    },
+    {
+      "Name": "cookies",
+      "When": "EnemyCasts",
+      "OnAllies": true,
+      "Line": "CombatMessages_00004743",
+      "Actions": [
+        {
+          "Spell": 2038531810,
+          "Target": "Trigger",
+          "Caster": 1793497
+        }
+      ]
+    },
+    {
+      "Name": "cookies: him",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "Line": "CombatMessages_00004743",
+      "Actions": [
+        {
+          "Spell": 2038531810,
+          "Target": "Trigger",
+          "Caster": 1793497
+        }
+      ]
+    },
+    {
+      "Name": "stop falling down",
+      "When": "AllyDefeated",
+      "MultiTarget": true,
+      "WithAllies": [
+        1793498
+      ],
+      "Line": "CombatMessages_00004746",
+      "Actions": [
+        {
+          "Spell": 1392148352,
+          "Target": "Self",
+          "Caster": 1793498
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.692217Z",
+  "ModifiedAt": "2026-12-11T06:19:39.535862Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

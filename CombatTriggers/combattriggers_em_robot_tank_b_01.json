@@ -1,0 +1,326 @@
+{
+  "Name": "EM_Robot_Tank_B_01",
+  "Description": "Tumbler: a Berserk by the wizards' number on round 1, a Fortify from round 4; either recast if removed.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001251",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "offense: 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001252",
+      "Actions": [
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense: 2",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001252",
+      "Actions": [
+        {
+          "Spell": 1018507804,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense: 3",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001252",
+      "Actions": [
+        {
+          "Spell": 1018509852,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense: 4",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001252",
+      "Actions": [
+        {
+          "Spell": 1018495516,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense: 1",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001253",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense: 2",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001253",
+      "Actions": [
+        {
+          "Spell": 1862316847,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense: 3",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001253",
+      "Actions": [
+        {
+          "Spell": 1065399087,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense: 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001253",
+      "Actions": [
+        {
+          "Spell": 1870705455,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense restored: 1",
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001361",
+      "Actions": [
+        {
+          "Spell": 1182965264,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense restored: 2",
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001361",
+      "Actions": [
+        {
+          "Spell": 1018507804,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense restored: 3",
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3
+      ],
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001361",
+      "Actions": [
+        {
+          "Spell": 1018509852,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "offense restored: 4",
+      "When": "EnemyCasts",
+      "Rounds": [
+        1,
+        2,
+        3
+      ],
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001361",
+      "Actions": [
+        {
+          "Spell": 1018495516,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense restored: 1",
+      "When": "EnemyCasts",
+      "From": 4,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001254",
+      "Actions": [
+        {
+          "Spell": 1057010479,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense restored: 2",
+      "When": "EnemyCasts",
+      "From": 4,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001254",
+      "Actions": [
+        {
+          "Spell": 1862316847,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense restored: 3",
+      "When": "EnemyCasts",
+      "From": 4,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001254",
+      "Actions": [
+        {
+          "Spell": 1065399087,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "defense restored: 4",
+      "When": "EnemyCasts",
+      "From": 4,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "LacksEffects": [
+        "Aura"
+      ],
+      "HadEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001254",
+      "Actions": [
+        {
+          "Spell": 1870705455,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.825313Z",
+  "ModifiedAt": "2026-12-10T21:33:36.825313Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

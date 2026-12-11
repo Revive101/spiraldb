@@ -1,0 +1,72 @@
+{
+  "Name": "Adv_AQ-Immortal-Ares",
+  "Description": "Ares Savage Spear (challenge): Amplify on round 1 and whenever he has no aura; Immolate on whoever traps him; Fire Elf on whoever gets a helpful ward; a Natural Attack on single-target strikes.",
+  "Cheats": [
+    {
+      "Name": "amplify",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Actions": [
+        {
+          "Spell": 927512169,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "underhanded tactics",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000693",
+      "Actions": [
+        {
+          "Spell": 104615341,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "breach their wards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003784",
+      "Actions": [
+        {
+          "Spell": 1398643803,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "you dare strike me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Steal"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000181",
+      "Actions": [
+        {
+          "Spell": 1328579610,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T00:37:15.864917Z",
+  "ModifiedAt": "2026-12-08T18:48:02.994971Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

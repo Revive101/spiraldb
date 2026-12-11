@@ -1,0 +1,47 @@
+{
+  "Name": "AQ-Zeus-CombatTrigger",
+  "Description": "Zeus Sky Father: a Minotaur on whoever casts a spell of six or more pips, heals too, and another for a Shadow spell.",
+  "Cheats": [
+    {
+      "Name": "you hesitate too much",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 6,
+      "Line": "WizardBossFights_00000182",
+      "Actions": [
+        {
+          "Spell": 1981344029,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "you hesitate too much: shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shadow"
+      ],
+      "Actions": [
+        {
+          "Spell": 1981344029,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "taste of defeat: for zeus",
+      "When": "EnemyDefeated",
+      "Caster": 808327,
+      "Line": "WizardBossFights_00000190",
+      "Actions": [
+        {
+          "Spell": 60506288,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T23:54:53.087899Z",
+  "ModifiedAt": "2026-12-08T00:37:15.862640Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

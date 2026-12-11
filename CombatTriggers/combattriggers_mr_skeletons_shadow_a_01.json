@@ -1,0 +1,99 @@
+{
+  "Name": "MR_Skeletons_Shadow_A_01",
+  "Description": "Shadowbones: Doom and Gloom for a heal; swaps traps for a Feint; Magnify for fairy spells.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000675",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "Line": "CombatMessages_00000674",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "fairy",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1731857280",
+        "75304275",
+        "74836240",
+        "1889156557"
+      ],
+      "Line": "Spells_00001565",
+      "Actions": [
+        {
+          "Spell": 927591397,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fairy: his own",
+      "When": "SelfCasts",
+      "Casts": [
+        "1731857280",
+        "75304275",
+        "74836240",
+        "1889156557"
+      ],
+      "Line": "Spells_00001565",
+      "Actions": [
+        {
+          "Spell": 927591397,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dark convert",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Times": 1,
+      "Line": "Spells_00001564",
+      "Actions": [
+        {
+          "Spell": 1099223878,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.161775Z",
+  "ModifiedAt": "2026-12-10T21:29:50.161775Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

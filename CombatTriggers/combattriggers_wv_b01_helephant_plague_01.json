@@ -1,0 +1,89 @@
+{
+  "Name": "WV_B01_Helephant_Plague_01",
+  "Description": "Failed Ritual Oni: a Shield Trap each round until a wizard casts Locust Swarm (given on round 4) on him; revives until then.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003477",
+      "Actions": [
+        {
+          "Spell": 474228149,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003478",
+      "Actions": [
+        {
+          "Spell": 2057749254,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003478",
+      "Actions": [
+        {
+          "Spell": 2057749254,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "143267656"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003480",
+      "Actions": [
+        {
+          "Spell": 876766972,
+          "Target": "Self"
+        },
+        {
+          "Spell": 26014286,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.522804Z",
+  "ModifiedAt": "2026-12-10T21:50:00.522804Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

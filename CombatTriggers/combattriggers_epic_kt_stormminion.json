@@ -1,0 +1,68 @@
+{
+  "Name": "Epic_KT_StormMinion",
+  "Description": "Queen's Thrall (storm): cleanses a negative charm off its side (rank 8) or a dispel (rank 14); at rank 14, Healing Current on Krokopatra when she is attacked.",
+  "Cheats": [
+    {
+      "Name": "rank 8: stand strong for the queen",
+      "ForMobs": [
+        1336750
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000714",
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: stand strong for the queen",
+      "ForMobs": [
+        1336751
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000714",
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: krokopatra needs our strength",
+      "ForMobs": [
+        1336751
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        1340317
+      ],
+      "Line": "CombatMessages_00000715",
+      "Actions": [
+        {
+          "Spell": 1008861450,
+          "Target": "Ally",
+          "Ally": 1340317
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:07:55.313879Z",
+  "ModifiedAt": "2026-12-08T01:13:10.801730Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
