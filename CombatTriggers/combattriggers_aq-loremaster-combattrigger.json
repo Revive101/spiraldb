@@ -1,0 +1,23 @@
+{
+  "Name": "AQ-Loremaster-CombatTrigger",
+  "Description": "Font of Strength: a Dragonblade on the Loremaster on round 1 and every three rounds after.",
+  "Cheats": [
+    {
+      "Name": "dragonblade the loremaster",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1507757585,
+          "Target": "Ally",
+          "Ally": 827174
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:23:56.803584Z",
+  "ModifiedAt": "2026-12-08T03:23:56.803584Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

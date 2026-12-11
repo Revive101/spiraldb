@@ -1,0 +1,171 @@
+{
+  "Name": "BR_DS_Malistaire_A_50",
+  "Description": "Malistaire Drake: Virulent Plague each round with Sylvia, steals blades at charms while she lives, Cleanse Charm when she falls, alone hurts himself to Mana Burn; (standard) summons Sylvia; (challenge) Fire Dragon at late wizards.",
+  "Cheats": [
+    {
+      "Name": "together",
+      "When": "RoundStart",
+      "WithAllies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Line": "CombatMessages_00002153",
+      "Actions": [
+        {
+          "Spell": 837850682,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "noooo",
+      "When": "AllyDefeated",
+      "Allies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Line": "CombatMessages_00002801",
+      "Actions": [
+        {
+          "Spell": 328891784,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "charms? i'll take those",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "SingleTarget": true,
+      "WithAllies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Line": "CombatMessages_00002152",
+      "Actions": [
+        {
+          "Spell": 590113290,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "charms? i'll take those (all)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Aura"
+      ],
+      "MultiTarget": true,
+      "WithAllies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Line": "CombatMessages_00002152",
+      "Actions": [
+        {
+          "Spell": 590113290,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pain of our parting",
+      "ForMobs": [
+        1654465
+      ],
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002154",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "Spell": 69336200,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "pain of our parting (challenge)",
+      "ForMobs": [
+        1557329,
+        1557328,
+        1557327
+      ],
+      "When": "RoundStart",
+      "WithoutAllies": [
+        1654466,
+        1557332,
+        1557331,
+        1557330
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002154",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1052298331,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death cannot part us",
+      "ForMobs": [
+        1654465
+      ],
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.2,
+      "Line": "CombatMessages_00002155",
+      "Actions": [
+        {
+          "Spawn": 1654466
+        }
+      ]
+    },
+    {
+      "Name": "late? dragon titan",
+      "ForMobs": [
+        1557329,
+        1557328,
+        1557327
+      ],
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00002151",
+      "Actions": [
+        {
+          "Spell": 921541606,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T03:23:56.804328Z",
+  "ModifiedAt": "2026-12-08T05:01:16.232614Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

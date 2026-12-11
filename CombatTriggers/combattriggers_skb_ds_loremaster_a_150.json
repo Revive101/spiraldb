@@ -1,0 +1,80 @@
+{
+  "Name": "SKB_DS_Loremaster_A_150",
+  "Description": "High Loremagus: a crippling accuracy aura of their school on every wizard or minion without an aura, and again on anyone who casts one; Camp Bandit at feints.",
+  "Cheats": [
+    {
+      "Name": "master of lore",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00002278",
+      "Actions": [
+        {
+          "Spell": 262033243,
+          "Target": "EachEnemy",
+          "TargetLacks": [
+            "Aura"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "do your research",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00002373",
+      "Actions": [
+        {
+          "Spell": 262033243,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "watch out for vermin",
+      "ForMobs": [
+        1549418,
+        1549349
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint",
+        "Mass Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002376",
+      "Actions": [
+        {
+          "Spell": 513485453,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "watch out for vermin (tier 3)",
+      "ForMobs": [
+        1549350
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint",
+        "Mass Feint"
+      ],
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00002376",
+      "Actions": [
+        {
+          "Spell": 513485453,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:42:17.570421Z",
+  "ModifiedAt": "2026-12-08T05:42:17.570421Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
