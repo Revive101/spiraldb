@@ -1,0 +1,144 @@
+{
+  "Name": "Under2Pips",
+  "Description": "Yogash: a Tower Shield at spells under 3 pips (a 5,000 Satyr with it for damage, Doom and Gloom for globals); Wraith at heals and manipulations, Orthrus at polymorphs.",
+  "Cheats": [
+    {
+      "Name": "heal or manipulation",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal",
+        "Manipulation"
+      ],
+      "ExceptCasts": [
+        "Aura",
+        "Shadow",
+        "Steal Charm",
+        "Steal Ward",
+        "Snow Drift"
+      ],
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 1545838667,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "polymorph",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Polymorph"
+      ],
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 1203805666,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "steal",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Steal"
+      ],
+      "ExceptCasts": [
+        "Aura",
+        "Shadow",
+        "Steal Charm",
+        "Steal Ward",
+        "Snow Drift"
+      ],
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "small damage",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Aura",
+        "Shadow",
+        "Steal Charm",
+        "Steal Ward",
+        "Snow Drift"
+      ],
+      "CastsPipsBelow": 3,
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 1842500992,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "small global",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura",
+        "Shadow",
+        "Steal Charm",
+        "Steal Ward",
+        "Snow Drift"
+      ],
+      "CastsPipsBelow": 3,
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        },
+        {
+          "Spell": 314648545,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "small spell",
+      "Group": "too small",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Aura",
+        "Shadow",
+        "Steal Charm",
+        "Steal Ward",
+        "Snow Drift"
+      ],
+      "CastsPipsBelow": 3,
+      "Line": "WizardBossFights_00000043",
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.500914Z",
+  "ModifiedAt": "2026-12-08T05:27:24.500914Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

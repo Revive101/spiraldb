@@ -1,0 +1,79 @@
+{
+  "Name": "BR_CL_Ptolemos_A_100",
+  "Description": "Ptolemos: polymorphs the wizard who felled Astraeus into a random form; turns every wizard back when he falls.",
+  "Cheats": [
+    {
+      "Name": "the moon shifts phase",
+      "ForMobs": [
+        1663251
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1592126,
+        1663252
+      ],
+      "Line": "CombatMessages_00003321",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1989117861,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1787930693,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 292362260,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 266245838,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "the moon shifts phase (challenge)",
+      "ForMobs": [
+        1592124
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1592126,
+        1663252
+      ],
+      "Line": "CombatMessages_00003321",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1787930693,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 292362260,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 266245838,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "the moon goes dark",
+      "When": "Defeated",
+      "Line": "CombatMessages_00003323",
+      "Actions": [
+        {
+          "Spell": 400037182,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:42:17.530661Z",
+  "ModifiedAt": "2026-12-08T05:42:17.530661Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

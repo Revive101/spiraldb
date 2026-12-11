@@ -1,0 +1,27 @@
+{
+  "Name": "BR_CL_Mithraya_A_100",
+  "Description": "Mithraya: the wizards get Sun Mutate cards when Astraeus or Ptolemos falls.",
+  "Cheats": [
+    {
+      "Name": "the sun consumes all",
+      "When": "AllyDefeated",
+      "Allies": [
+        1592126,
+        1663252,
+        1592124,
+        1663251
+      ],
+      "Line": "CombatMessages_00003324",
+      "Actions": [
+        {
+          "Spell": 2146811358,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.496326Z",
+  "ModifiedAt": "2026-12-08T05:27:24.496326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,77 @@
+{
+  "Name": "BossDuplicates",
+  "Description": "Astraeus: a Tower Shield on round 1 and at every hit while his three Ptolemos minions stand; summons them at the end of round 1 and again two rounds after they all fall.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "constellations",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000047",
+      "Actions": [
+        {
+          "Spawn": 268088,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "shield while they stand",
+      "When": "Damaged",
+      "WithAllies": [
+        268088,
+        268089
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minions down",
+      "When": "AlliesDefeated",
+      "Actions": [
+        {
+          "SetFlag": "minions down"
+        }
+      ]
+    },
+    {
+      "Name": "constellations again",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "minions down",
+      "Line": "WizardBossFights_00000047",
+      "Actions": [
+        {
+          "Spawn": 268088,
+          "Count": 3
+        },
+        {
+          "ClearFlag": "minions down"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.497988Z",
+  "ModifiedAt": "2026-12-08T05:27:24.497988Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

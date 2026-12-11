@@ -1,0 +1,58 @@
+{
+  "Name": "FriendsToHealParty",
+  "Description": "Procyon: a Meteor Strike at heals, by the number of wizards.",
+  "Cheats": [
+    {
+      "Name": "to your health (1-1 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "WizardBossFights_00000050",
+      "Actions": [
+        {
+          "Spell": 497227428,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "to your health (2-2 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "WizardBossFights_00000050",
+      "Actions": [
+        {
+          "Spell": 497211044,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "to your health (3-4 wizards)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 4,
+      "Line": "WizardBossFights_00000050",
+      "Actions": [
+        {
+          "Spell": 1632058557,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.499041Z",
+  "ModifiedAt": "2026-12-08T05:27:24.499041Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

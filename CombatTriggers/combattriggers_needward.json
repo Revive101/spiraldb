@@ -1,0 +1,76 @@
+{
+  "Name": "NeedWard",
+  "Description": "Ptolemos: a Tower Shield on round 1 and after each direct attack; drops his wards at charms; removes traps put on him.",
+  "Cheats": [
+    {
+      "Name": "charm worn thin",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000027",
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Steal"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charmed your way",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Aura"
+      ],
+      "Line": "WizardBossFights_00000046",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "remove the trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.500178Z",
+  "ModifiedAt": "2026-12-08T05:27:24.500178Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

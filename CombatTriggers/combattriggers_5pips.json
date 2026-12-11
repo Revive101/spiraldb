@@ -1,0 +1,22 @@
+{
+  "Name": "5Pips",
+  "Description": "Thunderfin: a Fire Power Nova at spells of more than 3 pips.",
+  "Cheats": [
+    {
+      "Name": "big spell",
+      "When": "EnemyCasts",
+      "CastsPipsAtLeast": 4,
+      "Line": "WizardBossFights_00000042",
+      "Actions": [
+        {
+          "Spell": 1262670337,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.495691Z",
+  "ModifiedAt": "2026-12-08T05:27:24.495691Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,346 @@
+{
+  "Name": "Boss-DifferentSpellDamage",
+  "Description": "Narallor Nightborn: the opposite school's blade on himself at each school's hit; that school's attack at the caster when hit by the same school twice in a row.",
+  "Cheats": [
+    {
+      "Name": "Fire twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Flag": "hit by Fire",
+      "Actions": [
+        {
+          "Spell": 72464277,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Fire blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Fire"
+      ],
+      "Actions": [
+        {
+          "Spell": 1616257965,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Ice twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Flag": "hit by Ice",
+      "Actions": [
+        {
+          "Spell": 1036154293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Ice blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Ice"
+      ],
+      "Actions": [
+        {
+          "Spell": 180633003,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Storm twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Flag": "hit by Storm",
+      "Actions": [
+        {
+          "Spell": 1203805666,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Storm blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "Actions": [
+        {
+          "Spell": 180529058,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Myth twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Flag": "hit by Myth",
+      "Actions": [
+        {
+          "Spell": 322751651,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Myth blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "Actions": [
+        {
+          "Spell": 1476895539,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Life twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Flag": "hit by Life",
+      "Actions": [
+        {
+          "Spell": 1545838667,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Life blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "Actions": [
+        {
+          "Spell": 1481939206,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Death twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Flag": "hit by Death",
+      "Actions": [
+        {
+          "Spell": 117372686,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Death blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "Actions": [
+        {
+          "Spell": 180645281,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Death"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Balance"
+        }
+      ]
+    },
+    {
+      "Name": "Balance twice",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Flag": "hit by Balance",
+      "Actions": [
+        {
+          "Spell": 1545838667,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Balance blade",
+      "When": "Damaged",
+      "HitSchools": [
+        "Balance"
+      ],
+      "Actions": [
+        {
+          "Spell": 1481939206,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "hit by Balance"
+        },
+        {
+          "ClearFlag": "hit by Fire"
+        },
+        {
+          "ClearFlag": "hit by Ice"
+        },
+        {
+          "ClearFlag": "hit by Storm"
+        },
+        {
+          "ClearFlag": "hit by Myth"
+        },
+        {
+          "ClearFlag": "hit by Life"
+        },
+        {
+          "ClearFlag": "hit by Death"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T05:27:24.497365Z",
+  "ModifiedAt": "2026-12-11T16:02:11.847159Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
