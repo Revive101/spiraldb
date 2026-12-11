@@ -1,0 +1,106 @@
+{
+  "Name": "GR_PL_Player_CabalBoss_A_01",
+  "Description": "Divine Cabalist: removes each charm, ward, curse, jinx, damage or heal over time a wizard places.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00003266",
+      "Actions": [
+        {
+          "Spell": 1046181048,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 129713464,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 876766972,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 1921661338,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 1216393490,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 395934661,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00003273",
+      "Actions": [
+        {
+          "Spell": 485815590,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.679234Z",
+  "ModifiedAt": "2026-12-10T21:48:46.679234Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

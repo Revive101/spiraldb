@@ -1,0 +1,22 @@
+{
+  "Name": "GR_LM_Fishbot_RedHerring_A_01",
+  "Description": "The Red Herring: Storm Shark on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000943",
+      "Actions": [
+        {
+          "Spell": 334928255,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.675122Z",
+  "ModifiedAt": "2026-12-10T21:48:46.675122Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

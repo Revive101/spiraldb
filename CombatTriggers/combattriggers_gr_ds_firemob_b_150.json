@@ -1,0 +1,38 @@
+{
+  "Name": "GR_DS_FireMob_B_150",
+  "Description": "Djinn Bandit: counters traps and shields.",
+  "Cheats": [
+    {
+      "Name": "traps",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00002368",
+      "Actions": [
+        {
+          "Spell": 1062429372,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002365",
+      "Actions": [
+        {
+          "Spell": 1062232764,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.671995Z",
+  "ModifiedAt": "2026-12-10T21:48:46.671995Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

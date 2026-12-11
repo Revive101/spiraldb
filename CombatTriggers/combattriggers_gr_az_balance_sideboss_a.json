@@ -1,0 +1,67 @@
+{
+  "Name": "GR_AZ_Balance_SideBoss_A",
+  "Description": "Voice of Death: Quicken (7 power pips a round, for all) when it lacks an aura; Mana Burn at each round's end; answers Supercharge and armor spells.",
+  "Cheats": [
+    {
+      "Name": "more pips",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00002823",
+      "Actions": [
+        {
+          "Spell": 440354206,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pain",
+      "When": "RoundEnd",
+      "EnemyPipsAtLeast": 1,
+      "Line": "CombatMessages_00002825",
+      "Actions": [
+        {
+          "Spell": 792757708,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "supercharge",
+      "When": "EnemyCasts",
+      "Casts": [
+        "2111866231",
+        "Supercharge"
+      ],
+      "Line": "CombatMessages_00002824",
+      "Actions": [
+        {
+          "Spell": 1085437151,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "530263518",
+        "435074014",
+        "1337342610"
+      ],
+      "Line": "CombatMessages_00002824",
+      "Actions": [
+        {
+          "Spell": 1062046498,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.665176Z",
+  "ModifiedAt": "2026-12-10T21:48:46.665176Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

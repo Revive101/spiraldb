@@ -1,0 +1,22 @@
+{
+  "Name": "GR_DS_BalanceMob_B_150",
+  "Description": "Moosetaur Bandit: Mass Weakness when a wizard holds more than nine pips.",
+  "Cheats": [
+    {
+      "Name": "too many pips",
+      "When": "RoundStart",
+      "EnemyPipsAtLeast": 10,
+      "Line": "CombatMessages_00002211",
+      "Actions": [
+        {
+          "Spell": 388538392,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.668907Z",
+  "ModifiedAt": "2026-12-10T21:48:46.668907Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

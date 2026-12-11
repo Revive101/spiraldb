@@ -1,0 +1,525 @@
+{
+  "Name": "GR_DS_FinalBoss01_A_150",
+  "Description": "The Nullity: every wizard passes in round 1; Power Current each round's end; a school chosen every three rounds, with three spells of it in turn.",
+  "Cheats": [
+    {
+      "Name": "force pass",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "force pass ends",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power current",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "Spell": 23303614,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "school: fire",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.167,
+      "Actions": [
+        {
+          "Spell": 1345152781,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "fire"
+        },
+        {
+          "ClearFlag": "ice"
+        },
+        {
+          "ClearFlag": "storm"
+        },
+        {
+          "ClearFlag": "myth"
+        },
+        {
+          "ClearFlag": "life"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "school: ice",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.2,
+      "Actions": [
+        {
+          "Spell": 1518430585,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "ice"
+        },
+        {
+          "ClearFlag": "fire"
+        },
+        {
+          "ClearFlag": "storm"
+        },
+        {
+          "ClearFlag": "myth"
+        },
+        {
+          "ClearFlag": "life"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "school: storm",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.25,
+      "Actions": [
+        {
+          "Spell": 86833113,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "storm"
+        },
+        {
+          "ClearFlag": "fire"
+        },
+        {
+          "ClearFlag": "ice"
+        },
+        {
+          "ClearFlag": "myth"
+        },
+        {
+          "ClearFlag": "life"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "school: myth",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.333,
+      "Actions": [
+        {
+          "Spell": 1345060102,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "myth"
+        },
+        {
+          "ClearFlag": "fire"
+        },
+        {
+          "ClearFlag": "ice"
+        },
+        {
+          "ClearFlag": "storm"
+        },
+        {
+          "ClearFlag": "life"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "school: life",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 1345140487,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "life"
+        },
+        {
+          "ClearFlag": "fire"
+        },
+        {
+          "ClearFlag": "ice"
+        },
+        {
+          "ClearFlag": "storm"
+        },
+        {
+          "ClearFlag": "myth"
+        },
+        {
+          "ClearFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "school: death",
+      "Period": 3,
+      "Group": "school",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 92261870,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "death"
+        },
+        {
+          "ClearFlag": "fire"
+        },
+        {
+          "ClearFlag": "ice"
+        },
+        {
+          "ClearFlag": "storm"
+        },
+        {
+          "ClearFlag": "myth"
+        },
+        {
+          "ClearFlag": "life"
+        }
+      ]
+    },
+    {
+      "Name": "fire 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "fire",
+      "Line": "CombatMessages_00002393",
+      "Actions": [
+        {
+          "Spell": 1415711502,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fire 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "fire",
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "fire 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "fire",
+      "Actions": [
+        {
+          "Spell": 740288547,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ice 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "ice",
+      "Line": "CombatMessages_00002390",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ice 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "ice",
+      "Actions": [
+        {
+          "Spell": 2042371563,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ice 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "ice",
+      "Actions": [
+        {
+          "Spell": 1095413599,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "storm 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "storm",
+      "Line": "CombatMessages_00002391",
+      "Actions": [
+        {
+          "Spell": 1143007400,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "storm",
+      "Actions": [
+        {
+          "Spell": 1007680666,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "storm 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "storm",
+      "Actions": [
+        {
+          "Spell": 2102004441,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "myth 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "myth",
+      "Line": "CombatMessages_00002394",
+      "Actions": [
+        {
+          "Spell": 1403968637,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "myth 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "myth",
+      "Actions": [
+        {
+          "Spell": 1815254796,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "myth 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "myth",
+      "Actions": [
+        {
+          "Spell": 741030011,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "life 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "life",
+      "Line": "CombatMessages_00002389",
+      "Actions": [
+        {
+          "Spell": 1889156557,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "life 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "life",
+      "Actions": [
+        {
+          "Spell": 1465535317,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "life 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "life",
+      "Actions": [
+        {
+          "Spell": 740124787,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death 1",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Flag": "death",
+      "Line": "CombatMessages_00002392",
+      "Actions": [
+        {
+          "Spell": 174822216,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death 2",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "death",
+      "Actions": [
+        {
+          "Spell": 133227446,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death 3",
+      "Period": 3,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Flag": "death",
+      "Actions": [
+        {
+          "Spell": 2144590689,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.671321Z",
+  "ModifiedAt": "2026-12-10T21:48:46.671321Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

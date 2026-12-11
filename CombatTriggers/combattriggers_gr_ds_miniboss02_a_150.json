@@ -1,0 +1,48 @@
+{
+  "Name": "GR_DS_MiniBoss02_A_150",
+  "Description": "Honeycomb Horror: Power Current each round; counters charms and heals over time.",
+  "Cheats": [
+    {
+      "Name": "power current",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "Spell": 23303614,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00002366",
+      "Actions": [
+        {
+          "Spell": 651370901,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00002370",
+      "Actions": [
+        {
+          "Spell": 1765666044,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:48:46.673160Z",
+  "ModifiedAt": "2026-12-10T21:48:46.673160Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
