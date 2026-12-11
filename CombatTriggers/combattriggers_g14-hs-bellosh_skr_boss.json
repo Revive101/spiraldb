@@ -1,0 +1,23 @@
+{
+  "Name": "G14-HS-Bellosh_SKR_Boss",
+  "Description": "Bellosh: Ra at the start of a round after one he was not damaged in.",
+  "Cheats": [
+    {
+      "Name": "ra",
+      "When": "RoundStart",
+      "From": 2,
+      "UndamagedLastRound": true,
+      "Line": "WizardBossFights_00000113",
+      "Actions": [
+        {
+          "Spell": 56518313,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.453543Z",
+  "ModifiedAt": "2026-12-10T21:51:33.453543Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
