@@ -1,0 +1,86 @@
+{
+  "Name": "EM_Titan_Aethyr_A_01",
+  "Description": "Aethyr Titan: Equalize, recast if replaced; 14 pips each round; the wizard becomes a Scion on round 1, healed to full when low; at a fifth of his health he is restored and the Scion takes its final form.",
+  "Cheats": [
+    {
+      "Name": "equalize",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1158040997,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Actions": [
+        {
+          "Spell": 1158040997,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "donate power",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "Spell": 2080248675,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "scion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1280475664,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 186950361,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dryad",
+      "When": "RoundStart",
+      "EnemyHealthBelow": 0.33,
+      "Actions": [
+        {
+          "Spell": 1365236308,
+          "Target": "WeakestEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "final form",
+      "When": "HealthBelow",
+      "HealthBelow": 0.2,
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 1280475652,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.828402Z",
+  "ModifiedAt": "2026-12-11T00:26:54.205471Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

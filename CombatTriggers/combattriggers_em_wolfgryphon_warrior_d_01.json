@@ -1,0 +1,65 @@
+{
+  "Name": "EM_WolfGryphon_Warrior_D_01",
+  "Description": "Vigilant Sargun: Equalize, recast for any global; Cleanse Charm for a dispel on him.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001229",
+      "Actions": [
+        {
+          "Spell": 289102086,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "equalize",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001230",
+      "Actions": [
+        {
+          "Spell": 1923057080,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "equalize: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00001231",
+      "Actions": [
+        {
+          "Spell": 1923057080,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dispel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001232",
+      "Actions": [
+        {
+          "Spell": 677363191,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.830695Z",
+  "ModifiedAt": "2026-12-10T21:33:36.830695Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

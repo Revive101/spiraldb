@@ -1,0 +1,22 @@
+{
+  "Name": "EM_Druid_Agent_B_01",
+  "Description": "Dark Cloud Leader: Queen Calypso on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001204",
+      "Actions": [
+        {
+          "Spell": 289102086,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.811546Z",
+  "ModifiedAt": "2026-12-10T21:33:36.811546Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

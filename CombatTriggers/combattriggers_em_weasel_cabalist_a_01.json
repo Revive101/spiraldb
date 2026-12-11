@@ -1,0 +1,26 @@
+{
+  "Name": "EM_Weasel_Cabalist_A_01",
+  "Description": "The Quizzler: Stun and Dimension Shift on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001130",
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1443882214,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.830215Z",
+  "ModifiedAt": "2026-12-10T21:33:36.830215Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

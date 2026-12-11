@@ -1,0 +1,148 @@
+{
+  "Name": "EM_Shadow_Xerxes_01",
+  "Description": "The Scorpion: a shadow pip on round 1, then his brother's pips; Poison every third round, Detonate while a wizard has a damage over time; answers Feints and heals; punishes the Rat's spells.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000910",
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "donate shadow",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1721665180,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "weakling",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001295",
+      "Actions": [
+        {
+          "Spell": 1473099408,
+          "Target": "Ally",
+          "Ally": 1462168
+        }
+      ]
+    },
+    {
+      "Name": "power of shadow",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00000912",
+      "Actions": [
+        {
+          "Spell": 1757403362,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "your doom",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000915",
+      "Actions": [
+        {
+          "Spell": 30480473,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "warned me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000913",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "special for you",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000914",
+      "Actions": [
+        {
+          "Spell": 704035237,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "that spell was mine",
+      "When": "AllyCasts",
+      "Casts": [
+        "975200773",
+        "991342922"
+      ],
+      "Allies": [
+        1462168
+      ],
+      "Line": "CombatMessages_00001298",
+      "Actions": [
+        {
+          "Spell": 1138035958,
+          "Target": "Ally",
+          "Ally": 1462168
+        }
+      ]
+    },
+    {
+      "Name": "telling father",
+      "When": "AllyCasts",
+      "Casts": [
+        "449513169"
+      ],
+      "Allies": [
+        1462168
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001299",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Ally",
+          "Ally": 1462168
+        },
+        {
+          "Spell": 1768326543,
+          "Target": "Ally",
+          "Ally": 1462168
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.827111Z",
+  "ModifiedAt": "2026-12-11T00:26:54.203772Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,65 @@
+{
+  "Name": "EM_Alphoi_Bat_A_Boss_01",
+  "Description": "Nightwyng: loses each shadow pip he gains; at times steals a wizard's charm or cleanses a curse.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001125",
+      "Actions": [
+        {
+          "Spell": 547717988,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "infinite shadow",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 1,
+      "Line": "CombatMessages_00001092",
+      "Actions": [
+        {
+          "Spell": 645099249,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001126",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001127",
+      "Actions": [
+        {
+          "Spell": 449625782,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.804391Z",
+  "ModifiedAt": "2026-12-10T21:33:36.804391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

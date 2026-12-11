@@ -1,0 +1,272 @@
+{
+  "Name": "EM_Brain_Master_A_Boss_01",
+  "Description": "Medulla: her crew's cheats in turn (Sparck, Beans, Pork), the Essence Cannon after Sparck's first, Confusion before Beans's Scion; answers to auras, traps and curses.",
+  "Cheats": [
+    {
+      "Name": "captain now",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Caster": 1593407,
+      "Line": "CombatMessages_00002781",
+      "Actions": [
+        {
+          "Spell": 1953540294,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "as you wish",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Caster": 1593407,
+      "Line": "CombatMessages_00002782",
+      "Actions": [
+        {
+          "Spell": 617354786,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "up mr. sparck",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Caster": 1593407,
+      "Line": "CombatMessages_00002780",
+      "Actions": [
+        {
+          "Spell": 770903242,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "man the cannon",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001168",
+      "Actions": []
+    },
+    {
+      "Name": "fire",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001169",
+      "Actions": [
+        {
+          "Spell": 1299777619,
+          "Target": "RandomEnemy",
+          "Caster": 1593407
+        }
+      ]
+    },
+    {
+      "Name": "anything you say",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Caster": 1593405,
+      "Line": "CombatMessages_00002783",
+      "Actions": [
+        {
+          "Spell": 1376928199,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "heal my master",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Caster": 1593405,
+      "Line": "CombatMessages_00002784",
+      "Actions": [
+        {
+          "Spell": 2072050334,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mind-meddled",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00001165",
+      "Actions": [
+        {
+          "Spell": 1049150496,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "your turn doctor",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00002785",
+      "Actions": [
+        {
+          "Spell": 52728348,
+          "Target": "Creature",
+          "Caster": 1593405
+        }
+      ]
+    },
+    {
+      "Name": "live to serve",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Caster": 1593406,
+      "Line": "CombatMessages_00002792",
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "yes boss",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        9
+      ],
+      "Caster": 1593406,
+      "Line": "CombatMessages_00002793",
+      "Actions": [
+        {
+          "Spell": 921541606,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "captain bacon",
+      "Period": 10,
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00002794",
+      "Actions": [
+        {
+          "Spell": 153473564,
+          "Target": "RandomEnemy",
+          "Caster": 1593406
+        }
+      ]
+    },
+    {
+      "Name": "technical support",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00002803",
+      "Actions": [
+        {
+          "Spell": 22719282,
+          "Target": "RandomEnemy",
+          "Caster": 1593407
+        }
+      ]
+    },
+    {
+      "Name": "what's up doc",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00001172",
+      "Actions": [
+        {
+          "Spell": 1888031094,
+          "Target": "Creature",
+          "Caster": 1593405
+        }
+      ]
+    },
+    {
+      "Name": "good for the heart",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "Line": "CombatMessages_00001173",
+      "Actions": [
+        {
+          "Spell": 1613617006,
+          "Target": "Creature",
+          "Caster": 1593405
+        }
+      ]
+    },
+    {
+      "Name": "sparck",
+      "When": "AllyDefeated",
+      "Allies": [
+        1593407
+      ],
+      "Line": "CombatMessages_00001176",
+      "Actions": [
+        {
+          "SetFlag": "sparck freed"
+        }
+      ]
+    },
+    {
+      "Name": "sparck: freed",
+      "When": "AllyDefeated",
+      "Allies": [
+        1593407
+      ],
+      "Line": "CombatMessages_00001177",
+      "Actions": []
+    },
+    {
+      "Name": "essence cannon",
+      "When": "RoundEnd",
+      "Flag": "sparck freed",
+      "Line": "CombatMessages_00001182",
+      "Actions": [
+        {
+          "Spell": 973333263,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.809127Z",
+  "ModifiedAt": "2026-12-11T00:26:54.181327Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

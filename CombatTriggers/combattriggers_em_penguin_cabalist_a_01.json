@@ -1,0 +1,123 @@
+{
+  "Name": "EM_Penguin_Cabalist_A_01",
+  "Description": "Le Pingouin: Clockwork Spanners at each round's end while he has fewer than there are wizards; at the end of round 3 each spanner bursts on every wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001131",
+      "Actions": [
+        {
+          "Spell": 1588945025,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "spanners: 4",
+      "Group": "spanners",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 4,
+      "AlliesAtMost": 3,
+      "Line": "CombatMessages_00001132",
+      "Actions": [
+        {
+          "Spell": 1473225800,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spanners: 3",
+      "Group": "spanners",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 3,
+      "AlliesAtMost": 2,
+      "Line": "CombatMessages_00001132",
+      "Actions": [
+        {
+          "Spell": 1473225800,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spanners: 2",
+      "Group": "spanners",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 2,
+      "AlliesAtMost": 1,
+      "Line": "CombatMessages_00001132",
+      "Actions": [
+        {
+          "Spell": 1473225800,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spanners: 1",
+      "Group": "spanners",
+      "When": "RoundEnd",
+      "WizardsAtLeast": 1,
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00001132",
+      "Actions": [
+        {
+          "Spell": 1473225800,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "whu: fire",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Caster": 1430404,
+      "Line": "CombatMessages_00001133",
+      "Actions": [
+        {
+          "Spell": 109639322,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "whu: storm",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Caster": 1430400,
+      "Line": "CombatMessages_00001133",
+      "Actions": [
+        {
+          "Spell": 1501955764,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "whu: death",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Caster": 1430409,
+      "Line": "CombatMessages_00001133",
+      "Actions": [
+        {
+          "Spell": 1589761793,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.822012Z",
+  "ModifiedAt": "2026-12-10T21:33:36.822012Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

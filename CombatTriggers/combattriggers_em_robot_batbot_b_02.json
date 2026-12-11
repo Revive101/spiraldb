@@ -1,0 +1,76 @@
+{
+  "Name": "EM_Robot_Batbot_B_02",
+  "Description": "Bat Bots: a fourth with three or more wizards; more for late wizards; every third round one turns a wizard into The Bat.",
+  "Cheats": [
+    {
+      "Name": "one at a time",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "ClearFlag": "team:acted"
+        }
+      ]
+    },
+    {
+      "Name": "fourth",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "NotFlag": "team:acted",
+      "Actions": [
+        {
+          "Spell": 1977679357,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "team:acted"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "TeamFull": false,
+      "NotFlag": "team:acted",
+      "Line": "CombatMessages_00001128",
+      "Actions": [
+        {
+          "Spell": 1977679357,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "behind you",
+      "When": "RoundEnd",
+      "Every": 3,
+      "NotFlag": "team:batted",
+      "Line": "CombatMessages_00001091",
+      "Actions": [
+        {
+          "Spell": 46916246,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "team:batted"
+        }
+      ]
+    },
+    {
+      "Name": "behind you: done",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "ClearFlag": "team:batted"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.823944Z",
+  "ModifiedAt": "2026-12-10T21:33:36.823944Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

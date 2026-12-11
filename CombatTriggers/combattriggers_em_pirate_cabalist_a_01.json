@@ -1,0 +1,299 @@
+{
+  "Name": "EM_Pirate_Cabalist_A_01",
+  "Description": "Dynt: at each round's end the good heads' or the bad heads' spell of the round on every wizard; a Fireblade after his attack.",
+  "Cheats": [
+    {
+      "Name": "fireblade",
+      "When": "SelfCasts",
+      "Casts": [
+        "1991879462"
+      ],
+      "Actions": [
+        {
+          "Spell": 957287442,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001134",
+      "Actions": [
+        {
+          "Spell": 61387751,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 1",
+      "Period": 8,
+      "Group": "heads 1",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 634218202,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 1",
+      "Period": 8,
+      "Group": "heads 1",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 1485064446,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 2",
+      "Period": 8,
+      "Group": "heads 2",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 247622480,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 2",
+      "Period": 8,
+      "Group": "heads 2",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 859475452,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 3",
+      "Period": 8,
+      "Group": "heads 3",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 1123621328,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 3",
+      "Period": 8,
+      "Group": "heads 3",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 858338444,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 4",
+      "Period": 8,
+      "Group": "heads 4",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 1628802348,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 4",
+      "Period": 8,
+      "Group": "heads 4",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 2029312134,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 5",
+      "Period": 8,
+      "Group": "heads 5",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 1532191801,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 5",
+      "Period": 8,
+      "Group": "heads 5",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 90724358,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 6",
+      "Period": 8,
+      "Group": "heads 6",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 322920374,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 6",
+      "Period": 8,
+      "Group": "heads 6",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 1676291521,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 7",
+      "Period": 8,
+      "Group": "heads 7",
+      "When": "RoundEnd",
+      "Rounds": [
+        7
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 858980741,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 7",
+      "Period": 8,
+      "Group": "heads 7",
+      "When": "RoundEnd",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 1710457537,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "good heads: round 8",
+      "Period": 8,
+      "Group": "heads 8",
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00001095",
+      "Actions": [
+        {
+          "Spell": 585761504,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bad heads: round 8",
+      "Period": 8,
+      "Group": "heads 8",
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00001094",
+      "Actions": [
+        {
+          "Spell": 1929262457,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.823294Z",
+  "ModifiedAt": "2026-12-10T21:33:36.823294Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

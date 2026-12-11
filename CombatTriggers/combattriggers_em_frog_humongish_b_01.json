@@ -1,0 +1,37 @@
+{
+  "Name": "EM_Frog_Humongish_B_01",
+  "Description": "Frog Prince: Cleanse Ward for any trap on him.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001258",
+      "Actions": [
+        {
+          "Spell": 423760449,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "noms",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001259",
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.812891Z",
+  "ModifiedAt": "2026-12-10T21:33:36.812891Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

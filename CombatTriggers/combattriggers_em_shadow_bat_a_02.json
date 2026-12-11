@@ -1,0 +1,137 @@
+{
+  "Name": "EM_Shadow_Bat_A_02",
+  "Description": "The Bat: Equalize, recast if replaced; a shadow pip for each shadow spell that hits him; surrenders at the fifth.",
+  "Cheats": [
+    {
+      "Name": "hit me",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001222",
+      "Actions": [
+        {
+          "Spell": 1583379875,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hit me: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00001222",
+      "Actions": [
+        {
+          "Spell": 1583379875,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "recharge 1",
+      "Group": "recharge",
+      "When": "Damaged",
+      "Casts": [
+        "Shadow"
+      ],
+      "NotFlag": "recharge 1",
+      "Line": "CombatMessages_00001223",
+      "Actions": [
+        {
+          "Spell": 2114200808,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "recharge 1"
+        }
+      ]
+    },
+    {
+      "Name": "recharge 2",
+      "Group": "recharge",
+      "When": "Damaged",
+      "Casts": [
+        "Shadow"
+      ],
+      "Flag": "recharge 1",
+      "NotFlag": "recharge 2",
+      "Line": "CombatMessages_00001224",
+      "Actions": [
+        {
+          "Spell": 2114200808,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "recharge 2"
+        }
+      ]
+    },
+    {
+      "Name": "recharge 3",
+      "Group": "recharge",
+      "When": "Damaged",
+      "Casts": [
+        "Shadow"
+      ],
+      "Flag": "recharge 2",
+      "NotFlag": "recharge 3",
+      "Line": "CombatMessages_00001223",
+      "Actions": [
+        {
+          "Spell": 2114200808,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "recharge 3"
+        }
+      ]
+    },
+    {
+      "Name": "recharge 4",
+      "Group": "recharge",
+      "When": "Damaged",
+      "Casts": [
+        "Shadow"
+      ],
+      "Flag": "recharge 3",
+      "NotFlag": "recharge 4",
+      "Line": "CombatMessages_00001225",
+      "Actions": [
+        {
+          "Spell": 2114200808,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "recharge 4"
+        }
+      ]
+    },
+    {
+      "Name": "recharge 5",
+      "Group": "recharge",
+      "When": "Damaged",
+      "Casts": [
+        "Shadow"
+      ],
+      "Flag": "recharge 4",
+      "Line": "CombatMessages_00001226",
+      "Actions": [
+        {
+          "Spell": 2114200808,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1884684752,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.826132Z",
+  "ModifiedAt": "2026-12-11T00:26:54.202314Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

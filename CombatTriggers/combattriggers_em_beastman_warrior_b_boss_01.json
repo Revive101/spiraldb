@@ -1,0 +1,198 @@
+{
+  "Name": "EM_Beastman_Warrior_B_Boss_01",
+  "Description": "Mykedee: a three-step answer to blades on others (Bad Juju, Virulent Plague, Metalops) and to heals (Infection twice, then Mass Infection).",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001141",
+      "Actions": [
+        {
+          "Spell": 344072655,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hold it",
+      "When": "SelfCasts",
+      "Casts": [
+        "1391139685"
+      ],
+      "Line": "CombatMessages_00001186",
+      "Actions": [
+        {
+          "Spell": 842771753,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "beetdown",
+      "When": "RoundStart",
+      "WithAllies": [
+        1430691
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001187",
+      "Actions": [
+        {
+          "Spell": 350341776,
+          "Target": "Ally",
+          "TargetLacks": [
+            "350341776"
+          ],
+          "Ally": 1430691
+        }
+      ]
+    },
+    {
+      "Name": "last standing",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00001141",
+      "Actions": [
+        {
+          "Spell": 344072655,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "blade 1",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "NotFlags": [
+        "blade 1",
+        "blade 2"
+      ],
+      "Line": "CombatMessages_00001138",
+      "Actions": [
+        {
+          "Spell": 1902313520,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "blade 1"
+        }
+      ]
+    },
+    {
+      "Name": "blade 2",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "Flag": "blade 1",
+      "NotFlag": "blade 2",
+      "Line": "CombatMessages_00001139",
+      "Actions": [
+        {
+          "Spell": 1507921725,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "blade 2"
+        }
+      ]
+    },
+    {
+      "Name": "blade 3",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "OnCaster": false,
+      "Flag": "blade 2",
+      "Line": "CombatMessages_00001140",
+      "Actions": [
+        {
+          "Spell": 344072655,
+          "Target": "Trigger"
+        },
+        {
+          "ClearFlag": "blade 1"
+        },
+        {
+          "ClearFlag": "blade 2"
+        }
+      ]
+    },
+    {
+      "Name": "heal 1",
+      "Group": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "NotFlags": [
+        "heal 1",
+        "heal 2"
+      ],
+      "Line": "CombatMessages_00001135",
+      "Actions": [
+        {
+          "Spell": 153048997,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "heal 1"
+        }
+      ]
+    },
+    {
+      "Name": "heal 2",
+      "Group": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Flag": "heal 1",
+      "NotFlag": "heal 2",
+      "Line": "CombatMessages_00001136",
+      "Actions": [
+        {
+          "Spell": 153048997,
+          "Target": "Trigger"
+        },
+        {
+          "SetFlag": "heal 2"
+        }
+      ]
+    },
+    {
+      "Name": "heal 3",
+      "Group": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Flag": "heal 2",
+      "Line": "CombatMessages_00001137",
+      "Actions": [
+        {
+          "Spell": 1211824803,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "heal 1"
+        },
+        {
+          "ClearFlag": "heal 2"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.807922Z",
+  "ModifiedAt": "2026-12-10T22:17:24.581066Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

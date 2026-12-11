@@ -1,0 +1,22 @@
+{
+  "Name": "EM_Nimbari_ExemplarF_A_01",
+  "Description": "Nimbari Exemplar: Bad Juju on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001164",
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.820109Z",
+  "ModifiedAt": "2026-12-10T21:33:36.820109Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

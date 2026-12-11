@@ -1,0 +1,59 @@
+{
+  "Name": "EM_Human_SeamstressF_B_01",
+  "Description": "Grandmother: every wizard into a Grandmother for 4 rounds (and confused) at the end of round 1; again for Curse of Grandma.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001281",
+      "Actions": [
+        {
+          "Spell": 185180,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1633665922,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "curse spreads",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001282",
+      "Actions": [
+        {
+          "Spell": 185180,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1633665922,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curse of grandma",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1297582467"
+      ],
+      "OnSelf": true,
+      "Line": "GUI_00001005",
+      "Actions": [
+        {
+          "Spell": 185180,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.817289Z",
+  "ModifiedAt": "2026-12-10T21:33:36.817289Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

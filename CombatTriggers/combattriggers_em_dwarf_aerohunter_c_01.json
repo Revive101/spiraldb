@@ -1,0 +1,54 @@
+{
+  "Name": "EM_Dwarf_AeroHunter_C_01",
+  "Description": "Hercules Poirot: a Balanceblade at the end of each round at full health; Blessing at the end of each round below it.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001267",
+      "Actions": [
+        {
+          "Spell": 1461965196,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 241122188,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1862621819,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "i feel great",
+      "When": "RoundEnd",
+      "HealthAbove": 0.999,
+      "Line": "CombatMessages_00001268",
+      "Actions": [
+        {
+          "Spell": 578086463,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "this will not do",
+      "When": "RoundEnd",
+      "HealthBelow": 0.999,
+      "Line": "CombatMessages_00001269",
+      "Actions": [
+        {
+          "Spell": 530133976,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.811956Z",
+  "ModifiedAt": "2026-12-10T21:33:36.811956Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

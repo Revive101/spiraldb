@@ -1,0 +1,155 @@
+{
+  "Name": "EM_Beastman_Warrior_A_Boss_01",
+  "Description": "Yowck: shields after his attack; Black Mantle for a fizzle; Adrok's traps shifted to the wizards; a second ward in a round punished.",
+  "Cheats": [
+    {
+      "Name": "shields",
+      "When": "SelfCasts",
+      "Casts": [
+        "1391663973"
+      ],
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1923654835,
+          "Target": "RandomOfSide"
+        },
+        {
+          "Spell": 1775966056,
+          "Target": "RandomOfSide"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001144",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 567400314,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fizzle",
+      "When": "EnemyFizzles",
+      "Line": "CombatMessages_00001145",
+      "Actions": [
+        {
+          "Spell": 574206760,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shift",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnMobs": [
+        1391606
+      ],
+      "Line": "CombatMessages_00001100",
+      "Actions": [
+        {
+          "Spell": 733752155,
+          "Target": "Ally",
+          "Ally": 1391606
+        }
+      ]
+    },
+    {
+      "Name": "ward: first",
+      "Group": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "OnCaster": true,
+      "SingleTarget": true,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001147",
+      "Actions": []
+    },
+    {
+      "Name": "ward: second",
+      "Group": "ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "OnCaster": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00001102",
+      "Actions": [
+        {
+          "Spell": 1882292867,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1887199642,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wards: first",
+      "Group": "wards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "MultiTarget": true,
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00001148",
+      "Actions": []
+    },
+    {
+      "Name": "wards: second",
+      "Group": "wards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00001104",
+      "Actions": [
+        {
+          "Spell": 1670373346,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1705705081,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "curse on yowck",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001146",
+      "Actions": [
+        {
+          "Spell": 343915998,
+          "Target": "Creature",
+          "Caster": 1391606
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.807026Z",
+  "ModifiedAt": "2026-12-10T21:33:36.807026Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

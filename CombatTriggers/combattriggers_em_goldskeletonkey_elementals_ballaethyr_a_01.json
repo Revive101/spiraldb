@@ -1,0 +1,105 @@
+{
+  "Name": "EM_GoldSkeletonKey_Elementals_BallAethyr_A_01",
+  "Description": "Aethyr Elemental: splits into two medium and then two small ones as each falls; answers Feints, damage and heal over time, and (the large one) charms.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00001229",
+      "Actions": [
+        {
+          "Spell": 1016634340,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "Actions": [
+        {
+          "Spell": 1018758999,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 382441647,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 937397841,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "ForMobs": [
+        1466255
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Actions": [
+        {
+          "Spell": 539569992,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "split: medium",
+      "ForMobs": [
+        1466255
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 727766143,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "split: small",
+      "ForMobs": [
+        1466286
+      ],
+      "When": "Defeated",
+      "Actions": [
+        {
+          "Spell": 2001492435,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.815003Z",
+  "ModifiedAt": "2026-12-10T21:33:36.815003Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

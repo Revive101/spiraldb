@@ -1,0 +1,34 @@
+{
+  "Name": "EM_Terror_Monster_A_01",
+  "Description": "The Terror: Terrorblade every fifth round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001129",
+      "Actions": [
+        {
+          "Spell": 1770536658,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "terrorblade",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "CombatMessages_00001129",
+      "Actions": [
+        {
+          "Spell": 6362532,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.828012Z",
+  "ModifiedAt": "2026-12-10T21:33:36.828012Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

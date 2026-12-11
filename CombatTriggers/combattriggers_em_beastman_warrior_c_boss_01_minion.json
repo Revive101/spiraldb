@@ -1,0 +1,37 @@
+{
+  "Name": "EM_Beastman_Warrior_C_Boss_01_Minion",
+  "Description": "Beets: Beet Drop (felling itself and a wizard) two rounds after it came, and after a wizard falls.",
+  "Cheats": [
+    {
+      "Name": "beet drop",
+      "When": "RoundEnd",
+      "SideLacksEffects": [
+        "Trap"
+      ],
+      "ListRounds": [
+        3
+      ],
+      "Line": "CombatMessages_00001099",
+      "Actions": [
+        {
+          "Spell": 867339128,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "beet drop: again",
+      "When": "EnemyDefeated",
+      "Actions": [
+        {
+          "Spell": 867339128,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:33:36.808826Z",
+  "ModifiedAt": "2026-12-10T22:17:24.582261Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
