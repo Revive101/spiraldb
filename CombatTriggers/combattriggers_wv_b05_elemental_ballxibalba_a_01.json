@@ -1,0 +1,89 @@
+{
+  "Name": "WV_B05_Elemental_BallXibalba_A_01",
+  "Description": "Stone of Echoes: a Weakness DOT on every wizard each round until Chimera (given after it revives) is cast on it.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004294",
+      "Actions": [
+        {
+          "Spell": 947400164,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        99
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004292",
+      "Actions": [
+        {
+          "Spell": 396735699,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004292",
+      "Actions": [
+        {
+          "Spell": 396735699,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "930765966"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004293",
+      "Actions": [
+        {
+          "Spell": 1392661104,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 866678457,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.523347Z",
+  "ModifiedAt": "2026-12-10T21:50:00.523347Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

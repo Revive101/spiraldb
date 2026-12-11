@@ -1,0 +1,85 @@
+{
+  "Name": "WV_F03_CL_CrabSoldier_02",
+  "Description": "Vinnie Vicegrip: a Tower Shield each round, recast when pierced, until Helephant (given on round 4) or a ward-clearing spell hits him; revives until then.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003452",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003454",
+      "Actions": [
+        {
+          "Spell": 1414907418,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003454",
+      "Actions": [
+        {
+          "Spell": 1414907418,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "488303179"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003456",
+      "Actions": [
+        {
+          "Spell": 243908144,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.524776Z",
+  "ModifiedAt": "2026-12-10T21:50:00.524776Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

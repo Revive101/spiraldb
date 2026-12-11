@@ -1,0 +1,92 @@
+{
+  "Name": "WV_D04_Human_Knight_Malory_01",
+  "Description": "Luther Hexdragon: a blade spell each round until a gambit takes his charms; revives until then, giving Scarecrow or Skeletal Dragon.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003604",
+      "Actions": [
+        {
+          "Spell": 935660106,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1760812531,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1046929538,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2044671616,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        99
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003603",
+      "Actions": [
+        {
+          "Spell": 208426859,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003603",
+      "Actions": [
+        {
+          "Spell": 208426859,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Gambit"
+      ],
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.524217Z",
+  "ModifiedAt": "2026-12-10T21:50:00.524217Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

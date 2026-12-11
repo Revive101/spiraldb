@@ -1,0 +1,85 @@
+{
+  "Name": "WV_I05_Parrot_DarkShaman_B_01",
+  "Description": "Mad Prophet: Virulent Plague each round until Evil Snowman (given at the end of round 3) is cast on him; revives until then.",
+  "Cheats": [
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004289",
+      "Actions": [
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004290",
+      "Actions": [
+        {
+          "Spell": 1016612896,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004290",
+      "Actions": [
+        {
+          "Spell": 1016612896,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1115373458"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00004291",
+      "Actions": [
+        {
+          "Spell": 1392661104,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.526530Z",
+  "ModifiedAt": "2026-12-10T21:50:00.526530Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

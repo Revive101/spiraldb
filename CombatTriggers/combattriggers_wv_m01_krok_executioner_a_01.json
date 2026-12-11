@@ -1,0 +1,101 @@
+{
+  "Name": "WV_M01_Krok_Executioner_A_01",
+  "Description": "Grizzlebort: Plague each round and for each attack until Stone Colossus (given on round 4) is cast; revives until then.",
+  "Cheats": [
+    {
+      "Name": "puny human",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003469",
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cheat",
+      "When": "RoundStart",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003465",
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "revive",
+      "When": "Defeated",
+      "NotFlag": "broken",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "the card",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003466",
+      "Actions": [
+        {
+          "Spell": 1758287950,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the card again",
+      "When": "RoundStart",
+      "Flag": "revived",
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003466",
+      "Actions": [
+        {
+          "Spell": 1758287950,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "revived"
+        }
+      ]
+    },
+    {
+      "Name": "answered",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1878799120"
+      ],
+      "NotFlag": "broken",
+      "Line": "CombatMessages_00003468",
+      "Actions": [
+        {
+          "Spell": 1392661104,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.527962Z",
+  "ModifiedAt": "2026-12-10T21:50:00.527962Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
