@@ -1,0 +1,39 @@
+{
+  "Name": "Minion-Fire-Immolate-01",
+  "Description": "Scorching Elemental: Sparky three times, then it leaves.",
+  "Cheats": [
+    {
+      "Name": "sparky",
+      "When": "RoundStart",
+      "ListRounds": [
+        1,
+        2,
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 405526750,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "leave",
+      "When": "RoundEnd",
+      "ListRounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 2022486178,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.614335Z",
+  "ModifiedAt": "2026-12-10T21:51:33.614335Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

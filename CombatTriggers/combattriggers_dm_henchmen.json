@@ -1,0 +1,42 @@
+{
+  "Name": "DM_Henchmen",
+  "Description": "Trained Rattavore: Sanctuary the round after it comes; Rebirth when an ally is low.",
+  "Cheats": [
+    {
+      "Name": "sanctuary",
+      "ForMobs": [
+        1712507
+      ],
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004267",
+      "Actions": [
+        {
+          "Spell": 240549042,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rebirth",
+      "ForMobs": [
+        1712507
+      ],
+      "When": "RoundStart",
+      "AllyHealthBelow": 0.4,
+      "Line": "CombatMessages_00004269",
+      "Actions": [
+        {
+          "Spell": 168522047,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.613553Z",
+  "ModifiedAt": "2026-12-10T21:51:33.613553Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

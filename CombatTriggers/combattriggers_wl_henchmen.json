@@ -1,0 +1,56 @@
+{
+  "Name": "WL_Henchmen",
+  "Description": "Adam the Drover: Guardian Spirit on an ally the round after he comes; a heal when an ally is under 80%.",
+  "Cheats": [
+    {
+      "Name": "flourish",
+      "ForMobs": [
+        1628275
+      ],
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003038",
+      "Actions": [
+        {
+          "Spell": 350341776,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "emergency",
+      "ForMobs": [
+        1628275
+      ],
+      "When": "RoundStart",
+      "From": 2,
+      "AllyHealthBelow": 0.8,
+      "Line": "CombatMessages_00003037",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 550546918,
+          "Target": "WeakestAlly"
+        },
+        {
+          "Spell": 2072050334,
+          "Target": "WeakestAlly"
+        },
+        {
+          "Spell": 2072044190,
+          "Target": "WeakestAlly"
+        },
+        {
+          "Spell": 1392148352,
+          "Target": "WeakestAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.616655Z",
+  "ModifiedAt": "2026-12-10T21:51:33.616655Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
