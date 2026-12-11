@@ -1,0 +1,147 @@
+{
+  "Name": "BR_MR_Cyclops02WHelmet_Model_01",
+  "Description": "Bort Shadowmane: a -80% shield of a random school on round 1 and two rounds after it is removed; restored, shielded and giving Grandfather Spider a shadow pip if defeated shielded.",
+  "Cheats": [
+    {
+      "Name": "my armor",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000997",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1731855964,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731424937,
+          "Target": "Self"
+        },
+        {
+          "Spell": 406790657,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1732025431,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731876438,
+          "Target": "Self"
+        },
+        {
+          "Spell": 409737272,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "broke my armor",
+      "When": "EnemyCasts",
+      "LacksEffects": [
+        "Shield"
+      ],
+      "HadEffects": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00003721",
+      "Actions": [
+        {
+          "SetFlag": "broken"
+        }
+      ]
+    },
+    {
+      "Name": "armor again",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "broken",
+      "Line": "CombatMessages_00000997",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1731855964,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731424937,
+          "Target": "Self"
+        },
+        {
+          "Spell": 406790657,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1732025431,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731876438,
+          "Target": "Self"
+        },
+        {
+          "Spell": 409737272,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "broken"
+        }
+      ]
+    },
+    {
+      "Name": "showmanship: elemental",
+      "Group": "showmanship",
+      "When": "Defeated",
+      "HadEffects": [
+        "Shield"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000996",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 751181746,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1437437716,
+          "Target": "Ally",
+          "Ally": 1668860
+        }
+      ]
+    },
+    {
+      "Name": "showmanship: spirit",
+      "Group": "showmanship",
+      "When": "Defeated",
+      "HadEffects": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000996",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 878360657,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1437437716,
+          "Target": "Ally",
+          "Ally": 1668860
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.617091Z",
+  "ModifiedAt": "2026-12-10T22:16:34.756300Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

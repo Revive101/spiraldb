@@ -1,0 +1,55 @@
+{
+  "Name": "BR_MR_Spider_Grandfather_A_Boss_01",
+  "Description": "Grandfather Spider: a shadow pip each round; restored to full if hit before his minions fall; Dimension Shift every third round's end.",
+  "Cheats": [
+    {
+      "Name": "shadow pip",
+      "When": "RoundEnd",
+      "Actions": [
+        {
+          "ShadowPips": 1
+        }
+      ]
+    },
+    {
+      "Name": "be patient",
+      "When": "Damaged",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00003592",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spin the wheel",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00001007",
+      "Actions": [
+        {
+          "Spell": 1983639969,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my turn",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00004330",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.617822Z",
+  "ModifiedAt": "2026-12-10T22:16:34.757592Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

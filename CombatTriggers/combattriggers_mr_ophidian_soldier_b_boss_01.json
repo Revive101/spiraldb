@@ -1,0 +1,52 @@
+{
+  "Name": "MR_Ophidian_Soldier_B_Boss_01",
+  "Description": "Kobra Kommander: Steal Pips on a late wizard; Wild Bolt at the end of round 5; Dark Fiend at two shadow pips.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000995",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "secret weapon",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "Line": "Spells_00001563",
+      "Actions": [
+        {
+          "Spell": 1031513312,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    },
+    {
+      "Name": "kobra special",
+      "When": "RoundEnd",
+      "Rounds": [
+        5
+      ],
+      "Line": "Spells_00001562",
+      "Actions": [
+        {
+          "Spell": 516969052,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.159619Z",
+  "ModifiedAt": "2026-12-10T22:01:15.825865Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

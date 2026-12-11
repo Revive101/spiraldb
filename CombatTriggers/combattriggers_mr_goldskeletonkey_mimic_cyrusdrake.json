@@ -1,0 +1,34 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic_CyrusDrake",
+  "Description": "Cyrus Drake: Cleanse Ward for a jinx on him; his line with Cursed Colossus.",
+  "Cheats": [
+    {
+      "Name": "can't trick",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "WizardBossFights_00000246",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "an idea",
+      "When": "SelfCasts",
+      "Casts": [
+        "1201165292"
+      ],
+      "Line": "WizardBossFights_00000250",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T22:01:15.806669Z",
+  "ModifiedAt": "2026-12-10T22:01:15.806669Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,55 @@
+{
+  "Name": "MR_Gobbler_Meints_01",
+  "Description": "Babbling Meints: a seven-round cycle of Balanceblade, Elemental Blade and Donate Power.",
+  "Cheats": [
+    {
+      "Name": "balanceblade",
+      "Period": 7,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000895",
+      "Actions": [
+        {
+          "Spell": 1538644858,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "elemental blade",
+      "Period": 7,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000896",
+      "Actions": [
+        {
+          "Spell": 635344572,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "donate power",
+      "Period": 7,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00000897",
+      "Actions": [
+        {
+          "Spell": 496177725,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.153901Z",
+  "ModifiedAt": "2026-12-10T21:29:50.153901Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

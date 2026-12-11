@@ -1,0 +1,54 @@
+{
+  "Name": "Solo_MR_Djinn_Common_A",
+  "Description": "Renegade Djinni: his Renegade Puppet on round 1, a shield on it on round 2, its new form on round 4.",
+  "Cheats": [
+    {
+      "Name": "minion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000953",
+      "Actions": [
+        {
+          "Spell": 1237809180,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000954",
+      "Actions": [
+        {
+          "Spell": 1886640585,
+          "Target": "EachAlly",
+          "Ally": 1384954
+        }
+      ]
+    },
+    {
+      "Name": "me",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00000955",
+      "Actions": [
+        {
+          "Spell": 1683571609,
+          "Target": "EachAlly",
+          "Ally": 1384954
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.164689Z",
+  "ModifiedAt": "2026-12-10T21:29:50.164689Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

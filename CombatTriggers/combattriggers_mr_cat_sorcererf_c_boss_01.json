@@ -1,0 +1,50 @@
+{
+  "Name": "MR_Cat_SorcererF_C_Boss_01",
+  "Description": "Meowhaim: Spirit Armor for a late wizard; swaps traps for a Feint; Beguile every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000917",
+      "Actions": [
+        {
+          "Spell": 495800100,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000919",
+      "Actions": [
+        {
+          "Spell": 1853032687,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "beguile",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00000920",
+      "Actions": [
+        {
+          "Spell": 591686509,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.147369Z",
+  "ModifiedAt": "2026-12-10T21:29:50.147369Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

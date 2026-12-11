@@ -1,0 +1,94 @@
+{
+  "Name": "MR_Ophidian_Brute_F_Boss_01",
+  "Description": "Boa Fett: Mander Armor on round 1; Cleanse Ward for a trap; Smoke Screen or Freeze after his attacks; Power Link every fifth round; pushes back a damage over time.",
+  "Cheats": [
+    {
+      "Name": "mander armor",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "Spells_00001531",
+      "Actions": [
+        {
+          "Spell": 1067504415,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "countermeasures",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "Spells_00001534",
+      "Actions": [
+        {
+          "Spell": 306080282,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "smokescreen",
+      "When": "SelfCasts",
+      "Casts": [
+        "409794152"
+      ],
+      "Line": "CombatMessages_00000989",
+      "Actions": [
+        {
+          "Spell": 1485064446,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "freeze",
+      "When": "SelfCasts",
+      "Casts": [
+        "409663080"
+      ],
+      "Line": "CombatMessages_00000990",
+      "Actions": [
+        {
+          "Spell": 1681107840,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "fusion",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "Spells_00001559",
+      "Actions": [
+        {
+          "Spell": 1533297296,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "repel",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnSelf": true,
+      "Line": "Spells_00001532",
+      "Actions": [
+        {
+          "Spell": 2010822853,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.158955Z",
+  "ModifiedAt": "2026-12-10T21:29:50.158955Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

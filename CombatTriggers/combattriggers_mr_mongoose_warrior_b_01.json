@@ -1,0 +1,60 @@
+{
+  "Name": "MR_Mongoose_Warrior_B_01",
+  "Description": "Tiki: Guiding Light and Spirit Armor for a late wizard; removes any damage over time cast.",
+  "Cheats": [
+    {
+      "Name": "spice: his side",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000977",
+      "Actions": [
+        {
+          "Spell": 252308377,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "spice: wizards",
+      "When": "AllyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000977",
+      "Actions": [
+        {
+          "Spell": 866678457,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000976",
+      "Actions": [
+        {
+          "Spell": 1034298003,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1034298003,
+          "Target": "Ally",
+          "Ally": 1384775
+        },
+        {
+          "Spell": 495800100,
+          "Target": "Ally",
+          "Ally": 1384777
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.157970Z",
+  "ModifiedAt": "2026-12-10T22:01:15.823855Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,144 @@
+{
+  "Name": "MR_Wyrm_Jabberwock_01",
+  "Description": "Shadowwock: Black Mantle after his attack; Empower for a fizzle; swaps traps for a Feint; Meteor Strike by the wizards' number every third round.",
+  "Cheats": [
+    {
+      "Name": "black mantle",
+      "When": "SelfCasts",
+      "Casts": [
+        "1782010459"
+      ],
+      "Actions": [
+        {
+          "Spell": 1425661579,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "fizzle",
+      "When": "EnemyFizzles",
+      "Actions": [
+        {
+          "Spell": 1104187399,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "snicker-snack",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00001002",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001000",
+      "Actions": [
+        {
+          "Spell": 1527838769,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "Line": "CombatMessages_00000999",
+      "Actions": [
+        {
+          "Spell": 1479315353,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "frumious: 1",
+      "When": "RoundStart",
+      "Every": 3,
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00001001",
+      "Actions": [
+        {
+          "Spell": 1123474003,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 966358310,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "frumious: 2",
+      "When": "RoundStart",
+      "Every": 3,
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00001001",
+      "Actions": [
+        {
+          "Spell": 586603091,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 966358310,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "frumious: 3",
+      "When": "RoundStart",
+      "Every": 3,
+      "WizardsAtLeast": 3,
+      "WizardsAtMost": 3,
+      "Line": "CombatMessages_00001001",
+      "Actions": [
+        {
+          "Spell": 49732179,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 966358310,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "frumious: 4",
+      "When": "RoundStart",
+      "Every": 3,
+      "WizardsAtLeast": 4,
+      "WizardsAtMost": 4,
+      "Line": "CombatMessages_00001001",
+      "Actions": [
+        {
+          "Spell": 1660344977,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 966358310,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.164217Z",
+  "ModifiedAt": "2026-12-10T22:01:15.831555Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

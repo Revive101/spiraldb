@@ -1,0 +1,23 @@
+{
+  "Name": "MR_Minion_Spider_Grandfather_A_Boss_01",
+  "Description": "Spiderling: Shadow Sentinel (90% intercept) on its first round.",
+  "Cheats": [
+    {
+      "Name": "sentinel",
+      "When": "RoundStart",
+      "ListRounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1763092362,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.157257Z",
+  "ModifiedAt": "2026-12-10T21:29:50.157257Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

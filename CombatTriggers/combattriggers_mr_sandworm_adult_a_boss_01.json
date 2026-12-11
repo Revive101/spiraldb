@@ -1,0 +1,101 @@
+{
+  "Name": "MR_Sandworm_Adult_A_Boss_01",
+  "Description": "Melanj: Doom and Gloom, recast if replaced; Abyssal Wurm every fifth round; attack, Steal Charm and Weakness for a blade; Virulent Plague for a Feint, sometimes.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000969",
+      "Actions": [
+        {
+          "Spell": 517114192,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "rules only",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000970",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rules only: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00000970",
+      "Actions": [
+        {
+          "Spell": 1688646018,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spice strike",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "CombatMessages_00000973",
+      "Actions": [
+        {
+          "Spell": 1077923686,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wurm domination",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000972",
+      "Actions": [
+        {
+          "Spell": 885569816,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1591946991,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1321504283,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "wurm plague",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000971",
+      "Actions": [
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.160692Z",
+  "ModifiedAt": "2026-12-10T21:29:50.160692Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

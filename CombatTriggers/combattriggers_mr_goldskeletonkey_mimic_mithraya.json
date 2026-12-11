@@ -1,0 +1,60 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic_Mithraya",
+  "Description": "Mithraya: her Stellar Protector when her side has room; Smoke Screen on her first round; Smoke Mantle on every wizard who casts, unless they carry a blade while her side carries a trap.",
+  "Cheats": [
+    {
+      "Name": "protector",
+      "When": "RoundStart",
+      "TeamFull": false,
+      "Line": "WizardBossFights_00000244",
+      "Actions": [
+        {
+          "Spell": 449192767,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "smoke screen",
+      "When": "RoundStart",
+      "ListRounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 305778176,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "the cards align",
+      "Group": "mantle",
+      "When": "EnemyCasts",
+      "SideHasEffects": [
+        "Trap"
+      ],
+      "TriggerHasEffects": [
+        "Blade"
+      ],
+      "Line": "WizardBossFights_00000048",
+      "Actions": []
+    },
+    {
+      "Name": "smoke mantle",
+      "Group": "mantle",
+      "When": "EnemyCasts",
+      "Actions": [
+        {
+          "Spell": 276418048,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T22:01:15.815828Z",
+  "ModifiedAt": "2026-12-10T22:01:15.815828Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,96 @@
+{
+  "Name": "STRD_MR_Wyrm_Jabberwock_01",
+  "Description": "Shadowwock: green, then at random yellow, then red the round after; damage dealt while red restores him with a Fire Dragon and a shadow pip for Grandfather Spider.",
+  "Cheats": [
+    {
+      "Name": "green",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1662110910,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "red",
+      "Group": "light",
+      "When": "RoundStart",
+      "Flag": "yellow",
+      "Actions": [
+        {
+          "Spell": 1235686394,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "yellow"
+        },
+        {
+          "SetFlag": "red"
+        }
+      ]
+    },
+    {
+      "Name": "green again",
+      "Group": "light",
+      "When": "RoundStart",
+      "Flag": "red",
+      "Actions": [
+        {
+          "Spell": 1662110910,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "red"
+        }
+      ]
+    },
+    {
+      "Name": "yellow",
+      "Group": "light",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.33,
+      "Actions": [
+        {
+          "Spell": 1352491957,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "yellow"
+        }
+      ]
+    },
+    {
+      "Name": "you lose",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Flag": "red",
+      "Line": "CombatMessages_00003586",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        },
+        {
+          "Spell": 755493642,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1437437716,
+          "Target": "Ally",
+          "Ally": 1668860
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.637625Z",
+  "ModifiedAt": "2026-12-10T22:16:34.793505Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,65 @@
+{
+  "Name": "MR_Cat_Sorcerer_Cyphurr",
+  "Description": "Cyphurr: Precision on round 1 and every fourth; Steal Charm for each charm a wizard casts; Icewind on round 2; Stun on round 3.",
+  "Cheats": [
+    {
+      "Name": "precision",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 1,
+      "Line": "CombatMessages_00000918",
+      "Actions": [
+        {
+          "Spell": 491728358,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000476",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "page 43",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000916",
+      "Actions": [
+        {
+          "Spell": 2514611,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "page 87",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000927",
+      "Actions": [
+        {
+          "Spell": 1131989934,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.147770Z",
+  "ModifiedAt": "2026-12-10T22:01:15.794583Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

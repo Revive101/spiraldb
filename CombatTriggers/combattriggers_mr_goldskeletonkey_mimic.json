@@ -1,0 +1,111 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic",
+  "Description": "Mimic: a random boss form on round 1, another every three rounds.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000966",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "treasure of tricks",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000967",
+      "Actions": [
+        {
+          "Spell": 1523876478,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all day long: 1414027",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Forms": [
+        1414027
+      ],
+      "Line": "WizardBossFights_00000247",
+      "Actions": [
+        {
+          "Spell": 1401128579,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all day long: 1414026",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Forms": [
+        1414026
+      ],
+      "Line": "WizardBossFights_00000247",
+      "Actions": [
+        {
+          "Spell": 1863185021,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all day long: 1414023",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Forms": [
+        1414023
+      ],
+      "Line": "WizardBossFights_00000247",
+      "Actions": [
+        {
+          "Spell": 1912524181,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all day long: 1414025",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Forms": [
+        1414025
+      ],
+      "Line": "WizardBossFights_00000247",
+      "Actions": [
+        {
+          "Spell": 1421176397,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "all day long: 1414024",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Forms": [
+        1414024
+      ],
+      "Line": "WizardBossFights_00000247",
+      "Actions": [
+        {
+          "Spell": 1512375004,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.154271Z",
+  "ModifiedAt": "2026-12-10T22:01:15.803431Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,71 @@
+{
+  "Name": "MR_Djinn_Scholar_A",
+  "Description": "Dumoozid: at random Empower, Tempest (every charm and ward off the wizards) or Mana Burn.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000957",
+      "Actions": [
+        {
+          "Spell": 718819178,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "empower",
+      "Group": "random",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000889",
+      "Actions": [
+        {
+          "Spell": 1886605378,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "clean up",
+      "Group": "random",
+      "When": "RoundStart",
+      "Chance": 0.333,
+      "Line": "CombatMessages_00000958",
+      "Actions": [
+        {
+          "Spell": 581130926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "mana burn",
+      "Group": "random",
+      "When": "RoundStart",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000888",
+      "Actions": [
+        {
+          "Spell": 1840857739,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "nothing",
+      "Group": "random",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "SetFlag": "quiet"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.152239Z",
+  "ModifiedAt": "2026-12-10T21:29:50.152239Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

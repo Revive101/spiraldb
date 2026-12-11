@@ -1,0 +1,53 @@
+{
+  "Name": "MR_Mongoose_Warrior_A_01",
+  "Description": "Ricky: Steal Charm on a blade's recipient; heals for a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late: ricky",
+      "ForMobs": [
+        1384775
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000974",
+      "Actions": [
+        {
+          "Spell": 564869812,
+          "Target": "Self"
+        },
+        {
+          "Spell": 552286900,
+          "Target": "Self"
+        },
+        {
+          "Spell": 564869300,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "blade: ricky",
+      "ForMobs": [
+        1384775
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "ExceptCasts": [
+        "2111866231"
+      ],
+      "Line": "CombatMessages_00000975",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.157636Z",
+  "ModifiedAt": "2026-12-10T21:29:50.157636Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

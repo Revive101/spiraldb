@@ -1,0 +1,46 @@
+{
+  "Name": "MR_Cyclops02WHelmet_Model_01",
+  "Description": "Bort Shadowmane: Bronze Armor when attacked; Shatter after his Natural Attack.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000996",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "armor",
+      "When": "Damaged",
+      "Line": "CombatMessages_00000997",
+      "Actions": [
+        {
+          "Spell": 1067862294,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shatter",
+      "When": "SelfCasts",
+      "Casts": [
+        "1300110848"
+      ],
+      "Actions": [
+        {
+          "Spell": 1000713067,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.150420Z",
+  "ModifiedAt": "2026-12-10T21:29:50.150420Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

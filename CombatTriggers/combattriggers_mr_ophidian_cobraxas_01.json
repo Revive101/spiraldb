@@ -1,0 +1,34 @@
+{
+  "Name": "MR_Ophidian_Cobraxas_01",
+  "Description": "Cobraxas: at times Tingling Poison or Weakness on a wizard.",
+  "Cheats": [
+    {
+      "Name": "shock",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000901",
+      "Actions": [
+        {
+          "Spell": 790044290,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "strength slips",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000902",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.159326Z",
+  "ModifiedAt": "2026-12-10T21:29:50.159326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

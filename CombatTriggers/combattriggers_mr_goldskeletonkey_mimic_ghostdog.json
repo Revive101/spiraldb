@@ -1,0 +1,67 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic_GhostDog",
+  "Description": "Ghost Dog: his samoorai when his side has room; Death Blister at the end of the second round and every fifth; Detonate at the fifth; Shatter for a shield.",
+  "Cheats": [
+    {
+      "Name": "body and soul",
+      "When": "RoundStart",
+      "TeamFull": false,
+      "Line": "WizardBossFights_00000212",
+      "Actions": [
+        {
+          "Spell": 326143530,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "poetry of war",
+      "When": "RoundEnd",
+      "ListRounds": [
+        2,
+        7,
+        12,
+        17
+      ],
+      "Line": "WizardBossFights_00000213",
+      "Actions": [
+        {
+          "Spell": 185419734,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "way of the samoorai",
+      "When": "RoundEnd",
+      "ListRounds": [
+        5
+      ],
+      "Line": "WizardBossFights_00000205",
+      "Actions": [
+        {
+          "Spell": 1290342082,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "resolve",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "WizardBossFights_00000211",
+      "Actions": [
+        {
+          "Spell": 258673959,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T22:01:15.809371Z",
+  "ModifiedAt": "2026-12-10T22:01:15.809371Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

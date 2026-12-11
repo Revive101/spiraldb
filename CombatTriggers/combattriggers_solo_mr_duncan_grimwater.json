@@ -1,0 +1,68 @@
+{
+  "Name": "Solo_MR_Duncan_Grimwater",
+  "Description": "Duncan Grimwater: Doom and Gloom on round 1, recast if replaced; Infection for a heal.",
+  "Cheats": [
+    {
+      "Name": "cabal",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000903",
+      "Actions": [
+        {
+          "Spell": 561549695,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cabal: replaced",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00000903",
+      "Actions": [
+        {
+          "Spell": 561549695,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000904",
+      "Actions": [
+        {
+          "Spell": 153048997,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "Line": "CombatMessages_00000905",
+      "Actions": [
+        {
+          "Spell": 1031513312,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.165073Z",
+  "ModifiedAt": "2026-12-10T22:01:15.833755Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

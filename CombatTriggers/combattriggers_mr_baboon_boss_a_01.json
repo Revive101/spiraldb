@@ -1,0 +1,94 @@
+{
+  "Name": "MR_Baboon_Boss_A_01",
+  "Description": "Ali Baboon: Gobblorean Guards summoned while he has none; armor and heals for an attacked guard; a Cleanse Ward for a Feint.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000943",
+      "Actions": [
+        {
+          "Spell": 1254375229,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "such tricks",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000944",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "angry",
+      "When": "RoundStart",
+      "AlliesAtMost": 0,
+      "Line": "CombatMessages_00000946",
+      "Actions": [
+        {
+          "Spell": 75003762,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "first guard falls",
+      "When": "AllyDefeated",
+      "Times": 1,
+      "Actions": [
+        {
+          "Spell": 377388109,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pick on ali baboon",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000947",
+      "Actions": [
+        {
+          "Spell": 264791120,
+          "Target": "ReachedAlly"
+        },
+        {
+          "Spell": 2033316751,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "a gift",
+      "When": "SelfCasts",
+      "Casts": [
+        "1794280588"
+      ],
+      "Line": "CombatMessages_00000945",
+      "Actions": [
+        {
+          "Spell": 1254375229,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.146965Z",
+  "ModifiedAt": "2026-12-10T21:29:50.146965Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

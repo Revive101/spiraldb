@@ -1,0 +1,48 @@
+{
+  "Name": "MR_Mimic_ChestGold_A_Boss_02",
+  "Description": "Mimic: a random school form on round 1, another every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000966",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "form",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000967",
+      "Actions": [
+        {
+          "Spell": 1600535285,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "new form",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00000968",
+      "Actions": [
+        {
+          "Spell": 1600535285,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.156983Z",
+  "ModifiedAt": "2026-12-10T21:29:50.156983Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

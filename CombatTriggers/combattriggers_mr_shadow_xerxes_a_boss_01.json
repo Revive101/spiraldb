@@ -1,0 +1,78 @@
+{
+  "Name": "MR_Shadow_Xerxes_A_Boss_01",
+  "Description": "The Scorpion: Cleanse Ward for a Feint; his attack for a heal; Poison every third round; Detonate when a wizard carries damage over time.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000910",
+      "Actions": [
+        {
+          "Spell": 1317678274,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000913",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000914",
+      "Actions": [
+        {
+          "Spell": 704035237,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "poison",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00000912",
+      "Actions": [
+        {
+          "Spell": 1757403362,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "detonate",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000915",
+      "Actions": [
+        {
+          "Spell": 30480473,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.161209Z",
+  "ModifiedAt": "2026-12-10T21:29:50.161209Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

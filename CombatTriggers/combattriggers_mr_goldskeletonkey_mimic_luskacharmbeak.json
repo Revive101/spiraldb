@@ -1,0 +1,62 @@
+{
+  "Name": "MR_GoldSkeletonKey_Mimic_LuskaCharmbeak",
+  "Description": "Luska Charmbeak: inks the first wizard and Hexes the others each round; Power Link or Poison for a single-target spell from another; ink for all below 75%.",
+  "Cheats": [
+    {
+      "Name": "inked",
+      "When": "RoundStart",
+      "Line": "WizardBossFights_00000071",
+      "Actions": [
+        {
+          "Spell": 591813771,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 434583926,
+          "Target": "EachEnemy",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "don't look at me",
+      "When": "EnemyCasts",
+      "OnSelf": true,
+      "SingleTarget": true,
+      "TriggerPositions": [
+        1,
+        2,
+        3
+      ],
+      "Line": "WizardBossFights_00000065",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 890210692,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1521353459,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "more ink",
+      "When": "RoundStart",
+      "HealthBelow": 0.75,
+      "Line": "WizardBossFights_00000064",
+      "Actions": [
+        {
+          "Spell": 591813771,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T22:01:15.812208Z",
+  "ModifiedAt": "2026-12-10T22:01:15.812208Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

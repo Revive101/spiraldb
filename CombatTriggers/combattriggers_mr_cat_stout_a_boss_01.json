@@ -1,0 +1,127 @@
+{
+  "Name": "MR_Cat_Stout_A_Boss_01",
+  "Description": "Baron Hairkonnen: Brace and Mirror Images on round 1, again when a Supernova takes it; Berserk once his images are gone.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Actions": [
+        {
+          "Spell": 81906935,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000922",
+      "Actions": [
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "images: 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 1,
+      "WizardsAtMost": 1,
+      "Line": "CombatMessages_00000924",
+      "Actions": [
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "images: 2",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 2,
+      "WizardsAtMost": 2,
+      "Line": "CombatMessages_00000924",
+      "Actions": [
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        },
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "images: 3",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WizardsAtLeast": 3,
+      "Line": "CombatMessages_00000924",
+      "Actions": [
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        },
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        },
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "supernova",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1493403952"
+      ],
+      "Line": "CombatMessages_00000923",
+      "Actions": [
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        },
+        {
+          "Spell": 206129773,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "images gone",
+      "When": "AlliesDefeated",
+      "Line": "CombatMessages_00000925",
+      "Actions": [
+        {
+          "Spell": 377388109,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.150050Z",
+  "ModifiedAt": "2026-12-10T22:01:15.797512Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

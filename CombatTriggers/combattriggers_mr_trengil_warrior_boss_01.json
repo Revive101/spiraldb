@@ -1,0 +1,106 @@
+{
+  "Name": "MR_Trengil_Warrior_Boss_01",
+  "Description": "Trengil Hoarder: steals a charm at the end of a round a charm was cast, a ward at the end of one a ward was cast.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001018",
+      "Actions": [
+        {
+          "Spell": 724062293,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "charm cast",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Weakness"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "charm"
+        }
+      ]
+    },
+    {
+      "Name": "ward cast",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield",
+        "Trap"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "ward"
+        }
+      ]
+    },
+    {
+      "Name": "eyes widen",
+      "When": "RoundEnd",
+      "Flag": "charm",
+      "Line": "CombatMessages_00001017",
+      "Actions": [
+        {
+          "Spell": 615472753,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "charm"
+        }
+      ]
+    },
+    {
+      "Name": "sparkle: blades",
+      "When": "SelfCasts",
+      "Casts": [
+        "65780020"
+      ],
+      "Line": "CombatMessages_00001015",
+      "Actions": [
+        {
+          "Spell": 2094111987,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "sparkle: shields",
+      "When": "SelfCasts",
+      "Casts": [
+        "1572253145"
+      ],
+      "Line": "CombatMessages_00001015",
+      "Actions": [
+        {
+          "Spell": 1994309953,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "eyes shine",
+      "When": "RoundEnd",
+      "Flag": "ward",
+      "Line": "CombatMessages_00000959",
+      "Actions": [
+        {
+          "Spell": 1679636309,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "ward"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.163146Z",
+  "ModifiedAt": "2026-12-10T22:01:15.829978Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

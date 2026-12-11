@@ -1,0 +1,172 @@
+{
+  "Name": "MR_Cat_Sorcerer_G_Boss_01",
+  "Description": "Goofang: sometimes follows a spell of his with its opposite school's; Steal Pips on a late wizard.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 3,
+      "Line": "CombatMessages_00000926",
+      "Actions": [
+        {
+          "Spell": 1145417760,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "Fireblade then Iceblade",
+      "When": "SelfCasts",
+      "Casts": [
+        "910290622"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000930",
+      "Actions": [
+        {
+          "Spell": 1045295820,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Iceblade then Fireblade",
+      "When": "SelfCasts",
+      "Casts": [
+        "1045295820"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000930",
+      "Actions": [
+        {
+          "Spell": 910290622,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "Fire Cat then Ice Cat",
+      "When": "SelfCasts",
+      "Casts": [
+        "957065192"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000928",
+      "Actions": [
+        {
+          "Spell": 164126591,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Ice Cat then Fire Cat",
+      "When": "SelfCasts",
+      "Casts": [
+        "164126591"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000928",
+      "Actions": [
+        {
+          "Spell": 957065192,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Meteor Strike then Blizzard",
+      "When": "SelfCasts",
+      "Casts": [
+        "1979948506"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 950291400,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Blizzard then Meteor Strike",
+      "When": "SelfCasts",
+      "Casts": [
+        "950291400"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 1979948506,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Colossus then Colossus",
+      "When": "SelfCasts",
+      "Casts": [
+        "1650090192"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 599859424,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "Colossus then Colossus",
+      "When": "SelfCasts",
+      "Casts": [
+        "599859424"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 1650090192,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "King Artorius then King Artorius",
+      "When": "SelfCasts",
+      "Casts": [
+        "411746265"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 976896005,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "King Artorius then King Artorius",
+      "When": "SelfCasts",
+      "Casts": [
+        "976896005"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000929",
+      "Actions": [
+        {
+          "Spell": 411746265,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:29:50.148594Z",
+  "ModifiedAt": "2026-12-10T21:29:50.148594Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
