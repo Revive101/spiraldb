@@ -1,0 +1,149 @@
+{
+  "Name": "ZF_StoneSkeletonKey_RatPirate",
+  "Description": "Captain Hockins: a Dragonspear for each wizard who hits him, 10% more each time up to 100%, with his three lines in turn; a line when the Witch Doctor falls.",
+  "Cheats": [
+    {
+      "Name": "dragonspears",
+      "When": "Damaged",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1502800368,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892432,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892496,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892560,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892624,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892688,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986892752,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986891792,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1986891856,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1987940944,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "won't go down easy",
+      "Group": "speech",
+      "When": "Damaged",
+      "NotFlag": "said 1",
+      "Line": "WizardMobs_00002661",
+      "Actions": [
+        {
+          "SetFlag": "said 1"
+        }
+      ]
+    },
+    {
+      "Name": "tricks up my sleeve",
+      "Group": "speech",
+      "When": "Damaged",
+      "Flag": "said 1",
+      "NotFlag": "said 2",
+      "Line": "WizardMobs_00002671",
+      "Actions": [
+        {
+          "SetFlag": "said 2"
+        }
+      ]
+    },
+    {
+      "Name": "shake this curse",
+      "Group": "speech",
+      "When": "Damaged",
+      "Flags": [
+        "said 1",
+        "said 2"
+      ],
+      "Line": "WizardMobs_00002672",
+      "Actions": [
+        {
+          "ClearFlag": "said 1"
+        },
+        {
+          "ClearFlag": "said 2"
+        }
+      ]
+    },
+    {
+      "Name": "not good",
+      "When": "AllyDefeated",
+      "Allies": [
+        1414095
+      ],
+      "Line": "WizardMobs_00002673",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.507919Z",
+  "ModifiedAt": "2026-12-08T16:19:43.876502Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,66 @@
+{
+  "Name": "HealsRemoveShield",
+  "Description": "Tim-tim Snakeeye: a Tower Shield at the start and after every hit; a heal pierces it and he goes without until the second round after.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield again",
+      "When": "Damaged",
+      "NotFlag": "healed",
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "feel better",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "WizardBossFights_00000138",
+      "Actions": [
+        {
+          "Spell": 1911022320,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "healed"
+        }
+      ]
+    },
+    {
+      "Name": "shield after the heal",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "healed",
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "healed"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.505184Z",
+  "ModifiedAt": "2026-12-08T16:16:20.505184Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

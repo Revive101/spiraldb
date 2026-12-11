@@ -1,0 +1,170 @@
+{
+  "Name": "SpectralGuradian",
+  "Description": "Elephant Spectral Guardian: a Tower Shield at the start and after attacks while the others stand; marks a wizard every 5 rounds, the others punish all if the mark stays; alone, Ominous Scarecrow every 3 rounds.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shield again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "WithAllies": [
+        470013,
+        537152,
+        470014
+      ],
+      "Actions": [
+        {
+          "Spell": 2013941342,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "only charms can save you",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "WithAllies": [
+        470013,
+        537152,
+        470014
+      ],
+      "Line": "WizardBossFights_00000130",
+      "Actions": [
+        {
+          "Spell": 1118793144,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "a charm clears the mark",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "WithAllies": [
+        470013,
+        537152,
+        470014
+      ],
+      "TriggerHasEffects": [
+        "1118793144"
+      ],
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "punish the marked",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "EnemiesHaveEffects": [
+        "1118793144"
+      ],
+      "WithAllies": [
+        470013,
+        537152,
+        470014
+      ],
+      "Actions": [
+        {
+          "Spell": 305778176,
+          "Target": "RandomEnemy",
+          "Caster": 470013
+        },
+        {
+          "Spell": 1862621819,
+          "Target": "RandomEnemy",
+          "Caster": 537152
+        },
+        {
+          "Spell": 793374203,
+          "Target": "RandomEnemy",
+          "Caster": 470014
+        }
+      ]
+    },
+    {
+      "Name": "still marked",
+      "Period": 5,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "EnemiesHaveEffects": [
+        "1118793144"
+      ],
+      "WithAllies": [
+        470013,
+        537152,
+        470014
+      ],
+      "Line": "WizardBossFights_00000131",
+      "Actions": [
+        {
+          "Spell": 2007995204,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1118793144"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "we can't fail",
+      "When": "AlliesDefeated",
+      "Line": "WizardBossFights_00000132",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "pursuit ends here",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 3,
+      "FromFlag": "alone",
+      "Line": "WizardBossFights_00000133",
+      "Actions": [
+        {
+          "Spell": 436548989,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T16:16:20.507372Z",
+  "ModifiedAt": "2026-12-08T16:16:20.507372Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
