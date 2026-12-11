@@ -1,0 +1,181 @@
+{
+  "Name": "TooManyFriends",
+  "Description": "Lyon Lorestriker: a copy of himself joins at the end of every round, and another when a wizard casts a HoT or traps him; Blizzard every round while three stand.",
+  "Cheats": [
+    {
+      "Name": "full house",
+      "When": "RoundStart",
+      "AlliesAtLeast": 3,
+      "Line": "WizardBossFights_00000097",
+      "Actions": [
+        {
+          "Spell": 793374203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bigger crowd",
+      "Group": "summon",
+      "When": "RoundEnd",
+      "HealthAbove": 0.5,
+      "AlliesAtMost": 0,
+      "Flag": "summoned",
+      "Line": "WizardBossFights_00000129",
+      "Actions": [
+        {
+          "Spawn": 469547,
+          "Chance": 0.9
+        },
+        {
+          "Spawn": 469547,
+          "Chance": 0.1
+        },
+        {
+          "SetFlag": "summoned"
+        }
+      ]
+    },
+    {
+      "Name": "bigger crowd, below half",
+      "Group": "summon",
+      "When": "RoundEnd",
+      "HealthBelow": 0.5,
+      "AlliesAtMost": 0,
+      "Flag": "summoned",
+      "Line": "WizardBossFights_00000129",
+      "Actions": [
+        {
+          "Spawn": 469714,
+          "Chance": 0.9
+        },
+        {
+          "Spawn": 469714,
+          "Chance": 0.1
+        },
+        {
+          "SetFlag": "summoned"
+        }
+      ]
+    },
+    {
+      "Name": "stay a bit longer",
+      "Group": "summon",
+      "When": "RoundEnd",
+      "HealthBelow": 0.5,
+      "Line": "WizardBossFights_00000128",
+      "Actions": [
+        {
+          "Spawn": 469714,
+          "Chance": 0.9
+        },
+        {
+          "Spawn": 469714,
+          "Chance": 0.1
+        },
+        {
+          "SetFlag": "summoned"
+        }
+      ]
+    },
+    {
+      "Name": "welcome to the party",
+      "Group": "summon",
+      "When": "RoundEnd",
+      "Line": "WizardBossFights_00000098",
+      "Actions": [
+        {
+          "Spawn": 469547,
+          "Chance": 0.9
+        },
+        {
+          "Spawn": 469547,
+          "Chance": 0.1
+        },
+        {
+          "SetFlag": "summoned"
+        }
+      ]
+    },
+    {
+      "Name": "another friend: heal over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "HealthAbove": 0.5,
+      "Line": "WizardBossFights_00000112",
+      "Actions": [
+        {
+          "Spell": 531206046,
+          "Target": "Recipient"
+        },
+        {
+          "Spawn": 469547
+        }
+      ]
+    },
+    {
+      "Name": "another friend: heal over time, below half",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "HealthBelow": 0.5,
+      "Line": "WizardBossFights_00000112",
+      "Actions": [
+        {
+          "Spell": 531206046,
+          "Target": "Recipient"
+        },
+        {
+          "Spawn": 469714
+        }
+      ]
+    },
+    {
+      "Name": "another friend: trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthAbove": 0.5,
+      "Line": "WizardBossFights_00000112",
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        },
+        {
+          "Spawn": 469547
+        }
+      ]
+    },
+    {
+      "Name": "another friend: trap, below half",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "HealthBelow": 0.5,
+      "Line": "WizardBossFights_00000112",
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        },
+        {
+          "Spawn": 469714
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T21:48:02.935673Z",
+  "ModifiedAt": "2026-12-07T22:23:54.268629Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,23 @@
+{
+  "Name": "PA-Fortify-Trigger",
+  "Description": "Bleys Flamerender: spends his turn on Fortify on round 1 and every fourth round after.",
+  "Cheats": [
+    {
+      "Name": "fortify",
+      "When": "RoundStart",
+      "Every": 4,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 927252016,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.237710Z",
+  "ModifiedAt": "2026-12-08T04:48:42.237710Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,25 @@
+{
+  "Name": "NoTrapHeal",
+  "Description": "Chester Droors: every third round, unless a trap is on him, he heals.",
+  "Cheats": [
+    {
+      "Name": "untrapped heal",
+      "When": "RoundStart",
+      "Every": 3,
+      "LacksEffects": [
+        "Trap"
+      ],
+      "Line": "WizardBossFights_00000122",
+      "Actions": [
+        {
+          "Spell": 1267282076,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T21:48:02.934705Z",
+  "ModifiedAt": "2026-12-07T21:48:02.934705Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

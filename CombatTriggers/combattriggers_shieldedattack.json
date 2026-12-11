@@ -1,0 +1,67 @@
+{
+  "Name": "ShieldedAttack",
+  "Description": "Randolf Spellshine: Cleanse Ward on a wizard every second round; Vampire at a wizard who attacks without a shield or trap.",
+  "Cheats": [
+    {
+      "Name": "cleanse ward",
+      "When": "RoundStart",
+      "Every": 2,
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "without shields (at him)",
+      "Group": "no shields",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Steal",
+        "Backlash"
+      ],
+      "OnSelf": true,
+      "TriggerLacksEffects": [
+        "Ward"
+      ],
+      "Line": "WizardBossFights_00000117",
+      "Actions": [
+        {
+          "Spell": 931332206,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "without shields (at themself)",
+      "Group": "no shields",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "ExceptCasts": [
+        "Steal",
+        "Backlash"
+      ],
+      "OnCaster": true,
+      "TriggerLacksEffects": [
+        "Ward"
+      ],
+      "Line": "WizardBossFights_00000117",
+      "Actions": [
+        {
+          "Spell": 931332206,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T04:48:42.238950Z",
+  "ModifiedAt": "2026-12-08T04:48:42.238950Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
