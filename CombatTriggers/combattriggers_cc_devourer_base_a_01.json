@@ -1,0 +1,112 @@
+{
+  "Name": "CC_Devourer_Base_A_01",
+  "Description": "The Devourer: three Biles on round 1; a wizard devoured at the end of round 1, released three rounds later with 1,500 damage to all and a new Bile; a cleanse cycle.",
+  "Cheats": [
+    {
+      "Name": "biles",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 281164226,
+          "Target": "Self"
+        },
+        {
+          "Spell": 281164226,
+          "Target": "Self"
+        },
+        {
+          "Spell": 281164226,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "devour",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1325982926,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "release",
+      "When": "RoundEnd",
+      "Every": 3,
+      "From": 4,
+      "Actions": [
+        {
+          "Spell": 2108996636,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 281164226,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Actions": [
+        {
+          "Spell": 1325982926,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001438",
+      "Actions": [
+        {
+          "Spell": 1018758999,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal charm",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 615472753,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 201527093,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.282010Z",
+  "ModifiedAt": "2026-12-10T21:47:42.282010Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

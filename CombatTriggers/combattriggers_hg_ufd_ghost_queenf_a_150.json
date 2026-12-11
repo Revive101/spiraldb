@@ -1,0 +1,114 @@
+{
+  "Name": "HG_UFD_Ghost_QueenF_A_150",
+  "Description": "Banrigh Sluagh: a four-round show with her Dead (Donate Shadow cards, Hex, Magnify) and her own blights, then Mass Supernova.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002025",
+      "Actions": [
+        {
+          "Spell": 10858922,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "slipped a card",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002031",
+      "Actions": [
+        {
+          "Spell": 1280891407,
+          "Target": "RandomEnemy",
+          "Caster": 1548053
+        }
+      ]
+    },
+    {
+      "Name": "arming the wizard",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002029",
+      "Actions": [
+        {
+          "Spell": 166302043,
+          "Target": "Self",
+          "Caster": 1548047
+        }
+      ]
+    },
+    {
+      "Name": "blight",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002028",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 133227446,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bless the living",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002030",
+      "Actions": [
+        {
+          "Spell": 1455045207,
+          "Target": "RandomEnemy",
+          "Caster": 1548050
+        }
+      ]
+    },
+    {
+      "Name": "rot",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002027",
+      "Actions": [
+        {
+          "Spell": 321677896,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gotta hurt",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00002026",
+      "Actions": [
+        {
+          "Spell": 793827852,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.297635Z",
+  "ModifiedAt": "2026-12-10T21:47:42.297635Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,60 @@
+{
+  "Name": "KH-PigWarrior-1",
+  "Description": "Kaizoku: a Tower Shield on round 1; Minor Fire Bolt on every wizard every second round; more once his minions fall.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1621264842,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fire bolt",
+      "When": "RoundStart",
+      "Every": 2,
+      "Actions": [
+        {
+          "Spell": 1610941040,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "turn things up",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "WizardBossFights_00000147",
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "every round",
+      "When": "RoundStart",
+      "Flag": "alone",
+      "Actions": [
+        {
+          "Spell": 1610941040,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.303484Z",
+  "ModifiedAt": "2026-12-10T21:47:42.303484Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

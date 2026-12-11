@@ -1,0 +1,67 @@
+{
+  "Name": "HG_Gryphon_OwlNyxF_A_01",
+  "Description": "Nyx: Doom and Gloom; Acrimony (-50% accuracy) on every wizard at the end of round 1; Cleanse Ward for a Feint.",
+  "Cheats": [
+    {
+      "Name": "nightfall",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003106",
+      "Actions": [
+        {
+          "Spell": 1073823816,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cloak of night",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003108",
+      "Actions": [
+        {
+          "Spell": 1572884948,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00003108",
+      "Actions": [
+        {
+          "Spell": 1572884948,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "203556948"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00003116",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.291676Z",
+  "ModifiedAt": "2026-12-10T21:47:42.291676Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,153 @@
+{
+  "Name": "CC_Druid_Warrior_B_01",
+  "Description": "Renegade Druid: his three on round 1, intercepting from round 2; each acts at the end of round 4, 8 or 12.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001400",
+      "Actions": [
+        {
+          "Spell": 1906062967,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "feint",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint",
+        "453158534"
+      ],
+      "Line": "CombatMessages_00001401",
+      "Actions": [
+        {
+          "Spell": 1924801312,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "spite",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001402",
+      "Actions": [
+        {
+          "Spell": 295870445,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "envy",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00001403",
+      "Actions": [
+        {
+          "Spell": 751334567,
+          "Target": "EachAlly"
+        }
+      ]
+    },
+    {
+      "Name": "rage",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00001404",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1162096324,
+          "Target": "Self",
+          "Caster": 1489905
+        },
+        {
+          "Spell": 1776642642,
+          "Target": "Self",
+          "Caster": 1489905
+        },
+        {
+          "Spell": 1493197621,
+          "Target": "Self",
+          "Caster": 1489905
+        }
+      ]
+    },
+    {
+      "Name": "spite fuels",
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Line": "CombatMessages_00001405",
+      "Actions": [
+        {
+          "Spell": 1277029173,
+          "Target": "Self",
+          "Caster": 1489906
+        }
+      ]
+    },
+    {
+      "Name": "brace yourself",
+      "When": "RoundEnd",
+      "Rounds": [
+        12
+      ],
+      "Line": "CombatMessages_00001406",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1539509074,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 1248338602,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 1378865731,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 1795936072,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 310408071,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 1947739674,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        },
+        {
+          "Spell": 1662070539,
+          "Target": "EachEnemy",
+          "Caster": 1489907
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.283702Z",
+  "ModifiedAt": "2026-12-10T21:47:42.283702Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

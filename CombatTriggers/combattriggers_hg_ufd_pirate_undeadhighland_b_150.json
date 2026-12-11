@@ -1,0 +1,94 @@
+{
+  "Name": "HG_UFD_Pirate_UndeadHighland_B_150",
+  "Description": "Willie: a Banish! card for every wizard at the end of round 1; Orthrus when damaged; Guidance for a shield; Donate Shadow for a heal; Mana Burn every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002033",
+      "Actions": [
+        {
+          "Spell": 985874271,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "banished",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002034",
+      "Actions": [
+        {
+          "Spell": 88014113,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bitey",
+      "When": "Damaged",
+      "Line": "CombatMessages_00002039",
+      "Actions": [
+        {
+          "Spell": 1862621819,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shields",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00002038",
+      "Actions": [
+        {
+          "Spell": 31392436,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "blankie",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00002036",
+      "Actions": [
+        {
+          "Spell": 1960213880,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "mana burn",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002037",
+      "Actions": [
+        {
+          "Spell": 2070569989,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "try",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002035",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.298225Z",
+  "ModifiedAt": "2026-12-10T21:47:42.298225Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

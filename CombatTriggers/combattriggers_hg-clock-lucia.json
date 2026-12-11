@@ -1,0 +1,83 @@
+{
+  "Name": "HG-Clock-Lucia",
+  "Description": "Lucia: a Clockworker on round 1; Star Buff for a jinx on her; Cleanse Ward for a Feint; steals every charm and ward every fourth round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 309838857,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "supporting cast",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000878",
+      "Actions": [
+        {
+          "Spell": 1426379451,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "frivolity",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000874",
+      "Actions": [
+        {
+          "Spell": 1213761009,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "even the odds",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000875",
+      "Actions": [
+        {
+          "Spell": 1010953041,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "my show",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00000877",
+      "Actions": [
+        {
+          "Spell": 1406532128,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 531030646,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.288493Z",
+  "ModifiedAt": "2026-12-10T21:47:42.288493Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

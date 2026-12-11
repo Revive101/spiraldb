@@ -1,0 +1,24 @@
+{
+  "Name": "HG_TRAIN_Chicken_Pugilist_B_01",
+  "Description": "Kenny Rooster: his attack for a positive aura.",
+  "Cheats": [
+    {
+      "Name": "roast",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00001782",
+      "Actions": [
+        {
+          "Spell": 1188791231,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.296754Z",
+  "ModifiedAt": "2026-12-10T21:47:42.296754Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

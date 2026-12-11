@@ -1,0 +1,142 @@
+{
+  "Name": "HG-Explorer-Dewey",
+  "Description": "Dewey: Mass Triage for a damage over time; a shield on a hurt ally; a four-step answer to blades and damage globals.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001028",
+      "Actions": [
+        {
+          "Spell": 522593260,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dot",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00001034",
+      "Actions": [
+        {
+          "Spell": 382441647,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "ally hurt",
+      "When": "AllyDamaged",
+      "Line": "CombatMessages_00001029",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "blade 1",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "NotFlag": "b1",
+      "Line": "CombatMessages_00001030",
+      "Actions": [
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b1"
+        }
+      ]
+    },
+    {
+      "Name": "blade 2",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Flag": "b1",
+      "NotFlag": "b2",
+      "Line": "CombatMessages_00001031",
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "b2"
+        }
+      ]
+    },
+    {
+      "Name": "blade 3",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Flag": "b2",
+      "NotFlag": "b3",
+      "Line": "CombatMessages_00001032",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "b3"
+        }
+      ]
+    },
+    {
+      "Name": "blade 4",
+      "Group": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Flag": "b3",
+      "NotFlag": "b4",
+      "Line": "CombatMessages_00001033",
+      "Actions": [
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "b4"
+        },
+        {
+          "ClearFlag": "b1"
+        },
+        {
+          "ClearFlag": "b2"
+        },
+        {
+          "ClearFlag": "b3"
+        },
+        {
+          "ClearFlag": "b4"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.289319Z",
+  "ModifiedAt": "2026-12-10T21:47:42.289319Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

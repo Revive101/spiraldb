@@ -1,0 +1,61 @@
+{
+  "Name": "HG_NM_Gator_Scientist_C_01",
+  "Description": "Dr. Neaux: Doom and Gloom and Failed Formulation on round 1; Poison (5%) and Mass Infection every third round.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002654",
+      "Actions": [
+        {
+          "Spell": 1119467121,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 448970904,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002655",
+      "Actions": [
+        {
+          "Spell": 448970904,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2033606251,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "cycle",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00002656",
+      "Actions": [
+        {
+          "Spell": 1815497994,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2073045424,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.295184Z",
+  "ModifiedAt": "2026-12-10T21:47:42.295184Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,114 @@
+{
+  "Name": "KH-Gauntlet-Yoshinodu-40",
+  "Description": "Yoshinobu: Mass Infection on round 1, Hisamoto's Legion Shield every third round; a chain of spells for each 7-pip attack on him, by who still stands.",
+  "Cheats": [
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 133227446,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "legion shield",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self",
+          "Caster": 589300,
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "chain reaction",
+      "Group": "chain",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 7,
+      "OnSelf": true,
+      "WithAllies": [
+        589300
+      ],
+      "Line": "WizardBossFights_00000161",
+      "Actions": [
+        {
+          "Spell": 583267359,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1069520983,
+          "Target": "Self",
+          "Caster": 589300
+        },
+        {
+          "Spell": 1701583053,
+          "Target": "RandomEnemy",
+          "Caster": 589304
+        }
+      ]
+    },
+    {
+      "Name": "the chain continues",
+      "Group": "chain",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 7,
+      "OnSelf": true,
+      "WithAllies": [
+        589304
+      ],
+      "Line": "WizardBossFights_00000163",
+      "Actions": [
+        {
+          "Spell": 728971424,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 450335043,
+          "Target": "EachAlly",
+          "Caster": 589304
+        }
+      ]
+    },
+    {
+      "Name": "alone",
+      "Group": "chain",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "CastsPipsAtLeast": 7,
+      "OnSelf": true,
+      "Line": "WizardBossFights_00000163",
+      "Actions": [
+        {
+          "Spell": 728971424,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 56642497,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.300121Z",
+  "ModifiedAt": "2026-12-10T21:47:42.300121Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

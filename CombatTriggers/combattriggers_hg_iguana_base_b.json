@@ -1,0 +1,28 @@
+{
+  "Name": "HG_Iguana_Base_B",
+  "Description": "Orange Iguana Champion: a Balanceblade and a Tower Shield for each blade a wizard casts.",
+  "Cheats": [
+    {
+      "Name": "chameleons",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004304",
+      "Actions": [
+        {
+          "Spell": 403616231,
+          "Target": "Self"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.292102Z",
+  "ModifiedAt": "2026-12-10T21:47:42.292102Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,82 @@
+{
+  "Name": "CC_Human_DSCrusader_C_01",
+  "Description": "Sir Greggor: a Shadow Sentinel on round 1; his squire steals traps off him; at times cleanses and shields.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00001431",
+      "Actions": [
+        {
+          "Spell": 1201732666,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "weather",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00001427",
+      "Actions": [
+        {
+          "Spell": 1925656409,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "steal trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00001432",
+      "Actions": [
+        {
+          "Spell": 1758531707,
+          "Target": "Self",
+          "Caster": 1489266
+        }
+      ]
+    },
+    {
+      "Name": "defenses break",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001426",
+      "Actions": [
+        {
+          "Spell": 55434460,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1572748470,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "battlefield",
+      "When": "RoundStart",
+      "From": 2,
+      "Chance": 0.25,
+      "Line": "CombatMessages_00001429",
+      "Actions": [
+        {
+          "Spell": 698961015,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.285023Z",
+  "ModifiedAt": "2026-12-10T21:47:42.285023Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

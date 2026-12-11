@@ -1,0 +1,38 @@
+{
+  "Name": "KH-Kurokage-ShieldedAttack-60",
+  "Description": "Kurokage: every ward off the wizards every second round; Vampire on a wizard who attacks without a shield.",
+  "Cheats": [
+    {
+      "Name": "cleanse",
+      "When": "RoundStart",
+      "Every": 2,
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "no shields",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "TriggerLacksEffects": [
+        "Shield"
+      ],
+      "Line": "WizardBossFights_00000117",
+      "Actions": [
+        {
+          "Spell": 1791508106,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:47:42.302765Z",
+  "ModifiedAt": "2026-12-10T21:47:42.302765Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
