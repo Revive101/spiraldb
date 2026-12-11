@@ -1,0 +1,85 @@
+{
+  "Name": "AH_FishBot_B_01",
+  "Description": "Captain Nemo: Nautilus Unleashed on the first wizard; Steal Pips every second round's end; Meteor Strike every second round from 3; steals a second blade, pushes back a second trap.",
+  "Cheats": [
+    {
+      "Name": "death from below",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004644",
+      "Actions": [
+        {
+          "Spell": 2081500222,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "treasures",
+      "When": "RoundEnd",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00004646",
+      "Actions": [
+        {
+          "Spell": 2086659390,
+          "Target": "MostPips"
+        }
+      ]
+    },
+    {
+      "Name": "continue firing",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 3,
+      "Line": "CombatMessages_00004645",
+      "Actions": [
+        {
+          "Spell": 2109632895,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "weapons",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "EnemyHasAtLeast": {
+        "Blade": 2
+      },
+      "Line": "CombatMessages_00004648",
+      "Actions": [
+        {
+          "Spell": 706769311,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "won't fall for that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "HasAtLeast": {
+        "Trap": 2
+      },
+      "Line": "CombatMessages_00004647",
+      "Actions": [
+        {
+          "Spell": 1948755133,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.681034Z",
+  "ModifiedAt": "2026-12-10T21:45:23.681034Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

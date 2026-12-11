@@ -1,0 +1,69 @@
+{
+  "Name": "AH_Khrulhu_Monster_B_05",
+  "Description": "Gnorric Lurcher: Hex for a jinx or heal; Starfall for an aura; Mass Weakness for a charm after round 1; Old One's Endgame at a round's end while a wizard carries his Starfall.",
+  "Cheats": [
+    {
+      "Name": "jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Heal"
+      ],
+      "Line": "CombatMessages_00004545",
+      "Actions": [
+        {
+          "Spell": 271107804,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": false,
+      "Line": "CombatMessages_00004545",
+      "Actions": [
+        {
+          "Spell": 1804587840,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "From": 2,
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004545",
+      "Actions": [
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "endgame",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "1804587840"
+      ],
+      "Line": "CombatMessages_00004545",
+      "Actions": [
+        {
+          "Spell": 2021990119,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.686953Z",
+  "ModifiedAt": "2026-12-11T15:35:16.850507Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

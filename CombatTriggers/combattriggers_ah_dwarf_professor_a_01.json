@@ -1,0 +1,50 @@
+{
+  "Name": "AH_Dwarf_Professor_A_01",
+  "Description": "Ignus' Shame: Wyldfire on round 1; Scald on a wizard without a damage over time; a Fire Trap each round's end.",
+  "Cheats": [
+    {
+      "Name": "too hot",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004656",
+      "Actions": [
+        {
+          "Spell": 373504299,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "stop burning",
+      "When": "RoundStart",
+      "From": 2,
+      "Line": "CombatMessages_00004639",
+      "Actions": [
+        {
+          "Spell": 231032668,
+          "Target": "RandomEnemy",
+          "TargetLacks": [
+            "DoT"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "trapped",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00004637",
+      "Actions": [
+        {
+          "Spell": 2092929076,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.680120Z",
+  "ModifiedAt": "2026-12-11T15:43:30.132865Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

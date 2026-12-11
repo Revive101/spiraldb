@@ -1,0 +1,24 @@
+{
+  "Name": "AH_Kangaroo_Judge_B_03",
+  "Description": "Zander's Regret: Mass Tower Shield when a wizard carries three damage over time.",
+  "Cheats": [
+    {
+      "Name": "i was wrong",
+      "When": "RoundStart",
+      "EnemyHasAtLeast": {
+        "DoT": 3
+      },
+      "Line": "CombatMessages_00004714",
+      "Actions": [
+        {
+          "Spell": 1983058474,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.682168Z",
+  "ModifiedAt": "2026-12-10T21:45:23.682168Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

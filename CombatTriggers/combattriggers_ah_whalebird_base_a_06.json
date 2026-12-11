@@ -1,0 +1,22 @@
+{
+  "Name": "AH_WhaleBird_Base_A_06",
+  "Description": "Electric Whalebird: Starfall (-25%) on the wizards every fourth round.",
+  "Cheats": [
+    {
+      "Name": "zzzz",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00004550",
+      "Actions": [
+        {
+          "Spell": 1804587840,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.700452Z",
+  "ModifiedAt": "2026-12-11T15:35:16.870234Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

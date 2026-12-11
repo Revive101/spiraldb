@@ -1,0 +1,110 @@
+{
+  "Name": "AH_Khrulhu_Monster_A_01",
+  "Description": "Khrulhu: Deadzone, recast for a global; Mass Weakness on round 2; a Shambler at the end of round 1; Scarecrow for two blades on a wizard; Ravenous Swarm every third round.",
+  "Cheats": [
+    {
+      "Name": "darkness",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004530",
+      "Actions": [
+        {
+          "Spell": 1515496444,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "darkness again",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004530",
+      "Actions": [
+        {
+          "Spell": 1515496444,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mass weakness",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "copies",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004534",
+      "Actions": [
+        {
+          "Spell": 761630437,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "no escape",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004531",
+      "Actions": [
+        {
+          "Spell": 519034955,
+          "Target": "RandomEnemy",
+          "Caster": 1759205
+        },
+        {
+          "Spell": 2126975207,
+          "Target": "SameTarget"
+        }
+      ]
+    },
+    {
+      "Name": "wash away",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Blade": 2
+      },
+      "Line": "CombatMessages_00004532",
+      "Actions": [
+        {
+          "Spell": 1420660727,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the deep",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00004533",
+      "Actions": [
+        {
+          "Spell": 479313930,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.686054Z",
+  "ModifiedAt": "2026-12-10T21:45:23.686054Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,201 @@
+{
+  "Name": "AH_StormTitanAvatar_01",
+  "Description": "Dagan Gnorr: Storm Lord at every round's end, on himself too; one more storm buff each round for six rounds, then all of them and Supercharge each round.",
+  "Cheats": [
+    {
+      "Name": "gods cannot die",
+      "When": "RoundEnd",
+      "Line": "CombatMessages_00004655",
+      "Actions": [
+        {
+          "Spell": 1988635589,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004650",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004711",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 3",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004652",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00004653",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00004654",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 6",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00004651",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 560043093,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 7 on",
+      "When": "RoundStart",
+      "From": 7,
+      "Line": "CombatMessages_00004649",
+      "Actions": [
+        {
+          "Spell": 1561184881,
+          "Target": "Self"
+        },
+        {
+          "Spell": 56848756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 356572014,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        },
+        {
+          "Spell": 560043093,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1338514146,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.692978Z",
+  "ModifiedAt": "2026-12-11T15:35:16.859037Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

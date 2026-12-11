@@ -1,0 +1,24 @@
+{
+  "Name": "AH_Turtle_Actor_QuestionF_A_03",
+  "Description": "Mock Something: they all leave the Spiral.",
+  "Cheats": [
+    {
+      "Name": "leave the spiral",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004551",
+      "Actions": [
+        {
+          "Spell": 1175631144,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.696539Z",
+  "ModifiedAt": "2026-12-10T21:45:23.696539Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,58 @@
+{
+  "Name": "AH_Turtle_FanaticCaptainF_A_01",
+  "Description": "Soulik en Shellion Terra: Healing Current with a shadow pip; Dimension Shift for two blades on a wizard; Shellson's Shadow Sentinel at the end of round 1.",
+  "Cheats": [
+    {
+      "Name": "never dies",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 1,
+      "Line": "CombatMessages_00004580",
+      "Actions": [
+        {
+          "Spell": 1071183716,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "raven's magic",
+      "When": "EnemyCasts",
+      "EnemyHasAtLeast": {
+        "Blade": 2
+      },
+      "Line": "CombatMessages_00004581",
+      "Actions": [
+        {
+          "Spell": 1010923746,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "what are you waiting for",
+      "When": "Damaged",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00004583",
+      "Actions": []
+    },
+    {
+      "Name": "shellson",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004582",
+      "Actions": [
+        {
+          "Spell": 1784676940,
+          "Target": "Self",
+          "Caster": 1728324
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.697466Z",
+  "ModifiedAt": "2026-12-10T21:45:23.697466Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

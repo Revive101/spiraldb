@@ -1,0 +1,112 @@
+{
+  "Name": "AH_StormTitanAvatar_C_03",
+  "Description": "Kapden Squall: Darkwind (recast if replaced), then Wild Bolt, Galvanic Field, Triton on the wizards' side; Supercharge and a power pip from round 5; at times Storm Weakness on all of them.",
+  "Cheats": [
+    {
+      "Name": "gathering storm",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004535",
+      "Actions": [
+        {
+          "Spell": 679257703,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cannot be avoided",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Global"
+      ],
+      "Line": "CombatMessages_00004541",
+      "Actions": [
+        {
+          "Spell": 679257703,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "lightning",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004536",
+      "Actions": [
+        {
+          "Spell": 602079733,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "raging winds",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004537",
+      "Actions": [
+        {
+          "Spell": 493052073,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1291510188,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wrath",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00004539",
+      "Actions": [
+        {
+          "Spell": 1174036981,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "rain",
+      "When": "RoundEnd",
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004542",
+      "Actions": [
+        {
+          "Spell": 167340567,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "silence",
+      "When": "RoundStart",
+      "From": 5,
+      "Line": "CombatMessages_00004540",
+      "Actions": [
+        {
+          "Spell": 1810589044,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1291510188,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.694404Z",
+  "ModifiedAt": "2026-12-11T15:35:16.860663Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

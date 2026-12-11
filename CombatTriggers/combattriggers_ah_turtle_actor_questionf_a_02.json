@@ -1,0 +1,25 @@
+{
+  "Name": "AH_Turtle_Actor_QuestionF_A_02",
+  "Description": "Mock Something: Hatch on the first wizard.",
+  "Cheats": [
+    {
+      "Name": "evolve",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004547",
+      "Actions": [
+        {
+          "Spell": 775973598,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.696216Z",
+  "ModifiedAt": "2026-12-10T21:45:23.696216Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

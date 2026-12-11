@@ -1,0 +1,48 @@
+{
+  "Name": "AH_Khrulhu_Instructor_A_03",
+  "Description": "Hidden Preceptor (Ice): Mass Tower Shield for both at the end of round 1 and of every round she is damaged.",
+  "Cheats": [
+    {
+      "Name": "raise wards",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004733",
+      "Actions": [
+        {
+          "Spell": 354381464,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hurt",
+      "When": "Damaged",
+      "Actions": [
+        {
+          "SetFlag": "hurt"
+        }
+      ]
+    },
+    {
+      "Name": "raise wards again",
+      "When": "RoundEnd",
+      "Flag": "hurt",
+      "Line": "CombatMessages_00004733",
+      "Actions": [
+        {
+          "Spell": 354381464,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "hurt"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.684977Z",
+  "ModifiedAt": "2026-12-10T21:45:23.684977Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,54 @@
+{
+  "Name": "AH_Khrulhu_Bird_B_01",
+  "Description": "Grandfather Bird: Luphilim on round 1; Dragonblade for a charm; Balanceblade for Reshuffle.",
+  "Cheats": [
+    {
+      "Name": "dogilim",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004663",
+      "Actions": [
+        {
+          "Spell": 1837422418,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "versatile",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "ExceptCasts": [
+        "635344572"
+      ],
+      "Line": "CombatMessages_00004664",
+      "Actions": [
+        {
+          "Spell": 736547457,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "reshuffle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Reshuffle"
+      ],
+      "Actions": [
+        {
+          "Spell": 52978152,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.682890Z",
+  "ModifiedAt": "2026-12-10T21:45:23.682890Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

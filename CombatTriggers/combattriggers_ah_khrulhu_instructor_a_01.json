@@ -1,0 +1,181 @@
+{
+  "Name": "AH_Khrulhu_Instructor_A_01",
+  "Description": "Scholomance Registrar: a +200% Mass Myth Trap with each Orthrus; Weakness after a wizard's turn without an attack; Orthrus after every fourth attack; removes blades and shields.",
+  "Cheats": [
+    {
+      "Name": "late",
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00004672",
+      "Actions": [
+        {
+          "Spell": 1475630138,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1639507479,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cruelty",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004669",
+      "Actions": [
+        {
+          "Spell": 1639507479,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "relentless",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Damage",
+        "Steal"
+      ],
+      "Line": "CombatMessages_00004665",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 1195716122,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1153773082,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "attack 1",
+      "Group": "count",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "Steal"
+      ],
+      "Flag": "",
+      "NotFlag": "a1",
+      "Actions": [
+        {
+          "SetFlag": "a1"
+        }
+      ]
+    },
+    {
+      "Name": "attack 2",
+      "Group": "count",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "Steal"
+      ],
+      "Flag": "a1",
+      "NotFlag": "a2",
+      "Actions": [
+        {
+          "SetFlag": "a2"
+        }
+      ]
+    },
+    {
+      "Name": "attack 3",
+      "Group": "count",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "Steal"
+      ],
+      "Flag": "a2",
+      "NotFlag": "a3",
+      "Actions": [
+        {
+          "SetFlag": "a3"
+        }
+      ]
+    },
+    {
+      "Name": "merciless",
+      "Group": "count",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage",
+        "Steal"
+      ],
+      "Flag": "a3",
+      "Line": "CombatMessages_00004671",
+      "Actions": [
+        {
+          "Spell": 1475630138,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1639507479,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "a1"
+        },
+        {
+          "ClearFlag": "a2"
+        },
+        {
+          "ClearFlag": "a3"
+        }
+      ]
+    },
+    {
+      "Name": "blades shatter",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004667",
+      "Actions": [
+        {
+          "Spell": 584503694,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "shields crumble",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004668",
+      "Actions": [
+        {
+          "Spell": 258673959,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "strength falters",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004666",
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.684176Z",
+  "ModifiedAt": "2026-12-10T21:45:23.684176Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

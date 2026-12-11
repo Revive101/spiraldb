@@ -1,0 +1,145 @@
+{
+  "Name": "AH_Turtle_Fanatic_B_08",
+  "Description": "Ishmael: Guardian Spirit, and revives unless felled by a spell with a book; at each round's end answers the charms, globals, auras and jinxes cast in it.",
+  "Cheats": [
+    {
+      "Name": "the pen",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004710",
+      "Actions": [
+        {
+          "Spell": 605306895,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "not a book",
+      "When": "Defeated",
+      "ExceptCasts": [
+        "1856608177",
+        "1190774392",
+        "1018526370",
+        "389180964"
+      ],
+      "Line": "CombatMessages_00004710",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "charm",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00004555",
+      "Actions": [
+        {
+          "SetFlag": "charm"
+        }
+      ]
+    },
+    {
+      "Name": "aura",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00004555",
+      "Actions": [
+        {
+          "SetFlag": "aura"
+        }
+      ]
+    },
+    {
+      "Name": "jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00004555",
+      "Actions": [
+        {
+          "SetFlag": "jinx"
+        }
+      ]
+    },
+    {
+      "Name": "thanks: charm",
+      "When": "RoundEnd",
+      "Flag": "charm",
+      "Line": "CombatMessages_00004713",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 736547457,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1601563251,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "charm"
+        }
+      ]
+    },
+    {
+      "Name": "thanks: aura",
+      "When": "RoundEnd",
+      "Flag": "aura",
+      "Line": "CombatMessages_00004713",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2086167071,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 2042098496,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "aura"
+        }
+      ]
+    },
+    {
+      "Name": "thanks: jinx",
+      "When": "RoundEnd",
+      "Flag": "jinx",
+      "Line": "CombatMessages_00004713",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1808580584,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 788570766,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "jinx"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.699533Z",
+  "ModifiedAt": "2026-12-10T21:45:23.699533Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

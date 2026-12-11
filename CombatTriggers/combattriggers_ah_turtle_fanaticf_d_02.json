@@ -1,0 +1,26 @@
+{
+  "Name": "AH_Turtle_FanaticF_D_02",
+  "Description": "Orange Shellion: Tatzlewurm Terror for a Feint on him.",
+  "Cheats": [
+    {
+      "Name": "cowabunga",
+      "When": "EnemyCasts",
+      "Casts": [
+        "90582150",
+        "Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004613",
+      "Actions": [
+        {
+          "Spell": 1027520449,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.698155Z",
+  "ModifiedAt": "2026-12-10T21:45:23.698155Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

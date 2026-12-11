@@ -1,0 +1,24 @@
+{
+  "Name": "AH_Kangaroo_Judge_B_02",
+  "Description": "Zander's Anger: a Scald at a round's end he carries a heal over time.",
+  "Cheats": [
+    {
+      "Name": "attack",
+      "When": "RoundEnd",
+      "HasEffects": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00004715",
+      "Actions": [
+        {
+          "Spell": 397569556,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.681899Z",
+  "ModifiedAt": "2026-12-10T21:45:23.681899Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

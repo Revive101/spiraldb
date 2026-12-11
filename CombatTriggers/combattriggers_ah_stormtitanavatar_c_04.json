@@ -1,0 +1,424 @@
+{
+  "Name": "AH_StormTitanAvatar_C_04",
+  "Description": "Tri-Bunal Judge: a global for the scholar with the wizards on round 1; Objection! Relevance! (Brimstone Revenant for a spell not of the global's school) and Speculation! (Brimstone Revenant for a wizard's spell not of their own school), when sustained.",
+  "Cheats": [
+    {
+      "Name": "relevance: sustained",
+      "Group": "relevance",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "relevance sustained"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: overruled",
+      "Group": "relevance",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "relevance overruled"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Time of Legend",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749334
+      ],
+      "Actions": [
+        {
+          "Spell": 1148139729,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Myth",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Myth"
+      ],
+      "GlobalSpell": 1148139729,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Myth overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Myth"
+      ],
+      "GlobalSpell": 1148139729,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Circle of Thorns",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749335
+      ],
+      "Actions": [
+        {
+          "Spell": 1746585356,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Life",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Life"
+      ],
+      "GlobalSpell": 1746585356,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Life overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Life"
+      ],
+      "GlobalSpell": 1746585356,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Darkwind",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749404
+      ],
+      "Actions": [
+        {
+          "Spell": 391430711,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Storm",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Storm"
+      ],
+      "GlobalSpell": 391430711,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Storm overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Storm"
+      ],
+      "GlobalSpell": 391430711,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Power Play",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749338
+      ],
+      "Actions": [
+        {
+          "Spell": 84457148,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Balance",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "GlobalSpell": 84457148,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Balance overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Balance"
+      ],
+      "GlobalSpell": 84457148,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Balefrost",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749332
+      ],
+      "Actions": [
+        {
+          "Spell": 1615064713,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Ice",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Ice"
+      ],
+      "GlobalSpell": 1615064713,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Ice overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Ice"
+      ],
+      "GlobalSpell": 1615064713,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Deadzone",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749336
+      ],
+      "Actions": [
+        {
+          "Spell": 1515496444,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Death",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Death"
+      ],
+      "GlobalSpell": 1515496444,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Death overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Death"
+      ],
+      "GlobalSpell": 1515496444,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "bubble: Wyldfire",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "WithEnemies": [
+        1749337
+      ],
+      "Actions": [
+        {
+          "Spell": 373504299,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Fire",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Fire"
+      ],
+      "GlobalSpell": 373504299,
+      "Flag": "relevance sustained",
+      "Line": "CombatMessages_00004568",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "relevance: Fire overruled",
+      "When": "EnemyCasts",
+      "ExceptCasts": [
+        "Fire"
+      ],
+      "GlobalSpell": 373504299,
+      "Flag": "relevance overruled",
+      "NotFlag": "relevance said",
+      "Line": "CombatMessages_00004566",
+      "Actions": [
+        {
+          "SetFlag": "relevance said"
+        }
+      ]
+    },
+    {
+      "Name": "speculation: sustained",
+      "Group": "speculation",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "speculation sustained"
+        }
+      ]
+    },
+    {
+      "Name": "speculation: overruled",
+      "Group": "speculation",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "speculation overruled"
+        }
+      ]
+    },
+    {
+      "Name": "speculation",
+      "When": "EnemyCasts",
+      "CastsOwnSchool": false,
+      "TriggerWizard": true,
+      "Flag": "speculation sustained",
+      "Line": "CombatMessages_00004569",
+      "Actions": [
+        {
+          "Spell": 630452750,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "speculation: overruled line",
+      "When": "EnemyCasts",
+      "CastsOwnSchool": false,
+      "TriggerWizard": true,
+      "Flag": "speculation overruled",
+      "Times": 1,
+      "Line": "CombatMessages_00004566",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-11T06:19:39.539764Z",
+  "ModifiedAt": "2026-12-11T16:02:11.787144Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

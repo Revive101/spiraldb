@@ -1,0 +1,38 @@
+{
+  "Name": "AH_Moose_Professor_A_01",
+  "Description": "Tarrak Hadfield: Wall of Blades for a charm from the other side; Hex for a trap from his own.",
+  "Cheats": [
+    {
+      "Name": "bounces off",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004598",
+      "Actions": [
+        {
+          "Spell": 293311286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "colder",
+      "When": "AllyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "Line": "CombatMessages_00004599",
+      "Actions": [
+        {
+          "Spell": 1087469580,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.690738Z",
+  "ModifiedAt": "2026-12-10T21:45:23.690738Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

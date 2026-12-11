@@ -1,0 +1,34 @@
+{
+  "Name": "AH_Khrulhu_Scientist_B_01",
+  "Description": "Lapona Olosohpa: Donate Power above half health, Disjunction below, each round.",
+  "Cheats": [
+    {
+      "Name": "power",
+      "When": "RoundStart",
+      "HealthAbove": 0.5,
+      "Line": "CombatMessages_00004660",
+      "Actions": [
+        {
+          "Spell": 595404243,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "obvious",
+      "When": "RoundStart",
+      "HealthBelow": 0.5,
+      "Line": "CombatMessages_00004661",
+      "Actions": [
+        {
+          "Spell": 1246090764,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.688029Z",
+  "ModifiedAt": "2026-12-10T21:45:23.688029Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,44 @@
+{
+  "Name": "AH_Khrulhu_BugF_B_01",
+  "Description": "Grandmother Bug: a shadow form for every wizard and a Darkest Sentinel on round 1 and every third round.",
+  "Cheats": [
+    {
+      "Name": "darkness",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Line": "CombatMessages_00004675",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 339557111,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 734050659,
+          "Target": "EachEnemy"
+        },
+        {
+          "Spell": 1681884339,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sentinel",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1910226814,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.683279Z",
+  "ModifiedAt": "2026-12-10T21:45:23.683279Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

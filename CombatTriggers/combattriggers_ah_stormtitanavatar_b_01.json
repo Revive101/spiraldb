@@ -1,0 +1,67 @@
+{
+  "Name": "AH_StormTitanAvatar_B_01",
+  "Description": "Nahn Sapwe: Starfall (-100%) on the wizard with the most threat on round 1, back on a wizard who removes it, and moved to a wizard casting a blade or a pip spell.",
+  "Cheats": [
+    {
+      "Name": "cunning",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004584",
+      "Actions": [
+        {
+          "Spell": 1882484316,
+          "Target": "Threat"
+        }
+      ]
+    },
+    {
+      "Name": "very clever",
+      "When": "EnemyCasts",
+      "TriggerHadExactly": {
+        "1882484316": 1
+      },
+      "TriggerLacksEffects": [
+        "1882484316"
+      ],
+      "Line": "CombatMessages_00004591",
+      "Actions": [
+        {
+          "Spell": 1882484316,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "dare threaten",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "1484841148",
+        "Donate Power"
+      ],
+      "TriggerLacksEffects": [
+        "1882484316"
+      ],
+      "Line": "CombatMessages_00004592",
+      "Actions": [
+        {
+          "Spell": 1039118069,
+          "Target": "EachEnemy",
+          "TargetHas": [
+            "1882484316"
+          ]
+        },
+        {
+          "Spell": 1882484316,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.693433Z",
+  "ModifiedAt": "2026-12-11T15:35:16.859623Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

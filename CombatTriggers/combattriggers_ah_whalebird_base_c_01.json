@@ -1,0 +1,150 @@
+{
+  "Name": "AH_WhaleBird_Base_C_01",
+  "Description": "Monstro-Whalebird: Blessing, Tower Shield and Deathblade on round 1; untargetable behind three pods from the end of round 2; 10% to itself for each pod that falls; Hurricane and targetable once they are gone; the cycle again two and three rounds later.",
+  "Cheats": [
+    {
+      "Name": "cannot be defeated",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004629",
+      "Actions": [
+        {
+          "Spell": 1950385486,
+          "Target": "Self"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2136741217,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the pod",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004630",
+      "Actions": [
+        {
+          "Spell": 653814821,
+          "Target": "Self"
+        },
+        {
+          "Spell": 45332151,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "well played",
+      "When": "AllyDefeated",
+      "Line": "CombatMessages_00004634",
+      "Actions": [
+        {
+          "Spell": 1308788898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "healing balm",
+      "When": "AlliesDefeated",
+      "Line": "CombatMessages_00004632",
+      "Actions": [
+        {
+          "Spell": 109117579,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "alone"
+        },
+        {
+          "SetFlag": "cleared"
+        }
+      ]
+    },
+    {
+      "Name": "still my waters",
+      "When": "RoundEnd",
+      "Flag": "alone",
+      "Line": "CombatMessages_00004635",
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "alone"
+        }
+      ]
+    },
+    {
+      "Name": "cannot be defeated again",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "cleared",
+      "NotFlag": "recast",
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00004629",
+      "Actions": [
+        {
+          "Spell": 1950385486,
+          "Target": "Self"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2136741217,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mark recast",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "cleared",
+      "Actions": [
+        {
+          "SetFlag": "recast"
+        }
+      ]
+    },
+    {
+      "Name": "the pod again",
+      "When": "RoundEnd",
+      "From": 3,
+      "FromFlag": "cleared",
+      "Line": "CombatMessages_00004630",
+      "Actions": [
+        {
+          "Spell": 653814821,
+          "Target": "Self"
+        },
+        {
+          "Spell": 45332151,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "cleared"
+        },
+        {
+          "ClearFlag": "recast"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.701260Z",
+  "ModifiedAt": "2026-12-11T06:19:39.548290Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

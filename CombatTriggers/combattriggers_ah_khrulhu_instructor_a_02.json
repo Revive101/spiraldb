@@ -1,0 +1,54 @@
+{
+  "Name": "AH_Khrulhu_Instructor_A_02",
+  "Description": "Preceptor of Suffering: Winged Sorrow on a charm's receiver; Monster Mash for an aura; Poison for a harmful aura on him.",
+  "Cheats": [
+    {
+      "Name": "suffering",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004593",
+      "Actions": [
+        {
+          "Spell": 1802748902,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "no safety",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnCaster": true,
+      "Line": "CombatMessages_00004595",
+      "Actions": [
+        {
+          "Spell": 1831689583,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "agony",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004595",
+      "Actions": [
+        {
+          "Spell": 1860223582,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.684617Z",
+  "ModifiedAt": "2026-12-11T15:35:16.847613Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

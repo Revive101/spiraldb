@@ -1,0 +1,42 @@
+{
+  "Name": "AH_Khrulhu_Base_D_01",
+  "Description": "Hatecrafter: a stronger Fire Trap on the wizards each round, in turn; Flamelash Squid every third round.",
+  "Cheats": [
+    {
+      "Name": "agony",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00004720",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 905478955,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 602647547,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 587967483,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "nightmares",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00004721",
+      "Actions": [
+        {
+          "Spell": 1539582279,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.682500Z",
+  "ModifiedAt": "2026-12-10T21:45:23.682500Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

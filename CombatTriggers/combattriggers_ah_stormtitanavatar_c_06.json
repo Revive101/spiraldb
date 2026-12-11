@@ -1,0 +1,112 @@
+{
+  "Name": "AH_StormTitanAvatar_C_06",
+  "Description": "Tri-Bunal Judge: Objection! Vague! (Pigsie for an all-target spell) and Compound! (Taweret for a damage over time on a judge), when sustained.",
+  "Cheats": [
+    {
+      "Name": "vague: sustained",
+      "Group": "vague",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "vague sustained"
+        }
+      ]
+    },
+    {
+      "Name": "vague: overruled",
+      "Group": "vague",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "vague overruled"
+        }
+      ]
+    },
+    {
+      "Name": "vague",
+      "When": "EnemyCasts",
+      "MultiTarget": true,
+      "Flag": "vague sustained",
+      "Line": "CombatMessages_00004570",
+      "Actions": [
+        {
+          "Spell": 2072050334,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "vague: overruled line",
+      "When": "EnemyCasts",
+      "MultiTarget": true,
+      "Flag": "vague overruled",
+      "Times": 1,
+      "Line": "CombatMessages_00004566",
+      "Actions": []
+    },
+    {
+      "Name": "compound: sustained",
+      "Group": "compound",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "SetFlag": "compound sustained"
+        }
+      ]
+    },
+    {
+      "Name": "compound: overruled",
+      "Group": "compound",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "SetFlag": "compound overruled"
+        }
+      ]
+    },
+    {
+      "Name": "compound",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Flag": "compound sustained",
+      "Line": "CombatMessages_00004571",
+      "Actions": [
+        {
+          "Spell": 672015808,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "compound: overruled line",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Flag": "compound overruled",
+      "Times": 1,
+      "Line": "CombatMessages_00004566",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.695598Z",
+  "ModifiedAt": "2026-12-10T21:45:23.695598Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,39 @@
+{
+  "Name": "AH_Human_StormTrainerF_A_01",
+  "Description": "Ione Virga: Reap the Whirlwind when a damage over time lands on her side; at times a +45% blade of each one's school for her side after a charm on it.",
+  "Cheats": [
+    {
+      "Name": "conversion",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00004600",
+      "Actions": [
+        {
+          "Spell": 236653810,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "upgrade",
+      "When": "AllyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00004601",
+      "Actions": [
+        {
+          "Spell": 2104553588,
+          "Target": "ReachedAlly"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.681348Z",
+  "ModifiedAt": "2026-12-11T06:19:39.523110Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

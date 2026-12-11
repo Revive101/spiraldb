@@ -1,0 +1,40 @@
+{
+  "Name": "AH_Khrulhu_TreeF_B_01",
+  "Description": "Grandperson Tree: its Skion on round 1, which raises a Shadow Sentinel on round 2.",
+  "Cheats": [
+    {
+      "Name": "skion",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00004673",
+      "Actions": [
+        {
+          "Spell": 595919053,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "saved us",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00004674",
+      "Actions": [
+        {
+          "Spell": 751334567,
+          "Target": "Self",
+          "Caster": 1768348
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.689191Z",
+  "ModifiedAt": "2026-12-10T21:45:23.689191Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

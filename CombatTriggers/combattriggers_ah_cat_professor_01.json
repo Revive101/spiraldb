@@ -1,0 +1,38 @@
+{
+  "Name": "AH_Cat_Professor_01",
+  "Description": "Qismah: her own Attenuate after one; Contagion for a heal over time.",
+  "Cheats": [
+    {
+      "Name": "attenuate",
+      "When": "EnemyCasts",
+      "Casts": [
+        "289170159"
+      ],
+      "Line": "CombatMessages_00004607",
+      "Actions": [
+        {
+          "Spell": 139140800,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "medicine",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00004606",
+      "Actions": [
+        {
+          "Spell": 1765666044,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.678847Z",
+  "ModifiedAt": "2026-12-10T21:45:23.678847Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

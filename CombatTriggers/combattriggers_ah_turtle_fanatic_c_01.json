@@ -1,0 +1,78 @@
+{
+  "Name": "AH_Turtle_Fanatic_C_01",
+  "Description": "Phobus Anchorite: Guardian Spirit on his Rage Wraith, recast when spent; revives while it stands; its Scald after each wizard's turn; Lava Lord every third round.",
+  "Cheats": [
+    {
+      "Name": "kick the face",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004585",
+      "Actions": []
+    },
+    {
+      "Name": "survive",
+      "When": "RoundEnd",
+      "WithAllies": [
+        1759061
+      ],
+      "Line": "CombatMessages_00004589",
+      "Actions": [
+        {
+          "Spell": 1529598853,
+          "Target": "Ally",
+          "TargetLacks": [
+            "1529598853"
+          ],
+          "Ally": 1759061
+        }
+      ]
+    },
+    {
+      "Name": "never fade",
+      "When": "Defeated",
+      "WithAllies": [
+        1759061
+      ],
+      "Line": "CombatMessages_00004588",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rage burns",
+      "When": "EnemyCasts",
+      "WithAllies": [
+        1759061
+      ],
+      "Line": "CombatMessages_00004586",
+      "Actions": [
+        {
+          "Spell": 1495916578,
+          "Target": "Trigger",
+          "Caster": 1759061
+        }
+      ]
+    },
+    {
+      "Name": "heir of destruction",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00004587",
+      "Actions": [
+        {
+          "Spell": 104294027,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.700152Z",
+  "ModifiedAt": "2026-12-10T21:45:23.700152Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

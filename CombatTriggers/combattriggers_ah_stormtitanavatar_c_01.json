@@ -1,0 +1,67 @@
+{
+  "Name": "AH_StormTitanAvatar_C_01",
+  "Description": "Beastcrafter Bel: a Beastling on round 1, another the round after one falls; Purloin Power on it for two power pips.",
+  "Cheats": [
+    {
+      "Name": "to me",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004559",
+      "Actions": [
+        {
+          "Spell": 1371960331,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fallen",
+      "When": "AllyDefeated",
+      "Allies": [
+        1749353
+      ],
+      "Actions": [
+        {
+          "SetFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "again",
+      "When": "RoundStart",
+      "Every": 1,
+      "FromFlag": "fallen",
+      "Line": "CombatMessages_00004559",
+      "Actions": [
+        {
+          "Spell": 1371960331,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "fallen"
+        }
+      ]
+    },
+    {
+      "Name": "give your power",
+      "When": "RoundStart",
+      "Every": 3,
+      "WithAllies": [
+        1749353
+      ],
+      "Line": "CombatMessages_00004560",
+      "Actions": [
+        {
+          "Spell": 1081967449,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.693825Z",
+  "ModifiedAt": "2026-12-11T15:43:30.152404Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

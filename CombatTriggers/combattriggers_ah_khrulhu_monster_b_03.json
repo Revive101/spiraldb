@@ -1,0 +1,123 @@
+{
+  "Name": "AH_Khrulhu_Monster_B_03",
+  "Description": "Artificial Shambler: three balance cards to each wizard; revives until Life or Storm, Myth and Death damage have all hit it.",
+  "Cheats": [
+    {
+      "Name": "experimentation",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004643",
+      "Actions": [
+        {
+          "Spell": 480054591,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 708688798,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1582545724,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "life",
+      "When": "Damaged",
+      "HitSchools": [
+        "Life"
+      ],
+      "NotFlag": "life",
+      "Line": "CombatMessages_00004640",
+      "Actions": [
+        {
+          "SetFlag": "life"
+        }
+      ]
+    },
+    {
+      "Name": "storm",
+      "When": "Damaged",
+      "HitSchools": [
+        "Storm"
+      ],
+      "NotFlag": "life",
+      "Actions": [
+        {
+          "SetFlag": "life"
+        }
+      ]
+    },
+    {
+      "Name": "myth",
+      "When": "Damaged",
+      "HitSchools": [
+        "Myth"
+      ],
+      "NotFlag": "myth",
+      "Line": "CombatMessages_00004641",
+      "Actions": [
+        {
+          "SetFlag": "myth"
+        }
+      ]
+    },
+    {
+      "Name": "death",
+      "When": "Damaged",
+      "HitSchools": [
+        "Death"
+      ],
+      "NotFlag": "death",
+      "Line": "CombatMessages_00004642",
+      "Actions": [
+        {
+          "SetFlag": "death"
+        }
+      ]
+    },
+    {
+      "Name": "untried: life",
+      "Group": "untried",
+      "When": "Defeated",
+      "NotFlag": "life",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "untried: myth",
+      "Group": "untried",
+      "When": "Defeated",
+      "NotFlag": "myth",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "untried: death",
+      "Group": "untried",
+      "When": "Defeated",
+      "NotFlag": "death",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.686536Z",
+  "ModifiedAt": "2026-12-11T15:43:30.140659Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

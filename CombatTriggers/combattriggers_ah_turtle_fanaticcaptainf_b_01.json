@@ -1,0 +1,62 @@
+{
+  "Name": "AH_Turtle_FanaticCaptainF_B_01",
+  "Description": "Captain Ahab: the White Whalebird card for a wizard; Self Sacrifice on her side at every round's end from round 2; revives to full until a wizard summons the White Whalebird.",
+  "Cheats": [
+    {
+      "Name": "towards thee",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004749",
+      "Actions": [
+        {
+          "Spell": 174187619,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "what i've willed",
+      "When": "RoundEnd",
+      "From": 2,
+      "Line": "CombatMessages_00004750",
+      "Actions": [
+        {
+          "Spell": 1308788898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "you fool",
+      "When": "EnemyCasts",
+      "Casts": [
+        "515987070"
+      ],
+      "NotFlag": "whale",
+      "Line": "CombatMessages_00004751",
+      "Actions": [
+        {
+          "SetFlag": "whale"
+        }
+      ]
+    },
+    {
+      "Name": "last breath",
+      "When": "Defeated",
+      "NotFlag": "whale",
+      "Line": "CombatMessages_00004752",
+      "Actions": [
+        {
+          "Spell": 1641304242,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:45:23.697838Z",
+  "ModifiedAt": "2026-12-11T06:19:39.544535Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
