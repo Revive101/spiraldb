@@ -1,0 +1,136 @@
+{
+  "Name": "NV_Cat_Qhat_A_01",
+  "Description": "Copy Qhat: a copy summoned at the end of round 1 and every fourth round; each of her spells followed by another.",
+  "Cheats": [
+    {
+      "Name": "copies: first",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00002416",
+      "Actions": [
+        {
+          "Spell": 1079040980,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "copies",
+      "When": "RoundEnd",
+      "Every": 4,
+      "TeamFull": false,
+      "Line": "CombatMessages_00002416",
+      "Actions": [
+        {
+          "Spell": 1079040980,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1888771218",
+      "When": "SelfCasts",
+      "Casts": [
+        "1888771218"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 1800861129,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 126627734",
+      "When": "SelfCasts",
+      "Casts": [
+        "126627734"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 1272123051,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 44600471",
+      "When": "SelfCasts",
+      "Casts": [
+        "44600471"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 1811690256,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1003408089",
+      "When": "SelfCasts",
+      "Casts": [
+        "1003408089"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 1862621819,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 1037864232",
+      "When": "SelfCasts",
+      "Casts": [
+        "1037864232"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 2028234611,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 936713678",
+      "When": "SelfCasts",
+      "Casts": [
+        "936713678"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 1201165292,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "follow-up 10129912",
+      "When": "SelfCasts",
+      "Casts": [
+        "10129912"
+      ],
+      "Line": "CombatMessages_00002414",
+      "Actions": [
+        {
+          "Spell": 586403255,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.156095Z",
+  "ModifiedAt": "2026-12-11T01:22:20.503177Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

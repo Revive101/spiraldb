@@ -1,0 +1,145 @@
+{
+  "Name": "NV_Dog_DogofWar_B_01",
+  "Description": "Basil the Brigand: at times answers any blade, trap or global (prisms aside), from either side, with one of seven spells.",
+  "Cheats": [
+    {
+      "Name": "dance of battle: EnemyCasts",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Prism"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002424",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1690482774,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2134617217,
+          "Target": "Self"
+        },
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        },
+        {
+          "Spell": 692672375,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dance of battle: AllyCasts",
+      "When": "AllyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Prism"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002424",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1690482774,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2134617217,
+          "Target": "Self"
+        },
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        },
+        {
+          "Spell": 692672375,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "dance of battle: SelfCasts",
+      "When": "SelfCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "ExceptCasts": [
+        "Prism"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00002424",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1690482774,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1798627878,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 432324968,
+          "Target": "Self"
+        },
+        {
+          "Spell": 2134617217,
+          "Target": "Self"
+        },
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        },
+        {
+          "Spell": 692672375,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.158453Z",
+  "ModifiedAt": "2026-12-11T01:36:24.509360Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,63 @@
+{
+  "Name": "AR_Wolf_LowPoly_A_01",
+  "Description": "Unformed Beast: Arch Master on round 1; a blade or a shield at the end of round 1.",
+  "Cheats": [
+    {
+      "Name": "arch master",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002452",
+      "Actions": [
+        {
+          "Spell": 459665641,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "round 1",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002404",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 514206205,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731855964,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731424937,
+          "Target": "Self"
+        },
+        {
+          "Spell": 406790657,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1732025431,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1731876438,
+          "Target": "Self"
+        },
+        {
+          "Spell": 409737272,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.155325Z",
+  "ModifiedAt": "2026-12-10T21:36:14.155325Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

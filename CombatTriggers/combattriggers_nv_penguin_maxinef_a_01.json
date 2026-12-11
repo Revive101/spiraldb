@@ -1,0 +1,55 @@
+{
+  "Name": "NV_Penguin_MaxineF_A_01",
+  "Description": "Maxine: Brace on round 1; Aberrant Maxine and Frenzy once her pinguoins fall, Frenzy every fourth round after.",
+  "Cheats": [
+    {
+      "Name": "brace",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002462",
+      "Actions": [
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "aberration",
+      "When": "AlliesDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00002461",
+      "Actions": [
+        {
+          "Spell": 1574404756,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1287937268,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "aberrant"
+        }
+      ]
+    },
+    {
+      "Name": "frenzy",
+      "When": "RoundStart",
+      "Every": 4,
+      "FromFlag": "aberrant",
+      "Actions": [
+        {
+          "Spell": 1287937268,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.163009Z",
+  "ModifiedAt": "2026-12-10T21:36:14.163009Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,82 @@
+{
+  "Name": "NV_Monstrosity_Croneberg_A_01",
+  "Description": "Atavus Monquistan: the Aeon devours every wizard on round 1 and whenever a wizard joins, and spits them up the next round as Atavus forms for 20 rounds.",
+  "Cheats": [
+    {
+      "Name": "devour",
+      "ForMobs": [
+        1577609
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002468",
+      "Actions": [
+        {
+          "Spell": 1597654954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "devoured"
+        }
+      ]
+    },
+    {
+      "Name": "devour: late",
+      "ForMobs": [
+        1577609
+      ],
+      "When": "EnemyJoins",
+      "From": 2,
+      "Line": "CombatMessages_00002468",
+      "Actions": [
+        {
+          "Spell": 1597654954,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "devoured"
+        }
+      ]
+    },
+    {
+      "Name": "spit up",
+      "ForMobs": [
+        1577609
+      ],
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "devoured",
+      "Line": "CombatMessages_00002467",
+      "Actions": [
+        {
+          "Spell": 287948375,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "devoured"
+        }
+      ]
+    },
+    {
+      "Name": "a boss falls",
+      "ForMobs": [
+        1577609
+      ],
+      "When": "AllyDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00002469",
+      "Actions": [
+        {
+          "Spell": 1604032170,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.162143Z",
+  "ModifiedAt": "2026-12-11T01:36:24.513335Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

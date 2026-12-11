@@ -1,0 +1,26 @@
+{
+  "Name": "NV_Horse_TungAk_A_01",
+  "Description": "General Tung-Ak: his blade or his armor each round.",
+  "Cheats": [
+    {
+      "Name": "armory",
+      "When": "RoundStart",
+      "Line": "CombatMessages_00002428",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2124246599,
+          "Target": "Self"
+        },
+        {
+          "Spell": 187608392,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.160950Z",
+  "ModifiedAt": "2026-12-10T21:36:14.160950Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

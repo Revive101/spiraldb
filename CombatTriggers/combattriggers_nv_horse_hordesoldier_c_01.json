@@ -1,0 +1,73 @@
+{
+  "Name": "NV_Horse_HordeSoldier_C_01",
+  "Description": "Iron Face: Chi (-300% healing) on round 1; Minor Flash on himself above 60% health; a hero's spell every second round.",
+  "Cheats": [
+    {
+      "Name": "chi",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002434",
+      "Actions": [
+        {
+          "Spell": 1060059515,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "minor flash",
+      "When": "RoundStart",
+      "HealthAbove": 0.6,
+      "Line": "CombatMessages_00002437",
+      "Actions": [
+        {
+          "Spell": 1247297962,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "heroes",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00002436",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1120026730,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 38651116,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 353417905,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1266877931,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1012732538,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 830043635,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1581663620,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.160602Z",
+  "ModifiedAt": "2026-12-10T21:36:14.160602Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

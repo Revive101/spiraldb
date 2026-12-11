@@ -1,0 +1,27 @@
+{
+  "Name": "NV_Player_Cabal_B_01",
+  "Description": "Senior Cabal Soldier: Brace or Dragonlance at times.",
+  "Cheats": [
+    {
+      "Name": "mega-snacks",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00002446",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 2117240056,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1760812531,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.163326Z",
+  "ModifiedAt": "2026-12-10T21:36:14.163326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

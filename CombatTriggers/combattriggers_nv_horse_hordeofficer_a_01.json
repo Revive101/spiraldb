@@ -1,0 +1,51 @@
+{
+  "Name": "NV_Horse_HordeOfficer_A_01",
+  "Description": "Golden Horde Captain: one of eight spells every second round's end.",
+  "Cheats": [
+    {
+      "Name": "every two",
+      "When": "RoundEnd",
+      "Every": 2,
+      "Line": "CombatMessages_00002406",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 550546918,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 633826596,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 775630999,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1452676555,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 958137481,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1037864232,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 698345854,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1415221533,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.159863Z",
+  "ModifiedAt": "2026-12-10T21:36:14.159863Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

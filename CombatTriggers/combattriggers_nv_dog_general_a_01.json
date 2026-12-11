@@ -1,0 +1,59 @@
+{
+  "Name": "NV_Dog_General_A_01",
+  "Description": "Benedict: Brace (-200%) on round 1, Furnace at the end of round 3, Fire Dragon and Incindiate at the end of round 4; then again.",
+  "Cheats": [
+    {
+      "Name": "paws off",
+      "Period": 4,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002425",
+      "Actions": [
+        {
+          "Spell": 1391415840,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "uncivilized",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00002426",
+      "Actions": [
+        {
+          "Spell": 2129722954,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "burn curs",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "CombatMessages_00002427",
+      "Actions": [
+        {
+          "Spell": 921541606,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.158959Z",
+  "ModifiedAt": "2026-12-10T21:36:14.158959Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

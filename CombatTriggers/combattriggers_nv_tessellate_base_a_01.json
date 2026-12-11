@@ -1,0 +1,63 @@
+{
+  "Name": "NV_Tessellate_Base_A_01",
+  "Description": "Puzzle Piece Monster: a defuse at the end of round 1; Moon Blade and Moon Trap in turn.",
+  "Cheats": [
+    {
+      "Name": "defuse",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002421",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 630853674,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 731600361,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 115459838,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "moon blade",
+      "Period": 2,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002419",
+      "Actions": [
+        {
+          "Spell": 1143919574,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "moon trap",
+      "Period": 2,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002420",
+      "Actions": [
+        {
+          "Spell": 400136239,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.163758Z",
+  "ModifiedAt": "2026-12-10T21:36:14.163758Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

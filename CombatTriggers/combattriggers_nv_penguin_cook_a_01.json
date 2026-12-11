@@ -1,0 +1,67 @@
+{
+  "Name": "NV_Penguin_Cook_A_01",
+  "Description": "Gourmand Ramsey: every wizard passes in round 1; Apollo Bright One on round 2; Monster Mash for a single-target blade, trap or damage global.",
+  "Cheats": [
+    {
+      "Name": "force pass",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 423978274,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "force pass ends",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1376816564,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "apollo",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002430",
+      "Actions": [
+        {
+          "Spell": 1341001631,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "monster mash",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00002432",
+      "Actions": [
+        {
+          "Spell": 831628468,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:36:14.162595Z",
+  "ModifiedAt": "2026-12-10T21:36:14.162595Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
