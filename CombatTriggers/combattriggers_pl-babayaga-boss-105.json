@@ -1,0 +1,94 @@
+{
+  "Name": "PL-BabaYaga-Boss-105",
+  "Description": "Baba Yaga: Dark Fiend once she has two shadow pips; a late wizard turned into a Cracked Egg; Shatter for a wizard's shield, at times; Minotaur, Gorgon and Wyrm statues on rounds 3, 6 and 10.",
+  "Cheats": [
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "ShadowCreature": false,
+      "Actions": [
+        {
+          "Spell": 420967825,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    },
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 1254744584,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shatter",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000838",
+      "Actions": [
+        {
+          "Spell": 258673959,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "minotaur statue",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000835",
+      "Actions": [
+        {
+          "Spell": 1498365337,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "gorgon statue",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00000836",
+      "Actions": [
+        {
+          "Spell": 485837733,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "wyrm statue",
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00000837",
+      "Actions": [
+        {
+          "Spell": 1731802378,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.709391Z",
+  "ModifiedAt": "2026-12-10T06:54:08.709391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

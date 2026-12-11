@@ -1,0 +1,22 @@
+{
+  "Name": "PL-IceTricky-01",
+  "Description": "Iceblight Elf: steals a wizard's ward every second round.",
+  "Cheats": [
+    {
+      "Name": "steal ward",
+      "When": "RoundStart",
+      "Every": 2,
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-07T22:56:15.306008Z",
+  "ModifiedAt": "2026-12-07T22:56:15.306008Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

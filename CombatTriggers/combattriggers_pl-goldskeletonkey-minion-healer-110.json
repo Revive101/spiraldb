@@ -1,0 +1,23 @@
+{
+  "Name": "PL-GoldSkeletonKey-Minion-Healer-110",
+  "Description": "Dark Seraph: Spirit Armor on all its allies with each heal it casts.",
+  "Cheats": [
+    {
+      "Name": "aoe absorb",
+      "When": "SelfCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 742860516,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.713023Z",
+  "ModifiedAt": "2026-12-10T06:54:08.713023Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

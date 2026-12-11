@@ -1,0 +1,73 @@
+{
+  "Name": "PL-GoldSkeletonKey-Minion-Tank-110",
+  "Description": "Dark Sentinel: Shadow Sentinel on round 1; a wizard's charm stripped from its caster and recipient; at times, a ward stolen from its caster.",
+  "Cheats": [
+    {
+      "Name": "shadow sentinel",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 272842088,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "parlor tricks",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Weakness"
+      ],
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000867",
+      "Actions": [
+        {
+          "Spell": 476835093,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 476835093,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "parlor tricks (multi-target)",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm",
+        "Weakness"
+      ],
+      "MultiTarget": true,
+      "Line": "CombatMessages_00000867",
+      "Actions": [
+        {
+          "Spell": 476835093,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Chance": 0.5,
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.713485Z",
+  "ModifiedAt": "2026-12-10T06:54:08.713485Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

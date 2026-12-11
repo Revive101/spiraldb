@@ -1,0 +1,35 @@
+{
+  "Name": "PL-StormOff-02",
+  "Description": "Stormblades on itself every fifth round and the round after.",
+  "Cheats": [
+    {
+      "Name": "stormblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second stormblade",
+      "When": "RoundStart",
+      "Every": 5,
+      "From": 6,
+      "Actions": [
+        {
+          "Spell": 1427058518,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.723237Z",
+  "ModifiedAt": "2026-12-10T06:54:08.723237Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

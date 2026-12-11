@@ -1,0 +1,25 @@
+{
+  "Name": "PL-BabaYaga-Wyrm-105",
+  "Description": "Wyrm Statue: Ice Armor on itself (135 absorbed per pip) on its first round.",
+  "Cheats": [
+    {
+      "Name": "ice armor",
+      "When": "RoundStart",
+      "NotFlag": "armored",
+      "Actions": [
+        {
+          "Spell": 146715614,
+          "Target": "Self",
+          "Instead": true
+        },
+        {
+          "SetFlag": "armored"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.709991Z",
+  "ModifiedAt": "2026-12-10T06:54:08.709991Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

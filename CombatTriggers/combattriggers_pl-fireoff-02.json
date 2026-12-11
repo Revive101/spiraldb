@@ -1,0 +1,36 @@
+{
+  "Name": "PL-FireOff-02",
+  "Description": "Broken Land Guardian: a Fireblade on itself every fifth round, and another every sixth.",
+  "Cheats": [
+    {
+      "Name": "fireblade",
+      "Group": "turn",
+      "When": "RoundStart",
+      "Every": 5,
+      "Actions": [
+        {
+          "Spell": 603748810,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "second fireblade",
+      "Group": "turn",
+      "When": "RoundStart",
+      "Every": 6,
+      "Actions": [
+        {
+          "Spell": 850164170,
+          "Target": "Self",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.712753Z",
+  "ModifiedAt": "2026-12-10T06:54:08.712753Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

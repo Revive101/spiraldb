@@ -1,0 +1,92 @@
+{
+  "Name": "PL-Rasputin-Minion-Death-110",
+  "Description": "Titan Experiment 07 (The Rat's answer to a trap): Plague, then Mass Infection, then a -90% Bad Juju on every wizard as it sacrifices itself.",
+  "Cheats": [
+    {
+      "Name": "stage 1",
+      "When": "RoundStart",
+      "Forms": [
+        0
+      ],
+      "Actions": [
+        {
+          "Spell": 1690482774,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (medium)",
+      "When": "RoundEnd",
+      "Forms": [
+        0
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 328378073,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 2",
+      "When": "RoundStart",
+      "Forms": [
+        1369740
+      ],
+      "Actions": [
+        {
+          "Spell": 1211824803,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "SetFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "grow (large)",
+      "When": "RoundEnd",
+      "Forms": [
+        1369740
+      ],
+      "Flag": "acted",
+      "Actions": [
+        {
+          "Spell": 292516135,
+          "Target": "Self"
+        },
+        {
+          "ClearFlag": "acted"
+        }
+      ]
+    },
+    {
+      "Name": "stage 3",
+      "When": "RoundStart",
+      "Forms": [
+        1369739
+      ],
+      "Actions": [
+        {
+          "Spell": 2023812984,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.721100Z",
+  "ModifiedAt": "2026-12-10T06:54:08.721100Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,52 @@
+{
+  "Name": "PL-Pyromancer-Boss",
+  "Description": "Detolli the Destroyer: Fuel on a late wizard; a Firecharm on himself for each blade, global or aura a wizard casts; a Scorcher summoned at the end of round 1 if there is room.",
+  "Cheats": [
+    {
+      "Name": "tardiness",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00000676",
+      "Actions": [
+        {
+          "Spell": 2563718,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "burn it all down",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global",
+        "Aura"
+      ],
+      "Line": "CombatMessages_00000814",
+      "Actions": [
+        {
+          "Spell": 1682457287,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "reduce this tower to cinders",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "TeamFull": false,
+      "Line": "CombatMessages_00000815",
+      "Actions": [
+        {
+          "Spell": 151339012,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.719016Z",
+  "ModifiedAt": "2026-12-10T06:54:08.719016Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

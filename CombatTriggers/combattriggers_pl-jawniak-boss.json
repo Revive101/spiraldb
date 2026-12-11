@@ -1,0 +1,90 @@
+{
+  "Name": "PL-Jawniak-Boss",
+  "Description": "Jawniak: if Tajniak falls first, every round he poisons a wizard, in order of position from the first, and detonates it at once.",
+  "Cheats": [
+    {
+      "Name": "the wrong brother",
+      "When": "AllyDefeated",
+      "Allies": [
+        1340818
+      ],
+      "Actions": [
+        {
+          "Spell": 838322448,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "Spell": 988335127,
+          "Target": "EnemyAt",
+          "Position": 0
+        },
+        {
+          "SetFlag": "brother fell"
+        }
+      ]
+    },
+    {
+      "Name": "the next wizard",
+      "When": "RoundStart",
+      "Every": 1,
+      "FromFlag": "brother fell",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 838322448,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 838322448,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 838322448,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 838322448,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    },
+    {
+      "Name": "the next wizard (detonate)",
+      "When": "RoundStart",
+      "Every": 1,
+      "FromFlag": "brother fell",
+      "Cycle": true,
+      "Actions": [
+        {
+          "Spell": 988335127,
+          "Target": "EnemyAt",
+          "Position": 1
+        },
+        {
+          "Spell": 988335127,
+          "Target": "EnemyAt",
+          "Position": 2
+        },
+        {
+          "Spell": 988335127,
+          "Target": "EnemyAt",
+          "Position": 3
+        },
+        {
+          "Spell": 988335127,
+          "Target": "EnemyAt",
+          "Position": 0
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.716298Z",
+  "ModifiedAt": "2026-12-10T06:54:08.716298Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

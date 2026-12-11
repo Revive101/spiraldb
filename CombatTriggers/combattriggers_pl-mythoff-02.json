@@ -1,0 +1,26 @@
+{
+  "Name": "PL-MythOff-02",
+  "Description": "Imperial Justice Payne: with two shadow pips and no shadow creature out, casts Dark Fiend.",
+  "Cheats": [
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "ShadowCreature": false,
+      "Actions": [
+        {
+          "Spell": 1675274933,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T06:54:08.717774Z",
+  "ModifiedAt": "2026-12-10T06:54:08.717774Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
