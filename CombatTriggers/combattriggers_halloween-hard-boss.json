@@ -1,0 +1,24 @@
+{
+  "Name": "Halloween-Hard-Boss",
+  "Description": "Pumpkin Head: Hex on a healer.",
+  "Cheats": [
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "WizardBossFights_00000034",
+      "Actions": [
+        {
+          "Spell": 92296,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:51:33.485521Z",
+  "ModifiedAt": "2026-12-10T21:51:33.485521Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
