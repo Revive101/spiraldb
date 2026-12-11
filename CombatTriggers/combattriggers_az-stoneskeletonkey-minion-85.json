@@ -1,0 +1,39 @@
+{
+  "Name": "AZ-StoneSkeletonKey-Minion-85",
+  "Description": "Tzeltan Cohort: Fortify when one of them (tiers 2 and 4: anyone) falls.",
+  "Cheats": [
+    {
+      "Name": "fortify",
+      "ForMobs": [
+        1376348,
+        1549373,
+        1549374
+      ],
+      "When": "AllyDefeated",
+      "Actions": [
+        {
+          "Spell": 927252016,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "fortify (an enemy)",
+      "ForMobs": [
+        1549373,
+        1549374
+      ],
+      "When": "EnemyDefeated",
+      "Actions": [
+        {
+          "Spell": 927252016,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.160097Z",
+  "ModifiedAt": "2026-12-08T17:05:30.160097Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,150 @@
+{
+  "Name": "AZ-StoneSkeletonKey-IxcaxCursedwing-85",
+  "Description": "Ixcax Cursedwing: a Feint for a feint; Berserk when a cohort (tiers 2 and 4: anyone) falls; every fifth round a cleanse and a scrambling prism on the wizards.",
+  "Cheats": [
+    {
+      "Name": "two can play",
+      "ForMobs": [
+        1376347,
+        1549371
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint",
+        "Mass Feint"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000859",
+      "Actions": [
+        {
+          "Spell": 90582150,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "two can play (tier 4)",
+      "ForMobs": [
+        1549372
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Feint"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000859",
+      "Actions": [
+        {
+          "Spell": 90582150,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "vengeance",
+      "ForMobs": [
+        1376347,
+        1549371,
+        1549372
+      ],
+      "When": "AllyDefeated",
+      "Line": "CombatMessages_00000862",
+      "Actions": [
+        {
+          "Spell": 1618526352,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "vengeance (an enemy)",
+      "ForMobs": [
+        1549371,
+        1549372
+      ],
+      "When": "EnemyDefeated",
+      "Line": "CombatMessages_00000862",
+      "Actions": [
+        {
+          "Spell": 1618526352,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "mix things up",
+      "ForMobs": [
+        1376347,
+        1549371,
+        1549372
+      ],
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "CombatMessages_00000860",
+      "Actions": [
+        {
+          "Spell": 274322118,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1003194030,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death had no hold",
+      "ForMobs": [
+        1549371
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:Death"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "Line": "CombatMessages_00000858",
+      "Actions": [
+        {
+          "Spell": 747771835,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death had no hold (a cohort)",
+      "ForMobs": [
+        1549371
+      ],
+      "When": "AllyCasts",
+      "Casts": [
+        "Blade:Death"
+      ],
+      "CastsCount": {
+        "Blade": 1
+      },
+      "OnSelf": true,
+      "Line": "CombatMessages_00000858",
+      "Actions": [
+        {
+          "Spell": 747771835,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1599984203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.159596Z",
+  "ModifiedAt": "2026-12-08T17:05:30.159596Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

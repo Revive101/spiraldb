@@ -1,0 +1,40 @@
+{
+  "Name": "AZ-ConstantDamage",
+  "Description": "Belloq: Ra at the start of a round after one in which he took no damage; the Grim Calaca may Triage his DoTs.",
+  "Cheats": [
+    {
+      "Name": "came here to hurt me",
+      "When": "RoundStart",
+      "From": 2,
+      "UndamagedLastRound": true,
+      "Line": "WizardBossFights_00000113",
+      "Actions": [
+        {
+          "Spell": 389025122,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "taught my minions",
+      "When": "RoundStart",
+      "HasEffects": [
+        "DoT"
+      ],
+      "Chance": 0.5,
+      "Line": "WizardBossFights_00000171",
+      "Actions": [
+        {
+          "Spell": 1907249548,
+          "Target": "Ally",
+          "Ally": 684530,
+          "Caster": 684256
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T17:05:30.157859Z",
+  "ModifiedAt": "2026-12-08T17:05:30.157859Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
