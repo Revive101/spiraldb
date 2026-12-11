@@ -1,0 +1,249 @@
+{
+  "Name": "G14-DM-Ghoul_Boss",
+  "Description": "Yevgeny: Freeze for a blade, Pierce for a shield, Bad Juju for a curse; ice, myth and death cycles; Shift attacks at the ends of rounds 3, 6 and 9.",
+  "Cheats": [
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000551",
+      "Actions": [
+        {
+          "Spell": 1887199642,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000550",
+      "Actions": [
+        {
+          "Spell": 1911022320,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000552",
+      "Actions": [
+        {
+          "Spell": 1902313520,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "steal ward",
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Shield"
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000549",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "RandomEnemy",
+          "TargetHas": [
+            "Shield"
+          ],
+          "Caster": 1336032
+        }
+      ]
+    },
+    {
+      "Name": "each 0",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Line": "CombatMessages_00000555",
+      "Actions": [
+        {
+          "Spell": 178636823,
+          "Target": "RandomOfSide"
+        }
+      ]
+    },
+    {
+      "Name": "each 1",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "Line": "CombatMessages_00000553",
+      "Actions": [
+        {
+          "Spell": 691742325,
+          "Target": "RandomAlly"
+        }
+      ]
+    },
+    {
+      "Name": "each 2",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "Line": "CombatMessages_00000554",
+      "Actions": [
+        {
+          "Spell": 842771753,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "ice finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00000557",
+      "Actions": [
+        {
+          "Spell": 1113430490,
+          "Target": "Self"
+        },
+        {
+          "Spell": 295180025,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1178043870,
+          "Target": "Self"
+        },
+        {
+          "Spell": 936713678,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "myth finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00000556",
+      "Actions": [
+        {
+          "Spell": 1759583392,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1815254796,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 956929563,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1201165292,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "death finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        15
+      ],
+      "Line": "CombatMessages_00000558",
+      "Actions": [
+        {
+          "Spell": 1833900557,
+          "Target": "Self"
+        },
+        {
+          "Spell": 882727909,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 556969572,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1072685801,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shift 3",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00000559",
+      "Actions": [
+        {
+          "Spell": 1400165231,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shift 6",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "CombatMessages_00000560",
+      "Actions": [
+        {
+          "Spell": 524943665,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shift 9",
+      "When": "RoundEnd",
+      "Rounds": [
+        9
+      ],
+      "Line": "CombatMessages_00000561",
+      "Actions": [
+        {
+          "Spell": 336616421,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.274612Z",
+  "ModifiedAt": "2026-12-10T21:50:00.274612Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

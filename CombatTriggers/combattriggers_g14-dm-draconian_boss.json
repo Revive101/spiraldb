@@ -1,0 +1,25 @@
+{
+  "Name": "G14-DM-Draconian_Boss",
+  "Description": "Akhtang WormCrawl: steals a charm off its recipient, or the caster of a global.",
+  "Cheats": [
+    {
+      "Name": "rip it",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000527",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.273621Z",
+  "ModifiedAt": "2026-12-10T21:50:00.273621Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "G14-DM-Werewolf_Boss",
+  "Description": "Howling Chaney: Gnomes! for a heal; Lifespear every second round; Life Fuel every third.",
+  "Cheats": [
+    {
+      "Name": "heal",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000505",
+      "Actions": [
+        {
+          "Spell": 1237811201,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "lifespear",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00000506",
+      "Actions": [
+        {
+          "Spell": 2050867,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "life fuel",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00000512",
+      "Actions": [
+        {
+          "Spell": 602417171,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.277758Z",
+  "ModifiedAt": "2026-12-10T21:50:00.277758Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

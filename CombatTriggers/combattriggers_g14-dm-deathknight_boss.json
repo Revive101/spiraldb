@@ -1,0 +1,176 @@
+{
+  "Name": "G14-DM-DeathKnight_Boss",
+  "Description": "Sir Blackwater: Disarm for a blade or global; Dark Tribute for a curse on him; death, life and storm cycles of five rounds each.",
+  "Cheats": [
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Global"
+      ],
+      "Line": "CombatMessages_00000518",
+      "Actions": [
+        {
+          "Spell": 1627273980,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000520",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 1",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Line": "CombatMessages_00000521",
+      "Actions": [
+        {
+          "Spell": 761482201,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 1: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00000524",
+      "Actions": [
+        {
+          "Spell": 1314329415,
+          "Target": "Self"
+        },
+        {
+          "Spell": 250316317,
+          "Target": "Self"
+        },
+        {
+          "Spell": 556969572,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1072685801,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 2",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "Line": "CombatMessages_00000522",
+      "Actions": [
+        {
+          "Spell": 1046597698,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 2: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Line": "CombatMessages_00000525",
+      "Actions": [
+        {
+          "Spell": 278860909,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1235843804,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1613204900,
+          "Target": "Self"
+        },
+        {
+          "Spell": 620544931,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 3",
+      "Period": 15,
+      "When": "RoundEnd",
+      "Rounds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "Line": "CombatMessages_00000523",
+      "Actions": [
+        {
+          "Spell": 2033316751,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cycle 3: finale",
+      "Period": 15,
+      "When": "RoundStart",
+      "Rounds": [
+        15
+      ],
+      "Line": "CombatMessages_00000526",
+      "Actions": [
+        {
+          "Spell": 1523238357,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1000012417,
+          "Target": "Self"
+        },
+        {
+          "Spell": 560043093,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1461643487,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.273259Z",
+  "ModifiedAt": "2026-12-10T21:50:00.273259Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

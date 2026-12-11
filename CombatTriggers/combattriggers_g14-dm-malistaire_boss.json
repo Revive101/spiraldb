@@ -1,0 +1,255 @@
+{
+  "Name": "G14-DM-Malistaire_Boss",
+  "Description": "Malistaire the Undying: Mega Taunt on every wizard; an astral cycle; the dragon's roar every fifth round; Shadow Malistaire's form and cycle once he revives.",
+  "Cheats": [
+    {
+      "Name": "mega taunt",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00000589",
+      "Actions": [
+        {
+          "Spell": 191772514,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade:All"
+      ],
+      "Line": "CombatMessages_00000582",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "shield",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield:All"
+      ],
+      "Line": "CombatMessages_00000582",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "curse",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness:All",
+        "Dispel"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000583",
+      "Actions": [
+        {
+          "Spell": 1196233089,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "jinx",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap:All"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000583",
+      "Actions": [
+        {
+          "Spell": 1048474958,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "empower",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "ExceptCasts": [
+        "Weakness:All"
+      ],
+      "Line": "CombatMessages_00000586",
+      "Actions": [
+        {
+          "Spell": 2017377967,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "black mantle",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00000587",
+      "Actions": [
+        {
+          "Spell": 574206760,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "shift dragon",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "NotFlag": "shadow",
+      "Line": "CombatMessages_00000579",
+      "Actions": [
+        {
+          "Spell": 1397021093,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "deadly minotaur",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "NotFlag": "shadow",
+      "Line": "CombatMessages_00000580",
+      "Actions": [
+        {
+          "Spell": 1352488163,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "virulence",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "NotFlag": "shadow",
+      "Line": "CombatMessages_00000581",
+      "Actions": [
+        {
+          "Spell": 1343115928,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "roar",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00000594",
+      "Actions": [
+        {
+          "Spell": 372114382,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shadow malistaire",
+      "When": "Defeated",
+      "Times": 1,
+      "Line": "CombatMessages_00000588",
+      "Actions": [
+        {
+          "Spell": 1855567034,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "shadow"
+        }
+      ]
+    },
+    {
+      "Name": "shadow 1",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "FromFlag": "shadow",
+      "Flag": "shadow",
+      "Line": "CombatMessages_00000590",
+      "Actions": [
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow 2",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "FromFlag": "shadow",
+      "Flag": "shadow",
+      "Line": "CombatMessages_00000590",
+      "Actions": [
+        {
+          "Spell": 1752182602,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow 3",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "FromFlag": "shadow",
+      "Flag": "shadow",
+      "Line": "CombatMessages_00000590",
+      "Actions": [
+        {
+          "Spell": 662696688,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "shadow 4",
+      "Period": 4,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "FromFlag": "shadow",
+      "Flag": "shadow",
+      "Line": "CombatMessages_00000591",
+      "Actions": [
+        {
+          "Spell": 415598202,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T21:50:00.275838Z",
+  "ModifiedAt": "2026-12-10T21:50:00.275838Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
