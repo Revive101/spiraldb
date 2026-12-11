@@ -1,0 +1,46 @@
+{
+  "Name": "KT_SE_Llama_Drama_A_04",
+  "Description": "The Bard: at times Ship of Fools; Plague every third round; Virulence every sixth.",
+  "Cheats": [
+    {
+      "Name": "ship of fools",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00003451",
+      "Actions": [
+        {
+          "Spell": 1595959479,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "plague",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003449",
+      "Actions": [
+        {
+          "Spell": 1888318032,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "virulence",
+      "When": "RoundStart",
+      "Every": 6,
+      "Line": "CombatMessages_00003450",
+      "Actions": [
+        {
+          "Spell": 337178862,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.115582Z",
+  "ModifiedAt": "2026-12-10T20:41:50.115582Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

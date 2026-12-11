@@ -1,0 +1,32 @@
+{
+  "Name": "KT_SE_Minion_Snipe_Base_A_01",
+  "Description": "Furry Friend: Fur Baby, cast at it while it carries a charm, a ward, a heal over time and an aura, strikes every enemy for 7,410.",
+  "Cheats": [
+    {
+      "Name": "fur baby",
+      "When": "AllyCasts",
+      "Casts": [
+        "862289929"
+      ],
+      "OnSelf": true,
+      "HasEffects": [
+        "Aura"
+      ],
+      "HasAtLeast": {
+        "Blade": 1,
+        "Shield": 1,
+        "HoT": 1
+      },
+      "Actions": [
+        {
+          "Spell": 176764576,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.116618Z",
+  "ModifiedAt": "2026-12-10T20:41:50.116618Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

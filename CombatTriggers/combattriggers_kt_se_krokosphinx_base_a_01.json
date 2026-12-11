@@ -1,0 +1,139 @@
+{
+  "Name": "KT_SE_Krokosphinx_Base_A_01",
+  "Description": "Krokosphinx: three riddles at the ends of rounds 1-3, answered by the Student forms' cards; a right answer puts a +100% trap on him.",
+  "Cheats": [
+    {
+      "Name": "first riddle",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003417",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_001.ogg",
+      "Actions": [
+        {
+          "Spell": 1670701072,
+          "Target": "RandomEnemy"
+        },
+        {
+          "SetFlag": "riddle 1"
+        }
+      ]
+    },
+    {
+      "Name": "second riddle",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00003418",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_003.ogg",
+      "Actions": [
+        {
+          "Spell": 1670733840,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "riddle 1"
+        },
+        {
+          "SetFlag": "riddle 2"
+        }
+      ]
+    },
+    {
+      "Name": "third riddle",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003419",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_005.ogg",
+      "Actions": [
+        {
+          "Spell": 1670766608,
+          "Target": "RandomEnemy"
+        },
+        {
+          "ClearFlag": "riddle 2"
+        },
+        {
+          "SetFlag": "riddle 3"
+        }
+      ]
+    },
+    {
+      "Name": "time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1914550638"
+      ],
+      "Flag": "riddle 1",
+      "Line": "CombatMessages_00003420",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_002.ogg",
+      "Actions": [
+        {
+          "Spell": 1405212729,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "the sun",
+      "When": "EnemyCasts",
+      "Casts": [
+        "232939154"
+      ],
+      "Flag": "riddle 2",
+      "Line": "CombatMessages_00003421",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_004.ogg",
+      "Actions": [
+        {
+          "Spell": 1606539321,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "memory",
+      "When": "EnemyCasts",
+      "Casts": [
+        "232937105"
+      ],
+      "Flag": "riddle 3",
+      "Line": "CombatMessages_00003422",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_006.ogg",
+      "Actions": [
+        {
+          "Spell": 1539430457,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "wrong",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1914550637",
+        "232933009",
+        "232933011",
+        "232933010",
+        "232939155",
+        "232939153",
+        "1914544494",
+        "1914544493",
+        "1914546542",
+        "1914546541",
+        "232937107",
+        "232937106"
+      ],
+      "Line": "CombatMessages_00003439",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Krokosphinx_KT_010.ogg",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.113464Z",
+  "ModifiedAt": "2026-12-10T20:41:50.113464Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

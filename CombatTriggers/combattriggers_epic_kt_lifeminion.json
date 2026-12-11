@@ -1,0 +1,60 @@
+{
+  "Name": "Epic_KT_LifeMinion",
+  "Description": "Queen's Thrall (life): Mass Triage when a wizard casts a DoT; Unicorn when another Thrall falls (rank 8) or when Krokopatra or a Thrall is attacked (rank 14).",
+  "Cheats": [
+    {
+      "Name": "protect ourselves",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Line": "CombatMessages_00000716",
+      "Actions": [
+        {
+          "Spell": 382441647,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rank 8: our queen needs her army",
+      "ForMobs": [
+        1336748
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1336746,
+        1336750
+      ],
+      "Line": "CombatMessages_00000717",
+      "Actions": [
+        {
+          "Spell": 550546918,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: our queen needs her army",
+      "ForMobs": [
+        1336749
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000717",
+      "Actions": [
+        {
+          "Spell": 550546918,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:07:55.313305Z",
+  "ModifiedAt": "2026-12-08T01:13:10.792873Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

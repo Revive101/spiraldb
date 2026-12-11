@@ -1,0 +1,59 @@
+{
+  "Name": "KT_SE_Krok_EmpressF_B_01",
+  "Description": "Moonbeam Bully: a blade, trap, tribute or pips of his for every spell a wizard casts.",
+  "Cheats": [
+    {
+      "Name": "vengeance",
+      "When": "EnemyCasts",
+      "Line": "CombatMessages_00003503",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Moonbeam_Bully_KT-GARD_005.ogg",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Self"
+        },
+        {
+          "Spell": 923862142,
+          "Target": "Self"
+        },
+        {
+          "Spell": 54012733,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1045295820,
+          "Target": "Self"
+        },
+        {
+          "Spell": 882727909,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 295180025,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1815254796,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1122154572,
+          "Target": "Self"
+        },
+        {
+          "Spell": 910652597,
+          "Target": "Self"
+        },
+        {
+          "Spell": 133011598,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.112618Z",
+  "ModifiedAt": "2026-12-10T20:41:50.112618Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

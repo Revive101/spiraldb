@@ -1,0 +1,34 @@
+{
+  "Name": "KT_SE_Mander_MummyF_A_02",
+  "Description": "Mother Sunn: Scald every second round, Power Nova every fifth.",
+  "Cheats": [
+    {
+      "Name": "scald",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00003436",
+      "Actions": [
+        {
+          "Spell": 11164145,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "power nova",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00003437",
+      "Actions": [
+        {
+          "Spell": 1384882735,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.116292Z",
+  "ModifiedAt": "2026-12-10T20:41:50.116292Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

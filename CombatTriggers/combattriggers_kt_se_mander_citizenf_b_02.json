@@ -1,0 +1,36 @@
+{
+  "Name": "KT_SE_Mander_CitizenF_B_02",
+  "Description": "Sister Dross: three Quasi-Bargain cards to every wizard on round 1, and one more every third round.",
+  "Cheats": [
+    {
+      "Name": "peace of the quasar",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003513",
+      "Actions": [
+        {
+          "Spell": 1800323756,
+          "Target": "EachEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the quasar calls",
+      "When": "RoundStart",
+      "Every": 3,
+      "Line": "CombatMessages_00003514",
+      "Actions": [
+        {
+          "Spell": 574141377,
+          "Target": "EachEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.115965Z",
+  "ModifiedAt": "2026-12-10T20:41:50.115965Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

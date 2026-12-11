@@ -1,0 +1,74 @@
+{
+  "Name": "KT_SE_Wolf_Gryphon_Warrior_C_01",
+  "Description": "Enki the Heretic: Scald after each of his attacks and on a late wizard; Lightkeeper's Beam every second round; a detonation every fifth; Sprite on the wizards for each charm.",
+  "Cheats": [
+    {
+      "Name": "bite of raven",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage",
+        "AOE"
+      ],
+      "Line": "CombatMessages_00003435",
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bite of raven (late)",
+      "When": "EnemyJoins",
+      "Line": "CombatMessages_00003435",
+      "Actions": [
+        {
+          "Spell": 73862227,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "bare the claws",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00003502",
+      "Actions": [
+        {
+          "Spell": 110181219,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the light burns",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "CombatMessages_00003434",
+      "Actions": [
+        {
+          "Spell": 1986646109,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the light blesses you",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "Line": "CombatMessages_00003433",
+      "Actions": [
+        {
+          "Spell": 1522776157,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.119683Z",
+  "ModifiedAt": "2026-12-10T20:41:50.119683Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

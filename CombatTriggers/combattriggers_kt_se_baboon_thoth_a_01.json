@@ -1,0 +1,376 @@
+{
+  "Name": "KT_SE_Baboon_Thoth_A_01",
+  "Description": "Thoth: a tale of four gods; the token of the god's school, cast on him, spares the wizards the god's spell and costs him a quarter of his health.",
+  "Cheats": [
+    {
+      "Name": "a tale",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003345",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_014.ogg",
+      "Actions": []
+    },
+    {
+      "Name": "story: ra",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003346",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_015.ogg",
+      "Actions": [
+        {
+          "Spell": 496514626,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "story ra"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "right: ra",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1580329812"
+      ],
+      "Flag": "story ra",
+      "Line": "CombatMessages_00003353",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_022.ogg",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: ra",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1499268889"
+      ],
+      "Flag": "story ra",
+      "Line": "CombatMessages_00003349",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1210992333,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "god: ra",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Flag": "story ra",
+      "NotFlag": "spared",
+      "Actions": [
+        {
+          "Spell": 1745870456,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "story ends: ra",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "ClearFlag": "story ra"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "story: shu",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00003348",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_017.ogg",
+      "Actions": [
+        {
+          "Spell": 496711234,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "story shu"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "right: shu",
+      "When": "EnemyCasts",
+      "Casts": [
+        "87364999"
+      ],
+      "Flag": "story shu",
+      "Line": "CombatMessages_00003353",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_022.ogg",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: shu",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1499176210"
+      ],
+      "Flag": "story shu",
+      "Line": "CombatMessages_00003349",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1210992333,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "god: shu",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Flag": "story shu",
+      "NotFlag": "spared",
+      "Actions": [
+        {
+          "Spell": 378158224,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "story ends: shu",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "ClearFlag": "story shu"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "story: rebirth",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Line": "CombatMessages_00003351",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_020.ogg",
+      "Actions": [
+        {
+          "Spell": 496645698,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "story rebirth"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "right: rebirth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1499176210"
+      ],
+      "Flag": "story rebirth",
+      "Line": "CombatMessages_00003353",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_022.ogg",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: rebirth",
+      "When": "EnemyCasts",
+      "Casts": [
+        "1499289363"
+      ],
+      "Flag": "story rebirth",
+      "Line": "CombatMessages_00003349",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1210992333,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "god: rebirth",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Flag": "story rebirth",
+      "NotFlag": "spared",
+      "Actions": [
+        {
+          "Spell": 2044043052,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "story ends: rebirth",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Actions": [
+        {
+          "ClearFlag": "story rebirth"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "story: heqet",
+      "Period": 8,
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Line": "CombatMessages_00003347",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_016.ogg",
+      "Actions": [
+        {
+          "Spell": 496842306,
+          "Target": "EachEnemy"
+        },
+        {
+          "SetFlag": "story heqet"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "right: heqet",
+      "When": "EnemyCasts",
+      "Casts": [
+        "723580248"
+      ],
+      "Flag": "story heqet",
+      "Line": "CombatMessages_00003353",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_022.ogg",
+      "Actions": [
+        {
+          "Spell": 1308788739,
+          "Target": "Self"
+        },
+        {
+          "SetFlag": "spared"
+        }
+      ]
+    },
+    {
+      "Name": "wrong: heqet",
+      "When": "EnemyCasts",
+      "Casts": [
+        "87364999"
+      ],
+      "Flag": "story heqet",
+      "Line": "CombatMessages_00003349",
+      "Sound": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Thoth_KT-MARK_018.ogg",
+      "Actions": [
+        {
+          "Spell": 1210992333,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "god: heqet",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Flag": "story heqet",
+      "NotFlag": "spared",
+      "Actions": [
+        {
+          "Spell": 999996946,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "story ends: heqet",
+      "Period": 8,
+      "When": "RoundEnd",
+      "Rounds": [
+        8
+      ],
+      "Actions": [
+        {
+          "ClearFlag": "story heqet"
+        },
+        {
+          "ClearFlag": "spared"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.102225Z",
+  "ModifiedAt": "2026-12-10T20:41:50.102225Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

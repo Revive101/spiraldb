@@ -1,0 +1,173 @@
+{
+  "Name": "KT_SE_Tritops_Warrior_I_01",
+  "Description": "Gorn Hits-With-Sticks: Brace (-300% damage taken) on round 1; a set attack each of the first ten rounds, without pips.",
+  "Cheats": [
+    {
+      "Name": "brace",
+      "When": "RoundStart",
+      "LacksEffects": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00003487",
+      "Actions": [
+        {
+          "Spell": 1345113406,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "round 1",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 784677378,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 2",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 380811256,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 3",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 1236866240,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 4",
+      "When": "RoundStart",
+      "Rounds": [
+        4
+      ],
+      "Actions": [
+        {
+          "Spell": 1236866240,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 5",
+      "When": "RoundStart",
+      "Rounds": [
+        5
+      ],
+      "Actions": [
+        {
+          "Spell": 1992965846,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 6",
+      "When": "RoundStart",
+      "Rounds": [
+        6
+      ],
+      "Actions": [
+        {
+          "Spell": 1992965846,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 7",
+      "When": "RoundStart",
+      "Rounds": [
+        7
+      ],
+      "Actions": [
+        {
+          "Spell": 1209811126,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 8",
+      "When": "RoundStart",
+      "Rounds": [
+        8
+      ],
+      "Actions": [
+        {
+          "Spell": 391806089,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 9",
+      "When": "RoundStart",
+      "Rounds": [
+        9
+      ],
+      "Actions": [
+        {
+          "Spell": 331120786,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "round 10",
+      "When": "RoundStart",
+      "Rounds": [
+        10
+      ],
+      "Actions": [
+        {
+          "Spell": 331120786,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "natural attack",
+      "When": "SelfCasts",
+      "Casts": [
+        "391806089"
+      ],
+      "Line": "CombatMessages_00003496",
+      "Actions": []
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.118326Z",
+  "ModifiedAt": "2026-12-10T20:41:50.118326Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,65 @@
+{
+  "Name": "Epic_KT_DeathMinion",
+  "Description": "Queen's Thrall (death): at rank 8, Dark Tribute on Krokopatra every other round; at rank 14, Dark Tribute on her when she receives a charm and now and then Bad Juju on the most-bladed wizard.",
+  "Cheats": [
+    {
+      "Name": "rank 8: anything for my queen",
+      "ForMobs": [
+        1336746
+      ],
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "CombatMessages_00000718",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Ally",
+          "Ally": 1340295
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: anything for my queen",
+      "ForMobs": [
+        1336747
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Charm"
+      ],
+      "OnMobs": [
+        1340317
+      ],
+      "Line": "CombatMessages_00000718",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Ally",
+          "Ally": 1340317
+        }
+      ]
+    },
+    {
+      "Name": "rank 14: no one threatens my queen",
+      "ForMobs": [
+        1336747
+      ],
+      "When": "RoundStart",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000719",
+      "Actions": [
+        {
+          "Spell": 1697434154,
+          "Target": "MostBlades"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:07:55.311535Z",
+  "ModifiedAt": "2026-12-08T01:13:10.791087Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

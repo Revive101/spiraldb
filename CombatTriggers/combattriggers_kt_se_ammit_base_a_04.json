@@ -1,0 +1,72 @@
+{
+  "Name": "KT_SE_Ammit_Base_A_04",
+  "Description": "Zephon: a Stormblade on himself for each blade, trap or global a wizard casts; Insane Bolt once he carries three Stormblades.",
+  "Cheats": [
+    {
+      "Name": "the duel begins",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00003358",
+      "Actions": []
+    },
+    {
+      "Name": "stormblade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade",
+        "Trap",
+        "Global"
+      ],
+      "Line": "CombatMessages_00003364",
+      "Actions": [
+        {
+          "Spell": 2131701592,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "insane bolt",
+      "When": "EnemyCasts",
+      "HasAtLeast": {
+        "Blade:Storm": 3
+      },
+      "Line": "CombatMessages_00003363",
+      "Actions": [
+        {
+          "Spell": 547717988,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "squirrel",
+      "When": "Damaged",
+      "Casts": [
+        "Ratatoskr's Spin",
+        "1781467837",
+        "1273438627",
+        "1273439139",
+        "1273441699",
+        "1273442211",
+        "1804576501",
+        "525399363",
+        "651502790",
+        "83957228"
+      ],
+      "Line": "CombatMessages_00003528",
+      "Actions": [
+        {
+          "Spell": 1903011074,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-10T20:41:50.100671Z",
+  "ModifiedAt": "2026-12-10T20:41:50.100671Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
