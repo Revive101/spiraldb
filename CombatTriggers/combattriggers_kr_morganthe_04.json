@@ -1,0 +1,26 @@
+{
+  "Name": "KR_Morganthe_04",
+  "Description": "Balance Morganthe: the Shadow Morganthe strike every fourth round (when the forms before her have fallen).",
+  "Cheats": [
+    {
+      "Name": "shadow morganthe",
+      "When": "RoundStart",
+      "Every": 4,
+      "WithoutAllies": [
+        1283364,
+        1283366,
+        1283367
+      ],
+      "Actions": [
+        {
+          "Spell": 802243006,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.966391Z",
+  "ModifiedAt": "2026-12-08T18:07:39.966391Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

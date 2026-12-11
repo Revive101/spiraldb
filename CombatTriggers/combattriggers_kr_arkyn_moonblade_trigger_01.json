@@ -1,0 +1,21 @@
+{
+  "Name": "KR_Arkyn_Moonblade_Trigger_01",
+  "Description": "Arkyn MoonBlade: a Dread Paladin at the end of each round while a circle is open.",
+  "Cheats": [
+    {
+      "Name": "bring your sword",
+      "When": "RoundEnd",
+      "TeamFull": false,
+      "Line": "WizardBossFights_00000202",
+      "Actions": [
+        {
+          "Spawn": 1223252
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.957911Z",
+  "ModifiedAt": "2026-12-08T18:07:39.957911Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

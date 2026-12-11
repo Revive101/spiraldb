@@ -1,0 +1,25 @@
+{
+  "Name": "KR_Santa_Muerte_Trigger_01",
+  "Description": "Santa Muerte: Dark Fiend at 2 shadow pips.",
+  "Cheats": [
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "Actions": [
+        {
+          "Spell": 773384632,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.331940Z",
+  "ModifiedAt": "2026-12-08T18:34:58.331940Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

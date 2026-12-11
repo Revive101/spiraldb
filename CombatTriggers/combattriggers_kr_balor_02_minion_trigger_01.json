@@ -1,0 +1,22 @@
+{
+  "Name": "KR_Balor_02_Minion_Trigger_01",
+  "Description": "Blackback Thrall: a Dragonblade on Balor at the end of every third round.",
+  "Cheats": [
+    {
+      "Name": "dragonblade",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 1507757585,
+          "Target": "Ally",
+          "Ally": 1283325
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.958783Z",
+  "ModifiedAt": "2026-12-08T18:07:39.958783Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,99 @@
+{
+  "Name": "KR_Ravik_Dreamscape_Trigger_01",
+  "Description": "Ravik Dreamscape: a -5% Doom and Gloom on round 1 and every 5th; a Cursed Mouse Knight every other round from 3, every round after his first falls or from round 10, and at traps.",
+  "Cheats": [
+    {
+      "Name": "behold the horrors",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000195",
+      "Actions": [
+        {
+          "Spell": 314648545,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "behold the horrors again",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "WizardBossFights_00000195",
+      "Actions": [
+        {
+          "Spell": 314648545,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "curse not complete",
+      "Group": "knight",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 3,
+      "Line": "WizardBossFights_00000208",
+      "Actions": [
+        {
+          "Spawn": 1223073
+        }
+      ]
+    },
+    {
+      "Name": "first knight down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1223073
+      ],
+      "Actions": [
+        {
+          "SetFlag": "every round"
+        }
+      ]
+    },
+    {
+      "Name": "knight every round",
+      "Group": "knight",
+      "When": "RoundEnd",
+      "Flag": "every round",
+      "Line": "WizardBossFights_00000208",
+      "Actions": [
+        {
+          "Spawn": 1223073
+        }
+      ]
+    },
+    {
+      "Name": "knight every round (round 10)",
+      "Group": "knight",
+      "When": "RoundEnd",
+      "From": 10,
+      "Line": "WizardBossFights_00000208",
+      "Actions": [
+        {
+          "Spawn": 1223073
+        }
+      ]
+    },
+    {
+      "Name": "knight at a trap",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnSelf": true,
+      "Line": "WizardBossFights_00000208",
+      "Actions": [
+        {
+          "Spawn": 1223073
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.968943Z",
+  "ModifiedAt": "2026-12-08T18:07:39.968943Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

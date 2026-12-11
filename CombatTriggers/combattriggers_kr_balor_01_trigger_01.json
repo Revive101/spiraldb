@@ -1,0 +1,33 @@
+{
+  "Name": "KR_Balor_01_Trigger_01",
+  "Description": "Balor the Broken Fang: a Tower Shield on himself or a minion every second round; his DoT Natural Attack every third.",
+  "Cheats": [
+    {
+      "Name": "prepare for battle",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "WizardBossFights_00000214",
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "RandomOfSide"
+        }
+      ]
+    },
+    {
+      "Name": "natural attack",
+      "When": "RoundStart",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 1082340638,
+          "Target": "MostBlades"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.958499Z",
+  "ModifiedAt": "2026-12-08T18:07:39.958499Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

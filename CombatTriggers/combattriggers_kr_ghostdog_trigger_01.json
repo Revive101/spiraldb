@@ -1,0 +1,66 @@
+{
+  "Name": "KR_GhostDog_Trigger_01",
+  "Description": "Ghost Dog: his samoorai minions at the end of round 1; a ten-round Death DoT and a Death Detonate in turn every five rounds; Shatter at shields.",
+  "Cheats": [
+    {
+      "Name": "body and soul",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000206",
+      "Actions": [
+        {
+          "Spawn": 1206097,
+          "Count": 2
+        },
+        {
+          "Spawn": 1223265
+        }
+      ]
+    },
+    {
+      "Name": "poetry of war",
+      "When": "RoundEnd",
+      "Every": 5,
+      "From": 2,
+      "Line": "WizardBossFights_00000204",
+      "Actions": [
+        {
+          "Spell": 185419734,
+          "Target": "Threat"
+        }
+      ]
+    },
+    {
+      "Name": "way of the samoorai",
+      "When": "RoundEnd",
+      "Every": 5,
+      "Line": "WizardBossFights_00000205",
+      "Actions": [
+        {
+          "Spell": 1290342082,
+          "Target": "Threat"
+        }
+      ]
+    },
+    {
+      "Name": "resolved",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "WizardBossFights_00000203",
+      "Actions": [
+        {
+          "Spell": 258673959,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.962433Z",
+  "ModifiedAt": "2026-12-08T18:07:39.962433Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

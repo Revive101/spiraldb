@@ -1,0 +1,50 @@
+{
+  "Name": "KR_Sofia_Darkside_Trigger_01",
+  "Description": "Sofia DarkSide: summons Arkyn MoonBlade at the end of round 1, and again two rounds after he falls.",
+  "Cheats": [
+    {
+      "Name": "valiant servant",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000200",
+      "Actions": [
+        {
+          "Spawn": 1223251
+        }
+      ]
+    },
+    {
+      "Name": "arkyn down",
+      "When": "AllyDefeated",
+      "Allies": [
+        1223251
+      ],
+      "Actions": [
+        {
+          "SetFlag": "arkyn down"
+        }
+      ]
+    },
+    {
+      "Name": "rise, arkyn",
+      "When": "RoundEnd",
+      "From": 2,
+      "FromFlag": "arkyn down",
+      "Line": "WizardBossFights_00000201",
+      "Actions": [
+        {
+          "Spawn": 1223251
+        },
+        {
+          "ClearFlag": "arkyn down"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.969918Z",
+  "ModifiedAt": "2026-12-08T18:07:39.969918Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

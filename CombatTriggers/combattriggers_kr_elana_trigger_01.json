@@ -1,0 +1,23 @@
+{
+  "Name": "KR_Elana_Trigger_01",
+  "Description": "Elana Darksun: a Deer Mouse Revenant at the end of round 1.",
+  "Cheats": [
+    {
+      "Name": "come, join me",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000215",
+      "Actions": [
+        {
+          "Spawn": 1223074
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.960988Z",
+  "ModifiedAt": "2026-12-08T18:07:39.960988Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

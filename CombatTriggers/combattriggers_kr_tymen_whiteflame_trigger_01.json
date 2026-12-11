@@ -1,0 +1,34 @@
+{
+  "Name": "KR_Tymen_Whiteflame_Trigger_01",
+  "Description": "Tymen WhiteFlame: Mana Burn on a random wizard every third round; a two-round Stun at a wizard who heals.",
+  "Cheats": [
+    {
+      "Name": "mana burn",
+      "When": "RoundStart",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "stun the healer",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Actions": [
+        {
+          "Spell": 1022124305,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.970592Z",
+  "ModifiedAt": "2026-12-08T18:07:39.970592Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

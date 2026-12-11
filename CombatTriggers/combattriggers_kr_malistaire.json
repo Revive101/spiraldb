@@ -1,0 +1,35 @@
+{
+  "Name": "KR_Malistaire",
+  "Description": "Malistaire Drake: a Death Prism every fourth round; the duel ends after round 11.",
+  "Cheats": [
+    {
+      "Name": "a vulnerability",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "WizardBossFights_00000227",
+      "Actions": [
+        {
+          "Spell": 93660952,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "the end",
+      "When": "RoundEnd",
+      "Rounds": [
+        11
+      ],
+      "Actions": [
+        {
+          "Spell": 821478408,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.965233Z",
+  "ModifiedAt": "2026-12-08T18:07:39.965233Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,94 @@
+{
+  "Name": "KR_Kravenly_KR2_Trigger_01",
+  "Description": "Kravenly the Hunter (Gallery): removes curses put on him; his Natural Attack every other round; a Spirit Blast at 75%, 50% and 25% health; Dark Fiend at 2 shadow pips.",
+  "Cheats": [
+    {
+      "Name": "no curses",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Actions": [
+        {
+          "Spell": 449625782,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "natural attack",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1279310720,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "health at 75%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.75,
+      "Line": "Test_00000142",
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "health at 50%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "Line": "Test_00000143",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy",
+          "Weight": 1
+        },
+        {
+          "Spell": 1033950735,
+          "Target": "RandomEnemy",
+          "Weight": 1
+        }
+      ]
+    },
+    {
+      "Name": "health at 25%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.25,
+      "Line": "Test_00000144",
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "dark fiend",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "Actions": [
+        {
+          "Spell": 773384632,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.963276Z",
+  "ModifiedAt": "2026-12-08T18:34:58.324163Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

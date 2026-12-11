@@ -1,0 +1,165 @@
+{
+  "Name": "Dark Fiend_Lightbane - Hits",
+  "Description": "General Lightbane's Hits phase (Dark Fiend): Frenzied Shrike and his Shadowblade, then the shadow strike; his turns on the phase's spells; a response cast at Damage and the minion's sacrifice at Heal.",
+  "Cheats": [
+    {
+      "Name": "beware (tier 1)",
+      "ForMobs": [
+        1621267
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002900",
+      "Actions": [
+        {
+          "Spawn": 1621276
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002900",
+      "Actions": [
+        {
+          "Spawn": 1621277
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "beware (tier 3)",
+      "ForMobs": [
+        1621269
+      ],
+      "When": "RoundEnd",
+      "ListRounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002900",
+      "Actions": [
+        {
+          "Spawn": 1621278
+        },
+        {
+          "Spell": 577629674,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shadow strike",
+      "When": "RoundStart",
+      "ListRounds": [
+        2
+      ],
+      "Actions": [
+        {
+          "Spell": 1804823207,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1415872877,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 651693143,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "his turn",
+      "ForMobs": [
+        1621267,
+        1621269
+      ],
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1898353212,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 811153679,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "his turn (tier 2)",
+      "ForMobs": [
+        1621268
+      ],
+      "When": "RoundStart",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1898353186,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "Spell": 811153679,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "your magic feeds the shadow",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00002905",
+      "Actions": [
+        {
+          "Spell": 1898353212,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "gah",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00002904",
+      "Actions": [
+        {
+          "Spell": 162631586,
+          "Target": "RandomAlly"
+        },
+        {
+          "Spell": 524645757,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:34:58.336242Z",
+  "ModifiedAt": "2026-12-08T21:08:39.069327Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

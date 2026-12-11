@@ -1,0 +1,49 @@
+{
+  "Name": "KR_Lorcan_Drones_Trigger",
+  "Description": "Elder Magus: three rounds after it comes, or when his Shadow Sentinel expires, a 10,000 Fire Sacrifice of itself to heal Archmagus Lorcan for 1,500.",
+  "Cheats": [
+    {
+      "Name": "feeds the shadow web",
+      "ForMobs": [
+        1206502
+      ],
+      "When": "RoundEnd",
+      "WithAllies": [
+        1283377
+      ],
+      "ListRounds": [
+        3
+      ],
+      "Line": "WizardBossFights_00000230",
+      "Actions": [
+        {
+          "Spell": 1186804439,
+          "Target": "Ally",
+          "Ally": 1283377
+        }
+      ]
+    },
+    {
+      "Name": "feeds the shadow web (sentinel)",
+      "ForMobs": [
+        1206502
+      ],
+      "When": "AllyShadowEnds",
+      "Allies": [
+        1283377
+      ],
+      "Line": "WizardBossFights_00000230",
+      "Actions": [
+        {
+          "Spell": 1186804439,
+          "Target": "Ally",
+          "Ally": 1283377
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.964634Z",
+  "ModifiedAt": "2026-12-08T18:34:58.326241Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,38 @@
+{
+  "Name": "KR_Ombra_Trigger_01",
+  "Description": "Lord Ombra: Steal Pips at the wizard with the most pips every fourth round, when anyone holds more than 4; Dark Nova at 2 shadow pips.",
+  "Cheats": [
+    {
+      "Name": "your power",
+      "When": "RoundStart",
+      "Every": 4,
+      "EnemyPipsAtLeast": 5,
+      "Line": "WizardBossFights_00000217",
+      "Actions": [
+        {
+          "Spell": 1145417760,
+          "Target": "MostPips"
+        }
+      ]
+    },
+    {
+      "Name": "dark nova",
+      "When": "RoundStart",
+      "ShadowPipsAtLeast": 2,
+      "Actions": [
+        {
+          "Spell": 713874524,
+          "Target": "RandomEnemy",
+          "Instead": true
+        },
+        {
+          "ShadowPips": -2
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.967761Z",
+  "ModifiedAt": "2026-12-08T18:34:58.330195Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

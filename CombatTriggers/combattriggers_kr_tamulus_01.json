@@ -1,0 +1,35 @@
+{
+  "Name": "KR_Tamulus_01",
+  "Description": "Tamulus: Death Fuel with his turn every 4 rounds; his Natural Attack every 5.",
+  "Cheats": [
+    {
+      "Name": "greatest scorpion",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "WizardBossFights_00000231",
+      "Actions": [
+        {
+          "Spell": 1005791246,
+          "Target": "RandomEnemy",
+          "Instead": true
+        }
+      ]
+    },
+    {
+      "Name": "blistering sting",
+      "When": "RoundStart",
+      "Every": 5,
+      "Line": "WizardBossFights_00000232",
+      "Actions": [
+        {
+          "Spell": 298494137,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.970268Z",
+  "ModifiedAt": "2026-12-08T18:07:39.970268Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

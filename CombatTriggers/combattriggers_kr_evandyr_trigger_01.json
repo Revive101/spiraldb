@@ -1,0 +1,88 @@
+{
+  "Name": "KR_Evandyr_Trigger_01",
+  "Description": "Evandyr HalfEar: Ali LeftJab, Rocky RightHook and Tyson UpperCut at the ends of rounds 2, 4 and 6; each back when it falls.",
+  "Cheats": [
+    {
+      "Name": "left jab",
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "Line": "WizardBossFights_00000223",
+      "Actions": [
+        {
+          "Spawn": 1206393
+        }
+      ]
+    },
+    {
+      "Name": "left jab again",
+      "When": "AllyDefeated",
+      "Allies": [
+        1206393
+      ],
+      "Line": "WizardBossFights_00000223",
+      "Actions": [
+        {
+          "Spawn": 1206393
+        }
+      ]
+    },
+    {
+      "Name": "right hook",
+      "When": "RoundEnd",
+      "Rounds": [
+        4
+      ],
+      "Line": "WizardBossFights_00000224",
+      "Actions": [
+        {
+          "Spawn": 1206394
+        }
+      ]
+    },
+    {
+      "Name": "right hook again",
+      "When": "AllyDefeated",
+      "Allies": [
+        1206394
+      ],
+      "Line": "WizardBossFights_00000224",
+      "Actions": [
+        {
+          "Spawn": 1206394
+        }
+      ]
+    },
+    {
+      "Name": "upper cut",
+      "When": "RoundEnd",
+      "Rounds": [
+        6
+      ],
+      "Line": "WizardBossFights_00000225",
+      "Actions": [
+        {
+          "Spawn": 1206395
+        }
+      ]
+    },
+    {
+      "Name": "upper cut again",
+      "When": "AllyDefeated",
+      "Allies": [
+        1206395
+      ],
+      "Line": "WizardBossFights_00000225",
+      "Actions": [
+        {
+          "Spawn": 1206395
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.961469Z",
+  "ModifiedAt": "2026-12-08T18:07:39.961469Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

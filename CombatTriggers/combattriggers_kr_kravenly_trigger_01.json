@@ -1,0 +1,63 @@
+{
+  "Name": "KR_Kravenly_Trigger_01",
+  "Description": "Kravenly the Hunter: his Natural Attack each round; a Spirit Blast at 75%, 50% and 25% health.",
+  "Cheats": [
+    {
+      "Name": "natural attack",
+      "When": "RoundStart",
+      "Actions": [
+        {
+          "Spell": 1369939203,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "health at 75%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.75,
+      "Line": "Test_00000142",
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "health at 50%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.5,
+      "Line": "Test_00000143",
+      "Pick": 1,
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy",
+          "Weight": 1
+        },
+        {
+          "Spell": 1033950735,
+          "Target": "RandomEnemy",
+          "Weight": 1
+        }
+      ]
+    },
+    {
+      "Name": "health at 25%",
+      "When": "HealthBelow",
+      "HealthBelow": 0.25,
+      "Line": "Test_00000144",
+      "Actions": [
+        {
+          "Spell": 1964687106,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.963770Z",
+  "ModifiedAt": "2026-12-08T18:07:39.963770Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

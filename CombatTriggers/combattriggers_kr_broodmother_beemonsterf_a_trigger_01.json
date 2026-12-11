@@ -1,0 +1,40 @@
+{
+  "Name": "KR_BroodMother_BeeMonsterF_A_Trigger_01",
+  "Description": "Broodmother: a Royal Guard at the end of round 1; now and then a drone gives her its health.",
+  "Cheats": [
+    {
+      "Name": "guard me",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000192",
+      "Actions": [
+        {
+          "Spawn": 1223239
+        }
+      ]
+    },
+    {
+      "Name": "give me your health",
+      "When": "RoundEnd",
+      "WithAllies": [
+        1223240
+      ],
+      "Chance": 0.33,
+      "Line": "WizardBossFights_00000194",
+      "Actions": [
+        {
+          "Spell": 1925002239,
+          "Target": "Ally",
+          "Ally": 1223028,
+          "Caster": 1223240
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.960174Z",
+  "ModifiedAt": "2026-12-08T18:07:39.960174Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,49 @@
+{
+  "Name": "KR_Balor_02_Trigger_01",
+  "Description": "Balor the Broken Fang (Gallery): his two thralls at the end of round 1; a Tower Shield every second round; his DoT Natural Attack every third.",
+  "Cheats": [
+    {
+      "Name": "thralls of shadow",
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Line": "WizardBossFights_00000229",
+      "Actions": [
+        {
+          "Spawn": 1223090
+        },
+        {
+          "Spawn": 1283348
+        }
+      ]
+    },
+    {
+      "Name": "prepare for battle",
+      "When": "RoundStart",
+      "Every": 2,
+      "Line": "WizardBossFights_00000214",
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "RandomOfSide"
+        }
+      ]
+    },
+    {
+      "Name": "natural attack",
+      "When": "RoundStart",
+      "Every": 3,
+      "Actions": [
+        {
+          "Spell": 868010723,
+          "Target": "MostBlades"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T18:07:39.959452Z",
+  "ModifiedAt": "2026-12-08T18:07:39.959452Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
