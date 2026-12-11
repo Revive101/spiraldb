@@ -1,0 +1,49 @@
+{
+  "Name": "Epic_MB_DeathMinion",
+  "Description": "Midnighter: Empower when a wizard's attack lands; Black Cat on a fizzle; Dark Tribute on whoever gets a blade.",
+  "Cheats": [
+    {
+      "Name": "keep up the good work",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Line": "CombatMessages_00000742",
+      "Actions": [
+        {
+          "Spell": 1974005345,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "bad luck abounds",
+      "When": "EnemyFizzles",
+      "Line": "CombatMessages_00000741",
+      "Actions": [
+        {
+          "Spell": 995832277,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "sharp move",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000740",
+      "Actions": [
+        {
+          "Spell": 973103412,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.697826Z",
+  "ModifiedAt": "2026-12-08T01:44:00.697826Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,123 @@
+{
+  "Name": "MB_Gauntlet_MiniBoss_Cat-Thief",
+  "Description": "General Stormclaw: Tower Shield every third round; cleanses a trap; calls in three skeletons after round 1 and Frost Giant once they fall; his skeletons heal and strike when he or the Tired Fighter is attacked.",
+  "Cheats": [
+    {
+      "Name": "tower shield",
+      "ForMobs": [
+        184342
+      ],
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 1,
+      "Actions": [
+        {
+          "Spell": 1005934076,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "cleanse trap",
+      "ForMobs": [
+        184342
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnAllies": true,
+      "Actions": [
+        {
+          "Spell": 2007994870,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "skeletons",
+      "ForMobs": [
+        184342
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spawn": 184192
+        },
+        {
+          "Spawn": 184191
+        },
+        {
+          "Spawn": 184193
+        }
+      ]
+    },
+    {
+      "Name": "frost giant",
+      "ForMobs": [
+        184342
+      ],
+      "When": "AlliesDefeated",
+      "Actions": [
+        {
+          "Spell": 1216186440,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "help me",
+      "ForMobs": [
+        184342
+      ],
+      "When": "Damaged",
+      "Line": "WizardBossFights_00000020",
+      "Actions": [
+        {
+          "Spell": 1244672367,
+          "Target": "Self",
+          "Caster": 184192
+        },
+        {
+          "Spell": 82896576,
+          "Target": "RandomEnemy",
+          "Caster": 184193
+        }
+      ]
+    },
+    {
+      "Name": "i saw that",
+      "ForMobs": [
+        184342
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnMobs": [
+        184193
+      ],
+      "SingleTarget": true,
+      "Line": "WizardBossFights_00000021",
+      "Actions": [
+        {
+          "Spell": 1244672367,
+          "Target": "Self",
+          "Caster": 184192
+        },
+        {
+          "Spell": 72464277,
+          "Target": "Trigger",
+          "Caster": 184191
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:16:00.826960Z",
+  "ModifiedAt": "2026-12-08T01:16:00.826960Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

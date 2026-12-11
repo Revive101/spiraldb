@@ -1,0 +1,64 @@
+{
+  "Name": "Epic_MB_Katzenstein",
+  "Description": "Dr. Von Katzenstein: Dr. Von's Monster every third round's end, Monster Mash every fourth round's start; Enfeeble on whoever gets a blade; cleanses negative charms off his side.",
+  "Cheats": [
+    {
+      "Name": "monster comes out to play",
+      "When": "RoundEnd",
+      "Every": 3,
+      "Line": "CombatMessages_00000733",
+      "Actions": [
+        {
+          "Spell": 1500772105,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "time for everyone to play",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00000736",
+      "Actions": [
+        {
+          "Spell": 576458675,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "run with blades",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000731",
+      "Actions": [
+        {
+          "Spell": 584503694,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "sanitary work environment",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000732",
+      "Actions": [
+        {
+          "Spell": 211185565,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.699313Z",
+  "ModifiedAt": "2026-12-08T01:44:00.699313Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

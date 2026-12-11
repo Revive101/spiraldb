@@ -1,0 +1,36 @@
+{
+  "Name": "Epic_MB_BalanceMinion",
+  "Description": "O'Leary Thug: Supernova on whoever casts an aura; Mana Burn on a wizard left with five or more pips after a cast.",
+  "Cheats": [
+    {
+      "Name": "every star fears the supernova",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Aura"
+      ],
+      "Line": "CombatMessages_00000739",
+      "Actions": [
+        {
+          "Spell": 1493403952,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "balance the fight",
+      "When": "EnemyCasts",
+      "TriggerPipsAtLeast": 5,
+      "Line": "CombatMessages_00000738",
+      "Actions": [
+        {
+          "Spell": 69336200,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.697151Z",
+  "ModifiedAt": "2026-12-08T01:44:00.697151Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

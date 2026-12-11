@@ -1,0 +1,113 @@
+{
+  "Name": "Adv_G14-BP-Dog_Police_Boss",
+  "Description": "Chief Whip (challenge): heals himself over time on harmful wards and DoTs; once a round steals a blade and weakens its caster; Infection on healers; heals his side when the first ally falls.",
+  "Cheats": [
+    {
+      "Name": "life on harmful wards",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "Actions": [
+        {
+          "Spell": 2005928387,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "life on damage over time",
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "Actions": [
+        {
+          "Spell": 2005928387,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "civil forfeiture",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "TimesPerRound": 1,
+      "Line": "CombatMessages_00004501",
+      "Actions": [
+        {
+          "Spell": 1058847994,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "whip myself into shape",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004502",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "catch you up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000469",
+      "Actions": [
+        {
+          "Spell": 334242429,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hold the line",
+      "ForMobs": [
+        1735042
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1735041
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00000470",
+      "Actions": [
+        {
+          "Spell": 5199345,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hold the line (gas golem)",
+      "ForMobs": [
+        1751006
+      ],
+      "When": "AllyDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00000470",
+      "Actions": [
+        {
+          "Spell": 5199345,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.684448Z",
+  "ModifiedAt": "2026-12-08T21:08:39.112265Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

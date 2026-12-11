@@ -1,0 +1,649 @@
+{
+  "Name": "MB_G14-BP-DrVon_Monster",
+  "Description": "The Monster: untargetable until round 3; Memories of Katzenstein and their cheats by the notes chosen at his Journal (the Balance Memory with none); Heartbeat when he falls with a Memory standing; (challenge) answers helpful charms, HoTs and DoTs.",
+  "Cheats": [
+    {
+      "Name": "note 1 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_BalancePage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 2 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_DeathPage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 3 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_FirePage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 4 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_IcePage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 5 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_LifePage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 6 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_MythPage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "note 7 selected",
+      "Group": "any note",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_StormPage"
+      ],
+      "Actions": [
+        {
+          "SetFlag": "any note"
+        }
+      ]
+    },
+    {
+      "Name": "want my father back",
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00004470",
+      "Actions": [
+        {
+          "Spell": 1898986085,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "targetable again",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Actions": [
+        {
+          "Spell": 327537132,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "memory: no notes",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "NotFlag": "any note",
+      "Actions": [
+        {
+          "Spell": 801794221,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "memory: no notes (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "NotFlag": "any note",
+      "Actions": [
+        {
+          "Spell": 1445173703,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "i will not fall",
+      "When": "Defeated",
+      "AlliesAtLeast": 1,
+      "Line": "CombatMessages_00004466",
+      "Actions": [
+        {
+          "Spell": 1991156741,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "pitchforks",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004467",
+      "Actions": [
+        {
+          "Spell": 1772372398,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "no healing in this life",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00004469",
+      "Actions": [
+        {
+          "Spell": 1843610106,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "torches won't burn me",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "EnemyCasts",
+      "Casts": [
+        "DoT"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00004468",
+      "Actions": [
+        {
+          "Spell": 137300808,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "note 1: balance memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_BalancePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 793082021,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 1: balance memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_BalancePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 810798898,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 2: death memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_DeathPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1885131383,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 2: death memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "EncounterVars": [
+        "MB_G14_DeathPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 526511195,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 3: fire memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "EncounterVars": [
+        "MB_G14_FirePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 2018439489,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 3: fire memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "EncounterVars": [
+        "MB_G14_FirePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 322377905,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 4: ice memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "EncounterVars": [
+        "MB_G14_IcePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1145993782,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 4: ice memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        2
+      ],
+      "EncounterVars": [
+        "MB_G14_IcePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 820660870,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 5: life memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_LifePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1347350529,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 5: life memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_LifePage"
+      ],
+      "Actions": [
+        {
+          "Spell": 993466865,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 6: myth memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_MythPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1414458153,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 6: myth memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_MythPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1060569817,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 7: storm memory",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_StormPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1403150689,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 7: storm memory (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_StormPage"
+      ],
+      "Actions": [
+        {
+          "Spell": 1017077581,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 1: trap dilution",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "WithAllies": [
+        1739874,
+        1739875
+      ],
+      "EncounterVars": [
+        "MB_G14_BalancePage"
+      ],
+      "Line": "CombatMessages_00004461",
+      "Actions": [
+        {
+          "Spell": 825642686,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 2: loss felt by all",
+      "When": "AllyDefeated",
+      "WithAllies": [
+        1739876,
+        1739877
+      ],
+      "EncounterVars": [
+        "MB_G14_DeathPage"
+      ],
+      "Line": "CombatMessages_00004462",
+      "Actions": [
+        {
+          "Spell": 831628468,
+          "Target": "Mover"
+        }
+      ]
+    },
+    {
+      "Name": "note 3: power of rage",
+      "When": "RoundEnd",
+      "Rounds": [
+        3
+      ],
+      "EncounterVars": [
+        "MB_G14_FirePage"
+      ],
+      "Line": "CombatMessages_00004459",
+      "Actions": [
+        {
+          "Spell": 87741069,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "note 4: shield me from the world",
+      "ForMobs": [
+        1739872
+      ],
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 4,
+      "EncounterVars": [
+        "MB_G14_IcePage"
+      ],
+      "Line": "CombatMessages_00004463",
+      "Actions": [
+        {
+          "Spell": 673929269,
+          "Target": "Self",
+          "Caster": 1739880
+        }
+      ]
+    },
+    {
+      "Name": "note 4: shield me from the world (challenge)",
+      "ForMobs": [
+        1739873
+      ],
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 4,
+      "EncounterVars": [
+        "MB_G14_IcePage"
+      ],
+      "Line": "CombatMessages_00004463",
+      "Actions": [
+        {
+          "Spell": 673929269,
+          "Target": "Self",
+          "Caster": 1739881
+        }
+      ]
+    },
+    {
+      "Name": "note 6: glory lives through me",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "WithAllies": [
+        1739884,
+        1739885
+      ],
+      "EncounterVars": [
+        "MB_G14_MythPage"
+      ],
+      "Line": "CombatMessages_00004465",
+      "Actions": [
+        {
+          "Spell": 256707986,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "note 7: another use for lightning",
+      "When": "RoundEnd",
+      "WithAllies": [
+        1739886,
+        1739887
+      ],
+      "EncounterVars": [
+        "MB_G14_StormPage"
+      ],
+      "Chance": 0.33,
+      "Line": "CombatMessages_00004464",
+      "Actions": [
+        {
+          "Spell": 2078052508,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.705453Z",
+  "ModifiedAt": "2026-12-08T02:11:23.279239Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

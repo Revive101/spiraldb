@@ -1,0 +1,72 @@
+{
+  "Name": "G14-BP-NoxiousGas_Boss",
+  "Description": "Noxious Gas Golem: two Gas Elementals on round 2, drained when one falls to half health and replaced two rounds later; Smoke Screen every fourth round.",
+  "Cheats": [
+    {
+      "Name": "gas release",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00000507",
+      "Actions": [
+        {
+          "Spawn": 1302671
+        },
+        {
+          "Spawn": 1302671
+        }
+      ]
+    },
+    {
+      "Name": "support maintenance",
+      "When": "RoundStart",
+      "From": 1,
+      "FromFlag": "team:drain",
+      "NotFlag": "regas",
+      "Line": "CombatMessages_00000514",
+      "Actions": [
+        {
+          "SetFlag": "regas"
+        }
+      ]
+    },
+    {
+      "Name": "more gas",
+      "When": "RoundStart",
+      "From": 2,
+      "FromFlag": "regas",
+      "Line": "CombatMessages_00000507",
+      "Actions": [
+        {
+          "Spawn": 1302671
+        },
+        {
+          "Spawn": 1302671
+        },
+        {
+          "ClearFlag": "regas"
+        },
+        {
+          "ClearFlag": "team:drain"
+        }
+      ]
+    },
+    {
+      "Name": "defensive screen",
+      "When": "RoundStart",
+      "Every": 4,
+      "Line": "CombatMessages_00000511",
+      "Actions": [
+        {
+          "Spell": 496482937,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.702368Z",
+  "ModifiedAt": "2026-12-08T01:44:00.702368Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

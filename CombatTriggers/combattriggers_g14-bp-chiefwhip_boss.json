@@ -1,0 +1,73 @@
+{
+  "Name": "G14-BP-ChiefWhip_Boss",
+  "Description": "Chief Whip: sometimes Spirit Armor on whoever a wizard attacks; Rebirth the first time the Bulldog Sergeant Major falls; Entangle on healers.",
+  "Cheats": [
+    {
+      "Name": "chip up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnAllies": true,
+      "Chance": 0.5,
+      "Line": "CombatMessages_00000471",
+      "Actions": [
+        {
+          "Spell": 2071077573,
+          "Target": "ReachedAlly"
+        }
+      ]
+    },
+    {
+      "Name": "hold the line",
+      "ForMobs": [
+        1302670
+      ],
+      "When": "AllyDefeated",
+      "Allies": [
+        1302669
+      ],
+      "Times": 1,
+      "Line": "CombatMessages_00000470",
+      "Actions": [
+        {
+          "Spell": 1244672367,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "hold the line (gas golem)",
+      "ForMobs": [
+        1751005
+      ],
+      "When": "AllyDefeated",
+      "Times": 1,
+      "Line": "CombatMessages_00000470",
+      "Actions": [
+        {
+          "Spell": 1244672367,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "catch you up",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00000468",
+      "Actions": [
+        {
+          "Spell": 1967006754,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.701023Z",
+  "ModifiedAt": "2026-12-08T01:44:00.701023Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

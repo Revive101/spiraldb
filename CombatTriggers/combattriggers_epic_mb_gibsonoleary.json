@@ -1,0 +1,56 @@
+{
+  "Name": "Epic_MB_GibsonOLeary",
+  "Description": "Gibson O'Leary: steals a blade from whoever gets one; Backdraft on whoever traps his side; Detonate on whoever puts a single trap or DoT on it.",
+  "Cheats": [
+    {
+      "Name": "dropped your little blade",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000724",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "can't mess with us",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000726",
+      "Actions": [
+        {
+          "Spell": 530263518,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "lower the boom",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "DoT"
+      ],
+      "OnAllies": true,
+      "SingleTarget": true,
+      "Line": "CombatMessages_00000725",
+      "Actions": [
+        {
+          "Spell": 2033788231,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.698334Z",
+  "ModifiedAt": "2026-12-08T01:44:00.698334Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

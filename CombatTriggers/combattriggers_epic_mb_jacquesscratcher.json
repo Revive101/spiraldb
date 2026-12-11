@@ -1,0 +1,38 @@
+{
+  "Name": "Epic_MB_JacquesScratcher",
+  "Description": "Jacques the Scratcher: steals a shield from whoever gets one; Snow Drift on whoever gets a HoT.",
+  "Cheats": [
+    {
+      "Name": "for me",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000727",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "nice things",
+      "When": "EnemyCasts",
+      "Casts": [
+        "HoT"
+      ],
+      "Line": "CombatMessages_00000730",
+      "Actions": [
+        {
+          "Spell": 937397841,
+          "Target": "Recipient"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.698807Z",
+  "ModifiedAt": "2026-12-08T01:44:00.698807Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

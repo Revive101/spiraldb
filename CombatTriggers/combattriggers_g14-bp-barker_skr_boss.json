@@ -1,0 +1,82 @@
+{
+  "Name": "G14-BP-Barker_SKR_Boss",
+  "Description": "Billy the Cutter: steals a shield or absorb from whoever gets one, and an Ice, Fire or universal blade; Frost Giant at round 4's end and every 8th after; a Fire Dragon every 8th round's end; now and then a Fire Prism and Natural Attack after his attacks.",
+  "Cheats": [
+    {
+      "Name": "i can use that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000465",
+      "Actions": [
+        {
+          "Spell": 991342922,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "that'll help",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00000464",
+      "Actions": [
+        {
+          "Spell": 975200773,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "cool you off",
+      "When": "RoundEnd",
+      "Every": 8,
+      "From": 4,
+      "Line": "CombatMessages_00000466",
+      "Actions": [
+        {
+          "Spell": 1594721843,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "warm you up",
+      "When": "RoundEnd",
+      "Every": 8,
+      "Line": "CombatMessages_00000467",
+      "Actions": [
+        {
+          "Spell": 425640154,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "you'll pay for that",
+      "When": "SelfCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "Chance": 0.33,
+      "Line": "CombatMessages_00000463",
+      "Actions": [
+        {
+          "Spell": 534106022,
+          "Target": "RandomEnemy"
+        },
+        {
+          "Spell": 1016752937,
+          "Target": "SameTarget"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.700477Z",
+  "ModifiedAt": "2026-12-08T01:44:00.700477Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

@@ -1,0 +1,76 @@
+{
+  "Name": "BR_MB_Meowiarty_A_150",
+  "Description": "Meowiarty (rematch): Blinding Light in round 1 (in the challenge with three Protection Pox); Legion Shield every third round from round 2.",
+  "Cheats": [
+    {
+      "Name": "blinding light",
+      "ForMobs": [
+        1654459
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Actions": [
+        {
+          "Spell": 1261981915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "old friends",
+      "ForMobs": [
+        1557335,
+        1557334,
+        1557333
+      ],
+      "When": "RoundStart",
+      "Rounds": [
+        1
+      ],
+      "Line": "CombatMessages_00002157",
+      "Actions": [
+        {
+          "Spell": 884841896,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1261981915,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "settle in",
+      "When": "RoundStart",
+      "Rounds": [
+        2
+      ],
+      "Line": "CombatMessages_00002158",
+      "Actions": [
+        {
+          "Spell": 1040723178,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "shields up",
+      "When": "RoundStart",
+      "Every": 3,
+      "From": 2,
+      "Line": "CombatMessages_00002418",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T19:28:04.194627Z",
+  "ModifiedAt": "2026-12-08T21:08:39.117423Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

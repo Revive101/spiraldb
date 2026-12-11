@@ -1,0 +1,89 @@
+{
+  "Name": "Adv_G14-BP-Unicorn_Fencer_Boss",
+  "Description": "Margherita Vizzini (challenge): Myth Traps on whoever gets a helpful ward or casts a curse, and with her riposte; Pierce after her attacks; Storm Prism and Triton on whoever fells a Scratcher.",
+  "Cheats": [
+    {
+      "Name": "tropement",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004486",
+      "Actions": [
+        {
+          "Spell": 400226031,
+          "Target": "Recipient"
+        }
+      ]
+    },
+    {
+      "Name": "derobement",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness",
+        "Curse"
+      ],
+      "Line": "CombatMessages_00004487",
+      "Actions": [
+        {
+          "Spell": 400226031,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "riposte",
+      "When": "Damaged",
+      "Line": "CombatMessages_00000490",
+      "Actions": [
+        {
+          "Spell": 400226031,
+          "Target": "Trigger"
+        },
+        {
+          "Spell": 1424452385,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "pierce your defenses",
+      "When": "SelfCasts",
+      "Casts": [
+        "1424452385"
+      ],
+      "TriggerHasEffects": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00000492",
+      "Actions": [
+        {
+          "Spell": 1911022320,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "crab alley",
+      "When": "AllyDefeated",
+      "Allies": [
+        1735034
+      ],
+      "Line": "CombatMessages_00000491",
+      "Actions": [
+        {
+          "Spell": 96869679,
+          "Target": "Mover"
+        },
+        {
+          "Spell": 1843616250,
+          "Target": "Mover"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.687645Z",
+  "ModifiedAt": "2026-12-08T01:44:00.687645Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

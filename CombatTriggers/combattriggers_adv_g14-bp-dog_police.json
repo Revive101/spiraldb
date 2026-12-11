@@ -1,0 +1,24 @@
+{
+  "Name": "Adv_G14-BP-Dog_Police",
+  "Description": "Bulldog Sergeant Major: now and then spends his turn on Donate Power for the Chief Whip.",
+  "Cheats": [
+    {
+      "Name": "help you, chief",
+      "When": "RoundStart",
+      "Chance": 0.25,
+      "Line": "CombatMessages_00000485",
+      "Actions": [
+        {
+          "Spell": 496177725,
+          "Target": "Ally",
+          "Ally": 1735042,
+          "Instead": true
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.683819Z",
+  "ModifiedAt": "2026-12-08T01:44:00.683819Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

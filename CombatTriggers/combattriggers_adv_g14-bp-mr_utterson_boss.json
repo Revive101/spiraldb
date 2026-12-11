@@ -1,0 +1,90 @@
+{
+  "Name": "Adv_G14-BP-Mr_Utterson_Boss",
+  "Description": "Mister Utterson (challenge): Icespear for Poole's Fireblade, Ice Trap for his Fire Trap, his Natural Attack for Poole's; a -25% Tower Shield when a wizard casts a blade or weakens him.",
+  "Cheats": [
+    {
+      "Name": "match you, sir",
+      "When": "AllyCasts",
+      "Casts": [
+        "Fireblade"
+      ],
+      "Allies": [
+        1735036
+      ],
+      "Line": "CombatMessages_00000486",
+      "Actions": [
+        {
+          "Spell": 2005234291,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "follow your lead",
+      "When": "AllyCasts",
+      "Casts": [
+        "Fire Trap"
+      ],
+      "Allies": [
+        1735036
+      ],
+      "Line": "CombatMessages_00000487",
+      "Actions": [
+        {
+          "Spell": 415162663,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "hard words indeed",
+      "When": "AllyCasts",
+      "Casts": [
+        "1863602320"
+      ],
+      "Allies": [
+        1735036
+      ],
+      "Line": "CombatMessages_00000497",
+      "Actions": [
+        {
+          "Spell": 2061723222,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "ready for you",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004489",
+      "Actions": [
+        {
+          "Spell": 433148286,
+          "Target": "Self"
+        }
+      ]
+    },
+    {
+      "Name": "weakness begets strength",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Weakness"
+      ],
+      "OnSelf": true,
+      "Line": "CombatMessages_00004488",
+      "Actions": [
+        {
+          "Spell": 433148286,
+          "Target": "Self"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.687124Z",
+  "ModifiedAt": "2026-12-08T01:44:00.687124Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

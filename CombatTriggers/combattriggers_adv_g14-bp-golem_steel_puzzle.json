@@ -1,0 +1,56 @@
+{
+  "Name": "Adv_G14-BP-Golem_Steel_Puzzle",
+  "Description": "Union Jack Golem (challenge): Mass Fire Trap on round 1 and every other round; a delayed fire blast on any ward cast, and a Fire Elf on helpful ones.",
+  "Cheats": [
+    {
+      "Name": "trap protocol",
+      "When": "RoundStart",
+      "Every": 2,
+      "From": 1,
+      "Line": "CombatMessages_00004442",
+      "Actions": [
+        {
+          "Spell": 2050136640,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "trap trigger",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "Line": "CombatMessages_00004493",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "counter protocol",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004445",
+      "Actions": [
+        {
+          "Spell": 1398643803,
+          "Target": "Self"
+        },
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.686014Z",
+  "ModifiedAt": "2026-12-08T01:44:00.686014Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}

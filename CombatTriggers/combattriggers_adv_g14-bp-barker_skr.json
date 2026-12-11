@@ -1,0 +1,131 @@
+{
+  "Name": "Adv_G14-BP-Barker_SKR",
+  "Description": "Billy the Cutter (challenge): a delayed fire blast on any ward cast; Legion Shields for his Butchers every sixth round; Mass Fire Trap on round 3; Weakness for helpful charms and heals; a Natural Attack on whoever hits his side.",
+  "Cheats": [
+    {
+      "Name": "salt for your wounds",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Trap",
+        "Prism"
+      ],
+      "Line": "CombatMessages_00004510",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "cut right past that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Shield"
+      ],
+      "Line": "CombatMessages_00004511",
+      "Actions": [
+        {
+          "Spell": 1674940976,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "smocks on",
+      "When": "RoundStart",
+      "Every": 6,
+      "From": 1,
+      "Line": "CombatMessages_00004450",
+      "Actions": [
+        {
+          "Spell": 3605232,
+          "Target": "EachAlly",
+          "Ally": 1735050
+        }
+      ]
+    },
+    {
+      "Name": "who wants traps",
+      "When": "RoundStart",
+      "Rounds": [
+        3
+      ],
+      "Line": "CombatMessages_00004447",
+      "Actions": [
+        {
+          "Spell": 905478955,
+          "Target": "RandomEnemy"
+        }
+      ]
+    },
+    {
+      "Name": "under-cutter",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Blade"
+      ],
+      "Line": "CombatMessages_00004512",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Recipient"
+        },
+        {
+          "SetFlag": "undercut"
+        }
+      ]
+    },
+    {
+      "Name": "sinister little snatcher",
+      "When": "RoundEnd",
+      "EnemiesHaveEffects": [
+        "Blade"
+      ],
+      "Flag": "undercut",
+      "Line": "CombatMessages_00004448",
+      "Actions": [
+        {
+          "Spell": 590113290,
+          "Target": "MostBlades"
+        },
+        {
+          "ClearFlag": "undercut"
+        }
+      ]
+    },
+    {
+      "Name": "you'll pay for that",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Damage"
+      ],
+      "OnAllies": true,
+      "Line": "CombatMessages_00000463",
+      "Actions": [
+        {
+          "Spell": 1016752937,
+          "Target": "Trigger"
+        }
+      ]
+    },
+    {
+      "Name": "bad medicine",
+      "When": "EnemyCasts",
+      "Casts": [
+        "Heal"
+      ],
+      "Line": "CombatMessages_00004513",
+      "Actions": [
+        {
+          "Spell": 1321504283,
+          "Target": "Trigger"
+        }
+      ]
+    }
+  ],
+  "CreatedAt": "2026-12-08T01:44:00.683208Z",
+  "ModifiedAt": "2026-12-08T01:44:00.683208Z",
+  "CreatedBy": "",
+  "ModifiedBy": ""
+}
